@@ -83,3 +83,17 @@ Expanded release validation to require bilingual evidence, install assets, ten d
 Counted inline/worker code in the JavaScript budget and verified cache replacement plus stale/broken bilingual journey rendering.
 Local build/typecheck, 22 unit tests, 25 browser tests and mobile Lighthouse 97/99/99 with accessibility 100 all pass; v0.1.0 remains a source release without Cloudflare deployment.
 
+## 2026-12-16 — Amendment 3 evidence expansion
+Added ten bilingual evidenced records, bringing published coverage to 21 of 23 seeds.
+Preserved press labels for AADL/BAC, exact unknown-field wording and null human review dates.
+Captured ADE's two payment keys, Arkami's operator limit/5 DA charge, and the ministry's unavailable e-Housing notice.
+Narrowed Sakani to OPGI–AADL portal existence and Edahabia to the working official card-order FAQ.
+Bawabatic DNS and CASNOS TLS failures leave both excluded; no evidence tier or allowlist rule was weakened.
+
+## 2026-12-16 — Amendment 3 M2 attempt, acceptance failed
+Committed the 1586×992 measurements/five crops before component edits; completed 12 visual iterations.
+Implemented local SVG illustrations and a lazy three.js/R3F map retaining 69 keyboard links and the SVG poster.
+Final differences are 37.357% desktop, 52.818% tablet and 43.586% mobile; poster/WebGL difference is 1.081%.
+Local quality checks pass: 24 unit/27 browser tests, 29,177 gzip JS bytes, Lighthouse 94/100/100 performance and 100 accessibility.
+Visual CI is advisory on PR/main and blocking on tags; v0.2.0 is withheld and unresolved deviations are documented.
+

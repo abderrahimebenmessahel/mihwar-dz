@@ -9,4 +9,4 @@ Read AGENTS.md, the superseding ADRs 011–018 and docs/STATUS.md.
 5. Supply official French institution names and both translations, or explicitly mark French pending. Limit each editorial field to two sentences. Do not include personal data.
 6. Run `pnpm check`. The build excludes unverified records from pages, search, journeys and sitemap. Preserve licence notices and the local-asset policy.
 
-Reports accept only predefined problem categories, not text or personal case files. Never attach identity documents or credentials to issues. Contributions carry the relevant MIT/CC BY 4.0/ODbL terms only for material you have the right to contribute. The owner's reference image is not redistributed.
+Reports accept only predefined problem categories, not text or personal case files. Never attach identity documents or credentials to issues. Contributions carry the relevant MIT/CC BY 4.0/ODbL terms only for material you have the right to contribute. Owner-supplied reference crops are retained as Amendment 3 test fixtures and excluded from the deployed app; their inclusion does not relicense the artwork.

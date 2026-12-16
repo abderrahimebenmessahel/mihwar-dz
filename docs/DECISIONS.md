@@ -118,3 +118,15 @@ Decision: use one Pages Function route backed by D1 and Turnstile, with static r
 
 Decision: wilaya pages list national references with an explicit local-availability caveat; broken services without an evidenced alternative say so. Inline scripts are included in the 150KB gzip budget. Release documentation records remaining editorial and deployment limits without restoring superseded M0 holds. Alternative: imply local office availability or omit inline code from performance accounting; rejected.
 
+## 2026-12-16 — ADR 021: measured visual attempt and stopping rule
+
+Decision: commit the 1586×992 numeric contract and five crops before component work, compare three viewports without masks, and stop visual edits after 12 iterations. Preserve all iteration JSON and final images. Desktop/tablet/mobile fail at 37.357%/52.818%/43.586%; do not tag v0.2.0 or call the design accepted. Alternative: relax thresholds, reset the iteration count or substitute the reference as page content; rejected. Responsive reflow against a uniformly resized desktop baseline is an explicit specification conflict; it does not excuse the desktop failure.
+
+## 2026-12-16 — ADR 022: lazy map and shared geographic poster
+
+Decision: use three.js and R3F only after map interaction, on-demand rendering, and a shared oblique projection of the same 69 source paths for WebGL/SVG. Simplify only the hero display geometry at 2 units; keep accessible SVG links and full directory map. The final poster mismatch is 1.081%, with no captured browser errors. Alternative: initial WebGL download, fake boundaries or a screenshot-only map; rejected. Inline SVG illustrations and current local font faces remain recorded fidelity deviations.
+
+## 2026-12-16 — ADR 023: publish only the scope supported by retrieved evidence
+
+Decision: publish ten additional bilingual records without changing the evidence model. AADL/BAC remain press; Sakani supports OPGI–AADL login existence, not the different FNPOS host; Edahabia uses the working Poste FAQ for card ordering because the supplied mobile-subscription page redirects to /404. Keep Bawabatic/CASNOS unverified after DNS/TLS failures. Arkami retains its required official_url as citation metadata but no web transaction CTA. Alternative: equate portal access with procedure verification, infer costs/delays, or upgrade press claims; rejected.
+

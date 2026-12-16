@@ -16,10 +16,13 @@ Open http://127.0.0.1:4321/ or /fr/. Production checks:
 
 ```sh
 pnpm check
+pnpm visual:diff
 pnpm preview --port 4321
 ```
 
 `pnpm check` builds first, then runs typechecking, unit/browser tests, the allowlist/content/licence gates and mobile Lighthouse. It does not submit external forms. `pnpm check:links` makes bounded public GET requests and writes availability observations. Only the scheduled workflow passes `--weekly`.
+
+Amendment 3's visual gate is separate and currently fails: 37.357% / 52.818% / 43.586% against limits of 1.5% / 3% / 3%. Twelve design iterations are exhausted. The package remains 0.1.0 and no v0.2.0 tag is created. CI uploads visual artifacts even on failure; the visual job is advisory on PR/main and blocking on `v*` tags. Passing `validate:release` alone checks the existing content/runtime contract, not visual acceptance. Missing Cloudflare authentication remains documented here and did not stop the source work.
 
 ## Four dashboard steps
 
