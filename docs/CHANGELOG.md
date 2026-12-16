@@ -55,3 +55,10 @@ Added original local SVG icons/illustration, responsive category and service pan
 Preserved clear claim badges, local fonts, 44px controls and reduced-motion behavior.
 Added browser checks for all map keyboard targets and the 150KB gzip first-load JavaScript budget.
 
+# 2026-12-16 — M3 preparation journeys
+Added eight bilingual life-event checklists with explicit ordered prerequisite graphs.
+Every step links to an existing evidenced service; general portal references carry explicit limits.
+Cycles, missing services, duplicate steps and differing language graphs fail validation.
+Source badges, link dates and old-link warnings propagate to journey steps; print styling retains checkboxes.
+Unsupported government procedures stay unknown; these are preparation guides, not complete administrative files.
+

@@ -1,0 +1,48 @@
+id: lost-documents
+i18n:
+  ar:
+    title: الاستعداد عند فقدان وثيقة
+    summary: ميّز بين الوثيقة المفقودة والبديل الذي تطلبه الجهة المستقبلة.
+    limitation: لا يغطي الدليل إجراءات التبليغ أو استبدال بطاقة الهوية أو جواز السفر؛ لا تتضمن هذه النسخة تعليمات أمنية أو آجالًا غير مؤكدة.
+    steps:
+      - id: identify-lost
+        service_id: dzds-portal
+        prerequisites: []
+        title: حدّد الوثيقة المفقودة
+        description: سجّل اسم الوثيقة والجهة التي أصدرتها وما إذا طلبت جهة أخرى بديلًا عنها.
+        checklist: اسم الوثيقة والجهتين المعنيتين
+      - id: check-available-extract
+        service_id: acte-naissance-12s
+        prerequisites: [identify-lost]
+        title: تحقّق من وثائق الحالة المدنية
+        description: عند البحث عن شهادة ميلاد، تبيّن البطاقة المصادر وحدودها؛ اسأل الجهة عن النسخة المطلوبة.
+        checklist: نوع شهادة الميلاد المطلوب من الجهة المستقبلة
+      - id: confirm-reporting
+        service_id: dzds-portal
+        prerequisites: [check-available-extract]
+        title: أكّد إجراءات الإبلاغ والاستبدال
+        description: اسأل الجهة المصدرة عن التبليغ والإلغاء والاستبدال، فهذه الخطوات غير موثقة في الدليل.
+        checklist: تعليمات الإبلاغ والاستبدال من الجهة المصدرة
+  fr:
+    title: Préparer une démarche après la perte d’un document
+    summary: Distinguez le document perdu du justificatif exigé par l’organisme destinataire.
+    limitation: Ce guide ne couvre ni la déclaration de perte ni le remplacement d’une carte d’identité ou d’un passeport ; il ne donne aucune instruction de sécurité ou aucun délai non vérifié.
+    steps:
+      - id: identify-lost
+        service_id: dzds-portal
+        prerequisites: []
+        title: Identifier le document perdu
+        description: Notez son intitulé, l’organisme émetteur et si un autre organisme a demandé un remplacement.
+        checklist: Document et organismes concernés
+      - id: check-available-extract
+        service_id: acte-naissance-12s
+        prerequisites: [identify-lost]
+        title: Vérifier les actes d’état civil
+        description: Pour un acte de naissance, consultez les sources et les limites de la fiche ; confirmez le type auprès du destinataire.
+        checklist: Type d’acte de naissance demandé
+      - id: confirm-reporting
+        service_id: dzds-portal
+        prerequisites: [check-available-extract]
+        title: Confirmer déclaration et remplacement
+        description: Demandez à l’émetteur les démarches de déclaration, d’annulation et de remplacement, non documentées ici.
+        checklist: Consignes de déclaration et remplacement de l’émetteur

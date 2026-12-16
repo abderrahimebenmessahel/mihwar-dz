@@ -32,6 +32,7 @@ const site = Astro.site!;
           <a href={pathFor(locale)} aria-current={current === pathFor(locale) ? 'page' : undefined}>{t.home}</a>
           <a href={pathFor(locale, 'services')} aria-current={current.includes('/services') ? 'page' : undefined}>{t.services}</a>
           <a href={pathFor(locale, 'wilayas')} aria-current={current.includes('/wilayas') ? 'page' : undefined}>{t.wilayas}</a>
+          <a href={pathFor(locale, 'journeys')} aria-current={current.includes('/journeys') ? 'page' : undefined}>{locale === 'ar' ? 'مسارات الاستعداد' : 'Parcours'}</a>
           <a href={pathFor(locale, 'about')}>{t.about}</a>
         </nav>
         <a class="language" href={otherLanguage(current, locale)} lang={locale === 'ar' ? 'fr' : 'ar'} hreflang={locale === 'ar' ? 'fr' : 'ar'}>{t.localeName}</a>

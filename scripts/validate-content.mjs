@@ -1,6 +1,9 @@
 import fs from 'node:fs';
 import { loadContent } from '../src/lib/content.mjs';
+import { loadJourneys } from '../src/lib/journeys.mjs';
 const { services, published, wilayas } = loadContent();
+const journeys = loadJourneys(published.map(s => s.id));
+if (journeys.length !== 8) throw new Error('Eight validated bilingual preparation journeys required');
 const geo = JSON.parse(fs.readFileSync('data/wilayas-69.geojson', 'utf8'));
 if (geo.type !== 'FeatureCollection' || geo.features.length !== 69) throw new Error('69 genuine GeoJSON features required');
 const geoCodes = new Set(geo.features.map(f => f.properties.code));

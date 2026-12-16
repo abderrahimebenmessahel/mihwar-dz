@@ -1,0 +1,48 @@
+id: retirement
+i18n:
+  ar:
+    title: الاستعداد لأسئلة التقاعد والضمان الاجتماعي
+    summary: حدّد أولًا إن كان سؤالك يخص الضمان الاجتماعي للأجراء أو جهة أخرى.
+    limitation: لا تتضمن القائمة خدمة موثقة للتقاعد أو معاشاته؛ صفحة CNAS تخص خدمات المؤمن لهم الأجراء ولا تثبت حقوق التقاعد.
+    steps:
+      - id: identify-fund
+        service_id: cnas-assure
+        prerequisites: []
+        title: حدّد الجهة المعنية
+        description: اقرأ إشعارك أو وثيقتك لتعرف اسم الصندوق والجهة التي تدير ملفك.
+        checklist: اسم الصندوق والجهة كما وردا في وثيقتك
+      - id: check-cnas-scope
+        service_id: cnas-assure
+        prerequisites: [identify-fund]
+        title: تحقّق من نطاق CNAS
+        description: بطاقة CNAS للأجراء؛ لا تعتبرها دليلًا على معاش أو إجراء تديره جهة أخرى.
+        checklist: مطابقة الجهة لنوع الملف
+      - id: ask-official-desk
+        service_id: dzds-portal
+        prerequisites: [check-cnas-scope]
+        title: اسأل عن المتطلبات القائمة
+        description: راجع الجهة المسؤولة عن ملفك لتأكيد الشروط والوثائق والآجال؛ لا توجد تفاصيل موثقة هنا.
+        checklist: قائمة المتطلبات والآجال من الجهة المسؤولة
+  fr:
+    title: Préparer des questions sur la retraite et la sécurité sociale
+    summary: Déterminez d’abord si votre demande concerne les salariés CNAS ou un autre organisme.
+    limitation: Aucun service de retraite ou de pension n’est documenté ici ; la fiche CNAS concerne les assurés salariés et ne prouve pas des droits à pension.
+    steps:
+      - id: identify-fund
+        service_id: cnas-assure
+        prerequisites: []
+        title: Identifier l’organisme
+        description: Relevez sur votre courrier ou document le nom de la caisse et de l’organisme qui suit votre dossier.
+        checklist: Nom de la caisse et de l’organisme sur le document
+      - id: check-cnas-scope
+        service_id: cnas-assure
+        prerequisites: [identify-fund]
+        title: Vérifier le périmètre CNAS
+        description: La fiche CNAS porte sur les salariés ; elle ne confirme pas une pension ni une procédure d’un autre organisme.
+        checklist: Correspondance entre l’organisme et votre dossier
+      - id: ask-official-desk
+        service_id: dzds-portal
+        prerequisites: [check-cnas-scope]
+        title: Demander les exigences à jour
+        description: Consultez l’organisme responsable pour confirmer conditions, pièces et délais ; ces détails ne sont pas établis ici.
+        checklist: Conditions, pièces et délais confirmés par l’organisme

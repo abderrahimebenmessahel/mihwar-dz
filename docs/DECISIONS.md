@@ -102,3 +102,7 @@ Decision: bounded browser-UA GET, five in-tier redirects, ten-second deadline. O
 ## 2026-12-16 — ADR 016: milestone continuation
 
 Decision: retain 23 seeds and 69 wilayas, publish at least eight evidenced records, label unknown requirements, then complete M1–M6. Historical holds above are superseded. Supplied amendment citations stay attributed even if inaccessible. Alternative: fabricate procedural details or restart; rejected.
+## 2026-12-16 — ADR 017: honest journey coverage
+
+Decision: publish eight bilingual preparation checklists with explicit prerequisite graphs. The graph expresses the reader's planning order, not a legal dependency. Unsupported administrative procedures remain explicitly outside coverage; generic portal links are labelled as general references and do not imply availability. Source dates and notices propagate into each step. Alternative: invent office URLs, eligibility or government prerequisite edges; rejected. Water/electricity, retirement, business, moving and foreign-study procedure coverage requires editorial expansion.
+
