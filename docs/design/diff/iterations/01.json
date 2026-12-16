@@ -1,0 +1,357 @@
+{
+  "iteration": 1,
+  "regionChanged": "initial",
+  "pixelmatch": {
+    "threshold": 0.1,
+    "includeAA": false
+  },
+  "baseline": "Source resized uniformly to viewport width, top aligned, padded with sampled background; no masks or reflow.",
+  "results": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "mismatchPixels": 627173,
+      "percent": 48.392978395061725,
+      "limit": 1.5,
+      "passed": false,
+      "mapState": "ready",
+      "webglWaitCompleted": true,
+      "regions": [
+        {
+          "name": "header",
+          "top": 0,
+          "height": 60,
+          "errorPixels": 19647,
+          "percent": 22.739583333333332
+        },
+        {
+          "name": "hero",
+          "top": 60,
+          "height": 316,
+          "errorPixels": 228807,
+          "percent": 50.28283227848101
+        },
+        {
+          "name": "categories",
+          "top": 376,
+          "height": 99,
+          "errorPixels": 57038,
+          "percent": 40.009820426487096
+        },
+        {
+          "name": "panels",
+          "top": 475,
+          "height": 329,
+          "errorPixels": 247639,
+          "percent": 52.270981087470446
+        },
+        {
+          "name": "footer",
+          "top": 804,
+          "height": 96,
+          "errorPixels": 73943,
+          "percent": 53.4888599537037
+        }
+      ],
+      "layout": [
+        {
+          "name": "header",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 60,
+            "top": 0,
+            "right": 1440,
+            "bottom": 60,
+            "left": 0
+          }
+        },
+        {
+          "name": "hero",
+          "rect": {
+            "x": 21,
+            "y": 60,
+            "width": 1398,
+            "height": 348,
+            "top": 60,
+            "right": 1419,
+            "bottom": 408,
+            "left": 21
+          }
+        },
+        {
+          "name": "categories",
+          "rect": {
+            "x": 21,
+            "y": 408,
+            "width": 1398,
+            "height": 104,
+            "top": 408,
+            "right": 1419,
+            "bottom": 512,
+            "left": 21
+          }
+        },
+        {
+          "name": "panels",
+          "rect": {
+            "x": 21,
+            "y": 534,
+            "width": 1398,
+            "height": 337,
+            "top": 534,
+            "right": 1419,
+            "bottom": 871,
+            "left": 21
+          }
+        },
+        {
+          "name": "footer",
+          "rect": {
+            "x": 0,
+            "y": 886,
+            "width": 1440,
+            "height": 240.5625,
+            "top": 886,
+            "right": 1440,
+            "bottom": 1126.5625,
+            "left": 0
+          }
+        }
+      ],
+      "posterPercent": 13.536780383795309
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "mismatchPixels": 355699,
+      "percent": 45.2294667561849,
+      "limit": 3,
+      "passed": false,
+      "mapState": "ready",
+      "webglWaitCompleted": true,
+      "regions": [
+        {
+          "name": "header",
+          "top": 0,
+          "height": 32,
+          "errorPixels": 6425,
+          "percent": 26.143391927083332
+        },
+        {
+          "name": "hero",
+          "top": 32,
+          "height": 168,
+          "errorPixels": 72218,
+          "percent": 55.972532242063494
+        },
+        {
+          "name": "categories",
+          "top": 200,
+          "height": 53,
+          "errorPixels": 23298,
+          "percent": 57.2376179245283
+        },
+        {
+          "name": "panels",
+          "top": 253,
+          "height": 176,
+          "errorPixels": 76374,
+          "percent": 56.50301846590909
+        },
+        {
+          "name": "footer",
+          "top": 429,
+          "height": 51,
+          "errorPixels": 18459,
+          "percent": 47.127757352941174
+        }
+      ],
+      "layout": [
+        {
+          "name": "header",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 60,
+            "top": 0,
+            "right": 768,
+            "bottom": 60,
+            "left": 0
+          }
+        },
+        {
+          "name": "hero",
+          "rect": {
+            "x": 21,
+            "y": 60,
+            "width": 726,
+            "height": 348,
+            "top": 60,
+            "right": 747,
+            "bottom": 408,
+            "left": 21
+          }
+        },
+        {
+          "name": "categories",
+          "rect": {
+            "x": 21,
+            "y": 408,
+            "width": 726,
+            "height": 104,
+            "top": 408,
+            "right": 747,
+            "bottom": 512,
+            "left": 21
+          }
+        },
+        {
+          "name": "panels",
+          "rect": {
+            "x": 21,
+            "y": 534,
+            "width": 726,
+            "height": 556.828125,
+            "top": 534,
+            "right": 747,
+            "bottom": 1090.828125,
+            "left": 21
+          }
+        },
+        {
+          "name": "footer",
+          "rect": {
+            "x": 0,
+            "y": 1105.828125,
+            "width": 768,
+            "height": 263.953125,
+            "top": 1105.828125,
+            "right": 768,
+            "bottom": 1369.78125,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "mismatchPixels": 137434,
+      "percent": 41.75294689512699,
+      "limit": 3,
+      "passed": false,
+      "mapState": "ready",
+      "webglWaitCompleted": true,
+      "regions": [
+        {
+          "name": "header",
+          "top": 0,
+          "height": 16,
+          "errorPixels": 1521,
+          "percent": 24.375
+        },
+        {
+          "name": "hero",
+          "top": 16,
+          "height": 86,
+          "errorPixels": 19883,
+          "percent": 59.2814549791294
+        },
+        {
+          "name": "categories",
+          "top": 102,
+          "height": 27,
+          "errorPixels": 5693,
+          "percent": 54.06457739791073
+        },
+        {
+          "name": "panels",
+          "top": 129,
+          "height": 89,
+          "errorPixels": 20307,
+          "percent": 58.504753673292996
+        },
+        {
+          "name": "footer",
+          "top": 218,
+          "height": 26,
+          "errorPixels": 4484,
+          "percent": 44.22090729783037
+        }
+      ],
+      "layout": [
+        {
+          "name": "header",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61,
+            "top": 0,
+            "right": 390,
+            "bottom": 61,
+            "left": 0
+          }
+        },
+        {
+          "name": "hero",
+          "rect": {
+            "x": 24,
+            "y": 61,
+            "width": 342,
+            "height": 480,
+            "top": 61,
+            "right": 366,
+            "bottom": 541,
+            "left": 24
+          }
+        },
+        {
+          "name": "categories",
+          "rect": {
+            "x": 24,
+            "y": 541,
+            "width": 342,
+            "height": 174,
+            "top": 541,
+            "right": 366,
+            "bottom": 715,
+            "left": 24
+          }
+        },
+        {
+          "name": "panels",
+          "rect": {
+            "x": 24,
+            "y": 723,
+            "width": 342,
+            "height": 1121,
+            "top": 723,
+            "right": 366,
+            "bottom": 1844,
+            "left": 24
+          }
+        },
+        {
+          "name": "footer",
+          "rect": {
+            "x": 0,
+            "y": 1858,
+            "width": 390,
+            "height": 370.125,
+            "top": 1858,
+            "right": 390,
+            "bottom": 2228.125,
+            "left": 0
+          }
+        }
+      ]
+    }
+  ]
+}

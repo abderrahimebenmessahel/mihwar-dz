@@ -12,6 +12,11 @@ const noticeFiles = [];
 for (const p of shipped) {
   const root = p.root || path.dirname(require.resolve(`${p.name}/package.json`));
   const name = fs.readdirSync(root).find(f => /^LICEN[CS]E/i.test(f));
+  if (!name && p.name === '@react-three/fiber' && p.version === '9.8.2') {
+    // npm omitted LICENSE; retained verbatim from upstream tag v9.8.2/LICENSE.
+    noticeFiles.push(['vendor/licences/react-three-fiber-9.8.2.txt', '@react-three-fiber.txt']);
+    continue;
+  }
   if (!name) throw new Error(`Client licence notice missing: ${p.name}`);
   noticeFiles.push([path.join(root, name), `${p.name.replaceAll('/', '-')}.txt`]);
 }

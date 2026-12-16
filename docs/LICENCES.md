@@ -118,6 +118,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | @cloudflare/workers-types | 5.20261208.1 | MIT OR Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | @cloudflare/workers-utils | 0.64.0 | MIT OR Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | @cspotcode/source-map-support | 0.8.1 | MIT | false | Build, test or tooling only; absent from client import graph |
+| @dimforge/rapier3d-compat | 0.12.0 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | @emmetio/abbreviation | 2.3.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @emmetio/css-abbreviation | 2.1.8 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @emmetio/css-parser | 0.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -137,7 +138,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | @formatjs/icu-skeleton-parser | 1.8.16 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @formatjs/intl-localematcher | 0.6.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @img/colour | 1.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
-| @img/sharp-win32-x64 | 0.34.5, 0.35.2, 0.35.5 | Apache-2.0 AND LGPL-3.0-or-later | false | Build, test or tooling only; absent from client import graph |
+| @img/sharp-win32-x64 | 0.34.5, 0.35.2, 0.35.5, 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later | false | Build, test or tooling only; absent from client import graph |
 | @isaacs/cliui | 9.0.0 | BlueOak-1.0.0 | false | Build, test or tooling only; absent from client import graph |
 | @jridgewell/gen-mapping | 0.3.13 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @jridgewell/remapping | 2.3.5 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -187,6 +188,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | @poppinss/exception | 1.2.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @prisma/instrumentation | 6.11.1 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | @puppeteer/browsers | 2.13.2 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
+| @react-three/fiber | 9.8.2 | MIT | true | Browser asset / client import; licence retained |
 | @rolldown/pluginutils | 1.0.0-beta.27 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @rollup/plugin-babel | 6.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @rollup/plugin-node-resolve | 16.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -215,6 +217,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | @tailwindcss/vite | 4.3.5 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @tootallnate/quickjs-emscripten | 0.23.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @trickfilm400/rollup-plugin-off-main-thread | 3.0.0-pre1 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
+| @tweenjs/tween.js | 23.1.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @tybys/wasm-util | 0.10.5 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/babel__core | 7.20.5 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/babel__generator | 7.27.1 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -234,13 +237,18 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | @types/node-fetch | 2.6.13 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/pg | 8.6.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/pg-pool | 2.0.6 | MIT | false | Build, test or tooling only; absent from client import graph |
+| @types/pngjs | 6.0.5 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/react | 19.3.4 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/react-dom | 19.3.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| @types/react-reconciler | 0.28.9 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/resolve | 1.20.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/shimmer | 1.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| @types/stats.js | 0.17.4 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/tedious | 4.0.14 | MIT | false | Build, test or tooling only; absent from client import graph |
+| @types/three | 0.187.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/trusted-types | 2.0.7 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/unist | 3.0.3 | MIT | false | Build, test or tooling only; absent from client import graph |
+| @types/webxr | 0.5.24 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/ws | 8.5.10 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/yargs | 17.0.24 | MIT | false | Build, test or tooling only; absent from client import graph |
 | @types/yargs-parser | 21.0.3 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -304,12 +312,14 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | bare-stream | 2.13.4 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | bare-url | 2.7.0 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | base-64 | 1.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| base64-js | 1.5.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | baseline-browser-mapping | 2.11.44 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | basic-ftp | 5.3.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | boolbase | 1.0.0 | ISC | false | Build, test or tooling only; absent from client import graph |
 | boxen | 8.0.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | brace-expansion | 2.1.8, 5.1.4 | MIT | false | Build, test or tooling only; absent from client import graph |
 | browserslist | 4.29.6 | MIT | false | Build, test or tooling only; absent from client import graph |
+| buffer | 6.0.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | buffer-crc32 | 0.2.13 | MIT | false | Build, test or tooling only; absent from client import graph |
 | buffer-from | 1.1.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | cac | 6.7.14 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -426,6 +436,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | fast-uri | 3.1.9 | BSD-3-Clause | false | Build, test or tooling only; absent from client import graph |
 | fd-slicer | 1.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | fdir | 6.5.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| fflate | 0.8.4 | MIT | false | Build, test or tooling only; absent from client import graph |
 | filelist | 1.0.6 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | flattie | 1.1.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | fontace | 0.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -479,6 +490,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | https-proxy-agent | 7.0.6 | MIT | false | Build, test or tooling only; absent from client import graph |
 | humanize-ms | 1.2.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | idb | 7.1.1 | ISC | true | Browser asset / client import; licence retained |
+| ieee754 | 1.2.1 | BSD-3-Clause | false | Build, test or tooling only; absent from client import graph |
 | image-ssim | 0.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | import-in-the-middle | 1.15.0 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | import-meta-resolve | 4.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -520,6 +532,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | is-wsl | 2.2.0, 3.1.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | isarray | 2.0.5 | MIT | false | Build, test or tooling only; absent from client import graph |
 | isexe | 2.0.0 | ISC | false | Build, test or tooling only; absent from client import graph |
+| its-fine | 2.1.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | jackspeak | 4.2.3 | BlueOak-1.0.0 | false | Build, test or tooling only; absent from client import graph |
 | jake | 10.9.4 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | jiti | 2.7.0 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -567,6 +580,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | mdast-util-to-markdown | 2.2.6 | MIT | false | Build, test or tooling only; absent from client import graph |
 | mdast-util-to-string | 4.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | mdn-data | 2.0.28, 2.27.1 | CC0-1.0 | false | Build, test or tooling only; absent from client import graph |
+| meshoptimizer | 1.1.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | metaviewport-parser | 0.3.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | micromark | 4.0.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | micromark-core-commonmark | 2.0.4 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -654,8 +668,10 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | piccolore | 0.1.3 | ISC | false | Build, test or tooling only; absent from client import graph |
 | picocolors | 1.1.1 | ISC | false | Build, test or tooling only; absent from client import graph |
 | picomatch | 2.3.2, 4.0.7 | MIT | false | Build, test or tooling only; absent from client import graph |
+| pixelmatch | 8.0.0 | ISC | false | Build, test or tooling only; absent from client import graph |
 | playwright | 1.66.0 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | playwright-core | 1.66.0 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
+| pngjs | 7.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | possible-typed-array-names | 1.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | postcss | 8.5.35 | MIT | false | Build, test or tooling only; absent from client import graph |
 | postgres-array | 2.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -673,9 +689,10 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | pump | 3.0.4 | MIT | false | Build, test or tooling only; absent from client import graph |
 | puppeteer-core | 24.43.1 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | radix3 | 1.1.2 | MIT | false | Build, test or tooling only; absent from client import graph |
-| react | 19.3.1 | MIT | false | Build, test or tooling only; absent from client import graph |
+| react | 19.3.1 | MIT | true | Browser asset / client import; licence retained |
 | react-dom | 19.3.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | react-refresh | 0.17.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| react-use-measure | 2.1.7 | MIT | false | Build, test or tooling only; absent from client import graph |
 | readdirp | 5.1.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | reflect.getprototypeof | 1.0.10 | MIT | false | Build, test or tooling only; absent from client import graph |
 | regenerate | 1.5.0 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -711,13 +728,13 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | safe-push-apply | 1.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | safe-regex-test | 1.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | sax | 1.6.1 | BlueOak-1.0.0 | false | Build, test or tooling only; absent from client import graph |
-| scheduler | 0.28.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| scheduler | 0.28.0 | MIT | true | Browser asset / client import; licence retained |
 | semver | 6.3.2, 7.8.6 | ISC | false | Build, test or tooling only; absent from client import graph |
 | serialize-javascript | 7.1.5 | BSD-3-Clause | false | Build, test or tooling only; absent from client import graph |
 | set-function-length | 1.2.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | set-function-name | 2.0.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | set-proto | 1.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
-| sharp | 0.34.5, 0.35.2, 0.35.5 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
+| sharp | 0.34.5, 0.35.2, 0.35.5, 0.35.6 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | shebang-command | 2.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | shebang-regex | 3.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | shiki | 3.23.0 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -757,6 +774,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | stubborn-utils | 1.0.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | supports-color | 10.2.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | supports-preserve-symlinks-flag | 1.0.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| suspend-react | 0.1.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | svgo | 4.1.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | tailwindcss | 4.3.5 | MIT | false | Build, test or tooling only; absent from client import graph |
 | tapable | 2.3.6 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -768,6 +786,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | terser | 5.51.4 | BSD-2-Clause | false | Build, test or tooling only; absent from client import graph |
 | text-decoder | 1.2.7 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | third-party-web | 0.27.0, 0.30.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| three | 0.187.0 | MIT | true | Browser asset / client import; licence retained |
 | tiny-inflate | 1.0.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | tinybench | 2.9.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | tinyexec | 0.3.2, 1.5.1 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -817,6 +836,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | unstorage | 1.17.6 | MIT | false | Build, test or tooling only; absent from client import graph |
 | upath | 1.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | update-browserslist-db | 1.4.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| use-sync-external-store | 1.7.0 | MIT | true | Browser asset / client import; licence retained |
 | vfile | 6.0.3 | MIT | false | Build, test or tooling only; absent from client import graph |
 | vfile-location | 5.0.4 | MIT | false | Build, test or tooling only; absent from client import graph |
 | vfile-message | 4.0.4 | MIT | false | Build, test or tooling only; absent from client import graph |
@@ -895,4 +915,5 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | zod | 3.25.76, 4.6.6 | MIT | false | Build, test or tooling only; absent from client import graph |
 | zod-to-json-schema | 3.25.2 | ISC | false | Build, test or tooling only; absent from client import graph |
 | zod-to-ts | 1.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |
+| zustand | 5.1.0 | MIT | true | Browser asset / client import; licence retained |
 | zwitch | 2.0.4 | MIT | false | Build, test or tooling only; absent from client import graph |

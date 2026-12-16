@@ -21,6 +21,7 @@
     "check:links": "node scripts/check-links.mjs",
     "check:licenses": "node scripts/check-licenses.mjs",
     "lighthouse": "node scripts/lighthouse.mjs",
+    "visual:diff": "node scripts/visual-diff.mjs",
     "check": "pnpm build && pnpm typecheck && pnpm test && pnpm test:e2e && pnpm check:allowlist && pnpm validate:content && pnpm check:licenses && pnpm validate:release && pnpm lighthouse"
   },
   "dependencies": {

@@ -1,10 +1,16 @@
 ---
 import '../styles/global.css';
+import '../styles/reference.css';
+import contract from '../../docs/design/CONTRACT.json';
+import Icon from '../components/Icon.astro';
+import { cityScene } from '../lib/reference-art.mjs';
 import { words, pathFor, otherLanguage, type Locale } from '../lib/i18n';
 interface Props { locale: Locale; title: string; description?: string; }
 const { locale, title, description } = Astro.props;
 const t = words[locale];
 const current = Astro.url.pathname;
+const home = current === '/' || current === '/fr/';
+const tokens = Object.entries(contract.colors).map(([k,v])=>`--ref-${k}:${v}`).join(';');
 const arPath = current.replace(/^\/fr(?=\/|$)/, '') || '/';
 const frPath = `/fr${arPath}`;
 const site = Astro.site!;
@@ -25,24 +31,26 @@ const site = Astro.site!;
     <link rel="manifest" href={locale === 'ar' ? '/manifest.webmanifest' : '/manifest-fr.webmanifest'} />
     <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   </head>
-  <body>
+  <body class:list={{ 'reference-home': home }} style={tokens}>
     <a class="skip" href="#main">{t.skip}</a>
-    <header>
+    <header data-design-region={home ? 'header' : undefined}>
       <div class="container header-inner">
-        <a class="brand" href={pathFor(locale)}><img src="/favicon.svg" width="40" height="40" alt="" />{t.brand} <bdi>DZ</bdi></a>
+        <a class="brand" href={pathFor(locale)}><span>{t.brand} <bdi>DZ</bdi></span><svg class="brand-mark" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 39 17l-5 19-15 7L5 31l3-19Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 27Q24 36 42 17M12 34Q28 39 41 23" fill="none" stroke="currentColor" stroke-width="2"/><path d="m30 7 3-5 3 6 6 1-5 4 1 6-5-3-5 3 1-6-4-4z" fill="currentColor"/></svg></a>
         <nav aria-label={locale === 'ar' ? 'التنقل الرئيسي' : 'Navigation principale'}>
-          <a href={pathFor(locale)} aria-current={current === pathFor(locale) ? 'page' : undefined}>{t.home}</a>
-          <a href={pathFor(locale, 'services')} aria-current={current.includes('/services') ? 'page' : undefined}>{t.services}</a>
-          <a href={pathFor(locale, 'wilayas')} aria-current={current.includes('/wilayas') ? 'page' : undefined}>{t.wilayas}</a>
-          <a href={pathFor(locale, 'journeys')} aria-current={current.includes('/journeys') ? 'page' : undefined}>{locale === 'ar' ? 'مسارات الاستعداد' : 'Parcours'}</a>
-          <a href={pathFor(locale, 'about')}>{t.about}</a>
+          <a href={pathFor(locale)} aria-current={current === pathFor(locale) ? 'page' : undefined}><Icon name="home" />{t.home}</a>
+          <a href={pathFor(locale, 'services')} aria-current={current.includes('/services') ? 'page' : undefined}><Icon name="grid" />{t.services}</a>
+          <a href={pathFor(locale, 'journeys')} aria-current={current.includes('/journeys') ? 'page' : undefined}><Icon name="flow" />{locale === 'ar' ? 'مسارات الإجراءات' : 'Parcours'}</a>
+          <a href={pathFor(locale, 'wilayas')} aria-current={current.includes('/wilayas') ? 'page' : undefined}><Icon name="local_wilaya" />{t.wilayas}</a>
+          <a href={pathFor(locale, 'about')}><Icon name="social_security" />{locale === 'ar' ? 'كيف نتحقق؟' : 'Nos sources'}</a>
         </nav>
-        <a class="language" href={otherLanguage(current, locale)} lang={locale === 'ar' ? 'fr' : 'ar'} hreflang={locale === 'ar' ? 'fr' : 'ar'}>{t.localeName}</a>
+        <a class="language" href={otherLanguage(current, locale)} lang={locale === 'ar' ? 'fr' : 'ar'} hreflang={locale === 'ar' ? 'fr' : 'ar'}>{home ? <><span lang="ar">العربية</span><span lang="fr">FR</span></> : t.localeName}</a>
       </div>
     </header>
     <div class="container"><p class="notice" data-offline hidden role="status">{locale === 'ar' ? 'أنت دون اتصال. النسخة المحفوظة قد تكون قديمة؛ راجع تاريخ فحص الرابط واتصل بالمصدر الرسمي قبل التنقل.' : 'Vous êtes hors connexion. Les copies peuvent être anciennes ; consultez la date du lien et confirmez auprès de la source officielle avant de vous déplacer.'}</p></div>
     <main id="main" class="container" tabindex="-1"><slot /></main>
-    <footer><div class="container">
+    <footer data-design-region={home ? 'footer' : undefined}>
+      {home && <div class="reference-footer"><div class="footer-city" set:html={cityScene('footer-city')} /><i>{locale === 'ar' ? 'مع مِحور DZ … حياتك أسهل' : 'Avec Mihwar DZ… votre quotidien'}</i><span><Icon name="wifi" />{locale === 'ar' ? 'يعمل دون إنترنت' : 'Hors connexion'}</span><span><Icon name="social_security" />{locale === 'ar' ? 'معلومات موثوقة ومحدثة' : 'Informations sourcées'}</span><span><Icon name="utilities_billing" />{locale === 'ar' ? 'سريع وسهل الاستخدام' : 'Simple à utiliser'}</span><span><Icon name="health" />{locale === 'ar' ? 'من أجل مواطن أذكى' : 'Pour chaque citoyen'}</span></div>}
+      <div class="container legal-footer">
       <p>{t.independent}</p>
       <p>{t.noPersonal}</p>
       <button data-install hidden type="button">{locale === 'ar' ? 'ثبّت مِحور على جهازك' : 'Installer Mihwar'}</button>

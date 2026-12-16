@@ -1,0 +1,366 @@
+{
+  "iteration": 11,
+  "regionChanged": "panels",
+  "pixelmatch": {
+    "threshold": 0.1,
+    "includeAA": false
+  },
+  "baseline": "Source resized uniformly to viewport width, top aligned, padded with sampled background; no masks or reflow.",
+  "results": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "mismatchPixels": 483834,
+      "percent": 37.33287037037037,
+      "limit": 1.5,
+      "passed": false,
+      "mapState": "ready",
+      "webglWaitCompleted": true,
+      "errors": [
+        "h.getState is not a function"
+      ],
+      "regions": [
+        {
+          "name": "header",
+          "top": 0,
+          "height": 60,
+          "errorPixels": 19645,
+          "percent": 22.73726851851852
+        },
+        {
+          "name": "hero",
+          "top": 60,
+          "height": 316,
+          "errorPixels": 193700,
+          "percent": 42.56768635724332
+        },
+        {
+          "name": "categories",
+          "top": 376,
+          "height": 99,
+          "errorPixels": 41603,
+          "percent": 29.18280022446689
+        },
+        {
+          "name": "panels",
+          "top": 475,
+          "height": 329,
+          "errorPixels": 180421,
+          "percent": 38.08278453225262
+        },
+        {
+          "name": "footer",
+          "top": 804,
+          "height": 96,
+          "errorPixels": 48366,
+          "percent": 34.986979166666664
+        }
+      ],
+      "layout": [
+        {
+          "name": "header",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 60,
+            "top": 0,
+            "right": 1440,
+            "bottom": 60,
+            "left": 0
+          }
+        },
+        {
+          "name": "hero",
+          "rect": {
+            "x": 21,
+            "y": 60,
+            "width": 1398,
+            "height": 315.953125,
+            "top": 60,
+            "right": 1419,
+            "bottom": 375.953125,
+            "left": 21
+          }
+        },
+        {
+          "name": "categories",
+          "rect": {
+            "x": 21,
+            "y": 375.953125,
+            "width": 1398,
+            "height": 104,
+            "top": 375.953125,
+            "right": 1419,
+            "bottom": 479.953125,
+            "left": 21
+          }
+        },
+        {
+          "name": "panels",
+          "rect": {
+            "x": 21,
+            "y": 497.53125,
+            "width": 1398,
+            "height": 298.703125,
+            "top": 497.53125,
+            "right": 1419,
+            "bottom": 796.234375,
+            "left": 21
+          }
+        },
+        {
+          "name": "footer",
+          "rect": {
+            "x": 0,
+            "y": 811.234375,
+            "width": 1440,
+            "height": 240.5625,
+            "top": 811.234375,
+            "right": 1440,
+            "bottom": 1051.796875,
+            "left": 0
+          }
+        }
+      ],
+      "posterPercent": 3.8295862459852636
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "mismatchPixels": 418537,
+      "percent": 53.21973164876302,
+      "limit": 3,
+      "passed": false,
+      "mapState": "ready",
+      "webglWaitCompleted": true,
+      "errors": [
+        "h.getState is not a function"
+      ],
+      "regions": [
+        {
+          "name": "header",
+          "top": 0,
+          "height": 32,
+          "errorPixels": 6424,
+          "percent": 26.139322916666668
+        },
+        {
+          "name": "hero",
+          "top": 32,
+          "height": 168,
+          "errorPixels": 73534,
+          "percent": 56.99249751984127
+        },
+        {
+          "name": "categories",
+          "top": 200,
+          "height": 53,
+          "errorPixels": 21173,
+          "percent": 52.01700078616352
+        },
+        {
+          "name": "panels",
+          "top": 253,
+          "height": 176,
+          "errorPixels": 86982,
+          "percent": 64.35102982954545
+        },
+        {
+          "name": "footer",
+          "top": 429,
+          "height": 51,
+          "errorPixels": 25982,
+          "percent": 66.33476307189542
+        }
+      ],
+      "layout": [
+        {
+          "name": "header",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 60,
+            "top": 0,
+            "right": 768,
+            "bottom": 60,
+            "left": 0
+          }
+        },
+        {
+          "name": "hero",
+          "rect": {
+            "x": 21,
+            "y": 60,
+            "width": 726,
+            "height": 513.46875,
+            "top": 60,
+            "right": 747,
+            "bottom": 573.46875,
+            "left": 21
+          }
+        },
+        {
+          "name": "categories",
+          "rect": {
+            "x": 21,
+            "y": 573.46875,
+            "width": 726,
+            "height": 104,
+            "top": 573.46875,
+            "right": 747,
+            "bottom": 677.46875,
+            "left": 21
+          }
+        },
+        {
+          "name": "panels",
+          "rect": {
+            "x": 21,
+            "y": 701.46875,
+            "width": 726,
+            "height": 1679.09375,
+            "top": 701.46875,
+            "right": 747,
+            "bottom": 2380.5625,
+            "left": 21
+          }
+        },
+        {
+          "name": "footer",
+          "rect": {
+            "x": 0,
+            "y": 2395.5625,
+            "width": 768,
+            "height": 263.953125,
+            "top": 2395.5625,
+            "right": 768,
+            "bottom": 2659.515625,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "mismatchPixels": 149196,
+      "percent": 45.32628508931826,
+      "limit": 3,
+      "passed": false,
+      "mapState": "ready",
+      "webglWaitCompleted": true,
+      "errors": [
+        "h.getState is not a function"
+      ],
+      "regions": [
+        {
+          "name": "header",
+          "top": 0,
+          "height": 16,
+          "errorPixels": 1521,
+          "percent": 24.375
+        },
+        {
+          "name": "hero",
+          "top": 16,
+          "height": 86,
+          "errorPixels": 20116,
+          "percent": 59.976147883124625
+        },
+        {
+          "name": "categories",
+          "top": 102,
+          "height": 27,
+          "errorPixels": 6109,
+          "percent": 58.015194681861345
+        },
+        {
+          "name": "panels",
+          "top": 129,
+          "height": 89,
+          "errorPixels": 19499,
+          "percent": 56.17689426678191
+        },
+        {
+          "name": "footer",
+          "top": 218,
+          "height": 26,
+          "errorPixels": 4556,
+          "percent": 44.93096646942801
+        }
+      ],
+      "layout": [
+        {
+          "name": "header",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61,
+            "top": 0,
+            "right": 390,
+            "bottom": 61,
+            "left": 0
+          }
+        },
+        {
+          "name": "hero",
+          "rect": {
+            "x": 24,
+            "y": 61,
+            "width": 342,
+            "height": 480,
+            "top": 61,
+            "right": 366,
+            "bottom": 541,
+            "left": 24
+          }
+        },
+        {
+          "name": "categories",
+          "rect": {
+            "x": 24,
+            "y": 541,
+            "width": 342,
+            "height": 174,
+            "top": 541,
+            "right": 366,
+            "bottom": 715,
+            "left": 24
+          }
+        },
+        {
+          "name": "panels",
+          "rect": {
+            "x": 24,
+            "y": 739,
+            "width": 342,
+            "height": 1663.796875,
+            "top": 739,
+            "right": 366,
+            "bottom": 2402.796875,
+            "left": 24
+          }
+        },
+        {
+          "name": "footer",
+          "rect": {
+            "x": 0,
+            "y": 2416.796875,
+            "width": 390,
+            "height": 370.125,
+            "top": 2416.796875,
+            "right": 390,
+            "bottom": 2786.921875,
+            "left": 0
+          }
+        }
+      ]
+    }
+  ]
+}

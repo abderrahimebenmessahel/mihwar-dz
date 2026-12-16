@@ -3,47 +3,52 @@ import { loadContent } from '../lib/content.mjs';
 import { words, pathFor, type Locale } from '../lib/i18n';
 import WilayaMap from './WilayaMap.astro';
 import Icon from './Icon.astro';
-import EvidenceMeta from './EvidenceMeta.astro';
+import { cityScene, cardArt } from '../lib/reference-art.mjs';
 interface Props { locale: Locale; }
 const { locale } = Astro.props; const ar = locale === 'ar'; const t = words[locale];
-const { published, families, wilayas } = loadContent();
-const selected = ['acte-naissance-12s', 'cnas-elhanaa', 'baridimob', 'casier-judiciaire'].map(id => published.find(s => s.id === id)!);
+const { families, wilayas } = loadContent();
+const ordered = ['identity_documents','housing','health','education','employment_support','money_payments','transport','justice'].map(id => families.find(f => f.id === id)!);
+const cards = [
+  {kind:'birth',title:ar?'استخراج شهادة الميلاد':'Acte de naissance',summary:ar?'تعرف على الخطوات والمتطلبات':'Consultez les étapes et prérequis',href:'services/acte-naissance-12s'},
+  {kind:'housing',title:ar?'الاستعداد للسكن':'Préparer un déménagement',summary:ar?'حضّر خطوتك التالية':'Préparez la prochaine étape',href:'journeys/moving-house'},
+  {kind:'chifa',title:ar?'فضاء الهناء':'Espace El Hanaa',summary:ar?'اكتشف الخدمات المنشورة':'Consultez les services publiés',href:'services/cnas-elhanaa'},
+  {kind:'allowance',title:ar?'الاستعداد للعمل':'Préparer son activité',summary:ar?'الشروط غير المؤكدة مبيّنة':'Les inconnues sont signalées',href:'journeys/starting-business'},
+];
 ---
-<section class="hero">
+<section class="hero" data-design-region="hero">
+  <div class="hero-city" set:html={cityScene('hero-city')} />
   <div class="hero-copy">
-    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>{t.tagline}</p>
-    <h1>{ar ? 'وجهتك إلى خدمات الجزائر' : 'Vos démarches en Algérie'}<br /><span>{ar ? 'في مِحور واحد' : 'Un point de départ'}</span></h1>
-    <p class="lede">{t.intro} {ar ? 'اعرف مستوى الدليل وما يحتاج إلى تأكيد قبل أن تبدأ.' : 'Identifiez les sources et les points à confirmer avant de commencer.'}</p>
-    <form action={pathFor(locale, 'services')} class="hero-search" role="search">
-      <label for="home-search" class="sr-only">{ar ? 'ابحث عن خدمة' : 'Rechercher un service'}</label><input id="home-search" name="q" type="search" maxlength="100" placeholder={ar ? 'مثال: كيف أستخرج شهادة الميلاد؟' : 'Exemple : acte de naissance'} /><button type="submit">{ar ? 'بحث' : 'Rechercher'}<span aria-hidden="true">⌕</span></button>
+    <h1>{ar ? 'كل خدمات الجزائر…' : 'Les services d’Algérie…'}<br />{ar ? 'في ' : 'En '}<span>{ar ? 'مِحور واحد' : 'un seul point'}</span></h1>
+    <p class="lede">{ar ? 'ابحث عن الخدمة التي تحتاجها، اعرف ما يلزمك قبل البدء،' : 'Trouvez votre service et préparez votre démarche,'}<br />{ar ? 'ووصل إلى المصدر الرسمي المعتمد بكل سهولة.' : 'puis consultez la source officielle.'}</p>
+    <form action={pathFor(locale,'services')} class="hero-search" role="search">
+      <Icon name="search" /><label for="home-search" class="sr-only">{ar?'ابحث عن خدمة':'Rechercher un service'}</label><input id="home-search" name="q" type="search" maxlength="100" placeholder={ar?'مثلاً: كيفاش نخرج شهادة الميلاد؟':'Exemple : acte de naissance'} /><button type="submit"><Icon name="search" />{ar?'بحث':'Rechercher'}</button>
     </form>
-    <p class="hero-note">{published.length} {ar ? 'خدمة بمصادر منشورة' : 'services sourcés'} <span aria-hidden="true">·</span> {ar ? 'العربية والفرنسية' : 'Arabe et français'}</p>
   </div>
   <WilayaMap locale={locale} hero />
 </section>
-<section class="category-section" aria-labelledby="category-heading">
+<section class="category-section" aria-labelledby="category-heading" data-design-region="categories">
   <h2 id="category-heading" class="sr-only">{t.family}</h2>
-  <ul class="category-grid">{families.map(f => <li><a href={`${pathFor(locale, 'services')}?family=${f.id}`}><Icon name={f.id} /><span>{f[ar ? 'label_ar' : 'label_fr']}</span></a></li>)}</ul>
+  <ul class="category-grid">{ordered.map(f=><li><a href={`${pathFor(locale,'services')}?family=${f.id}`}><Icon name={f.id} /><span>{f[ar?'label_ar':'label_fr']}</span></a></li>)}</ul>
+  <a class="category-more" href={pathFor(locale,'services')} aria-label={ar?'كل الخدمات':'Tous les services'}>‹</a>
 </section>
-<div class="home-panels">
+<div class="home-panels" data-design-region="panels">
   <section class="panel wilaya-picker">
-    <h2><Icon name="local_wilaya" />{ar ? 'خدمات ولايتك' : 'Votre wilaya'}</h2>
-    <label for="home-wilaya">{t.select}</label>
-    <select id="home-wilaya">{wilayas.map(w => <option value={pathFor(locale, `wilayas/${w.code}`)}>{w.code} · {w[ar ? 'name_ar' : 'name_fr']}</option>)}</select>
-    <div class="region-art" aria-hidden="true"><svg viewBox="0 0 280 160" fill="none"><path d="M0 145L40 108 62 117 120 35 146 80 174 63 220 120 280 105V160H0Z" fill="#302068"/><path d="M0 155L55 130 95 140 162 95 208 130 280 120V160H0Z" fill="#4c298b"/><circle cx="220" cy="35" r="19" fill="#bb81ff"/><path d="M130 130V95h20v35M135 95V81h10v14" stroke="#d6a8ff" stroke-width="3"/></svg></div>
-    <a class="button" data-wilaya-go href={pathFor(locale, 'wilayas/01')}>{ar ? 'استكشف خدمات الولاية' : 'Voir les services'} <span aria-hidden="true">↗</span></a>
-    <a class="small-link" href={pathFor(locale, 'wilayas')}>{ar ? 'عرض قائمة الولايات كاملة' : 'Liste complète des wilayas'}</a>
+    <h2><Icon name="local_wilaya" />{ar?'خدمات ولايتك':'Votre wilaya'}</h2>
+    <label for="home-wilaya" class="sr-only">{t.select}</label>
+    <select id="home-wilaya"><option value={pathFor(locale,'wilayas')}>{ar?'اختر ولايتك':'Choisir une wilaya'}</option>{wilayas.map(w=><option value={pathFor(locale,`wilayas/${w.code}`)}>{w.code} · {w[ar?'name_ar':'name_fr']}</option>)}</select>
+    <div class="region-art" set:html={cityScene('wilaya-city',true)} />
+    <a class="button" data-wilaya-go href={pathFor(locale,'wilayas')}>{ar?'استكشف خدمات ولايتك':'Explorer les services'}<span aria-hidden="true">←</span></a>
   </section>
   <section class="panel featured">
-    <div class="section-heading"><h2>{ar ? 'ابدأ من حاجتك' : 'Selon votre besoin'}</h2><a href={pathFor(locale, 'services')}>{ar ? 'كل الخدمات' : 'Tous les services'}</a></div>
-    <div class="featured-grid">{selected.map(s => { const c = s.i18n[locale] || s.i18n.ar; return <article class="feature-card"><div class="feature-symbol"><Icon name={s.family} /></div><h3>{c.title}</h3><EvidenceMeta service={s} locale={locale} compact /><a class="button" href={pathFor(locale, `services/${s.id}`)}>{ar ? 'عرض التفاصيل' : 'Voir la fiche'}<span class="sr-only"> — {c.title}</span></a></article>; })}</div>
+    <div class="section-heading"><h2><Icon name="utilities_billing" />{ar?'ابدأ من حاجتك':'Selon votre besoin'}</h2></div>
+    <div class="featured-grid">{cards.map(c=><article class="feature-card"><div class="feature-symbol" set:html={cardArt(c.kind)} /><h3>{c.title}</h3><p>{c.summary}</p><a class="button" href={pathFor(locale,c.href)}>{ar?'عرض التفاصيل':'Voir la fiche'}<span aria-hidden="true">←</span><span class="sr-only"> — {c.title}</span></a></article>)}</div>
   </section>
   <aside class="trust-column">
-    <section class="panel trust-panel"><Icon name="social_security" /><h2>{ar ? 'الدليل واضح أمامك' : 'Des sources visibles'}</h2><p>{ar ? 'مصدر رسمي، تصريح منشور أو مصدر صحفي؛ لكل بطاقة إسنادها.' : 'Page officielle, déclaration publiée ou presse : chaque fiche indique ses preuves.'}</p><a href={pathFor(locale, 'about')}>{t.review}</a><div class="privacy-chip"><Icon name="digital_safety" />{t.noPersonal}</div></section>
-    <a class="panel review-panel" href={pathFor(locale, 'services')}><span>{ar ? 'حضّر خطوتك التالية' : 'Préparez la prochaine étape'}</span><small>{ar ? 'الشروط غير المؤكدة مبيّنة' : 'Les inconnues sont signalées'}</small><span aria-hidden="true">↗</span></a>
+    <section class="panel trust-panel"><Icon name="social_security" /><h2>{ar?'الدليل واضح أمامك':'Des sources visibles'}</h2><p>{ar?'لكل بطاقة مصدرها وتاريخ فحصها':'Sources et date sur chaque fiche'}</p><a href={pathFor(locale,'about')}><Icon name="info" />{ar?'المتطلبات قبل البدء':'Les prérequis avant de commencer'}</a><div class="privacy-chip"><Icon name="digital_safety" />{ar?'لا نجمع وثائقك أو بياناتك الشخصية':'Aucune collecte de documents personnels'}</div></section>
+    <a class="panel review-panel" href={pathFor(locale,'offline')}><Icon name="download" /><span>{ar?'احفظ الدليل واستعمله دون إنترنت':'Gardez le guide hors connexion'}<small>{ar?'تطبيق ويب تقدمي (PWA)':'Application web (PWA)'}</small></span><b aria-hidden="true">›</b></a>
   </aside>
 </div>
 <script>
   const select = document.querySelector<HTMLSelectElement>('#home-wilaya');
-  select?.addEventListener('change', () => { const link = document.querySelector<HTMLAnchorElement>('[data-wilaya-go]'); if (link) link.href = select.value; });
+  select?.addEventListener('change',()=>{ const link=document.querySelector<HTMLAnchorElement>('[data-wilaya-go]'); if(link)link.href=select.value; });
 </script>

@@ -10,7 +10,8 @@ fs.writeFileSync('dist/cache-cleanup.js', `self.addEventListener('activate', eve
 const routes = ['/', '/fr/', '/services/', '/fr/services/', '/wilayas/', '/fr/wilayas/', '/journeys/', '/fr/journeys/', '/about/', '/fr/about/', '/offline/', '/fr/offline/'];
 const result = await generateSW({
   globDirectory: 'dist', swDest: 'dist/sw.js', cacheId: 'mihwar',
-  globPatterns: ['_astro/*.{css,js,woff2}', 'icons/*.png', 'favicon.svg', 'manifest*.webmanifest'],
+   globPatterns: ['_astro/*.{css,js,woff2}', 'icons/*.png', 'favicon.svg', 'manifest*.webmanifest'],
+   globIgnores: ['_astro/map-scene.*.js'],
   additionalManifestEntries: routes.map(url => ({ url, revision: createHash('sha256').update(fs.readFileSync(`dist${url}index.html`)).digest('hex') })),
   skipWaiting: true, clientsClaim: true, cleanupOutdatedCaches: true,
   importScripts: ['/cache-cleanup.js'], sourcemap: false,

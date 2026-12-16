@@ -1,44 +1,22 @@
-# Design extraction — 2026-12-16
+# Design measurements and outcome — 2026-12-16
 
-Source: the owner's existing `docs/design/reference.png`, 1586 × 992. This image was
-read, not regenerated. The following palette values are visual approximations;
-no claim is made that they were sampled pixel-for-pixel.
+Amendment 3 supersedes the earlier palette-only design. Source: the owner's 1586×992 PNG. The measured contract and five ordered crops were committed as `9d4a7ad` before component changes. Crop reconstruction matches the original RGBA pixels exactly. The source image is never used as an app background or page content.
 
-| Token | Reference direction | Intended M2 use |
-| --- | --- | --- |
-| background | Near-black indigo, approximately #08031f | Page canvas |
-| surface | Indigo-violet, approximately #1b1046 | Navigation, cards |
-| primary | Saturated violet, approximately #8c35f5 | Calls to action, selected category |
-| highlight | Lavender, approximately #d6a8ff | Headline emphasis, outline icons |
-| foreground | Near-white, approximately #fbf8ff | Text |
-| secondary | Pale lavender, approximately #d6cce8 | Descriptions |
-| success | Mint/cyan, approximately #60efd0 | Verified evidence indicators only |
-| radius | 18–26 px cards, pill buttons | Cards and search |
-| shadow | Restrained violet glow | Focused feature card; never text contrast |
+`design/CONTRACT.json` records element boxes, three samples per surface role, type/cap-height estimates, radii, shadows, gradients and map projection. Measurements are image observations, not access to the original font or camera. `Base.astro` exposes contract colors as custom properties; `reference.css` controls homepage composition. The implementation still contains values outside the contract and does not meet the all-token requirement.
 
-The reference has RTL navigation, a right-aligned two-line heading, a wide search
-bar, a horizontal category strip, lower service cards, a wilaya selector and a
-left-side reassurance panel. Its map is visibly extruded; WebGL is optional, not
-required. The default implementation should remain a geographic SVG with real
-focusable links and an always-available list, avoiding a fabricated 69-region shape.
+| Element | Measured intent / implementation |
+| --- | --- |
+| Composition | Header, hero, categories, three lower panels, footer; desktop scale 1440/1586 |
+| Palette | Contract samples for page/surface/border/text/accent/glow; violet map top #3E06C3 and side #24005C |
+| Type | Local Noto Sans Arabic/Noto Sans 400/700; measured title 52 source px; requested responsive factors .72/.60 are incompletely applied |
+| Shape | Contract card/panel radius 20, pill 32, chip 16, border 1 source px |
+| Effects | Contract shadow offset 0/12, blur 30, alpha .38; glow blur 22, alpha .45; implementation approximation is documented |
+| States | 180ms transitions, zero under reduced motion; 2px accent focus outline/offset; hover in the violet family |
+| Responsive | 24px gutters and stacked major sections; category grid and inconsistent text scaling remain deviations |
 
-Typography: locally packaged Noto Sans Arabic and Noto Sans, weights 400/700.
-Planned type scale: 14, 16, 20, 24, 36, 52 px with responsive clamping and generous
-Arabic line height. The original M0 used 16 px base, 22 px sections and 29–54 px titles; the implemented M2 scale is recorded below.
+The homepage uses three.js + R3F extrusion only after pointer/focus interaction, rendering on demand. Its SVG poster shares the 69 real source paths and oblique matrix, with hero-only 2-unit display simplification and depth 28. SVG links remain keyboard operable above the solids; a text/list equivalent remains reachable. The directory map and source geodata keep their existing resolution and ODbL credit. Reduced motion or unavailable WebGL retains SVG. Initial page and service-worker JavaScript totals 29,177 gzip bytes; the WebGL chunk is deferred and excluded from precache.
 
-Motion: no animation in M0. M2 micro-interactions must stay below 300 ms and disappear
-under prefers-reduced-motion. Decorative glow must not carry information. Text over
-imagery requires a solid scrim. Do not copy reference claims about verification,
-unemployment allowance or offline availability before those features and sources exist.
+City/coast/monument/card imagery is approximated with inline SVG. Local fonts, geographic boundaries and truthful evidence wording visibly differ from the mockup. These differences, and implementation gaps, are listed in `design/DEVIATIONS.md`.
 
-Implemented M2 tokens live in `src/styles/global.css`. The initial neutral theme has
-been replaced. The reference city photos and decorative 3D assets are not
-extracted or redistributed because their licences are unverified.
-# M2 implementation
-
-The reference is now applied with near-black indigo, violet surfaces, lavender type/icons, pill search and CTA controls, category tiles, a right-to-left hero, geographic map and lower three-column service/region/evidence panels. The mobile layout stacks content with 44px controls. The artwork's unverified service claims and third-party photos are replaced by source-backed cards and original local SVG illustrations.
-
-Tokens in global.css: background #08031f, surfaces #18103b/#24164d, primary #7822d4 (white text contrast), accent #d6a8ff, text #fbf8ff, secondary #d6cce8, focus #70f5da, borders #6c559a, radius 20px. Shadows are decorative; focus is a solid outline. Micro-interactions last 180ms and disappear with reduced motion. Font weights 400/700 are local OFL Noto fonts; the responsive title is 32–58px.
-
-The 69-region map uses source polygons simplified only for screen display, one path and keyboard link per wilaya. It uses a subtle shadow for depth; no WebGL runtime is needed. Full source GeoJSON is served locally under ODbL, with visible footer attribution. An adjacent text-list link stays reachable.
+The 12-iteration loop is exhausted: desktop 37.357%, tablet 52.818%, mobile 43.586%, versus limits 1.5%/3%/3%. WebGL/poster difference is 1.081%. This is a failed fidelity attempt, not an accepted M2 reproduction. See `design/diff/ACCEPTANCE.md` for the five largest regions and the three diff images. No v0.2.0 tag was created.
 
