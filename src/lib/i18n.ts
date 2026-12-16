@@ -21,7 +21,7 @@ export const words = {
     noPersonal: 'لا حسابات ولا جمع لوثائق أو معلومات شخصية.', notfound: 'الصفحة غير موجودة', back: 'العودة إلى الرئيسية',
     credits: 'مصادر البيانات والتراخيص', geocredit: 'بيانات جغرافية: © مساهمو خريطة الشارع المفتوحة، وفق رخصة قاعدة البيانات المفتوحة.',
     select: 'اختر ولاية', preparation: 'المراجعة التحريرية جارية', count: 'ولاية', localeName: 'Français',
-    review: 'منهج المراجعة', reviewText: 'نراجع مصدرين لكل خدمة قبل النشر. نجاح الاتصال بالموقع لا يثبت صحة الشروط أو الرسوم أو الآجال.',
+    review: 'منهج المراجعة', reviewText: 'نبيّن مصدر كل ادعاء ومستوى الدليل: صفحة رسمية أو تصريح رسمي منشور أو مصدر صحفي. فحص الرابط لا يؤكد الشروط أو الرسوم أو الآجال.',
     draftDate: 'لم تكتمل مراجعة معلومات الخدمات بعد.',
   },
   fr: {
@@ -39,7 +39,7 @@ export const words = {
     noPersonal: 'Aucun compte et aucune collecte de documents ou de données personnelles.', notfound: 'Page introuvable', back: 'Retour à l’accueil',
     credits: 'Sources et licences des données', geocredit: 'Géodonnées : © les contributeurs OpenStreetMap, sous licence ODbL.',
     select: 'Choisir une wilaya', preparation: 'Vérification éditoriale en cours', count: 'wilayas', localeName: 'العربية',
-    review: 'Méthode de vérification', reviewText: 'Nous examinons deux sources pour chaque service avant publication. Un site accessible ne prouve pas les conditions, tarifs ou délais.',
+    review: 'Méthode de vérification', reviewText: 'Chaque information indique sa source et son niveau de preuve : page officielle, déclaration publiée ou presse. Un contrôle de lien ne confirme ni prérequis, ni tarifs, ni délais.',
     draftDate: 'La vérification des informations sur les services reste à terminer.',
   },
 } as const;

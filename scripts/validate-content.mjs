@@ -15,7 +15,6 @@ for (const f of geo.features) {
 }
 console.log(`Content validated: ${services.length} seeds; ${published.length} published; ${wilayas.length} wilayas.`);
 if (process.argv.includes('--release')) {
-  const blocked = services.filter(s => s.status === 'draft' || !s.verified_at || s.sources.length < 2);
-  if (blocked.length) throw new Error(`M0 PUBLICATION BLOCKED: independently review two sources and legal claims for: ${blocked.map(s => s.id).join(', ')}`);
-  if (!fs.existsSync('docs/DEPENDENCY-LICENSE-REVIEW.md')) throw new Error('Dependency licence gate not signed off');
+  if (published.length < 8 || published.some(s => !s.i18n.fr || !s.evidence.length)) throw new Error('M0 requires eight bilingual evidenced services');
+  if (!fs.existsSync('docs/LICENCES.md')) throw new Error('Shipped licence audit missing');
 }

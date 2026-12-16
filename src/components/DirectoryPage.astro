@@ -2,7 +2,9 @@
 import Base from '../layouts/Base.astro';
 import ServiceList from './ServiceList.astro';
 import { loadContent } from '../lib/content.mjs';
-import { effectiveStatus } from '../lib/schema.mjs';
+import { isStale } from '../lib/schema.mjs';
+import EvidenceMeta from './EvidenceMeta.astro';
+import { evidenceLabels } from '../lib/evidence';
 import { words, pathFor, formatDate, type Locale } from '../lib/i18n';
 interface Props { locale: Locale; route: string; }
 const { locale, route } = Astro.props;
@@ -20,7 +22,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
     <p class="muted">{t.tagline}</p>
     <h1>{t.title}</h1>
     <p class="lede">{t.intro}</p>
-    <p class="notice">{t.preview}</p>
+    <p class="notice">{locale === 'ar' ? `${published.length} خدمة موثقة بمصادر منشورة؛ المتطلبات غير المؤكدة مبيّنة داخل كل بطاقة.` : `${published.length} services accompagnés de sources publiées ; les prérequis non confirmés sont signalés dans chaque fiche.`}</p>
     <div class="actions"><a class="button" href={pathFor(locale, 'services')}>{t.services} <span aria-hidden="true">↗</span></a><a class="button" href={pathFor(locale, 'wilayas')}>{t.select}</a></div>
     <h2>{t.family}</h2>
     <ul class="grid" style="list-style:none;padding:0">{families.map(f => <li class="card">{f[locale === 'ar' ? 'label_ar' : 'label_fr']}</li>)}</ul>
@@ -30,8 +32,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
   {service && content && <>
     <a href={pathFor(locale, 'services')}>{t.services}</a>
     {pending && <p class="notice" lang="fr">{t.pending}</p>}
-    {effectiveStatus(service) === 'stale' && <p class="notice">{t.stale}</p>}
-    {service.status === 'broken' && <p class="notice">{t.broken}</p>}
+    {isStale(service) && <p class="notice">{t.stale}</p>}
     <article class="prose" lang={pending ? 'ar' : locale} dir={pending || locale === 'ar' ? 'rtl' : 'ltr'}>
       <h1>{content.title}</h1><p class="lede">{content.summary}</p>
       <h2>{t.who}</h2><p>{content.who}</p>
@@ -39,10 +40,16 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
       <h2>{t.steps}</h2><ol>{content.steps.map(s => <li>{s}</li>)}</ol>
       <h2>{t.cost}</h2><p>{content.cost}</p><h2>{t.delay}</h2><p>{content.delay}</p>
     </article>
-    {service.verified_at && <p>{t.verified}: <time datetime={service.verified_at}>{formatDate(service.verified_at, locale)}</time></p>}
-    <div class="actions"><a class="button" href={service.official_url} rel="external noreferrer">{t.official}</a></div>
-    {service.alternatives.map(url => <p><a href={url} rel="external noreferrer">{t.alternative} — <bdi>{new URL(url).hostname}</bdi></a></p>)}
-    <h2>{t.source}</h2><ul>{service.sources.map(url => <li><a href={url} rel="external noreferrer"><bdi>{url}</bdi></a></li>)}</ul>
+    <EvidenceMeta service={service} locale={locale} />
+    <p>{service.reviewed_at ? (locale === 'ar' ? 'المراجعة التحريرية البشرية: ' : 'Relecture éditoriale humaine : ') + formatDate(service.reviewed_at, locale) : (locale === 'ar' ? 'لم تُسجل مراجعة تحريرية بشرية؛ مستوى الدليل ليس ضمانًا لقبول طلبك.' : 'Aucune relecture éditoriale humaine enregistrée ; le niveau de preuve ne garantit pas l’acceptation de votre demande.')}</p>
+    <div class="actions"><a class="button" data-link-tier="service" href={service.official_url} rel="external noreferrer">{t.official}</a></div>
+    {service.alternatives.map(url => <p><a data-link-tier="service" href={url} rel="external noreferrer">{t.alternative} — <bdi>{new URL(url).hostname}</bdi></a></p>)}
+    <section class="citations" data-link-context="evidence" aria-labelledby="sources-heading"><h2 id="sources-heading">{t.source}</h2><ul>{service.evidence.map(e => <li>
+      <span class="badge">{evidenceLabels[locale][e.level]}</span> <cite><a data-link-tier="evidence" href={e.url} rel="nofollow noopener">{e.publisher}</a></cite>
+      {e.date && <time datetime={e.date}> · <bdi>{e.date}</bdi></time>}
+      {e.quote && <blockquote dir="auto">« {e.quote} »</blockquote>}
+      <small>{e.claim === 'acceptance' ? (locale === 'ar' ? 'الادعاء المسند: قاعدة قبول وثائق البوابة.' : 'Élément étayé : règle d’acceptation des documents du portail.') : (locale === 'ar' ? 'الادعاء المسند: إدراج الخدمة أو إتاحتها.' : 'Élément étayé : référencement ou disponibilité du service.')}</small>
+    </li>)}</ul></section>
   </>}
   {route === 'wilayas' && <>
     <h1>{t.wilayas}</h1><p class="lede">69 {t.count} · {t.territory}</p><p>{t.geo}</p>
@@ -53,12 +60,12 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
     <h1><bdi>{wilaya.code}</bdi> · {title}</h1><p lang={locale === 'ar' ? 'fr' : 'ar'}>{wilaya[locale === 'ar' ? 'name_fr' : 'name_ar']}</p>
     <p>{t.geo}</p><h2>{t.coverage}</h2><ServiceList locale={locale} services={coverage} />
   </>}
-  {route === 'about' && <><h1>{t.about}</h1><div class="prose"><p>{t.independent}</p><p>{t.noPersonal}</p><h2>{t.review}</h2><p>{t.reviewText}</p><p class="notice">{t.preview}</p><p>{t.draftDate}</p></div></>}
+  {route === 'about' && <><h1>{t.about}</h1><div class="prose"><p>{t.independent}</p><p>{t.noPersonal}</p><h2>{t.review}</h2><p>{locale === 'ar' ? 'نميّز بين صفحة رسمية وتصريح رسمي منشور ومصدر صحفي. لا يُنشر ادعاء غير مسند، ولا يعني فحص الرابط مراجعة بشرية للمحتوى.' : 'Nous distinguons page officielle, déclaration officielle publiée et source de presse. Une information sans preuve reste inédite et le contrôle du lien ne constitue pas une relecture humaine.'}</p></div></>}
   {route === 'credits' && <><h1>{t.credits}</h1><div class="prose">
     <p>{t.geocredit}</p>
     <p>{locale === 'ar' ? 'مستخرج بيانات الولايات من مشروع dz-geodata للمساهم Abdeldjalil Chougui. هذه البيانات ليست سجلًا عقاريًا ولا دليلًا على حدود الاختصاص.' : 'Extrait des wilayas du projet dz-geodata par Abdeldjalil Chougui. Ces données ne constituent ni un cadastre ni une preuve de compétence territoriale.'}</p>
     <p>{locale === 'ar' ? 'مرجع الإسناد والترخيص:' : 'Références d’attribution et de licence :'}</p>
-    <p><bdi>www.openstreetmap.org/copyright</bdi><br /><bdi>opendatacommons.org/licenses/odbl/1-0/</bdi></p>
+    <p data-link-context="attribution"><a data-link-tier="attribution" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a><br /><a data-link-tier="attribution" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></p>
     <p>{locale === 'ar' ? 'نصوص أصلية: المشاع الإبداعي، النسبة 4.0. الشيفرة: رخصة MIT. لا تشمل هذه الرخصة صورة التصميم المرجعية.' : 'Textes originaux : CC BY 4.0. Code : MIT. L’image de référence est exclue de ces licences.'}</p>
     <p>{locale === 'ar' ? 'لم تُنشر الخريطة؛ ما يزال إسنادها ومراجعة دقة الحدود ضمن بوابات الإصدار.' : 'La carte reste inédite ; son attribution et la précision des limites font partie des vérifications avant publication.'}</p>
   </div></>}

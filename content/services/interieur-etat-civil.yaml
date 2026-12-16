@@ -36,14 +36,12 @@ languages:
   - fr
 cost_dzd: null
 delay: Unverified; not for publication
-verified_at: null
 confidence: medium
-status: draft
-sources:
-  - https://services.interieur.gov.dz
-notes: Candidate supplied by the owner; root URL is a lead, not evidence for
-  prerequisites, legal validity, cost or delay. Review two sources before
-  publication. Language and channel declarations also require verification.
-  Preserve immutable ID even when it differs from the French title. HEAD check
-  failed on 2026-12-16T04:16:09.204Z; medium confidence follows brief section
-  6.4 and does not verify editorial claims. Status remains draft.
+notes: Migrated under Amendment 2. Source excerpts substantiate only the named
+  claims; unknown costs, delays and prerequisites are not inferred. No human
+  review has been recorded.
+evidence_level: unverified
+evidence: []
+reviewed_at: null
+link_checked_at: null
+link_status: unknown

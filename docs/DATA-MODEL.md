@@ -1,24 +1,9 @@
 # Data model
 
-`src/lib/schema.mjs` contains executable Zod schemas. `loadContent()` validates
-unique immutable IDs, filename/ID consistency, cross-references, twelve families,
-69 ordered wilaya codes, exact URL hosts, bilingual content and alternative channels.
+Service YAML is validated by strict Zod schemas. Immutable ASCII IDs match filenames; scope, family, wilayas and providers are checked across collections. Arabic is required and French can be pending only with an explicit flag and visible fallback notice.
 
-Each service is one YAML file containing `i18n.ar` and `i18n.fr`. JSON-shaped YAML
-is not required. Markdown/MDX has no editorial need yet; the brief's explicit YAML
-entity layout takes priority at M0. Internal notes are never passed to the HTML.
+`evidence_level`: official_page, official_statement, press or unverified. `evidence[]`: URL, publisher, observed publication date (nullable), short quotation, claim and source level. Multiple claim levels render separately, particularly 12S acceptance versus availability. Unknown costs remain null; editorial prerequisites state uncertainty.
 
-`verified_at` is null **only for unpublished drafts**. This is a deliberate deviation
-from the brief's unconditional ISO requirement: inventing a verification date would
-misrepresent an editorial review. Published records require a real ISO date and
-two distinct source URLs; review still needs human/editorial evidence beyond schema.
-`cost_dzd: null` means unknown, never free. Verified records age to a visible stale
-notice after 90 days without rewriting the historical verification date.
+`link_checked_at` is the last successful HTTP observation, nullable. `link_status` is live, redirect, unknown or broken. `reviewed_at` is a human editorial review date, null until a human records a review. Status is derived: unverified => draft; evidenced => published; evidenced with broken link => published_with_notice. Neither link failures nor age remove evidence-backed content.
 
-`data/wilayas.yaml` contains OSM-derived labels and geographic bounding-box centres,
-not government-office addresses or official capital coordinates. Original boundary
-features remain intact in `data/wilayas-69.geojson`; checksums, pinned source revision
-and upstream metadata are in `data/provenance.json`. Both datasets remain ODbL.
-
-The provider IDs currently identify candidate portal hosts. They do not claim an
-official institutional name; those names must be sourced before publication.
+All 23 seed records are retained. The three host tiers govern rendered CTAs, citations and attribution. Data coordinates are boundary bounding-box centres, not office locations. Codes 01–69 are unique and stable.

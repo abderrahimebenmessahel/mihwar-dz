@@ -14,7 +14,7 @@ try {
   if (!ready) throw new Error('Preview server did not start');
   chrome = await launch({ chromePath: chromium.executablePath(), chromeFlags: ['--headless', '--no-sandbox'] });
   fs.mkdirSync('artifacts/lighthouse', { recursive: true });
-  for (const [index, route] of ['/', '/services/', '/fr/wilayas/69/'].entries()) {
+  for (const [index, route] of ['/', '/services/acte-naissance-12s/', '/fr/wilayas/69/'].entries()) {
     const result = await lighthouse(`http://127.0.0.1:4322${route}`, { port: chrome.port, output: 'json', logLevel: 'error', onlyCategories: ['performance', 'accessibility'], formFactor: 'mobile', throttlingMethod: 'simulate', throttling: { rttMs: 150, throughputKbps: 1638.4, cpuSlowdownMultiplier: 4 } });
     fs.writeFileSync(`artifacts/lighthouse/${index}.json`, result.report);
     const categories = result.lhr.categories;

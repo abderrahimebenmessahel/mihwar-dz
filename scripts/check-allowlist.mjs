@@ -2,35 +2,34 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'parse5';
 import { pathToFileURL } from 'node:url';
-import { isAllowedUrl } from '../src/lib/schema.mjs';
-
-export function violations(html, hosts, origin) {
+import { allowed, readTiers } from '../src/lib/allowlist.mjs';
+export function violations(html, tiers, origin) {
   const bad = [];
-  function walk(node) {
-    for (const attr of node.attrs || []) {
-      if (!['href', 'src', 'action', 'poster', 'srcset', 'data-src'].includes(attr.name)) continue;
-      const values = attr.name === 'srcset' ? attr.value.split(',').map(s => s.trim().split(/\s+/)[0]) : [attr.value];
-      for (const value of values) {
-        const raw = value.trim();
-        if (!raw || raw.startsWith('#')) continue;
-        let u;
-        try { u = new URL(raw, origin); } catch { bad.push(raw); continue; }
+  function walk(node, context = '') {
+    const attrs = Object.fromEntries((node.attrs || []).map(a => [a.name, a.value]));
+    const area = attrs['data-link-context'] || context;
+    for (const name of ['href', 'src', 'action', 'poster', 'srcset']) {
+      if (!attrs[name]) continue;
+      for (const raw of (name === 'srcset' ? attrs[name].split(',').map(x => x.trim().split(/\s+/)[0]) : [attrs[name]])) {
+        let u; try { u = new URL(raw, origin); } catch { bad.push(raw); continue; }
         if (u.origin === origin && !u.username && !u.password) continue;
-        // External assets are prohibited even if their host is in the link allowlist.
-        if (attr.name !== 'href' || node.tagName !== 'a' || !isAllowedUrl(u.href, hosts)) bad.push(raw);
+        // The only remote script is the explicitly required, user-triggered Turnstile widget.
+        if (node.tagName === 'script' && name === 'src' && u.href === 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit') continue;
+        const tier = attrs['data-link-tier'];
+        if (name !== 'href' || node.tagName !== 'a' || !['service', 'evidence', 'attribution'].includes(tier) || !allowed(u.href, tier, tiers)) { bad.push(raw); continue; }
+        if (tier === 'evidence' && (area !== 'evidence' || !attrs.rel?.includes('nofollow') || !attrs.rel?.includes('noopener') || attrs.class?.includes('button') || attrs.role === 'button')) bad.push(raw);
+        if (tier === 'attribution' && area !== 'attribution') bad.push(raw);
       }
     }
-    for (const child of node.childNodes || []) walk(child);
-    if (node.content) walk(node.content);
+    for (const child of node.childNodes || []) walk(child, area);
+    if (node.content) walk(node.content, area);
   }
-  walk(parse(html));
-  return bad;
+  walk(parse(html)); return bad;
 }
-function files(dir) { return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? files(path.join(dir, e.name)) : [path.join(dir, e.name)]); }
+export function files(dir) { return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? files(path.join(dir, e.name)) : [path.join(dir, e.name)]); }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const hosts = new Set(fs.readFileSync('data/urls.allowlist.txt', 'utf8').trim().split(/\r?\n/));
   const origin = new URL(process.env.SITE_URL || 'https://mihwar-dz.pages.dev').origin;
-  const errors = files('dist').filter(f => f.endsWith('.html')).flatMap(f => violations(fs.readFileSync(f, 'utf8'), hosts, origin).map(v => `${f}: ${v}`));
+  const errors = files('dist').filter(f => f.endsWith('.html')).flatMap(f => violations(fs.readFileSync(f, 'utf8'), readTiers(), origin).map(v => `${f}: ${v}`));
   if (errors.length) throw new Error(`Forbidden rendered URLs:\n${errors.join('\n')}`);
-  console.log('Rendered external links and assets pass the exact-host allowlist.');
+  console.log('Three-tier rendered link and local asset audit passed.');
 }

@@ -1,6 +1,6 @@
 ---
-import { words, pathFor, formatDate, type Locale } from '../lib/i18n';
-import { effectiveStatus } from '../lib/schema.mjs';
+import { words, pathFor, type Locale } from '../lib/i18n';
+import EvidenceMeta from './EvidenceMeta.astro';
 import type { z } from 'zod';
 import { serviceSchema } from '../lib/schema.mjs';
 interface Props { locale: Locale; services: z.infer<typeof serviceSchema>[]; }
@@ -17,9 +17,7 @@ const t = words[locale];
         <h2><a href={pathFor(locale, `services/${s.id}`)}>{c.title}</a></h2>
         <p>{c.summary}</p>
       </div>
-      {s.verified_at && <p class="muted">{t.verified}: <time datetime={s.verified_at}>{formatDate(s.verified_at, locale)}</time></p>}
-      {effectiveStatus(s) === 'stale' && <p>{t.stale}</p>}
-      {s.status === 'broken' && <p>{t.broken}</p>}
+      <EvidenceMeta service={s} locale={locale} />
     </article>;
   })}
 </div>}

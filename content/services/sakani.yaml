@@ -36,12 +36,12 @@ languages:
   - fr
 cost_dzd: null
 delay: Unverified; not for publication
-verified_at: null
 confidence: low
-status: draft
-sources:
-  - https://sakani.dz
-notes: Candidate supplied by the owner; root URL is a lead, not evidence for
-  prerequisites, legal validity, cost or delay. Review two sources before
-  publication. Language and channel declarations also require verification.
-  Preserve immutable ID even when it differs from the French title.
+notes: Migrated under Amendment 2. Source excerpts substantiate only the named
+  claims; unknown costs, delays and prerequisites are not inferred. No human
+  review has been recorded.
+evidence_level: unverified
+evidence: []
+reviewed_at: null
+link_checked_at: 2026-12-16
+link_status: redirect

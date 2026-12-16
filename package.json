@@ -5,7 +5,9 @@
   "type": "module",
   "license": "MIT",
   "packageManager": "pnpm@12.18.0",
-  "engines": { "node": ">=22.12.0" },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
     "build": "node scripts/validate-content.mjs && astro build && node scripts/check-allowlist.mjs",
@@ -19,12 +21,12 @@
     "check:links": "node scripts/check-links.mjs",
     "check:licenses": "node scripts/check-licenses.mjs",
     "lighthouse": "node scripts/lighthouse.mjs",
-    "check": "pnpm build && pnpm typecheck && pnpm test && pnpm test:e2e && pnpm check:allowlist && pnpm validate:content && pnpm lighthouse"
+    "check": "pnpm build && pnpm typecheck && pnpm test && pnpm test:e2e && pnpm check:allowlist && pnpm validate:content && pnpm check:licenses && pnpm validate:release && pnpm lighthouse"
   },
   "dependencies": {
     "@astrojs/react": "^4.3.0",
-    "@fontsource/noto-sans-arabic": "^5.2.0",
     "@fontsource/noto-sans": "^5.2.0",
+    "@fontsource/noto-sans-arabic": "^5.2.0",
     "@tailwindcss/vite": "^4.1.0",
     "astro": "^5.16.0",
     "react": "^19.0.0",
@@ -36,14 +38,16 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.5",
     "@axe-core/playwright": "^4.10.0",
-    "@playwright/test": "^1.56.0",
+    "@playwright/test": "^1.66.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "chrome-launcher": "^1.2.0",
     "lighthouse": "^12.8.0",
+    "pagefind": "^1.6.0",
     "parse5": "^7.3.0",
     "typescript": "^5.9.0",
+    "vite-plugin-pwa": "0.21.2",
     "vitest": "^3.2.0"
   }
 }

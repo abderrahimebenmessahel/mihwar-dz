@@ -1,13 +1,13 @@
 import { defineConfig } from 'astro/config';
-import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
+import { clientProvenance } from './scripts/client-provenance.mjs';
 
 export default defineConfig({
   site: process.env.SITE_URL || 'https://mihwar-dz.pages.dev',
   output: 'static',
   trailingSlash: 'always',
-  integrations: [react()],
-  vite: { plugins: [tailwindcss()] },
+  integrations: [],
+  vite: { plugins: [tailwindcss(), clientProvenance()] },
   i18n: {
     locales: ['ar', 'fr'],
     defaultLocale: 'ar',

@@ -1,8 +1,8 @@
 # مِحور DZ
 
 دليل مستقل وغير حكومي للخدمات العمومية الرقمية الجزائرية، بالعربية والفرنسية.
-المشروع في مرحلة **M0 غير المكتملة**. التطبيق المحلي يعمل، لكن بطاقات الخدمات الـ23
-مسودات غير منشورة؛ لا تعتمد عليه حاليًا لتحضير ملف إداري.
+طُبّق التعديل الثاني: 11 بطاقة منشورة بمصادر ومستويات دليل واضحة، و12 مسودة غير موثقة.
+راجع المتطلبات لدى المصدر الرسمي؛ فحص الرابط ليس مراجعة بشرية للمحتوى.
 
 ```sh
 pnpm install --frozen-lockfile
@@ -15,14 +15,13 @@ pnpm dev
 ## Français
 
 Mihwar DZ est un guide indépendant des services publics numériques algériens.
-Le jalon **M0 reste incomplet** : 23 fiches bilingues sont conservées comme brouillons,
-sans publication de conditions administratives non vérifiées. Ne préparez pas un
-dossier administratif à partir de cette version. Interface française : `/fr/`.
+Le jalon M0 amendé est validé : 11 fiches sourcées sont publiées et 12 restent inédites.
+Les preuves sont graduées et les prérequis inconnus sont signalés. Interface française : `/fr/`.
 
 ## Development
 
 Astro 5, TypeScript, Tailwind 4, local OFL fonts, server-built RTL/LTR routes.
-Node 22.12+ and pnpm 12.18.0 are required. React integration is configured; M0 needs no islands.
+Node 22.12+ and pnpm 12.18.0 are required. No React runtime is shipped without an island.
 
 ```sh
 pnpm exec playwright install chromium
@@ -32,10 +31,9 @@ pnpm check:licenses
 pnpm check:links
 ```
 
-`check` verifies the technical foundation. `validate:release` deliberately fails until
-the documented publication blockers are resolved; a passing static build is not a
-release approval. `check:links` performs bounded public HEAD requests and can fail on
-unavailable hosts or out-of-allowlist redirects. See `docs/VERIFICATION.md` for actual results.
+`check` runs build, typecheck, unit/browser tests, content, link-tier, licence and Lighthouse gates.
+`check:links` performs bounded GET observations; unknown availability never demotes evidence.
+See `docs/STATUS.md` for current progress; initial verification reports are historical.
 
 Code: MIT. Original editorial content: CC BY 4.0. OSM-derived data: ODbL 1.0
 (see `data/GEODATA-LICENSE.md`). Owner-supplied reference image is not redistributed.

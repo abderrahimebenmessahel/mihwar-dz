@@ -78,3 +78,27 @@ not `feat(M0)` or a release tag. Publish source with the blocked status prominen
 documented if authenticated GitHub creation succeeds, as the owner explicitly requested.
 Reason: preserving reviewed work is distinct from claiming all acceptance gates passed.
 Alternative: discard the foundation or tag v0.1.0 despite missing gates; rejected.
+
+## 2026-12-16 — ADR 011: graded claim evidence
+
+Decision: apply Amendment 2; publish evidenced records, derive status, keep unverified records unpublished and human review dates null. Entries carry a level and claim so 12S acceptance and press-only availability remain distinct. Alternative: one verified badge; rejected.
+
+## 2026-12-16 — ADR 012: three host tiers
+
+Decision: lowercase and strip leading www only; audit CTAs, citations and attribution separately. Service hosts explicitly also appear in evidence to cite official pages. Redirects stay in their initial tier. Alternative: wildcard subdomains or press CTAs; rejected.
+
+## 2026-12-16 — ADR 013: browser distribution licence scope
+
+Decision: audit dist and Vite client module provenance, fonts and generated runtimes. Build/test tools are documented as not shipped. Remove unused React integration until needed. Alternative: fail on test-only MPL; superseded by Amendment 2.
+
+## 2026-12-16 — ADR 014: enum-only reports
+
+Decision: four exact body keys, existing service and built route, fixed reason/field enums, Turnstile header; D1 has six specified columns. No notes, IPs or user agents stored. Alternative: free text; rejected. Cloudflare edge logging boundary: RECORDS.md.
+
+## 2026-12-16 — ADR 015: availability observations
+
+Decision: bounded browser-UA GET, five in-tier redirects, ten-second deadline. Only 404/410 on successive weekly observations 6–9 days apart establishes broken; other failures remain unknown. Dates are observed, never migrated. Alternative: HEAD-based demotion; superseded.
+
+## 2026-12-16 — ADR 016: milestone continuation
+
+Decision: retain 23 seeds and 69 wilayas, publish at least eight evidenced records, label unknown requirements, then complete M1–M6. Historical holds above are superseded. Supplied amendment citations stay attributed even if inaccessible. Alternative: fabricate procedural details or restart; rejected.

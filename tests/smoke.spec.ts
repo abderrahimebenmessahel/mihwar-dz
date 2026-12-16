@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-for (const route of ['/', '/services/', '/wilayas/', '/wilayas/69/', '/fr/', '/fr/wilayas/59/', '/fr/404/']) {
+for (const route of ['/', '/services/', '/services/acte-naissance-12s/', '/wilayas/', '/wilayas/69/', '/fr/', '/fr/services/acte-naissance-12s/', '/fr/wilayas/59/', '/fr/404/']) {
   test(`accessible static route ${route}`, async ({ page }) => {
     const response = await page.goto(route);
     expect(response?.status()).toBe(200);
@@ -33,8 +33,14 @@ test('works without JavaScript and never requests remote assets', async ({ brows
   expect(remote).toEqual([]); await context.close();
 });
 test('draft procedural claims are absent from generated pages', async ({ page }) => {
-  const response = await page.goto('/services/acte-naissance-12s/');
+  const response = await page.goto('/services/aadl-plateforme/');
   expect(response?.status()).toBe(404);
+});
+test('12S keeps separate statement and press badges', async ({ page }) => {
+  await page.goto('/services/acte-naissance-12s/');
+  await expect(page.locator('.evidence-meta')).toContainText('تصريح رسمي منشور');
+  await expect(page.locator('.evidence-meta')).toContainText('حسب مصدر صحفي');
+  await expect(page.locator('.citations a')).toHaveCount(5);
 });
 test('no horizontal overflow on a small Android viewport', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 740 });

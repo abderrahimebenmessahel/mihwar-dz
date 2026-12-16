@@ -34,3 +34,10 @@ Kept as drafts and set confidence to medium as requested: aadl-plateforme, acte-
 - https://plateforme.mhuv.gov.dz: TypeError
 - https://poste.dz: TypeError
 - https://services.interieur.gov.dz: TypeError
+# 2026-12-16 — M0 amendment accepted
+Published 11 bilingual evidenced services; retained 12 unpublished seeds and all 69 wilayas.
+Separated claim evidence, successful link observations and human editorial review dates.
+Three-tier canonical host audit, enum-only report contract and browser licence gate pass.
+Build/typecheck, 18 unit tests, 15 browser tests and mobile Lighthouse 99–100/100 pass.
+ADRs 011–016 supersede initial holds; continuing M1 through M6 without a release claim yet.
+

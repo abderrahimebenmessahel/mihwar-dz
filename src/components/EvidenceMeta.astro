@@ -1,0 +1,13 @@
+---
+import type { Service } from '../lib/content.mjs';
+import { formatDate, type Locale } from '../lib/i18n';
+import { evidenceLabels, linkLabels, checkedLabel, unknownDate } from '../lib/evidence';
+interface Props { service: Service; locale: Locale; }
+const { service: s, locale } = Astro.props;
+const levels = [...new Set(s.evidence.map(e => e.level))];
+---
+<div class="evidence-meta">
+  <div class="badges">{levels.map(level => <span class:list={['badge', `badge-${level}`]}>{evidenceLabels[locale][level]}</span>)}</div>
+  <p class="muted">{checkedLabel(locale)}: {s.link_checked_at ? <time datetime={s.link_checked_at}>{formatDate(s.link_checked_at, locale)}</time> : unknownDate(locale)}</p>
+  {['unknown', 'broken'].includes(s.link_status) && <p class="notice">{linkLabels[locale][s.link_status]}</p>}
+</div>

@@ -6,5 +6,5 @@ export type Wilaya = z.infer<typeof wilayaSchema>;
 export interface Family { id: string; label_ar: string; label_fr: string; icon: string; sort: number; }
 export function loadContent(): {
   services: Service[]; published: Service[]; providers: Provider[];
-  wilayas: Wilaya[]; families: Family[]; hosts: Set<string>;
+  wilayas: Wilaya[]; families: Family[]; tiers: Record<'service' | 'evidence' | 'attribution', Set<string>>;
 };

@@ -34,6 +34,10 @@ p { margin-block: .75rem; }
 .button { display: inline-flex; align-items: center; gap: .75rem; min-height: 48px; padding: .6rem 1.2rem; border-radius: var(--radius); background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1.5rem; }
 .muted { color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; }
+.badge { display: inline-flex; border: 1px solid var(--border); border-radius: 2rem; padding: .15rem .65rem; font-size: .8rem; font-weight: 700; }
+.citations { font-size: .875rem; max-width: 75ch; }
+.citations blockquote { margin: .5rem 0; padding-inline-start: 1rem; border-inline-start: 2px solid var(--border); }
 .code { font-variant-numeric: tabular-nums; font-weight: 700; margin-inline-end: .75rem; }
 .wilaya-list { list-style: none; padding: 0; }
 .wilaya-list a { min-height: 48px; }

@@ -7,24 +7,36 @@ translation_status: complete
 i18n:
   ar:
     title: خدمات الضمان الاجتماعي للأجراء
-    summary: هذه بطاقة تحريرية قيد المراجعة وغير منشورة. لم تُتحقق بعد شروط الخدمة
-      أو آثارها الإدارية.
-    who: الفئات المعنية قيد التحقق من المصدر الرسمي.
+    summary: يقدم موقع الصندوق معلومات عن حقوق المؤمن لهم الأجراء وخدماتهم الرقمية.
+      اختر فضاء المؤمن له للاطلاع على الخدمة المطلوبة.
+    who: راجع فضاء الصندوق لتأكيد الفئة والشروط التي تنطبق على حالتك.
     requirements:
-      - قائمة المتطلبات قيد التحقق من المصدر الرسمي.
+      - القائمة التفصيلية للوثائق غير مؤكدة في هذا الدليل؛ اطّلع عليها داخل
+        الخدمة قبل التنقل.
+      - تحقق من متطلبات الحساب وتفعيل الهوية الرقمية عند طلبها؛ لا ترسل وثائقك
+        إلى مِحور.
     steps:
-      - خطوات الإجراء قيد التحقق من المصدر الرسمي.
+      - افتح الرابط الرسمي وتأكد من عنوان الموقع.
+      - اختر الخدمة واقرأ متطلباتها وتكلفتها ومدتها قبل المتابعة على الموقع
+        الرسمي.
     cost: غير مؤكدة؛ لا يعني ذلك أن الخدمة مجانية.
     delay: غير مؤكدة؛ لا يوجد أجل مضمون.
   fr:
     title: Services aux assurés CNAS
-    summary: Cette fiche éditoriale est en cours de vérification et reste inédite.
-      Les conditions et effets administratifs ne sont pas encore confirmés.
-    who: Public concerné à vérifier auprès de la source officielle.
+    summary: Le site CNAS présente les droits des assurés salariés et ses services
+      numériques. Choisissez l’espace assuré pour consulter la démarche
+      recherchée.
+    who: Consultez l’espace CNAS pour confirmer le public et les conditions
+      correspondant à votre situation.
     requirements:
-      - Prérequis à vérifier auprès de la source officielle.
+      - La liste détaillée des pièces n’est pas confirmée ici ; consultez-la
+        dans le service avant de vous déplacer.
+      - Vérifiez les conditions de compte et d’activation d’identité si
+        demandées ; ne transmettez pas vos documents à Mihwar.
     steps:
-      - Démarche à vérifier auprès de la source officielle.
+      - Ouvrez le lien officiel et vérifiez son adresse.
+      - Choisissez le service et consultez les prérequis, le coût et le délai
+        avant de poursuivre sur le site officiel.
     cost: Non confirmé ; cela ne signifie pas que le service est gratuit.
     delay: Non confirmé ; aucun délai garanti.
 official_url: https://cnas.dz
@@ -36,12 +48,18 @@ languages:
   - fr
 cost_dzd: null
 delay: Unverified; not for publication
-verified_at: null
 confidence: low
-status: draft
-sources:
-  - https://cnas.dz
-notes: Candidate supplied by the owner; root URL is a lead, not evidence for
-  prerequisites, legal validity, cost or delay. Review two sources before
-  publication. Language and channel declarations also require verification.
-  Preserve immutable ID even when it differs from the French title.
+notes: Migrated under Amendment 2. Source excerpts substantiate only the named
+  claims; unknown costs, delays and prerequisites are not inferred. No human
+  review has been recorded.
+evidence_level: official_page
+evidence:
+  - url: https://cnas.dz
+    publisher: CNAS
+    quote: فضاء المؤمن له إجتماعيا
+    date: null
+    level: official_page
+    claim: availability
+reviewed_at: null
+link_checked_at: 2026-12-16
+link_status: live

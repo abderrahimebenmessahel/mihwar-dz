@@ -1,12 +1,28 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
-const allowed = new Set(['MIT', 'Apache-2.0', 'ISC', 'OFL-1.1']);
-// pnpm's structured audit covers transitive packages, not just declared dependencies.
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const shipped = fs.existsSync('artifacts/client-modules.json') ? JSON.parse(fs.readFileSync('artifacts/client-modules.json', 'utf8')).packages : [];
+const permissive = /^(MIT|Apache-2\.0|ISC|OFL-1\.1|BSD-2-Clause|BSD-3-Clause|0BSD|CC0-1\.0)$/;
+// Generated code belongs to this MIT project. Font and generated search/worker assets
+// retain their upstream licence and a served licence notice.
+for (const name of ['@fontsource/noto-sans', '@fontsource/noto-sans-arabic']) { const p = require(`${name}/package.json`); shipped.push({ name, version: p.version, license: p.license }); }
+if (fs.existsSync('dist/pagefind')) shipped.push({ name: 'pagefind', version: JSON.parse(fs.readFileSync('node_modules/pagefind/package.json', 'utf8')).version, license: 'MIT' });
+if (fs.existsSync('dist/sw.js')) shipped.push({ name: 'workbox-runtime', version: 'bundled', license: 'MIT' });
 const command = process.platform === 'win32' ? 'pnpm.cmd' : 'pnpm';
-const result = execFileSync(command, ['licenses', 'list', '--json'], { encoding: 'utf8', shell: process.platform === 'win32', maxBuffer: 20 * 1024 * 1024 });
-const data = JSON.parse(result);
-fs.mkdirSync('artifacts', { recursive: true });
-fs.writeFileSync('artifacts/dependency-licenses.json', JSON.stringify(data, null, 2));
-const rejected = Object.keys(data).filter(license => !allowed.has(license));
-console.log(`Dependency licence groups outside the exact brief: ${rejected.join(', ') || 'none'}`);
-if (rejected.length) process.exitCode = 1;
+const data = JSON.parse(execFileSync(command, ['licenses', 'list', '--json'], { encoding: 'utf8', shell: process.platform === 'win32', maxBuffer: 20 * 1024 * 1024 }));
+const rows = Object.entries(data).flatMap(([license, packages]) => packages.map(p => ({ name: p.name, version: p.versions.join(', '), license, shipped: shipped.some(s => s.name === p.name) })));
+for (const p of shipped) if (!rows.some(r => r.name === p.name)) rows.push({ ...p, shipped: true });
+const denied = shipped.filter(p => !permissive.test(p.license));
+if (denied.length) throw new Error(`Non-permissive browser dependency: ${denied.map(p => `${p.name}: ${p.license}`).join(', ')}`);
+const table = rows.sort((a, b) => a.name.localeCompare(b.name)).map(p => `| ${p.name} | ${p.version} | ${p.license} | ${p.shipped} | ${p.shipped ? 'Browser asset / client import; licence retained' : 'Build, test or tooling only; absent from client import graph'} |`).join('\n');
+fs.writeFileSync('docs/LICENCES.md', '# Distribution licence audit\n\nScope: files served from dist/ and packages imported into browser code; build/test/tooling dependencies are exempt under Amendment 2.\n\nClient imports are collected from Vite chunk module IDs; local fonts, Pagefind and Workbox output are additionally included. Project HTML, CSS, SVG and scripts are MIT; original editorial text is CC BY 4.0; geodata is ODbL.\n\n| Package | Version | Licence | Shipped? | Rationale |\n| --- | --- | --- | --- | --- |\n' + table + '\n');
+fs.mkdirSync('dist/licences', { recursive: true });
+fs.copyFileSync('LICENSE', 'dist/licences/MIT.txt');
+for (const name of ['noto-sans', 'noto-sans-arabic']) {
+  const root = `node_modules/@fontsource/${name}`;
+  const file = fs.readdirSync(root).find(f => /^LICENSE/i.test(f));
+  if (!file) throw new Error(`Font licence missing: ${name}`);
+  fs.copyFileSync(`${root}/${file}`, `dist/licences/${name}.txt`);
+}
+console.log(`Browser distribution licence audit passed (${shipped.length} shipped package entries).`);
