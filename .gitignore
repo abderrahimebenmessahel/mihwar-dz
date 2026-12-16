@@ -1,0 +1,14 @@
+node_modules/
+.astro/
+dist/
+.env
+.env.*
+!.env.example
+.dev.vars*
+.wrangler/
+test-results/
+playwright-report/
+.lighthouseci/
+artifacts/
+*.log
+docs/design/reference.png

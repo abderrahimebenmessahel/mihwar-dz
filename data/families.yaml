@@ -1,0 +1,60 @@
+- id: identity_documents
+  label_ar: الهوية والوثائق
+  label_fr: Identité et documents
+  icon: id-card
+  sort: 1
+- id: justice
+  label_ar: العدالة
+  label_fr: Justice
+  icon: scale
+  sort: 2
+- id: money_payments
+  label_ar: الأموال والدفع
+  label_fr: Argent et paiements
+  icon: wallet
+  sort: 3
+- id: social_security
+  label_ar: الضمان الاجتماعي
+  label_fr: Sécurité sociale
+  icon: shield
+  sort: 4
+- id: employment_support
+  label_ar: العمل والدعم
+  label_fr: Emploi et aides
+  icon: briefcase
+  sort: 5
+- id: housing
+  label_ar: السكن
+  label_fr: Logement
+  icon: house
+  sort: 6
+- id: health
+  label_ar: الصحة
+  label_fr: Santé
+  icon: heart
+  sort: 7
+- id: education
+  label_ar: التعليم
+  label_fr: Éducation
+  icon: graduation-cap
+  sort: 8
+- id: utilities_billing
+  label_ar: الفواتير والخدمات
+  label_fr: Factures et réseaux
+  icon: receipt
+  sort: 9
+- id: transport
+  label_ar: النقل
+  label_fr: Transport
+  icon: bus
+  sort: 10
+- id: local_wilaya
+  label_ar: الخدمات المحلية
+  label_fr: Services locaux
+  icon: map-pin
+  sort: 11
+- id: digital_safety
+  label_ar: السلامة الرقمية
+  label_fr: Sécurité numérique
+  icon: lock
+  sort: 12

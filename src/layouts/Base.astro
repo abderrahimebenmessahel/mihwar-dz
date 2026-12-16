@@ -1,0 +1,48 @@
+---
+import '../styles/global.css';
+import { words, pathFor, otherLanguage, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; title: string; description?: string; }
+const { locale, title, description } = Astro.props;
+const t = words[locale];
+const current = Astro.url.pathname;
+const arPath = current.replace(/^\/fr(?=\/|$)/, '') || '/';
+const frPath = `/fr${arPath}`;
+const site = Astro.site!;
+---
+<!doctype html>
+<html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description || t.tagline} />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#6135a5" />
+    <title>{title} · {t.brand}</title>
+    <link rel="canonical" href={new URL(current, site)} />
+    <link rel="alternate" hreflang="ar" href={new URL(arPath, site)} />
+    <link rel="alternate" hreflang="fr" href={new URL(frPath, site)} />
+    <link rel="alternate" hreflang="x-default" href={new URL(arPath, site)} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header>
+      <div class="container header-inner">
+        <a class="brand" href={pathFor(locale)}>{t.brand} <bdi>DZ</bdi></a>
+        <nav aria-label={locale === 'ar' ? 'التنقل الرئيسي' : 'Navigation principale'}>
+          <a href={pathFor(locale)} aria-current={current === pathFor(locale) ? 'page' : undefined}>{t.home}</a>
+          <a href={pathFor(locale, 'services')} aria-current={current.includes('/services') ? 'page' : undefined}>{t.services}</a>
+          <a href={pathFor(locale, 'wilayas')} aria-current={current.includes('/wilayas') ? 'page' : undefined}>{t.wilayas}</a>
+          <a href={pathFor(locale, 'about')}>{t.about}</a>
+        </nav>
+        <a class="language" href={otherLanguage(current, locale)} lang={locale === 'ar' ? 'fr' : 'ar'} hreflang={locale === 'ar' ? 'fr' : 'ar'}>{t.localeName}</a>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1"><slot /></main>
+    <footer><div class="container">
+      <p>{t.independent}</p>
+      <p>{t.noPersonal}</p>
+      <p>{t.geocredit} <a href={pathFor(locale, 'credits')}>{t.credits}</a></p>
+    </div></footer>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import ServiceList from './ServiceList.astro';
+import { loadContent } from '../lib/content.mjs';
+import { effectiveStatus } from '../lib/schema.mjs';
+import { words, pathFor, formatDate, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; route: string; }
+const { locale, route } = Astro.props;
+const t = words[locale];
+const { published, wilayas, families } = loadContent();
+const service = route.startsWith('services/') ? published.find(s => s.id === route.split('/')[1]) : undefined;
+const wilaya = route.startsWith('wilayas/') ? wilayas.find(w => w.code === route.split('/')[1]) : undefined;
+const content = service ? service.i18n[locale] || service.i18n.ar : undefined;
+const pending = !!service && locale === 'fr' && !service.i18n.fr;
+const title = content?.title || (wilaya ? wilaya[locale === 'ar' ? 'name_ar' : 'name_fr'] : route === 'services' ? t.services : route === 'wilayas' ? t.wilayas : route === 'about' ? t.about : route === 'credits' ? t.credits : route === '404' ? t.notfound : t.tagline);
+const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas.includes(wilaya.code)) : published;
+---
+<Base locale={locale} title={title}>
+  {route === '' && <>
+    <p class="muted">{t.tagline}</p>
+    <h1>{t.title}</h1>
+    <p class="lede">{t.intro}</p>
+    <p class="notice">{t.preview}</p>
+    <div class="actions"><a class="button" href={pathFor(locale, 'services')}>{t.services} <span aria-hidden="true">↗</span></a><a class="button" href={pathFor(locale, 'wilayas')}>{t.select}</a></div>
+    <h2>{t.family}</h2>
+    <ul class="grid" style="list-style:none;padding:0">{families.map(f => <li class="card">{f[locale === 'ar' ? 'label_ar' : 'label_fr']}</li>)}</ul>
+    <h2>{t.review}</h2><p class="prose">{t.reviewText}</p>
+  </>}
+  {route === 'services' && <><h1>{t.services}</h1><p class="lede">{t.intro}</p><ServiceList locale={locale} services={published} /></>}
+  {service && content && <>
+    <a href={pathFor(locale, 'services')}>{t.services}</a>
+    {pending && <p class="notice" lang="fr">{t.pending}</p>}
+    {effectiveStatus(service) === 'stale' && <p class="notice">{t.stale}</p>}
+    {service.status === 'broken' && <p class="notice">{t.broken}</p>}
+    <article class="prose" lang={pending ? 'ar' : locale} dir={pending || locale === 'ar' ? 'rtl' : 'ltr'}>
+      <h1>{content.title}</h1><p class="lede">{content.summary}</p>
+      <h2>{t.who}</h2><p>{content.who}</p>
+      <h2>{t.requirements}</h2><ul>{content.requirements.map(r => <li>{r}</li>)}</ul>
+      <h2>{t.steps}</h2><ol>{content.steps.map(s => <li>{s}</li>)}</ol>
+      <h2>{t.cost}</h2><p>{content.cost}</p><h2>{t.delay}</h2><p>{content.delay}</p>
+    </article>
+    {service.verified_at && <p>{t.verified}: <time datetime={service.verified_at}>{formatDate(service.verified_at, locale)}</time></p>}
+    <div class="actions"><a class="button" href={service.official_url} rel="external noreferrer">{t.official}</a></div>
+    {service.alternatives.map(url => <p><a href={url} rel="external noreferrer">{t.alternative} — <bdi>{new URL(url).hostname}</bdi></a></p>)}
+    <h2>{t.source}</h2><ul>{service.sources.map(url => <li><a href={url} rel="external noreferrer"><bdi>{url}</bdi></a></li>)}</ul>
+  </>}
+  {route === 'wilayas' && <>
+    <h1>{t.wilayas}</h1><p class="lede">69 {t.count} · {t.territory}</p><p>{t.geo}</p>
+    <ul class="grid wilaya-list">{wilayas.map(w => <li><a class="card" href={pathFor(locale, `wilayas/${w.code}`)}><bdi class="code">{w.code}</bdi><span lang="ar">{w.name_ar}</span> · <span lang="fr">{w.name_fr}</span></a></li>)}</ul>
+  </>}
+  {wilaya && <>
+    <a href={pathFor(locale, 'wilayas')}>{t.wilayas}</a>
+    <h1><bdi>{wilaya.code}</bdi> · {title}</h1><p lang={locale === 'ar' ? 'fr' : 'ar'}>{wilaya[locale === 'ar' ? 'name_fr' : 'name_ar']}</p>
+    <p>{t.geo}</p><h2>{t.coverage}</h2><ServiceList locale={locale} services={coverage} />
+  </>}
+  {route === 'about' && <><h1>{t.about}</h1><div class="prose"><p>{t.independent}</p><p>{t.noPersonal}</p><h2>{t.review}</h2><p>{t.reviewText}</p><p class="notice">{t.preview}</p><p>{t.draftDate}</p></div></>}
+  {route === 'credits' && <><h1>{t.credits}</h1><div class="prose">
+    <p>{t.geocredit}</p>
+    <p>{locale === 'ar' ? 'مستخرج بيانات الولايات من مشروع dz-geodata للمساهم Abdeldjalil Chougui. هذه البيانات ليست سجلًا عقاريًا ولا دليلًا على حدود الاختصاص.' : 'Extrait des wilayas du projet dz-geodata par Abdeldjalil Chougui. Ces données ne constituent ni un cadastre ni une preuve de compétence territoriale.'}</p>
+    <p>{locale === 'ar' ? 'مرجع الإسناد والترخيص:' : 'Références d’attribution et de licence :'}</p>
+    <p><bdi>www.openstreetmap.org/copyright</bdi><br /><bdi>opendatacommons.org/licenses/odbl/1-0/</bdi></p>
+    <p>{locale === 'ar' ? 'نصوص أصلية: المشاع الإبداعي، النسبة 4.0. الشيفرة: رخصة MIT. لا تشمل هذه الرخصة صورة التصميم المرجعية.' : 'Textes originaux : CC BY 4.0. Code : MIT. L’image de référence est exclue de ces licences.'}</p>
+    <p>{locale === 'ar' ? 'لم تُنشر الخريطة؛ ما يزال إسنادها ومراجعة دقة الحدود ضمن بوابات الإصدار.' : 'La carte reste inédite ; son attribution et la précision des limites font partie des vérifications avant publication.'}</p>
+  </div></>}
+  {route === '404' && <><h1>{t.notfound}</h1><a class="button" href={pathFor(locale)}>{t.back}</a></>}
+</Base>

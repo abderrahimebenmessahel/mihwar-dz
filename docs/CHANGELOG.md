@@ -1,0 +1,36 @@
+# Changelog
+
+## 2026-12-16 — M0 preparation (not an accepted milestone)
+
+- Prepared the static bilingual foundation and validation scripts.
+- Retained all 23 supplied services as unpublished drafts; invented verification is prohibited.
+- Imported 69 real OSM-derived wilaya boundaries with pinned provenance and a separate licence.
+- Preserved the owner's reference image; documented visual tokens without claiming M2 completion.
+- M0 release remains blocked by unverified legal/service claims and explicit hard-constraint conflicts.
+
+Actual verification and HEAD outcomes are recorded in VERIFICATION.md after execution.
+
+## 2026-12-16T04:16:09.204Z — HEAD audit
+
+27 bounded HEAD checks; 18 failed or redirected outside the exact allowlist. No seed was removed. A failed HEAD is not proof that a service does not exist.
+
+Kept as drafts and set confidence to medium as requested: aadl-plateforme, acte-deces, acte-mariage, acte-naissance-12s, arkami-sim-check, bac-registration, baridimob, baridiweb, bawabatic-catalogue, casier-judiciaire, casnos-eservices, certificat-nationalite, dzds-portal, edahabia-adhesion, housing-e-portals, interieur-etat-civil, progres-orientation.
+
+- https://aadl.dz: 500
+- https://algerietelecom.dz: 301; redirect http://www.algerietelecom.dz/
+- https://arpce.dz: 503
+- https://awlyaa.education.dz: 404
+- https://bac.onec.dz: 405
+- https://baridiweb.poste.dz: 503
+- https://bawabatic.dz: TypeError
+- https://circulaire.mesrs.dz: TypeError
+- https://dzds.dz: 504
+- https://edcarte.poste.dz: 302; redirect https://eccp.poste.dz/commande-edahabia
+- https://eservices.casnos.com.dz: TypeError
+- https://mesrs.dz: TypeError
+- https://mtess.gov.dz: 302; redirect https://www.mtess.gov.dz/ar/
+- https://nic.dz: TypeError
+- https://ons.dz: TypeError
+- https://plateforme.mhuv.gov.dz: TypeError
+- https://poste.dz: TypeError
+- https://services.interieur.gov.dz: TypeError

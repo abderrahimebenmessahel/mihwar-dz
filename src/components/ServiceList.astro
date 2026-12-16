@@ -1,0 +1,25 @@
+---
+import { words, pathFor, formatDate, type Locale } from '../lib/i18n';
+import { effectiveStatus } from '../lib/schema.mjs';
+import type { z } from 'zod';
+import { serviceSchema } from '../lib/schema.mjs';
+interface Props { locale: Locale; services: z.infer<typeof serviceSchema>[]; }
+const { locale, services } = Astro.props;
+const t = words[locale];
+---
+{services.length === 0 ? <p class="notice">{t.empty}</p> : <div class="grid">
+  {services.map(s => {
+    const c = s.i18n[locale] || s.i18n.ar;
+    const pending = locale === 'fr' && !s.i18n.fr;
+    return <article class="card">
+      {pending && <p>{t.pending}</p>}
+      <div lang={pending ? 'ar' : locale} dir={pending || locale === 'ar' ? 'rtl' : 'ltr'}>
+        <h2><a href={pathFor(locale, `services/${s.id}`)}>{c.title}</a></h2>
+        <p>{c.summary}</p>
+      </div>
+      {s.verified_at && <p class="muted">{t.verified}: <time datetime={s.verified_at}>{formatDate(s.verified_at, locale)}</time></p>}
+      {effectiveStatus(s) === 'stale' && <p>{t.stale}</p>}
+      {s.status === 'broken' && <p>{t.broken}</p>}
+    </article>;
+  })}
+</div>}

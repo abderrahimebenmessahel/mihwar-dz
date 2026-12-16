@@ -1,0 +1,15 @@
+name: Traduction / ترجمة
+description: Corriger un texte arabe ou français / تصحيح نص عربي أو فرنسي
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Chemin de la page / مسار الصفحة
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction proposée sans données personnelles / تصحيح دون معلومات شخصية
+    validations:
+      required: true

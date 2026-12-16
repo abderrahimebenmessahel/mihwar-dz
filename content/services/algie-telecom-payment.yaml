@@ -1,0 +1,47 @@
+id: algie-telecom-payment
+family: utilities_billing
+scope: national
+wilayas: all
+provider_id: portal-paiement-algerietelecom-dz
+translation_status: complete
+i18n:
+  ar:
+    title: دفع اتصالات الجزائر
+    summary: هذه بطاقة تحريرية قيد المراجعة وغير منشورة. لم تُتحقق بعد شروط الخدمة
+      أو آثارها الإدارية.
+    who: الفئات المعنية قيد التحقق من المصدر الرسمي.
+    requirements:
+      - قائمة المتطلبات قيد التحقق من المصدر الرسمي.
+    steps:
+      - خطوات الإجراء قيد التحقق من المصدر الرسمي.
+    cost: غير مؤكدة؛ لا يعني ذلك أن الخدمة مجانية.
+    delay: غير مؤكدة؛ لا يوجد أجل مضمون.
+  fr:
+    title: Paiement Algérie Télécom
+    summary: Cette fiche éditoriale est en cours de vérification et reste inédite.
+      Les conditions et effets administratifs ne sont pas encore confirmés.
+    who: Public concerné à vérifier auprès de la source officielle.
+    requirements:
+      - Prérequis à vérifier auprès de la source officielle.
+    steps:
+      - Démarche à vérifier auprès de la source officielle.
+    cost: Non confirmé ; cela ne signifie pas que le service est gratuit.
+    delay: Non confirmé ; aucun délai garanti.
+official_url: https://paiement.algerietelecom.dz
+alternatives: []
+channels:
+  - web
+languages:
+  - ar
+  - fr
+cost_dzd: null
+delay: Unverified; not for publication
+verified_at: null
+confidence: low
+status: draft
+sources:
+  - https://paiement.algerietelecom.dz
+notes: Candidate supplied by the owner; root URL is a lead, not evidence for
+  prerequisites, legal validity, cost or delay. Review two sources before
+  publication. Language and channel declarations also require verification.
+  Preserve immutable ID even when it differs from the French title.
