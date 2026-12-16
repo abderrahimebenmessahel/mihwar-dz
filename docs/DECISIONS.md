@@ -106,3 +106,11 @@ Decision: retain 23 seeds and 69 wilayas, publish at least eight evidenced recor
 
 Decision: publish eight bilingual preparation checklists with explicit prerequisite graphs. The graph expresses the reader's planning order, not a legal dependency. Unsupported administrative procedures remain explicitly outside coverage; generic portal links are labelled as general references and do not imply availability. Source dates and notices propagate into each step. Alternative: invent office URLs, eligibility or government prerequisite edges; rejected. Water/electricity, retirement, business, moving and foreign-study procedure coverage requires editorial expansion.
 
+## 2026-12-16 — ADR 018: bounded offline caches
+
+Decision: Workbox precaches only shell/top-level pages and local assets. Visited pages use network-first with a four-second limit, 64 entries per locale and seven-day expiry; search fragments cache only on use. A content hash versions runtime caches, activation removes previous versions, and controlled clients reload on updates. Reports and official sites never enter caches. Alternative: precache every service/wilaya or retain stale content indefinitely; rejected. Lighthouse 12 no longer has a PWA category, so manifest, control and offline behavior are tested directly in Chromium.
+
+## 2026-12-16 — ADR 019: deployment and scheduled observations
+
+Decision: use one Pages Function route backed by D1 and Turnstile, with static routes excluded from Function invocation. No Cloudflare authentication is available, so finish the configuration and executable dashboard instructions without claiming a deployed preview. Weekly GitHub runs persist history on main and maintain one public failure issue; unknown results never change evidence. Alternative: create credentials, buy hosting or invent a deployment URL; rejected.
+

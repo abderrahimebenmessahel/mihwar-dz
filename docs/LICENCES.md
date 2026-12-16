@@ -859,16 +859,16 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | workbox-background-sync | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | workbox-broadcast-update | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | workbox-build | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| workbox-cacheable-response | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| workbox-core | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| workbox-expiration | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
+| workbox-cacheable-response | 7.4.1 | MIT | true | Browser asset / client import; licence retained |
+| workbox-core | 7.4.1 | MIT | true | Browser asset / client import; licence retained |
+| workbox-expiration | 7.4.1 | MIT | true | Browser asset / client import; licence retained |
 | workbox-google-analytics | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | workbox-navigation-preload | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| workbox-precaching | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
+| workbox-precaching | 7.4.1 | MIT | true | Browser asset / client import; licence retained |
 | workbox-range-requests | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | workbox-recipes | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| workbox-routing | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| workbox-strategies | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
+| workbox-routing | 7.4.1 | MIT | true | Browser asset / client import; licence retained |
+| workbox-strategies | 7.4.1 | MIT | true | Browser asset / client import; licence retained |
 | workbox-streams | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | workbox-sw | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |
 | workbox-window | 7.4.1 | MIT | false | Build, test or tooling only; absent from client import graph |

@@ -10,7 +10,7 @@
   },
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
-    "build": "node scripts/validate-content.mjs && astro build && node scripts/build-search.mjs && node scripts/check-allowlist.mjs && node scripts/check-licenses.mjs",
+    "build": "node scripts/validate-content.mjs && node scripts/build-icons.mjs && astro build && node scripts/build-search.mjs && node scripts/build-pwa.mjs && node scripts/check-allowlist.mjs && node scripts/check-licenses.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "typecheck": "astro check",
     "test": "vitest run",
@@ -50,6 +50,7 @@
     "typescript": "^5.9.0",
     "vite-plugin-pwa": "0.21.2",
     "vitest": "^3.2.0",
+    "workbox-build": "7.4.1",
     "wrangler": "^4.173.1"
   }
 }

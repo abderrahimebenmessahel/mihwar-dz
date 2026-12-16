@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { pathFor, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; }
+const { locale } = Astro.props; const ar = locale === 'ar';
+---
+<Base locale={locale} title={ar ? 'هذه الصفحة غير محفوظة' : 'Cette page n’est pas enregistrée'}>
+  <h1>{ar ? 'هذه الصفحة غير محفوظة' : 'Cette page n’est pas enregistrée'}</h1>
+  <p class="lede">{ar ? 'تعذر الاتصال ولم نجد نسخة محفوظة لهذه الصفحة. الصفحات التي زرتها مؤخرًا قد تبقى متاحة؛ المعلومات المحفوظة قد تكون قديمة.' : 'La connexion a échoué et aucune copie de cette page n’est disponible. Les pages récemment consultées peuvent rester accessibles ; leurs informations peuvent être anciennes.'}</p>
+  <a class="button" href={pathFor(locale, 'services')}>{ar ? 'افتح دليل الخدمات' : 'Ouvrir le répertoire'}</a>
+</Base>

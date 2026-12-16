@@ -62,3 +62,10 @@ Cycles, missing services, duplicate steps and differing language graphs fail val
 Source badges, link dates and old-link warnings propagate to journey steps; print styling retains checkboxes.
 Unsupported government procedures stay unknown; these are preparation guides, not complete administrative files.
 
+# 2026-12-16 — M4 offline resilience
+Added Arabic/French install manifests, original local PNG icons and Workbox service worker.
+Precache is limited to shell/top-level pages; visited pages and used search files cache with size/age limits.
+Offline notices and language-specific uncached-page fallbacks explain stale-copy limitations.
+Content-hash versions remove previous runtime caches; controlled clients reload on activation.
+Chromium tests exercise install metadata, one-visit offline service access and offline Pagefind search.
+

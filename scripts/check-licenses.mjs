@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
@@ -7,8 +8,23 @@ const permissive = /^(MIT|Apache-2\.0|ISC|OFL-1\.1|BSD-2-Clause|BSD-3-Clause|0BS
 // Generated code belongs to this MIT project. Font and generated search/worker assets
 // retain their upstream licence and a served licence notice.
 for (const name of ['@fontsource/noto-sans', '@fontsource/noto-sans-arabic']) { const p = require(`${name}/package.json`); shipped.push({ name, version: p.version, license: p.license }); }
-if (fs.existsSync('dist/pagefind')) shipped.push({ name: 'pagefind', version: JSON.parse(fs.readFileSync('node_modules/pagefind/package.json', 'utf8')).version, license: 'MIT' });
-if (fs.existsSync('dist/sw.js')) shipped.push({ name: 'workbox-runtime', version: 'bundled', license: 'MIT' });
+const noticeFiles = [];
+if (fs.existsSync('dist/pagefind')) {
+  const root = 'node_modules/pagefind'; const p = JSON.parse(fs.readFileSync(`${root}/package.json`, 'utf8'));
+  shipped.push({ name: p.name, version: p.version, license: p.license });
+  const file = fs.readdirSync(root).find(f => /^LICEN[CS]E/i.test(f));
+  if (!file) throw new Error('Pagefind licence missing');
+  noticeFiles.push([`${root}/${file}`, 'pagefind.txt']);
+}
+if (fs.existsSync('dist/sw.js')) {
+  const workboxRequire = createRequire(require.resolve('workbox-build/package.json'));
+  // These packages generate the runtime routes, precache and expiry logic used above.
+  for (const name of ['workbox-core', 'workbox-precaching', 'workbox-routing', 'workbox-strategies', 'workbox-cacheable-response', 'workbox-expiration']) {
+    const file = workboxRequire.resolve(`${name}/package.json`); const p = JSON.parse(fs.readFileSync(file, 'utf8'));
+    shipped.push({ name, version: p.version, license: p.license });
+    noticeFiles.push([path.join(path.dirname(file), 'LICENSE'), `${name}.txt`]);
+  }
+}
 const command = process.platform === 'win32' ? 'pnpm.cmd' : 'pnpm';
 const data = JSON.parse(execFileSync(command, ['licenses', 'list', '--json'], { encoding: 'utf8', shell: process.platform === 'win32', maxBuffer: 20 * 1024 * 1024 }));
 const rows = Object.entries(data).flatMap(([license, packages]) => packages.map(p => ({ name: p.name, version: p.versions.join(', '), license, shipped: shipped.some(s => s.name === p.name) })));
@@ -19,6 +35,10 @@ const table = rows.sort((a, b) => a.name.localeCompare(b.name)).map(p => `| ${p.
 fs.writeFileSync('docs/LICENCES.md', '# Distribution licence audit\n\nScope: files served from dist/ and packages imported into browser code; build/test/tooling dependencies are exempt under Amendment 2.\n\nClient imports are collected from Vite chunk module IDs; local fonts, Pagefind and Workbox output are additionally included. Project HTML, CSS, SVG and scripts are MIT; original editorial text is CC BY 4.0; geodata is ODbL.\n\n| Package | Version | Licence | Shipped? | Rationale |\n| --- | --- | --- | --- | --- |\n' + table + '\n');
 fs.mkdirSync('dist/licences', { recursive: true });
 fs.copyFileSync('LICENSE', 'dist/licences/MIT.txt');
+for (const [source, name] of noticeFiles) {
+  if (fs.statSync(source).isDirectory()) fs.cpSync(source, `dist/licences/${name.replace(/\.txt$/, '')}`, { recursive: true });
+  else fs.copyFileSync(source, `dist/licences/${name}`);
+}
 for (const name of ['noto-sans', 'noto-sans-arabic']) {
   const root = `node_modules/@fontsource/${name}`;
   const file = fs.readdirSync(root).find(f => /^LICENSE/i.test(f));

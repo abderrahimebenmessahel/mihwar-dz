@@ -22,6 +22,8 @@ const site = Astro.site!;
     <link rel="alternate" hreflang="fr" href={new URL(frPath, site)} />
     <link rel="alternate" hreflang="x-default" href={new URL(arPath, site)} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href={locale === 'ar' ? '/manifest.webmanifest' : '/manifest-fr.webmanifest'} />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
@@ -38,11 +40,15 @@ const site = Astro.site!;
         <a class="language" href={otherLanguage(current, locale)} lang={locale === 'ar' ? 'fr' : 'ar'} hreflang={locale === 'ar' ? 'fr' : 'ar'}>{t.localeName}</a>
       </div>
     </header>
+    <div class="container"><p class="notice" data-offline hidden role="status">{locale === 'ar' ? 'أنت دون اتصال. النسخة المحفوظة قد تكون قديمة؛ راجع تاريخ فحص الرابط واتصل بالمصدر الرسمي قبل التنقل.' : 'Vous êtes hors connexion. Les copies peuvent être anciennes ; consultez la date du lien et confirmez auprès de la source officielle avant de vous déplacer.'}</p></div>
     <main id="main" class="container" tabindex="-1"><slot /></main>
     <footer><div class="container">
       <p>{t.independent}</p>
       <p>{t.noPersonal}</p>
+      <button data-install hidden type="button">{locale === 'ar' ? 'ثبّت مِحور على جهازك' : 'Installer Mihwar'}</button>
+      <p>{locale === 'ar' ? 'بعد الزيارة، تُحفظ بعض الصفحات على جهازك لمدة تصل إلى 7 أيام؛ الخدمات الحكومية والإبلاغ يحتاجان اتصالًا.' : 'Après consultation, certaines pages sont conservées sur votre appareil jusqu’à 7 jours ; services officiels et signalement nécessitent une connexion.'}</p>
       <p data-link-context="attribution">{t.geocredit} <a data-link-tier="attribution" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a data-link-tier="attribution" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> · <a href={pathFor(locale, 'credits')}>{t.credits}</a></p>
     </div></footer>
+    <script>import '../scripts/pwa';</script>
   </body>
 </html>
