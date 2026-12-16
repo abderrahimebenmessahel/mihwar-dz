@@ -1,0 +1,337 @@
+{
+  "service:https://bawabatic.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://dzds.dz": {
+    "http": 403,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://teledeclaration.cnas.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://services.interieur.gov.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://elhanaa.cnas.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://eservices.casnos.com.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://algerietelecom.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://sakani.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://mesrs.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://cnas.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://mtess.gov.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://poste.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://baridiweb.poste.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://edcarte.poste.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://ons.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://circulaire.mesrs.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://nic.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://arpce.dz": {
+    "http": 503,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://api.data-dz.com": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "attribution:https://opendatacommons.org": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://aadl.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://bawabatic.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "attribution:https://openstreetmap.org": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://services.interieur.gov.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://joradp.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://cerist.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://plateforme.mhuv.gov.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://ade.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://dzds.dz": {
+    "http": 403,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://teledeclaration.cnas.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://elhanaa.cnas.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://eservices.casnos.com.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://paiement.algerietelecom.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://sakani.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://awlyaa.education.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "service:https://bac.onec.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://algerietelecom.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://mesrs.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://cnas.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://mtess.gov.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://poste.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://baridiweb.poste.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://edcarte.poste.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://aadl.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://ons.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://arpce.dz": {
+    "http": 503,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://api.data-dz.com": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://circulaire.mesrs.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://lnr-dz.com": {
+    "http": 403,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://joradp.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://fibladi.com": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://horizons.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://plateforme.mhuv.gov.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://cerist.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://aps.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://news.radioalgerie.dz/fr/node/98725": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://www.lnr-dz.com/2026/11/16/pres-de-deux-millions-dalgeriens-inscrits-au-dzair-digital-services/": {
+    "http": 403,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://news.radioalgerie.dz": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://ade.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://news.radioalgerie.dz/ar/node/98680": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://fibladi.com/fr/guide/plateforme-dzds-guide-des-services-numeriques-et-des-documents-administratifs-en-algerie-1542646fr": {
+    "http": 200,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://www.horizons.dz/2026/11/les-administrations-tenues-daccepter-les-documents-numeriques/": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://paiement.algerietelecom.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://awlyaa.education.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://bac.onec.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://nic.dz": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  },
+  "evidence:https://www.poste.dz/services/professional/baridimobweb": {
+    "http": null,
+    "checked_at": "2026-12-16T05:57:09.047Z",
+    "weekly": true
+  }
+}
