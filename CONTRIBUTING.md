@@ -1,27 +1,12 @@
 # Contributing
 
-Read AGENTS.md and docs/STATUS.md before changing publication policy.
+Read AGENTS.md, the superseding ADRs 011–018 and docs/STATUS.md.
 
-1. Create `content/services/<immutable-id>.yaml`, initially `status: draft` and
-   `verified_at: null`. Follow an existing bilingual record.
-2. Supply two distinct, accessible sources that actually substantiate the claims.
-   A home page and a duplicate URL are not two independent confirmations. At least
-   one source must be the responsible official body. Keep dates, short quotations
-   and a claim-to-source mapping in internal notes. Never copy personal information.
-3. Use only exact hosts in `data/urls.allowlist.txt`. Unknown hosts go to BACKLOG;
-   neither `www` nor arbitrary subdomains receive implicit permission.
-4. Verify identity activation, eligibility, documents, fees, delay, channels,
-   and legal validity individually. Use explicit unknowns, never invented zero fees.
-   A successful HEAD request is a link-health signal, not editorial verification.
-5. Use the official French institution name, not an improvised translation. Supply
-   both languages, or set `translation_status: pending` with no French content.
-6. Only after review, change status and record the actual ISO verification date.
-   Keep each field to two sentences. Do not put contributor or citizen PII in YAML.
-7. Run `pnpm check`, `pnpm validate:release` and `pnpm check:licenses`.
+1. Create `content/services/<immutable-id>.yaml` with `evidence_level: unverified`, empty evidence, null observed/review dates and both languages. Follow the current YAML schema; status is derived.
+2. Supply two distinct claim-relevant sources when adding coverage, preferably the responsible official body. Existing press-only coverage is explicitly graded under Amendment 2. Record each URL, publisher, observed publication date, short exact quotation, level and claim. An inaccessible source keeps its citation with an empty quote; do not invent text or dates.
+3. Use the service/evidence/attribution host tiers exactly. Lowercase and leading `www.` are canonicalized; arbitrary subdomains are not allowed. Unknown candidates go to BACKLOG before an explicit allowlist review.
+4. Check requirements, fees, timing and legal claims separately. Unknown means unknown, never free or immediate. GET success is link availability only. Keep `reviewed_at: null` until an actual human review; do not fabricate a date during automated builds.
+5. Supply official French institution names and both translations, or explicitly mark French pending. Limit each editorial field to two sentences. Do not include personal data.
+6. Run `pnpm check`. The build excludes unverified records from pages, search, journeys and sitemap. Preserve licence notices and the local-asset policy.
 
-Submitting a contribution grants the relevant code/content/data licence only for
-material you have the right to contribute. Do not redistribute the design image.
-
-The repository currently contains no write endpoint. M1 must use Turnstile with
-server-side token verification and D1. Free-form report notes are incompatible with
-an unconditional no-PII guarantee; this unresolved detail is recorded in DECISIONS.
+Reports accept only predefined problem categories, not text or personal case files. Never attach identity documents or credentials to issues. Contributions carry the relevant MIT/CC BY 4.0/ODbL terms only for material you have the right to contribute. The owner's reference image is not redistributed.

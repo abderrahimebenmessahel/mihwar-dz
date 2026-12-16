@@ -1,13 +1,13 @@
-# Roadmap
+# Milestones
 
-| Milestone | Current state | Required next gate |
+| Milestone | Implemented outcome | Practical limit |
 | --- | --- | --- |
-| M0 | Technical foundation implemented; publication blocked | Verify legal service claims, two sources per service, dependency licence compatibility |
-| M1 | Not started | M0 acceptance, then Pagefind, filters, Turnstile/D1 and sitemap |
-| M2 | Reference inspected; tokens documented, not applied | M1 acceptance, then visual identity and 69-path accessible map |
-| M3 | Not started | 8 source-supported journeys with acyclic prerequisites |
-| M4 | Not started | Installable PWA with verified offline update behaviour |
-| M5 | Not started | Full CI, weekly link issues, tested free-tier deployment |
-| M6 | Not started | Adversarial fixes, all gates, release tag |
+| M0 | Static bilingual foundation; graded evidence; 11 published / 12 draft; 69 wilayas | No human review recorded |
+| M1 | Pagefind, intersecting filters, sitemap, reports, D1 migration | Production Turnstile/D1 credentials absent |
+| M2 | Reference-derived violet identity; keyboard SVG map and list | OSM display geometry is not authoritative |
+| M3 | Eight printable bilingual preparation graphs | Administrative procedures remain incomplete |
+| M4 | Install manifests, offline shell/visited pages, versioned caches | Official services and reporting require network |
+| M5 | CI, weekly GET history/issues, executable free deployment guide | Hosted preview not configured |
+| M6 | Adversarial review and release validation | Tag only after green checks |
 
-Do not tag v0.1.0 or claim completed milestones merely because the site compiles.
+Next editorial work: source-backed requirements, fees, delays and channels; human review; evidence for the 12 drafts and specific local services. Next operational work: free Cloudflare configuration and a live Turnstile/D1 smoke test. No paid hosting or fabricated government URL is an acceptable shortcut.

@@ -1,0 +1,37 @@
+name: Weekly link observations
+on:
+  schedule:
+    - cron: '15 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: weekly-link-observations
+  cancel-in-progress: false
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.18.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check:links --weekly
+      - run: pnpm validate:content
+      - name: Record observations and open a report when needed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/publish-link-report.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-observations
+          path: artifacts/link-check.json
+          retention-days: 30

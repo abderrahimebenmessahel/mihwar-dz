@@ -69,3 +69,10 @@ Offline notices and language-specific uncached-page fallbacks explain stale-copy
 Content-hash versions remove previous runtime caches; controlled clients reload on activation.
 Chromium tests exercise install metadata, one-visit offline service access and offline Pagefind search.
 
+# 2026-12-16 — M5 automation and deployment configuration
+Added public-repository CI for build, typechecking, unit/browser checks, Lighthouse and Worker compilation.
+Added weekly bounded GET observations with persisted history and a maintained failure issue.
+Documented exact free quotas, four dashboard steps, D1 migration and Turnstile configuration.
+Reconciled maintained contribution/privacy documents with Amendment 2; preserved historical ADRs.
+Cloudflare is unauthenticated: no preview, hosted report endpoint or remote database is claimed.
+

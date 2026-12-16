@@ -1,17 +1,9 @@
 # Specification
 
-The exact owner brief is in `AGENTS.md`. This document adds no new product promises.
+AGENTS.md preserves the original brief. Amendment 2, implemented in ADRs 011–016, supersedes binary publication, licence, host-tier and report rules. Mihwar DZ is independent Arabic/French wayfinding, never a government portal or transaction intermediary.
 
-Mihwar DZ is independent wayfinding, Arabic first, French second, static by default.
-It must not impersonate a government site, perform transactions, collect identity
-data, or publish unsupported administrative guidance. Arabic lives at `/`, French
-at `/fr/`; ASCII IDs and path segments are shared. Language direction is emitted
-in HTML. Font files and icons are local.
+Arabic at `/` is emitted RTL at build time; French at `/fr/` is LTR, with stable ASCII slugs and a same-page switch. Assets and fonts are local; Turnstile loads only when opening a configured report form. There are 23 seed records, 12 service families and 69 source-derived wilaya boundaries.
 
-The seed table has **23 rows**, despite saying 22 in prose. Preserve every row.
-69 wilayas are supported. The 2026 law and implementing decree were found in the
-official gazette; the service-specific validity claim for electronic 12S was not.
+Publication requires graded claim evidence. Unverified records are excluded from pages, search, journeys and sitemap. Link observations and human reviews have separate nullable dates. Costs, eligibility and delays remain explicitly unknown where unsourced. Eight bilingual preparation journeys have printable acyclic checklists and disclose their incomplete administrative coverage.
 
-Publication is separate from building. Drafts are excluded from routes, cards,
-internal links and any future search/sitemap. An empty directory is preferable
-to publishing unverified administrative instructions. Current status: M0 blocked.
+Search/filtering, the report Function/D1 migration, PWA shell, versioned visited-page caches and CI are implemented. A deployable repository is distinct from a configured public host; consult STATUS.md for actual release and deployment state.

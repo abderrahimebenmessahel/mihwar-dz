@@ -49,6 +49,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     if (!result) continue;
     if (result.status !== 'unknown' || s.link_status !== 'broken') s.link_status = result.status;
     if (['live', 'redirect'].includes(result.status)) s.link_checked_at = checked_at.slice(0, 10);
+    // Amendment 2 explicitly requires unknown if any supplied 12S citation cannot be fetched.
+    if (s.id === 'acte-naissance-12s' && s.link_status !== 'broken' && s.evidence.some(e => !['live', 'redirect'].includes(results.find(r => r.tier === 'evidence' && r.url === e.url)?.status))) s.link_status = 'unknown';
     fs.writeFileSync(path, stringify(s));
   }
   const counts = Object.keys(tiers).map(tier => `| ${tier} | ${['live', 'redirect', 'unknown', 'broken'].map(status => results.filter(r => r.tier === tier && r.status === status).length).join(' | ')} |`).join('\n');

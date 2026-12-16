@@ -478,7 +478,7 @@ Client imports are collected from Vite chunk module IDs; local fonts, Pagefind a
 | http-proxy-agent | 7.0.2 | MIT | false | Build, test or tooling only; absent from client import graph |
 | https-proxy-agent | 7.0.6 | MIT | false | Build, test or tooling only; absent from client import graph |
 | humanize-ms | 1.2.1 | MIT | false | Build, test or tooling only; absent from client import graph |
-| idb | 7.1.1 | ISC | false | Build, test or tooling only; absent from client import graph |
+| idb | 7.1.1 | ISC | true | Browser asset / client import; licence retained |
 | image-ssim | 0.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |
 | import-in-the-middle | 1.15.0 | Apache-2.0 | false | Build, test or tooling only; absent from client import graph |
 | import-meta-resolve | 4.2.0 | MIT | false | Build, test or tooling only; absent from client import graph |

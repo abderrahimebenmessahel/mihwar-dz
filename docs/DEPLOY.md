@@ -1,12 +1,10 @@
-# Deployment — blocked, not performed
+# Free deployment
 
-No Cloudflare resource or billable account was created. The proposed hostname in
-configuration is not proof that a Pages project exists. Do not deploy while
-`pnpm validate:release` or the licence gate fails. No Worker, D1 or PWA is implemented.
+The static app, Pages Function, migration and offline worker are implemented. No Cloudflare deployment exists from this execution: `wrangler whoami` reported no authentication. `https://mihwar-dz.pages.dev` is a configurable proposed origin, not a live URL. Reporting is visibly disabled until Turnstile and D1 are configured.
 
-## Local development
+## Local use
 
-Install Node 22.12+ and pnpm 12.18.0, then from the repository root:
+Install Node 24 LTS and pnpm 12.18.0. In the project directory:
 
 ```sh
 pnpm install --frozen-lockfile
@@ -14,54 +12,55 @@ pnpm exec playwright install chromium
 pnpm dev
 ```
 
-The local URL is http://127.0.0.1:4321/ (French: /fr/).
-Build and inspect the static output using:
+Open http://127.0.0.1:4321/ or /fr/. Production checks:
+
+```sh
+pnpm check
+pnpm preview --port 4321
+```
+
+`pnpm check` builds first, then runs typechecking, unit/browser tests, the allowlist/content/licence gates and mobile Lighthouse. It does not submit external forms. `pnpm check:links` makes bounded public GET requests and writes availability observations. Only the scheduled workflow passes `--weekly`.
+
+## Four dashboard steps
+
+1. **Pages:** on a Cloudflare Free account open Workers & Pages → Create → Pages → Connect to Git, and select the public `abderrahimebenmessahel/mihwar-dz` repository and `main`. Use build command `npx --yes pnpm@12.18.0 install --frozen-lockfile && npx --yes pnpm@12.18.0 build`, output `dist`, environment `NODE_VERSION=24`. Let Cloudflare allocate the free pages.dev hostname; set `SITE_URL` to that exact HTTPS origin. No payment method or paid plan is required.
+2. **D1:** open Storage & databases → D1 → Create database, name it `mihwar-reports`. Copy its database UUID into `database_id` in `wrangler.toml`, commit and push. In the D1 console run `migrations/0001_reports.sql`. Under Pages Settings → Bindings, bind this database as `DB` for production and preview. Use a separate empty database for previews if testing writes.
+3. **Turnstile:** create a free Managed widget for the exact Pages hostnames. Under Pages environment variables put its public site key in `PUBLIC_TURNSTILE_SITE_KEY`; add its secret as encrypted `TURNSTILE_SECRET_KEY`. Rebuild because the public key is compiled into the HTML. The code verifies hostname and action `report`; never use demonstration keys in production.
+4. **Deploy and verify:** trigger a preview after the binding/key changes. Open Arabic/French services, search `ميلاد` and `naissance`, submit one fixed-reason test report and confirm HTTP 204 and one D1 row. Visit a service once, disable network and reload; check the offline notice. Confirm the real origin in canonical URLs and sitemap, then promote. Static-only deployments are usable with reporting visibly unavailable.
+
+The Pages Function is the sole write route `/api/report`; `public/_routes.json` excludes all other paths from Functions billing. Pages Functions consume the Workers free quota. `_headers` controls static response caching; the Function sends its own `Cache-Control: no-store`. Reports never enter service-worker caches.
+
+## Equivalent CLI steps after Cloudflare login
 
 ```sh
 pnpm build
-pnpm preview --port 4321
-pnpm check
-pnpm validate:release
-pnpm check:licenses
+pnpm exec wrangler whoami
+pnpm exec wrangler d1 create mihwar-reports
+# Put the returned database_id in wrangler.toml, never a guessed UUID.
+pnpm exec wrangler d1 migrations apply mihwar-reports --remote
+pnpm exec wrangler pages project create mihwar-dz --production-branch main
+pnpm exec wrangler pages secret put TURNSTILE_SECRET_KEY --project-name mihwar-dz
+# Set SITE_URL and PUBLIC_TURNSTILE_SITE_KEY in the build environment, then rebuild.
+pnpm build
+pnpm exec wrangler pages deploy dist --project-name mihwar-dz --branch preview
 ```
 
-## GitHub
+Use dashboard-provided names if `mihwar-dz` is unavailable. Never run `d1 create` twice for an existing database. A secret prompt is interactive and must not be pasted into a shell command or committed. Local D1 check: `pnpm exec wrangler d1 migrations apply mihwar-reports --local`; local Functions preview: `pnpm exec wrangler pages dev dist`.
 
-The environment had working GitHub authentication on 2026-12-16. Repository creation
-must not overwrite an existing remote. If no remote has yet been created, these are
-the owner's requested commands after reviewing the held publication status:
+## Free quota envelope
 
-```sh
-gh auth status
-gh repo create mihwar-dz --public --source=. --push
-```
+Official documentation was fetched on 2026-12-16; quotas are provider policies, not perpetual guarantees. Keep the Free plan with no payment method and no paid add-ons. Hitting a free quota can stop service; never opt into paid overage.
 
-## Four dashboard steps, only after all release gates pass
-
-1. In Cloudflare, open Workers & Pages, create a Pages application, connect the public
-   GitHub repository and select `main`. Select the free plan; do not add a payment method.
-2. Set build command `pnpm build`, output directory `dist`, supported Node version
-   and `SITE_URL` to the actual allocated `https://<project>.pages.dev` hostname.
-3. Confirm there are no paid add-ons, payment details, external CMS or paid API bindings.
-   For M1, follow the later tested Worker/D1/Turnstile instructions; they do not exist yet.
-4. Deploy a preview and check Arabic/French routing, allowlist, accessibility, cache and
-   source links. Promote only after M0–M6 gates. Do not invent a live preview URL.
-
-## Budget envelope supplied by the owner — not independently certified current pricing
-
-| Service | Brief's free-tier ceiling | Resources used by this execution |
+| Resource | Free ceiling | Usage by this execution |
 | --- | --- | --- |
-| Cloudflare Pages | Unlimited static requests; 500 builds/month | 0 deployments, 0 builds |
-| Workers | 100,000 requests/day | 0 requests |
-| D1 | 5 GB; 5M rows read/day; 100k rows written/day | No database; 0 rows |
-| Turnstile / Web Analytics | Free offerings specified in brief | Not configured |
+| Pages | 500 builds/month; unlimited static requests | 0 hosted builds/deployments |
+| Workers / Pages Functions | 100,000 requests/day; 10 ms CPU/request on Free | 0 hosted requests |
+| D1 | 5 GB total storage; 5 million rows read/day; 100,000 rows written/day; 500 MB per database | No remote database or rows |
+| Turnstile | Free plan, 20 widgets; unlimited challenges | No widget created |
+| GitHub Actions | Standard runners free for public repositories | See Actions runs; local checks do not consume runner minutes |
 
-Recheck official Cloudflare limits before M5; providers may change free plans, so
-"zero cost forever" cannot be guaranteed by a software repository. Fail closed to
-free plans rather than enabling paid overage or attaching a payment method.
+Sources: [Pages limits](https://developers.cloudflare.com/pages/platform/limits/), [Workers limits](https://developers.cloudflare.com/workers/platform/limits/), [D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/), [D1 limits](https://developers.cloudflare.com/d1/platform/limits/), [Turnstile plans](https://developers.cloudflare.com/turnstile/plans/).
 
-Use the allocated pages.dev subdomain. The brief mentions eu.org and is-a.dev as
-possible later free alternatives; availability and eligibility are not verified and
-are not release commitments. No assertion is made that every eu.org registration
-requires a non-commercial open-source project. A .dz domain is outside this budget;
-no registrar price was verified and none was purchased.
+The report table has a primary key and retention index: a report consumes more than one billed row write. Storage/counts require dashboard monitoring. Each report deletes expired rows using the index; if the service receives no writes, run `DELETE FROM reports WHERE created_at < strftime('%Y-%m-%dT%H:%M:%fZ','now','-90 days');` in D1 for maintenance. The app does not query provider edge logs. Web Analytics is optional and remains unconfigured; no analytics script ships by default.
+
+Use the free pages.dev hostname. Later eu.org / is-a.dev applications are optional and subject to their current acceptance rules; they are not release dependencies. is-a.dev is aimed at developers, so acceptance for this civic project is not promised. A .dz registration is outside the zero-cost deployment budget; none was purchased.
