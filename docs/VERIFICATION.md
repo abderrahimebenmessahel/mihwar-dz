@@ -1,49 +1,29 @@
-# Verification — 2026-12-16
+# Release verification — 2026-12-16
 
-These are measured results for the blocked M0 foundation, not acceptance of M0–M6.
-Environment: Windows, Node 26.13.1, pnpm 12.18.0, Astro 5.18.2, Chromium 160.
+Amendment 2 replaced the earlier failed publication/licence gates. This file describes current tests; the original checkpoint remains in Git history and CHANGELOG.md.
 
-| Gate | Result |
+Local environment: Windows, Node 26.13.1, pnpm 12.18.0, Astro 5.18.2, Chromium 160. CI targets Ubuntu and Node 24.
+
+| Gate | Observed release result |
 | --- | --- |
-| Static build | Passed; all published content excluded because all 23 seeds remain drafts |
-| Astro/TypeScript | 0 errors, 0 warnings; generated Playwright reports subsequently excluded from typecheck |
-| Vitest | 13 tests passed |
-| Playwright | 12 tests passed, including axe scans on 7 routes |
-| Arabic/French | HTML language/direction, same-page switcher, Western date digits verified |
-| No-JS / assets | Wilaya listing works with JS disabled; no remote asset requests in tested page |
-| Small-screen layout | No horizontal overflow on 360 px viewport for tested Arabic/French routes |
-| Link allowlist | Rendered HTML passes exact-host audit |
-| Content | 23 bilingual drafts, 12 families, 69 distinct wilaya codes and boundary features |
-| Lighthouse `/` | Performance 99; accessibility 100 |
-| Lighthouse `/services/` | Performance 99; accessibility 100 |
-| Lighthouse `/fr/wilayas/69/` | Performance 100; accessibility 100 |
-| Publication gate | **Failed as intended**: no invented source review or verification dates |
-| Dependency licence gate | **Failed**: mandated stack includes excluded licences |
-| External HEAD checks | 27 checked; 18 failures or out-of-allowlist redirects |
+| Production build / Astro typecheck | Passed; 192 generated routes/resources; zero diagnostics |
+| Vitest | 22 passed, including real local Workers D1 persistence/204 with a test-only Turnstile verifier |
+| Playwright | 25 passed, including axe on nine static routes and a journey |
+| Search | ميلاد, acte de naissance and naissance return the birth-record card; filters intersect/reset |
+| Map / language | 69 paths and focusable named links, list equivalent, server HTML directions, same-page switch, Western date digits |
+| PWA | Manifest/icon metadata, service offline after one visit, French uncached fallback, repeated search offline |
+| Update lifecycle | A second simulated deployment replaces cached service content, removes old runtime caches and reloads controlled clients |
+| Publication / hosts | 11 published, 12 excluded; service/evidence/attribution tiers pass |
+| Browser licences | Ten shipped package entries; notices served locally; build/test tools exempt |
+| Worker bundle | Wrangler Pages Function compilation passed |
+| Mobile Lighthouse home / 12S / French wilaya 69 | Performance 97 / 99 / 99; accessibility 100 / 100 / 100 |
 
-Lighthouse used mobile simulated throttling (150 ms RTT, 1638.4 kbps throughput,
-4× CPU slowdown). These are laboratory scores on a local server, not real-user
-performance or a complete manual WCAG certification. They do not test a service
-page, PWA, search, report endpoint or map because those are not published/implemented.
+M6 repeated the gates after the local-coverage warning. The first-load budget includes network script responses, inline code and all initial service-worker scripts; its measured total is in `artifacts/home-js.json`. An isolated copy of the source was built with a stale/broken 12S reference: Arabic and French newborn journeys retained working service links and displayed both notices. Only the isolated fixture was changed; production observation dates were preserved. Results are in `artifacts/stale-journey.json`.
 
-Full local reports are ignored under `artifacts/`, `playwright-report/` and
-`test-results/`. `pnpm check` completed successfully after fixing underlined links
-and explicit French routes. External HEAD failures were copied to CHANGELOG, with
-17 affected seed records set to medium confidence while retaining draft status.
+M5 remote runs passed: CI [49730566089](https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/49730566089) and weekly observations [49730559969](https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/49730559969). The latter committed its baseline and opened [issue #1](https://github.com/abderrahimebenmessahel/mihwar-dz/issues/1). Release-commit checks are separately visible on the Actions page.
 
-The root page does not hydrate React or load a script; the integration emits an unused
-client bundle in dist. First-load script requests are checked separately from emitted
-asset size; unused bundle size must not be reported as delivered JS.
+Lighthouse uses 150 ms RTT, 1638.4 kbps throughput and 4× CPU slowdown on mobile simulation. PWA install metadata and lifecycle are tested directly because Lighthouse 12 removed its PWA category. These are laboratory results, not production latency, a real handset test or a manual accessibility certification.
 
-Specific licence evidence from installed manifests:
+The weekly workflow records public GET results in LINK-REPORT.md and persists only its observations in data/link-history.json. Only consecutive weekly 404/410 responses establish broken. Citation failure keeps 12S availability unknown under Amendment 2, even when its portal check succeeds; the last successful portal-check date is retained. Evidence levels never change because of network outcomes.
 
-- `@axe-core/playwright@4.14.1`, `axe-core@4.14.1`: MPL-2.0.
-- `lightningcss@1.33.0` and Windows binding: MPL-2.0.
-- `@img/sharp-win32-x64@0.34.5`: Apache-2.0 AND LGPL-3.0-or-later.
-- Additional transitive groups include BSD-2-Clause, BSD-3-Clause, Python-2.0,
-  BlueOak-1.0.0 and CC0-1.0. No claim of compliance with the narrower brief is made.
-
-OSM names/codes 59–69 were compared with the decree excerpt. Upstream spells code
-65 `Aïn Oussara`, while decree 26-206 uses `Aïn Ouessara`; retain upstream data and
-document this variant. Geometry topology and authoritative administrative competence
-have not been independently certified. Label centres are not office locations.
+No live Cloudflare deployment, remote D1 test, Turnstile production verification or analytics collection is claimed. OSM code 65 uses upstream `Aïn Oussara`; the decree excerpt uses `Aïn Ouessara`. Source geometry is retained, but topology and administrative competence are not independently certified.

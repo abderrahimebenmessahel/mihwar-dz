@@ -36,6 +36,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
       <h2>{t.cost}</h2><p>{content.cost}</p><h2>{t.delay}</h2><p>{content.delay}</p>
     </article>
     <EvidenceMeta service={service} locale={locale} />
+    {service.link_status === 'broken' && !service.alternatives.length && <p class="notice">{locale === 'ar' ? 'لا توجد قناة بديلة موثقة في هذه البطاقة. يمكنك الإبلاغ عن الرابط أدناه؛ لا ترسل وثائق شخصية.' : 'Aucun canal alternatif n’est documenté dans cette fiche. Vous pouvez signaler le lien ci-dessous ; ne transmettez aucun document personnel.'}</p>}
     <p>{service.reviewed_at ? (locale === 'ar' ? 'المراجعة التحريرية البشرية: ' : 'Relecture éditoriale humaine : ') + formatDate(service.reviewed_at, locale) : (locale === 'ar' ? 'لم تُسجل مراجعة تحريرية بشرية؛ مستوى الدليل ليس ضمانًا لقبول طلبك.' : 'Aucune relecture éditoriale humaine enregistrée ; le niveau de preuve ne garantit pas l’acceptation de votre demande.')}</p>
     <div class="actions"><a class="button" data-link-tier="service" href={service.official_url} rel="external noreferrer">{t.official}</a></div>
     {service.alternatives.map(url => <p><a data-link-tier="service" href={url} rel="external noreferrer">{t.alternative} — <bdi>{new URL(url).hostname}</bdi></a></p>)}
@@ -55,7 +56,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
   {wilaya && <>
     <a href={pathFor(locale, 'wilayas')}>{t.wilayas}</a>
     <h1><bdi>{wilaya.code}</bdi> · {title}</h1><p lang={locale === 'ar' ? 'fr' : 'ar'}>{wilaya[locale === 'ar' ? 'name_fr' : 'name_ar']}</p>
-    <p>{t.geo}</p><h2>{t.coverage}</h2><ServiceList locale={locale} services={coverage} />
+    <p>{t.geo}</p><p class="notice">{locale === 'ar' ? 'اختيار الولاية لا يؤكد وجود مكتب أو خدمة محلية؛ لم نتحقق من بوابات ولائية أو عناوين مكاتب.' : 'Le choix d’une wilaya ne confirme ni guichet ni service local ; aucun portail de wilaya ni adresse de bureau n’a été vérifié.'}</p><h2>{t.coverage}</h2><ServiceList locale={locale} services={coverage} />
   </>}
   {route === 'about' && <><h1>{t.about}</h1><div class="prose"><p>{t.independent}</p><p>{t.noPersonal}</p><h2>{t.review}</h2><p>{locale === 'ar' ? 'نميّز بين صفحة رسمية وتصريح رسمي منشور ومصدر صحفي. لا يُنشر ادعاء غير مسند، ولا يعني فحص الرابط مراجعة بشرية للمحتوى.' : 'Nous distinguons page officielle, déclaration officielle publiée et source de presse. Une information sans preuve reste inédite et le contrôle du lien ne constitue pas une relecture humaine.'}</p></div></>}
   {route === 'credits' && <><h1>{t.credits}</h1><div class="prose">

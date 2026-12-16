@@ -3,6 +3,8 @@
 دليل مستقل وغير حكومي للخدمات العمومية الرقمية الجزائرية، بالعربية والفرنسية.
 طُبّق التعديل الثاني: 11 بطاقة منشورة بمصادر ومستويات دليل واضحة، و12 مسودة غير موثقة.
 راجع المتطلبات لدى المصدر الرسمي؛ فحص الرابط ليس مراجعة بشرية للمحتوى.
+البحث والفلاتر وخريطة 69 ولاية وثمانية مسارات تحضير والعمل دون اتصال متاحة في البناء المحلي.
+لم يُنشر موقع على Cloudflare؛ الإبلاغ يحتاج إعداد Turnstile وD1. المسارات لا تغطي الملفات الإدارية كاملة.
 
 ```sh
 pnpm install --frozen-lockfile
@@ -17,6 +19,7 @@ pnpm dev
 Mihwar DZ est un guide indépendant des services publics numériques algériens.
 Le jalon M0 amendé est validé : 11 fiches sourcées sont publiées et 12 restent inédites.
 Les preuves sont graduées et les prérequis inconnus sont signalés. Interface française : `/fr/`.
+Recherche, carte de 69 wilayas, huit listes de préparation et mode hors connexion sont implémentés. Aucun déploiement Cloudflare n’est configuré ; le signalement nécessite Turnstile et D1. Les procédures administratives restent incomplètes.
 
 ## Development
 

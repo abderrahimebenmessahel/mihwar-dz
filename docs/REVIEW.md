@@ -1,19 +1,20 @@
-# Foundation risk review — not M6 acceptance
+# M6 citizen-risk review — 2026-12-16
 
-| Misleading outcome | Fix or documented hold |
-| --- | --- |
-| Citizen treats ordinary birth extract as 12S | No service page; require an authoritative 12S-specific source |
-| Citizen assumes digital copy is universally accepted | Legal acceptance claim held pending dated instruction and scope |
-| A successful HTTP response is treated as content verification | HEAD audit explicitly separate from editorial status |
-| Date falsely signals a reviewed service | Draft dates are null; no manufactured "verified today" badge |
-| Unknown fee interpreted as free | Null cost plus bilingual unknown labels |
-| A new wilaya is mistaken for a ready local office | No office addresses, jurisdiction claims or synthesized wilaya URLs |
-| OSM geometry treated as official cadastral boundary | Provenance, warning and label-centre semantics; no published map |
-| Outdated government instruction persists silently | Published verified content ages to stale after 90 days |
-| Redirect leads to an unreviewed host | Exact-host check and manual redirect review; failed hosts recorded |
-| Empty directory implies no service exists | Explicit bilingual preparation notice, all seeds preserved as drafts |
+This reviews the shipped directory, superseding the historical foundation hold. A technically passing release is not a human certification of government procedures.
 
-Highest citizen risks if this foundation were mistaken for a finished release:
-unverified legal validity of administrative documents, missing/outdated prerequisites,
-and incomplete coverage being read as an exhaustive directory. No online public-service
-release is made. Search, reporting, PWA and journeys must not be advertised as available.
+| # | How a citizen could be misled | Fix or remaining limitation |
+| --- | --- | --- |
+| 1 | A 12S press mention looks like official proof of availability | Separate press availability and official-statement acceptance badges/citations; spéciale caveat; no guaranteed outcome |
+| 2 | A November 2026 statement is read as universal legal equivalence | Attribute acceptance to the announced Prime Minister decision, explain the complaint channel, retain exact source scope |
+| 3 | A successful link check looks like editorial review | Display the successful-check date separately; every human review remains null with an explicit notice |
+| 4 | Missing fees, documents or delays are interpreted as free, optional or immediate | Explicit bilingual unknowns; never infer zero cost or a deadline; full procedural coverage remains missing |
+| 5 | Choosing a wilaya proves local eligibility, a local portal or an office address | Changed the heading to national references with local availability to confirm; added a warning that no local portal/address is verified |
+| 6 | OSM shapes or calculated centres establish administrative competence | Visible ODbL credit, source download, indicative-boundaries warning; centres are not offices; no boundary certification claimed |
+| 7 | Offline data remain current after a deployment | Visible offline/date notices, bounded runtime caches, content-hash activation cleanup, tested client reload and second-deployment offline copy |
+| 8 | A preparation checklist is a complete official procedure | All eight disclose missing scope; prerequisites express planning order, never a legal requirement; generic portal references explicitly do not establish procedure availability |
+| 9 | A broken link or disabled report form offers a working alternative | Unknown/broken notices; missing alternatives are stated instead of invented; reporting is disabled visibly without a site key; success requires HTTP 204 |
+| 10 | Search omissions prove a service does not exist | Drafts remain excluded everywhere, but empty results explicitly say absence is not proof; 12 unpublished seeds and further candidates remain in BACKLOG |
+
+Highest residual citizen risks: incomplete requirements/costs/timing; press-only 12S availability plus no human editorial review; national/OSM coverage being mistaken for locally validated service availability. No new government office URL, contact number, eligibility rule or fee was invented to close these gaps.
+
+Operational limits: Cloudflare is unauthenticated; D1/Turnstile work in local runtime tests with a test verifier, but production submission has not been exercised. Offline storage is best-effort and browsers may evict it. Laboratory axe/Lighthouse and keyboard tests are not a complete manual WCAG audit or field test on an actual low-end Android device.

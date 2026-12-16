@@ -16,7 +16,7 @@ if (report?.dataset.key) {
     const data = new FormData(form);
     try {
       const response = await fetch('/api/report', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Turnstile-Token': token }, body: JSON.stringify({ service_id: form.dataset.service, path: form.dataset.path, reason: data.get('reason'), field: data.get('field') || null }) });
-      if (response.status !== 204) throw new Error('Report unavailable');
+      if (response.status !== 204) throw new Error();
       status.textContent = ar ? 'تم تسجيل البلاغ. شكرًا لمساهمتك.' : 'Signalement enregistré. Merci.';
     } catch { status.textContent = ar ? 'تعذر الإرسال؛ حاول لاحقًا عند توفر الاتصال.' : 'Envoi impossible ; réessayez avec une connexion.'; }
     finally { token = ''; if (widget) api().reset(widget); }

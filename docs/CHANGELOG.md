@@ -76,3 +76,10 @@ Documented exact free quotas, four dashboard steps, D1 migration and Turnstile c
 Reconciled maintained contribution/privacy documents with Amendment 2; preserved historical ADRs.
 Cloudflare is unauthenticated: no preview, hosted report endpoint or remote database is claimed.
 
+# 2026-12-16 — M6 self-review and source release
+Completed a ten-risk citizen-facing adversarial review and fixed misleading local-availability and stale-cache wording.
+Updated verification, status, roadmap, README, privacy and deployment documents to describe the actual M0–M5 state.
+Expanded release validation to require bilingual evidence, install assets, ten documented risks and measured script budget; current coverage is 11 published and 12 drafts.
+Counted inline/worker code in the JavaScript budget and verified cache replacement plus stale/broken bilingual journey rendering.
+Local build/typecheck, 22 unit tests, 25 browser tests and mobile Lighthouse 97/99/99 with accessibility 100 all pass; v0.1.0 remains a source release without Cloudflare deployment.
+

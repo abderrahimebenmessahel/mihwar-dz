@@ -8,6 +8,6 @@
 | M3 | Eight printable bilingual preparation graphs | Administrative procedures remain incomplete |
 | M4 | Install manifests, offline shell/visited pages, versioned caches | Official services and reporting require network |
 | M5 | CI, weekly GET history/issues, executable free deployment guide | Hosted preview not configured |
-| M6 | Adversarial review and release validation | Tag only after green checks |
+| M6 | Ten-risk review, source release validation and v0.1.0 | Human editorial review and hosted deployment remain outstanding |
 
 Next editorial work: source-backed requirements, fees, delays and channels; human review; evidence for the 12 drafts and specific local services. Next operational work: free Cloudflare configuration and a live Turnstile/D1 smoke test. No paid hosting or fabricated government URL is an acceptable shortcut.

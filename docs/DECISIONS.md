@@ -114,3 +114,7 @@ Decision: Workbox precaches only shell/top-level pages and local assets. Visited
 
 Decision: use one Pages Function route backed by D1 and Turnstile, with static routes excluded from Function invocation. No Cloudflare authentication is available, so finish the configuration and executable dashboard instructions without claiming a deployed preview. Weekly GitHub runs persist history on main and maintain one public failure issue; unknown results never change evidence. Alternative: create credentials, buy hosting or invent a deployment URL; rejected.
 
+## 2026-12-16 — ADR 020: distinguish national references from local availability
+
+Decision: wilaya pages list national references with an explicit local-availability caveat; broken services without an evidenced alternative say so. Inline scripts are included in the 150KB gzip budget. Release documentation records remaining editorial and deployment limits without restoring superseded M0 holds. Alternative: imply local office availability or omit inline code from performance accounting; rejected.
+
