@@ -16,6 +16,8 @@ await close();
 const routes = [];
 function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const p = `${dir}/${e.name}`; if (e.isDirectory()) walk(p); else if (e.name === 'index.html') routes.push(p.replace(/^dist/, '').replace(/index\.html$/, '')); } }
 walk('dist');
+// Cloudflare Pages selects the nearest 404.html for an unknown nested route.
+fs.copyFileSync('dist/fr/404/index.html', 'dist/fr/404.html');
 fs.mkdirSync('dist/data', { recursive: true });
 fs.copyFileSync('data/wilayas-69.geojson', 'dist/data/wilayas-69.geojson');
 fs.mkdirSync('worker', { recursive: true });

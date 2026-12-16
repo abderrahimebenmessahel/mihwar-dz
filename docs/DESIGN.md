@@ -24,15 +24,15 @@ focusable links and an always-available list, avoiding a fabricated 69-region sh
 
 Typography: locally packaged Noto Sans Arabic and Noto Sans, weights 400/700.
 Planned type scale: 14, 16, 20, 24, 36, 52 px with responsive clamping and generous
-Arabic line height. M0 currently uses 16 px base, 22 px sections and 29–54 px titles.
+Arabic line height. The original M0 used 16 px base, 22 px sections and 29–54 px titles; the implemented M2 scale is recorded below.
 
 Motion: no animation in M0. M2 micro-interactions must stay below 300 ms and disappear
 under prefers-reduced-motion. Decorative glow must not carry information. Text over
 imagery requires a solid scrim. Do not copy reference claims about verification,
 unemployment allowance or offline availability before those features and sources exist.
 
-Current neutral tokens live in `src/styles/global.css`; they deliberately do not claim
-M2 visual completion. The reference city photos and decorative 3D assets are not
+Implemented M2 tokens live in `src/styles/global.css`. The initial neutral theme has
+been replaced. The reference city photos and decorative 3D assets are not
 extracted or redistributed because their licences are unverified.
 # M2 implementation
 

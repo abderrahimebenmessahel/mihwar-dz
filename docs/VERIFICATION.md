@@ -13,7 +13,7 @@ Local environment: Windows, Node 26.13.1, pnpm 12.18.0, Astro 5.18.2, Chromium 1
 | Map / language | 69 paths and focusable named links, list equivalent, server HTML directions, same-page switch, Western date digits |
 | PWA | Manifest/icon metadata, service offline after one visit, French uncached fallback, repeated search offline |
 | Update lifecycle | A second simulated deployment replaces cached service content, removes old runtime caches and reloads controlled clients |
-| Publication / hosts | 11 published, 12 excluded; service/evidence/attribution tiers pass |
+| Publication / hosts | 11 published, 12 excluded; service/evidence/attribution tiers pass; Arabic/French hierarchical 404.html files built |
 | Browser licences | Ten shipped package entries; notices served locally; build/test tools exempt |
 | Worker bundle | Wrangler Pages Function compilation passed |
 | Mobile Lighthouse home / 12S / French wilaya 69 | Performance 97 / 99 / 99; accessibility 100 / 100 / 100 |
