@@ -41,3 +41,10 @@ Three-tier canonical host audit, enum-only report contract and browser licence g
 Build/typecheck, 18 unit tests, 15 browser tests and mobile Lighthouse 99–100/100 pass.
 ADRs 011–016 supersede initial holds; continuing M1 through M6 without a release claim yet.
 
+# 2026-12-16 — M1 functional directory
+Added bilingual Pagefind search and intersecting family, scope and channel filters.
+Published sitemap/hreflang, bilingual empty states and explicit Arabic/French 404 pages.
+Built the enum-only report function with Turnstile verification, D1 migration and exact built-route validation.
+Report integration tests exercise persistence/204 and rejection paths; browser tests search three required terms.
+No production report credentials are embedded; an unconfigured instance clearly disables reporting.
+

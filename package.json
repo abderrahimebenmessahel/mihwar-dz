@@ -10,7 +10,7 @@
   },
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
-    "build": "node scripts/validate-content.mjs && astro build && node scripts/check-allowlist.mjs",
+    "build": "node scripts/validate-content.mjs && astro build && node scripts/build-search.mjs && node scripts/check-allowlist.mjs && node scripts/check-licenses.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "typecheck": "astro check",
     "test": "vitest run",
@@ -44,10 +44,12 @@
     "@types/react-dom": "^19.0.0",
     "chrome-launcher": "^1.2.0",
     "lighthouse": "^12.8.0",
+    "miniflare": "^4.20260730.0",
     "pagefind": "^1.6.0",
     "parse5": "^7.3.0",
     "typescript": "^5.9.0",
     "vite-plugin-pwa": "0.21.2",
-    "vitest": "^3.2.0"
+    "vitest": "^3.2.0",
+    "wrangler": "^4.173.1"
   }
 }

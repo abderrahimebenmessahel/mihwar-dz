@@ -11,7 +11,7 @@ const t = words[locale];
   {services.map(s => {
     const c = s.i18n[locale] || s.i18n.ar;
     const pending = locale === 'fr' && !s.i18n.fr;
-    return <article class="card">
+    return <article class="card" data-service-id={s.id} data-family={s.family} data-scope={s.scope} data-channels={s.channels.join(' ')}>
       {pending && <p>{t.pending}</p>}
       <div lang={pending ? 'ar' : locale} dir={pending || locale === 'ar' ? 'rtl' : 'ltr'}>
         <h2><a href={pathFor(locale, `services/${s.id}`)}>{c.title}</a></h2>

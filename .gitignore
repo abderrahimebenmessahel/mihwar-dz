@@ -10,5 +10,6 @@ test-results/
 playwright-report/
 .lighthouseci/
 artifacts/
+worker/catalog.json
 *.log
 docs/design/reference.png

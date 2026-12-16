@@ -1,0 +1,25 @@
+---
+import ServiceList from './ServiceList.astro';
+import { loadContent } from '../lib/content.mjs';
+import { words, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const { published, families } = loadContent();
+const t = words[locale]; const ar = locale === 'ar';
+---
+<section data-directory data-locale={locale} data-loading={ar ? 'جارٍ البحث…' : 'Recherche en cours…'} data-error={ar ? 'تعذر تحميل البحث؛ يمكنك تصفح البطاقات والفلاتر.' : 'Recherche indisponible ; parcourez les fiches et les filtres.'} data-count={ar ? 'عدد النتائج' : 'Résultats'}>
+  <form class="filters" role="search">
+    <label class="search-label">{ar ? 'ابحث بالعربية أو الفرنسية' : 'Rechercher en arabe ou en français'}<input type="search" name="q" maxlength="100" placeholder={ar ? 'مثال: شهادة الميلاد' : 'Exemple : acte de naissance'} autocomplete="off" /></label>
+    <label>{t.family}<select name="family"><option value="">{t.all}</option>{families.map(f => <option value={f.id}>{f[ar ? 'label_ar' : 'label_fr']}</option>)}</select></label>
+    <label>{t.scope}<select name="scope"><option value="">{ar ? 'كل النطاقات' : 'Toutes les portées'}</option>{(['national', 'wilaya', 'commune'] as const).map(s => <option value={s}>{t[s]}</option>)}</select></label>
+    <label>{ar ? 'قناة الوصول' : 'Canal'}<select name="channel"><option value="">{ar ? 'كل القنوات' : 'Tous les canaux'}</option>{[['web', ar ? 'الموقع الإلكتروني' : 'Site web'], ['mobile_app', ar ? 'تطبيق الهاتف' : 'Application'], ['ussd', ar ? 'رمز الهاتف' : 'Code téléphonique'], ['office', ar ? 'المكتب' : 'Guichet']].map(([value, label]) => <option value={value}>{label}</option>)}</select></label>
+    <button type="submit">{ar ? 'بحث' : 'Rechercher'}</button><button type="reset" class="secondary">{ar ? 'مسح الفلاتر' : 'Réinitialiser'}</button>
+  </form>
+  <p role="status" data-results-status aria-live="polite">{published.length} {ar ? 'خدمة منشورة' : 'services publiés'}</p>
+  <p data-no-results class="notice" hidden>{ar ? 'لا تطابق النتائج بحثك. امسح الفلاتر أو جرّب اسمًا آخر؛ غياب الخدمة هنا لا يعني أنها غير موجودة.' : 'Aucun résultat. Effacez les filtres ou essayez un autre terme ; une absence ici ne signifie pas que le service n’existe pas.'}</p>
+  <noscript><p class="notice">{ar ? 'البحث والفلاتر يحتاجان جافاسكريبت؛ جميع البطاقات متاحة أدناه.' : 'La recherche et les filtres nécessitent JavaScript ; toutes les fiches restent accessibles ci-dessous.'}</p></noscript>
+  <ServiceList locale={locale} services={published} />
+</section>
+<script>
+  import '../scripts/directory';
+</script>

@@ -5,6 +5,8 @@ import { loadContent } from '../lib/content.mjs';
 import { isStale } from '../lib/schema.mjs';
 import EvidenceMeta from './EvidenceMeta.astro';
 import { evidenceLabels } from '../lib/evidence';
+import ServiceDirectory from './ServiceDirectory.astro';
+import ReportForm from './ReportForm.astro';
 import { words, pathFor, formatDate, type Locale } from '../lib/i18n';
 interface Props { locale: Locale; route: string; }
 const { locale, route } = Astro.props;
@@ -28,7 +30,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
     <ul class="grid" style="list-style:none;padding:0">{families.map(f => <li class="card">{f[locale === 'ar' ? 'label_ar' : 'label_fr']}</li>)}</ul>
     <h2>{t.review}</h2><p class="prose">{t.reviewText}</p>
   </>}
-  {route === 'services' && <><h1>{t.services}</h1><p class="lede">{t.intro}</p><ServiceList locale={locale} services={published} /></>}
+  {route === 'services' && <><h1>{t.services}</h1><p class="lede">{t.intro}</p><ServiceDirectory locale={locale} /></>}
   {service && content && <>
     <a href={pathFor(locale, 'services')}>{t.services}</a>
     {pending && <p class="notice" lang="fr">{t.pending}</p>}
@@ -50,6 +52,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
       {e.quote && <blockquote dir="auto">« {e.quote} »</blockquote>}
       <small>{e.claim === 'acceptance' ? (locale === 'ar' ? 'الادعاء المسند: قاعدة قبول وثائق البوابة.' : 'Élément étayé : règle d’acceptation des documents du portail.') : (locale === 'ar' ? 'الادعاء المسند: إدراج الخدمة أو إتاحتها.' : 'Élément étayé : référencement ou disponibilité du service.')}</small>
     </li>)}</ul></section>
+    <ReportForm locale={locale} serviceId={service.id} />
   </>}
   {route === 'wilayas' && <>
     <h1>{t.wilayas}</h1><p class="lede">69 {t.count} · {t.territory}</p><p>{t.geo}</p>

@@ -34,6 +34,16 @@ p { margin-block: .75rem; }
 .button { display: inline-flex; align-items: center; gap: .75rem; min-height: 48px; padding: .6rem 1.2rem; border-radius: var(--radius); background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1.5rem; }
 .muted { color: var(--muted); }
+[hidden] { display: none !important; }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-block: 2rem; align-items: end; }
+label { display: grid; gap: .5rem; font-weight: 700; }
+input, select, button { font: inherit; border: 1px solid var(--border); border-radius: .6rem; padding: .65rem 1rem; min-height: 44px; max-width: 100%; background: var(--surface); color: var(--text); }
+button { cursor: pointer; background: var(--accent); color: white; font-weight: 700; }
+button:disabled { opacity: .65; cursor: default; }
+.search-label { grid-column: 1 / -1; }
+.report { margin-block: 2rem; border: 1px solid var(--border); padding: 1rem; border-radius: 1rem; }
+.report summary { cursor: pointer; min-height: 44px; font-weight: 700; }
+.report form { display: grid; gap: 1rem; max-width: 40rem; }
 .badges { display: flex; flex-wrap: wrap; gap: .5rem; }
 .badge { display: inline-flex; border: 1px solid var(--border); border-radius: 2rem; padding: .15rem .65rem; font-size: .8rem; font-weight: 700; }
 .citations { font-size: .875rem; max-width: 75ch; }
