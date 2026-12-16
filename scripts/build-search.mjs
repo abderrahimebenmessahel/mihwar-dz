@@ -16,6 +16,8 @@ await close();
 const routes = [];
 function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const p = `${dir}/${e.name}`; if (e.isDirectory()) walk(p); else if (e.name === 'index.html') routes.push(p.replace(/^dist/, '').replace(/index\.html$/, '')); } }
 walk('dist');
+fs.mkdirSync('dist/data', { recursive: true });
+fs.copyFileSync('data/wilayas-69.geojson', 'dist/data/wilayas-69.geojson');
 fs.mkdirSync('worker', { recursive: true });
 fs.writeFileSync('worker/catalog.json', JSON.stringify({ serviceIds: published.map(s => s.id), routes }, null, 2) + '\n');
 console.log(`Pagefind: ${published.length} bilingual records; report catalog: ${routes.length} routes.`);

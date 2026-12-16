@@ -1,0 +1,16 @@
+---
+import { mapPaths } from '../lib/map.mjs';
+import { loadContent } from '../lib/content.mjs';
+import { pathFor, type Locale } from '../lib/i18n';
+interface Props { locale: Locale; hero?: boolean; }
+const { locale, hero = false } = Astro.props; const ar = locale === 'ar';
+const { wilayas } = loadContent(); const id = hero ? 'home-map' : 'wilaya-map';
+---
+<figure class:list={['map-panel', { 'hero-map': hero }]}>
+  <div class="map-heading"><span class="badge">69 {ar ? 'ولاية' : 'wilayas'}</span><a href={hero ? pathFor(locale, 'wilayas') + '#wilaya-list' : '#wilaya-list'}>{ar ? 'افتح قائمة الولايات' : 'Ouvrir la liste des wilayas'}</a></div>
+  <svg viewBox="0 0 600 620" class="wilaya-map" aria-labelledby={`${id}-title`} role="group" xmlns="http://www.w3.org/2000/svg">
+    <title id={`${id}-title`}>{ar ? 'خريطة الولايات الجزائرية؛ لكل ولاية رابط وقائمة نصية بديلة' : 'Carte des wilayas algériennes ; liens et liste équivalente'}</title>
+    {mapPaths.map(({ code, d }) => { const w = wilayas.find(w => w.code === code)!; return <a href={pathFor(locale, `wilayas/${code}`)} tabindex="0" aria-label={`${code} · ${w.name_ar} · ${w.name_fr}`}><title>{`${code} · ${w.name_ar} · ${w.name_fr}`}</title><path d={d} fill-rule="evenodd" /></a>; })}
+  </svg>
+  <figcaption>{ar ? 'اختر منطقة على الخريطة أو استخدم القائمة النصية. الحدود إرشادية.' : 'Choisissez une zone ou utilisez la liste. Limites indicatives.'}</figcaption>
+</figure>

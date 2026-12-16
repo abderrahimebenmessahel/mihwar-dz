@@ -7,11 +7,13 @@ import EvidenceMeta from './EvidenceMeta.astro';
 import { evidenceLabels } from '../lib/evidence';
 import ServiceDirectory from './ServiceDirectory.astro';
 import ReportForm from './ReportForm.astro';
+import Landing from './Landing.astro';
+import WilayaMap from './WilayaMap.astro';
 import { words, pathFor, formatDate, type Locale } from '../lib/i18n';
 interface Props { locale: Locale; route: string; }
 const { locale, route } = Astro.props;
 const t = words[locale];
-const { published, wilayas, families } = loadContent();
+const { published, wilayas } = loadContent();
 const service = route.startsWith('services/') ? published.find(s => s.id === route.split('/')[1]) : undefined;
 const wilaya = route.startsWith('wilayas/') ? wilayas.find(w => w.code === route.split('/')[1]) : undefined;
 const content = service ? service.i18n[locale] || service.i18n.ar : undefined;
@@ -20,16 +22,7 @@ const title = content?.title || (wilaya ? wilaya[locale === 'ar' ? 'name_ar' : '
 const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas.includes(wilaya.code)) : published;
 ---
 <Base locale={locale} title={title}>
-  {route === '' && <>
-    <p class="muted">{t.tagline}</p>
-    <h1>{t.title}</h1>
-    <p class="lede">{t.intro}</p>
-    <p class="notice">{locale === 'ar' ? `${published.length} خدمة موثقة بمصادر منشورة؛ المتطلبات غير المؤكدة مبيّنة داخل كل بطاقة.` : `${published.length} services accompagnés de sources publiées ; les prérequis non confirmés sont signalés dans chaque fiche.`}</p>
-    <div class="actions"><a class="button" href={pathFor(locale, 'services')}>{t.services} <span aria-hidden="true">↗</span></a><a class="button" href={pathFor(locale, 'wilayas')}>{t.select}</a></div>
-    <h2>{t.family}</h2>
-    <ul class="grid" style="list-style:none;padding:0">{families.map(f => <li class="card">{f[locale === 'ar' ? 'label_ar' : 'label_fr']}</li>)}</ul>
-    <h2>{t.review}</h2><p class="prose">{t.reviewText}</p>
-  </>}
+  {route === '' && <Landing locale={locale} />}
   {route === 'services' && <><h1>{t.services}</h1><p class="lede">{t.intro}</p><ServiceDirectory locale={locale} /></>}
   {service && content && <>
     <a href={pathFor(locale, 'services')}>{t.services}</a>
@@ -56,6 +49,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
   </>}
   {route === 'wilayas' && <>
     <h1>{t.wilayas}</h1><p class="lede">69 {t.count} · {t.territory}</p><p>{t.geo}</p>
+    <WilayaMap locale={locale} /><h2 id="wilaya-list" tabindex="-1">{locale === 'ar' ? 'قائمة الولايات' : 'Liste des wilayas'}</h2>
     <ul class="grid wilaya-list">{wilayas.map(w => <li><a class="card" href={pathFor(locale, `wilayas/${w.code}`)}><bdi class="code">{w.code}</bdi><span lang="ar">{w.name_ar}</span> · <span lang="fr">{w.name_fr}</span></a></li>)}</ul>
   </>}
   {wilaya && <>
@@ -70,7 +64,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
     <p>{locale === 'ar' ? 'مرجع الإسناد والترخيص:' : 'Références d’attribution et de licence :'}</p>
     <p data-link-context="attribution"><a data-link-tier="attribution" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a><br /><a data-link-tier="attribution" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></p>
     <p>{locale === 'ar' ? 'نصوص أصلية: المشاع الإبداعي، النسبة 4.0. الشيفرة: رخصة MIT. لا تشمل هذه الرخصة صورة التصميم المرجعية.' : 'Textes originaux : CC BY 4.0. Code : MIT. L’image de référence est exclue de ces licences.'}</p>
-    <p>{locale === 'ar' ? 'لم تُنشر الخريطة؛ ما يزال إسنادها ومراجعة دقة الحدود ضمن بوابات الإصدار.' : 'La carte reste inédite ; son attribution et la précision des limites font partie des vérifications avant publication.'}</p>
+    <p><a href="/data/wilayas-69.geojson">{locale === 'ar' ? 'تنزيل البيانات الجغرافية الأصلية (69 ولاية)' : 'Télécharger les géodonnées sources (69 wilayas)'}</a></p>
   </div></>}
   {route === '404' && <><h1>{t.notfound}</h1><a class="button" href={pathFor(locale)}>{t.back}</a></>}
 </Base>

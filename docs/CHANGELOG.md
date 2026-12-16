@@ -48,3 +48,10 @@ Built the enum-only report function with Turnstile verification, D1 migration an
 Report integration tests exercise persistence/204 and rejection paths; browser tests search three required terms.
 No production report credentials are embedded; an unconfigured instance clearly disables reporting.
 
+# 2026-12-16 — M2 reference identity and map
+Applied the owner's dark violet reference to the bilingual landing and shared components.
+Built a source-derived 69-path SVG map with focusable named links and a permanent list alternative.
+Added original local SVG icons/illustration, responsive category and service panels, and source data download.
+Preserved clear claim badges, local fonts, 44px controls and reduced-motion behavior.
+Added browser checks for all map keyboard targets and the 150KB gzip first-load JavaScript budget.
+

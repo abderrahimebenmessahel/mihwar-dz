@@ -15,7 +15,7 @@ const site = Astro.site!;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description || t.tagline} />
-    <meta name="theme-color" content="#6135a5" />
+    <meta name="theme-color" content="#08031f" />
     <title>{title} · {t.brand}</title>
     <link rel="canonical" href={new URL(current, site)} />
     <link rel="alternate" hreflang="ar" href={new URL(arPath, site)} />
@@ -27,7 +27,7 @@ const site = Astro.site!;
     <a class="skip" href="#main">{t.skip}</a>
     <header>
       <div class="container header-inner">
-        <a class="brand" href={pathFor(locale)}>{t.brand} <bdi>DZ</bdi></a>
+        <a class="brand" href={pathFor(locale)}><img src="/favicon.svg" width="40" height="40" alt="" />{t.brand} <bdi>DZ</bdi></a>
         <nav aria-label={locale === 'ar' ? 'التنقل الرئيسي' : 'Navigation principale'}>
           <a href={pathFor(locale)} aria-current={current === pathFor(locale) ? 'page' : undefined}>{t.home}</a>
           <a href={pathFor(locale, 'services')} aria-current={current.includes('/services') ? 'page' : undefined}>{t.services}</a>

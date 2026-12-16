@@ -34,3 +34,11 @@ unemployment allowance or offline availability before those features and sources
 Current neutral tokens live in `src/styles/global.css`; they deliberately do not claim
 M2 visual completion. The reference city photos and decorative 3D assets are not
 extracted or redistributed because their licences are unverified.
+# M2 implementation
+
+The reference is now applied with near-black indigo, violet surfaces, lavender type/icons, pill search and CTA controls, category tiles, a right-to-left hero, geographic map and lower three-column service/region/evidence panels. The mobile layout stacks content with 44px controls. The artwork's unverified service claims and third-party photos are replaced by source-backed cards and original local SVG illustrations.
+
+Tokens in global.css: background #08031f, surfaces #18103b/#24164d, primary #7822d4 (white text contrast), accent #d6a8ff, text #fbf8ff, secondary #d6cce8, focus #70f5da, borders #6c559a, radius 20px. Shadows are decorative; focus is a solid outline. Micro-interactions last 180ms and disappear with reduced motion. Font weights 400/700 are local OFL Noto fonts; the responsive title is 32–58px.
+
+The 69-region map uses source polygons simplified only for screen display, one path and keyboard link per wilaya. It uses a subtle shadow for depth; no WebGL runtime is needed. Full source GeoJSON is served locally under ODbL, with visible footer attribution. An adjacent text-list link stays reachable.
+
