@@ -6,42 +6,43 @@ provider_id: portal-bac-onec-dz
 translation_status: complete
 i18n:
   ar:
-    title: التسجيل في البكالوريا
-    summary: هذه بطاقة تحريرية قيد المراجعة وغير منشورة. لم تُتحقق بعد شروط الخدمة
-      أو آثارها الإدارية.
-    who: الفئات المعنية قيد التحقق من المصدر الرسمي.
-    requirements:
-      - قائمة المتطلبات قيد التحقق من المصدر الرسمي.
-    steps:
-      - خطوات الإجراء قيد التحقق من المصدر الرسمي.
-    cost: غير مؤكدة؛ لا يعني ذلك أن الخدمة مجانية.
-    delay: غير مؤكدة؛ لا يوجد أجل مضمون.
+    title: البكالوريا — إرشاد إلى موقع ONEC
+    summary: يشير دليل صحفي عن دورة 2026 إلى bac.onec.dz لتسجيل المترشحين الأحرار ومتابعة الاستدعاء والنتائج. المصدر منشور في نوفمبر 2025 ولا يثبت مواعيد الدورة الحالية.
+    who: المترشحون الأحرار للبكالوريا؛ يذكر الدليل أن المؤسسات تتولى تسجيل المتمدرسين.
+    requirements: [يذكر الدليل إنشاء حساب للمترشح الحر؛ تحقّق من شروط الدورة الحالية في الموقع الرسمي.]
+    steps: [افتح موقع ONEC وتحقّق من الدورة والمواعيد والتعليمات الحالية., إذا كنت متمدرسًا، راجع مؤسستك بشأن التسجيل وفق التعليمات الحالية.]
+    cost: غير محدد — يُرجى التحقق من الجهة
+    delay: غير محدد — يُرجى التحقق من الجهة
   fr:
-    title: Inscription au baccalauréat
-    summary: Cette fiche éditoriale est en cours de vérification et reste inédite.
-      Les conditions et effets administratifs ne sont pas encore confirmés.
-    who: Public concerné à vérifier auprès de la source officielle.
-    requirements:
-      - Prérequis à vérifier auprès de la source officielle.
-    steps:
-      - Démarche à vérifier auprès de la source officielle.
-    cost: Non confirmé ; cela ne signifie pas que le service est gratuit.
-    delay: Non confirmé ; aucun délai garanti.
+    title: Baccalauréat — accès au site ONEC
+    summary: Un guide de presse sur la session 2026 indique bac.onec.dz pour l’inscription des candidats libres, les convocations et les résultats. Publié en novembre 2025, il ne confirme pas le calendrier de la session actuelle.
+    who: Candidats libres au baccalauréat ; le guide indique une inscription par l’établissement pour les candidats scolarisés.
+    requirements: [Le guide mentionne la création d’un compte pour les candidats libres ; vérifiez les conditions de la session actuelle sur le site officiel.]
+    steps: [Ouvrez le site ONEC et vérifiez la session ainsi que les dates et consignes actuelles., 'Si vous êtes scolarisé, consultez votre établissement au sujet de l’inscription actuelle.']
+    cost: Non précisé — à vérifier auprès de l'organisme
+    delay: Non précisé — à vérifier auprès de l'organisme
 official_url: https://bac.onec.dz
 alternatives: []
-channels:
-  - web
-languages:
-  - ar
-  - fr
+channels: [web]
+languages: [ar, fr]
 cost_dzd: null
-delay: Unverified; not for publication
+delay: Non précisé — à vérifier auprès de l'organisme
 confidence: medium
-notes: Migrated under Amendment 2. Source excerpts substantiate only the named
-  claims; unknown costs, delays and prerequisites are not inferred. No human
-  review has been recorded.
-evidence_level: unverified
-evidence: []
+notes: Secondary guide fetched 2026-12-16. Historic dates intentionally not presented as a current application window. No human review.
+evidence_level: press
+evidence:
+  - url: https://fibladi.com/fr/news/tout-ce-quil-faut-savoir-sur-les-inscriptions-aux-examens-du-bem-et-du-bac-video-1436247fr
+    publisher: Fibladi
+    date: 2025-11-17
+    quote: 'Pour les candidats libres, l’inscription se fera directement sur les sites officiels de l’Office National des Examens et Concours (ONEC) : Examen du Bac : https://bac.onec.dz'
+    level: press
+    claim: availability
+  - url: https://fibladi.com/fr/news/tout-ce-quil-faut-savoir-sur-les-inscriptions-aux-examens-du-bem-et-du-bac-video-1436247fr
+    publisher: Fibladi
+    date: 2025-11-17
+    quote: Chaque candidat doit créer un compte personnel pour le paiement des droits d’inscription, la vérification des informations, le téléchargement de la convocation et la consultation des résultats ultérieurs.
+    level: press
+    claim: guidance
 reviewed_at: null
 link_checked_at: 2026-12-16
 link_status: unknown

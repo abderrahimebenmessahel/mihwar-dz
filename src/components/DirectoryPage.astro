@@ -38,7 +38,7 @@ const coverage = wilaya ? published.filter(s => s.wilayas === 'all' || s.wilayas
     <EvidenceMeta service={service} locale={locale} />
     {service.link_status === 'broken' && !service.alternatives.length && <p class="notice">{locale === 'ar' ? 'لا توجد قناة بديلة موثقة في هذه البطاقة. يمكنك الإبلاغ عن الرابط أدناه؛ لا ترسل وثائق شخصية.' : 'Aucun canal alternatif n’est documenté dans cette fiche. Vous pouvez signaler le lien ci-dessous ; ne transmettez aucun document personnel.'}</p>}
     <p>{service.reviewed_at ? (locale === 'ar' ? 'المراجعة التحريرية البشرية: ' : 'Relecture éditoriale humaine : ') + formatDate(service.reviewed_at, locale) : (locale === 'ar' ? 'لم تُسجل مراجعة تحريرية بشرية؛ مستوى الدليل ليس ضمانًا لقبول طلبك.' : 'Aucune relecture éditoriale humaine enregistrée ; le niveau de preuve ne garantit pas l’acceptation de votre demande.')}</p>
-    <div class="actions"><a class="button" data-link-tier="service" href={service.official_url} rel="external noreferrer">{t.official}</a></div>
+    {!service.channels.every(c => c === 'ussd') && <div class="actions"><a class="button" data-link-tier="service" href={service.official_url} rel="external noreferrer">{t.official}</a></div>}
     {service.alternatives.map(url => <p><a data-link-tier="service" href={url} rel="external noreferrer">{t.alternative} — <bdi>{new URL(url).hostname}</bdi></a></p>)}
     <section class="citations" data-link-context="evidence" aria-labelledby="sources-heading"><h2 id="sources-heading">{t.source}</h2><ul>{service.evidence.map(e => <li>
       <span class="badge">{evidenceLabels[locale][e.level]}</span> <cite><a data-link-tier="evidence" href={e.url} rel="nofollow noopener">{e.publisher}</a></cite>

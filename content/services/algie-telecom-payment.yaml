@@ -6,42 +6,43 @@ provider_id: portal-paiement-algerietelecom-dz
 translation_status: complete
 i18n:
   ar:
-    title: دفع اتصالات الجزائر
-    summary: هذه بطاقة تحريرية قيد المراجعة وغير منشورة. لم تُتحقق بعد شروط الخدمة
-      أو آثارها الإدارية.
-    who: الفئات المعنية قيد التحقق من المصدر الرسمي.
-    requirements:
-      - قائمة المتطلبات قيد التحقق من المصدر الرسمي.
-    steps:
-      - خطوات الإجراء قيد التحقق من المصدر الرسمي.
-    cost: غير مؤكدة؛ لا يعني ذلك أن الخدمة مجانية.
-    delay: غير مؤكدة؛ لا يوجد أجل مضمون.
+    title: دفع فواتير وتعبئة اتصالات الجزائر
+    summary: تعرض البوابة دفع الفواتير والمستحقات وتعبئة Idoom Internet وIdoom 4G. ويتيح تطبيق MY IDOOM أيضًا تنزيل الفواتير والدفع والتعبئة.
+    who: مشتركو اتصالات الجزائر.
+    requirements: [غير محدد — يُرجى التحقق من الجهة]
+    steps: [افتح بوابة الدفع واختر الفاتورة أو المستحقات أو نوع التعبئة., راجع البيانات والشروط المطلوبة على الموقع الرسمي قبل تأكيد العملية.]
+    cost: غير محدد — يُرجى التحقق من الجهة
+    delay: غير محدد — يُرجى التحقق من الجهة
   fr:
-    title: Paiement Algérie Télécom
-    summary: Cette fiche éditoriale est en cours de vérification et reste inédite.
-      Les conditions et effets administratifs ne sont pas encore confirmés.
-    who: Public concerné à vérifier auprès de la source officielle.
-    requirements:
-      - Prérequis à vérifier auprès de la source officielle.
-    steps:
-      - Démarche à vérifier auprès de la source officielle.
-    cost: Non confirmé ; cela ne signifie pas que le service est gratuit.
-    delay: Non confirmé ; aucun délai garanti.
+    title: Paiement et rechargement Algérie Télécom
+    summary: Le portail propose le paiement des factures et des dus ainsi que le rechargement Idoom Internet et Idoom 4G. MY IDOOM propose aussi le téléchargement des factures, le paiement et le rechargement.
+    who: Abonnés d’Algérie Télécom.
+    requirements: [Non précisé — à vérifier auprès de l'organisme]
+    steps: [Ouvrez le portail puis choisissez le paiement ou le type de rechargement., Vérifiez les données et conditions demandées sur le site officiel avant de confirmer.]
+    cost: Non précisé — à vérifier auprès de l'organisme
+    delay: Non précisé — à vérifier auprès de l'organisme
 official_url: https://paiement.algerietelecom.dz
-alternatives: []
-channels:
-  - web
-languages:
-  - ar
-  - fr
+alternatives: [https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188]
+channels: [web, mobile_app]
+languages: [ar, fr]
 cost_dzd: null
-delay: Unverified; not for publication
-confidence: low
-notes: Migrated under Amendment 2. Source excerpts substantiate only the named
-  claims; unknown costs, delays and prerequisites are not inferred. No human
-  review has been recorded.
-evidence_level: unverified
-evidence: []
+delay: Non précisé — à vérifier auprès de l'organisme
+confidence: medium
+notes: Observed GET 2026-12-16. Payment not tested; no account prerequisite inferred for every operation. No human review.
+evidence_level: official_page
+evidence:
+  - url: https://paiement.algerietelecom.dz
+    publisher: Algérie Télécom
+    date: null
+    quote: 'Paiement Electronique · Paiement des factures · Paiement des dûs · Idoom Internet · Idoom 4G'
+    level: official_page
+    claim: availability
+  - url: https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188
+    publisher: Algérie Télécom
+    date: null
+    quote: Le Téléchargement de vos factures téléphoniques. Effectuez vos paiements en ligne. Rechargez votre abonnement Internet.
+    level: official_page
+    claim: availability
 reviewed_at: null
 link_checked_at: 2026-12-16
-link_status: unknown
+link_status: live

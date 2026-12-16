@@ -6,42 +6,37 @@ provider_id: portal-sakani-dz
 translation_status: complete
 i18n:
   ar:
-    title: سكني
-    summary: هذه بطاقة تحريرية قيد المراجعة وغير منشورة. لم تُتحقق بعد شروط الخدمة
-      أو آثارها الإدارية.
-    who: الفئات المعنية قيد التحقق من المصدر الرسمي.
-    requirements:
-      - قائمة المتطلبات قيد التحقق من المصدر الرسمي.
-    steps:
-      - خطوات الإجراء قيد التحقق من المصدر الرسمي.
-    cost: غير مؤكدة؛ لا يعني ذلك أن الخدمة مجانية.
-    delay: غير مؤكدة؛ لا يوجد أجل مضمون.
+    title: سكني — بوابة OPGI–AADL
+    summary: يعرض sakani.dz فضاء دخول باسم تجمع OPGI–AADL. لا تثبت صفحة الدخول أنه بوابة تسجيل LPA أو FNPOS.
+    who: مستخدمو البوابة الذين لديهم بيانات دخول.
+    requirements: [اسم مستخدم وكلمة مرور للدخول؛ طريقة إنشاء الحساب غير محددة في الصفحة.]
+    steps: [افتح بوابة سكني الرسمية وتحقّق من أنها تخص حسابك., إذا لم يكن لديك حساب، تحقّق من الجهة المعنية قبل اعتبارها بوابة تسجيل جديد.]
+    cost: غير محدد — يُرجى التحقق من الجهة
+    delay: غير محدد — يُرجى التحقق من الجهة
   fr:
-    title: Sakani
-    summary: Cette fiche éditoriale est en cours de vérification et reste inédite.
-      Les conditions et effets administratifs ne sont pas encore confirmés.
-    who: Public concerné à vérifier auprès de la source officielle.
-    requirements:
-      - Prérequis à vérifier auprès de la source officielle.
-    steps:
-      - Démarche à vérifier auprès de la source officielle.
-    cost: Non confirmé ; cela ne signifie pas que le service est gratuit.
-    delay: Non confirmé ; aucun délai garanti.
+    title: Sakani — portail OPGI–AADL
+    summary: sakani.dz présente une connexion au nom du groupement OPGI–AADL. Cette page ne démontre pas qu’il s’agit d’un portail d’inscription LPA ou FNPOS.
+    who: Utilisateurs disposant des identifiants du portail.
+    requirements: [Nom d’utilisateur et mot de passe ; la création du compte n’est pas précisée sur la page.]
+    steps: [Ouvrez le portail officiel Sakani et vérifiez qu’il correspond à votre compte., 'Sans compte, vérifiez auprès de l’organisme avant de considérer ce portail comme une nouvelle inscription.']
+    cost: Non précisé — à vérifier auprès de l'organisme
+    delay: Non précisé — à vérifier auprès de l'organisme
 official_url: https://sakani.dz
 alternatives: []
-channels:
-  - web
-languages:
-  - ar
-  - fr
+channels: [web]
+languages: [ar, fr]
 cost_dzd: null
-delay: Unverified; not for publication
-confidence: low
-notes: Migrated under Amendment 2. Source excerpts substantiate only the named
-  claims; unknown costs, delays and prerequisites are not inferred. No human
-  review has been recorded.
-evidence_level: unverified
-evidence: []
+delay: Non précisé — à vérifier auprès de l'organisme
+confidence: medium
+notes: Existence only. Fibladi refers to sakani.fnpos.dz, not this host; do not transfer its LPA/FNPOS scope to sakani.dz. No human review.
+evidence_level: official_page
+evidence:
+  - url: https://sakani.dz/fr/login
+    publisher: Sakani — OPGI–AADL
+    date: null
+    quote: Groupe d'intérêts économiques OPGI - AADL · Connectez-vous pour accéder à votre espace · Utilisateur · Mot de passe
+    level: official_page
+    claim: availability
 reviewed_at: null
 link_checked_at: 2026-12-16
 link_status: redirect

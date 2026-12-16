@@ -9,7 +9,7 @@ for (const query of ['ميلاد', 'acte de naissance', 'naissance']) {
 }
 test('filters combine and reset an empty result', async ({ page }) => {
   await page.goto('/fr/services/'); await page.locator('select[name=family]').selectOption('money_payments');
-  await expect(page.locator('[data-service-id]:visible')).toHaveCount(2);
+  await expect(page.locator('[data-service-id]:visible')).toHaveCount(3);
   await page.locator('select[name=scope]').selectOption('commune'); await expect(page.locator('[data-no-results]')).toBeVisible();
-  await page.locator('button[type=reset]').click(); await expect(page.locator('[data-service-id]:visible')).toHaveCount(11);
+  await page.locator('button[type=reset]').click(); await expect(page.locator('[data-service-id]:visible')).toHaveCount(21);
 });

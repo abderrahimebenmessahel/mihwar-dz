@@ -6,42 +6,37 @@ provider_id: portal-services-interieur-gov-dz
 translation_status: complete
 i18n:
   ar:
-    title: بوابة الحالة المدنية
-    summary: هذه بطاقة تحريرية قيد المراجعة وغير منشورة. لم تُتحقق بعد شروط الخدمة
-      أو آثارها الإدارية.
-    who: الفئات المعنية قيد التحقق من المصدر الرسمي.
-    requirements:
-      - قائمة المتطلبات قيد التحقق من المصدر الرسمي.
-    steps:
-      - خطوات الإجراء قيد التحقق من المصدر الرسمي.
-    cost: غير مؤكدة؛ لا يعني ذلك أن الخدمة مجانية.
-    delay: غير مؤكدة؛ لا يوجد أجل مضمون.
+    title: بوابة وزارة الداخلية للحالة المدنية
+    summary: تعرض بوابة الوزارة روابط شهادة الميلاد وعقد الزواج وشهادة الوفاة. تتوفر واجهات عربية وفرنسية وأمازيغية، ولا تثبت قائمة الروابط وحدها شروط إصدار الوثيقة.
+    who: من يبحث عن خدمات وثائق الحالة المدنية.
+    requirements: [غير محدد — يُرجى التحقق من الجهة]
+    steps: [افتح بوابة وزارة الداخلية واختر اللغة ثم وثيقة الحالة المدنية المطلوبة., تحقّق من المتطلبات في الخدمة الرسمية التي تحيل إليها البوابة.]
+    cost: غير محدد — يُرجى التحقق من الجهة
+    delay: غير محدد — يُرجى التحقق من الجهة
   fr:
-    title: Portail de l’état civil
-    summary: Cette fiche éditoriale est en cours de vérification et reste inédite.
-      Les conditions et effets administratifs ne sont pas encore confirmés.
-    who: Public concerné à vérifier auprès de la source officielle.
-    requirements:
-      - Prérequis à vérifier auprès de la source officielle.
-    steps:
-      - Démarche à vérifier auprès de la source officielle.
-    cost: Non confirmé ; cela ne signifie pas que le service est gratuit.
-    delay: Non confirmé ; aucun délai garanti.
+    title: Portail de l’Intérieur — état civil
+    summary: Le portail du ministère répertorie les actes de naissance, de mariage et de décès. Il propose des interfaces arabe, française et tamazight ; cette liste ne confirme pas à elle seule les conditions de délivrance.
+    who: Personnes recherchant les services d’état civil.
+    requirements: [Non précisé — à vérifier auprès de l'organisme]
+    steps: [Ouvrez le portail du ministère et choisissez la langue puis l’acte recherché., Vérifiez les prérequis dans le service officiel indiqué par le portail.]
+    cost: Non précisé — à vérifier auprès de l'organisme
+    delay: Non précisé — à vérifier auprès de l'organisme
 official_url: https://services.interieur.gov.dz
 alternatives: []
-channels:
-  - web
-languages:
-  - ar
-  - fr
+channels: [web]
+languages: [ar, fr]
 cost_dzd: null
-delay: Unverified; not for publication
+delay: Non précisé — à vérifier auprès de l'organisme
 confidence: medium
-notes: Migrated under Amendment 2. Source excerpts substantiate only the named
-  claims; unknown costs, delays and prerequisites are not inferred. No human
-  review has been recorded.
-evidence_level: unverified
-evidence: []
+notes: The portal links to extraction services; no extraction was performed. Only the permitted services.interieur.gov.dz entry point is rendered. No human review.
+evidence_level: official_page
+evidence:
+  - url: https://services.interieur.gov.dz/fr/
+    publisher: Ministère de l’Intérieur et des Collectivités locales
+    date: null
+    quote: 'Etat Civil · Acte de naissance · Acte de mariage · Acte de décès · عربي · Tamazight-latain'
+    level: official_page
+    claim: availability
 reviewed_at: null
-link_checked_at: null
-link_status: unknown
+link_checked_at: 2026-12-16
+link_status: live

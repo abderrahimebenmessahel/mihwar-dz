@@ -33,8 +33,16 @@ test('works without JavaScript and never requests remote assets', async ({ brows
   expect(remote).toEqual([]); await context.close();
 });
 test('draft procedural claims are absent from generated pages', async ({ page }) => {
-  const response = await page.goto('/services/aadl-plateforme/');
+  const response = await page.goto('/services/casnos-eservices/');
   expect(response?.status()).toBe(404);
+});
+test('press guidance and USSD preserve their limitations', async ({ page }) => {
+  await page.goto('/fr/services/aadl-plateforme/');
+  await expect(page.locator('main')).toContainText('11 mars 2025');
+  await expect(page.locator('.evidence-meta')).toContainText('presse');
+  await page.goto('/fr/services/arkami-sim-check/');
+  await expect(page.locator('main')).toContainText('5 DA');
+  await expect(page.locator('main .actions a[data-link-tier="service"]')).toHaveCount(0);
 });
 test('12S keeps separate statement and press badges', async ({ page }) => {
   await page.goto('/services/acte-naissance-12s/');

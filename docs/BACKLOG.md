@@ -15,6 +15,14 @@
 | Study-abroad procedures | unverified | Source-supported eligibility and consular requirements |
 | Complete administrative procedures for the eight life events | unverified | Current journeys are preparation checklists; official procedure dependencies, local requirements and costs remain missing |
 
-11 seed services are published with graded evidence; 12 remain unverified and excluded: aadl-plateforme, ade-water-bill, algie-telecom-payment, arkami-sim-check, bac-registration, bawabatic-catalogue, casnos-eservices, edahabia-adhesion, housing-e-portals, interieur-etat-civil, progres-orientation and sakani. Their scope, current entry points or procedural claims lack adequate captured evidence. Preserve every seed record.
+21 seed services are published with graded evidence; 2 remain unverified and excluded: bawabatic-catalogue (DNS resolution failed) and casnos-eservices (certificate hostname mismatch on the supplied host). Both failures were observed 2026-12-16; certificate checks were not bypassed. Preserve every seed record.
 
-The November 2026 digital-document acceptance statement is now cited and attributed; 12S availability remains press-only. Identity activation, Sakani LPA/FNPOS scope, ADE's 25-character key and Arkami's USSD code still require direct supporting sources. No human editorial review has yet been recorded.
+The November 2026 digital-document acceptance statement is cited and attributed; 12S availability remains press-only. ADE's two keys and Arkami's code, operator scope and 5 DA charge now have direct supporting sources. No human editorial review has yet been recorded.
+
+| Additional candidate | Status | Missing evidence |
+| --- | --- | --- |
+| Identity activation prerequisites | unverified | Direct current prerequisite source |
+| Sakani FNPOS/LPA | unverified | Fibladi names sakani.fnpos.dz, while the allowed sakani.dz identifies OPGI–AADL; these cannot be conflated |
+| Old Edahabia mobile subscription route | unverified | Supplied Poste page redirects to /404; published card-order guidance instead cites the current official FAQ |
+| e-Housing enrollment | unverified | Ministry portal says “Bientôt disponible”; its existence is published, no enrollment claim |
+| CASNOS replacement host | unverified | Search found casnos.dz and damancom.casnos.dz; neither is an allowed service host |
