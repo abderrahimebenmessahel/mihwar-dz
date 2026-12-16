@@ -1,0 +1,607 @@
+{
+  "canvas": {
+    "width": 1586,
+    "height": 992
+  },
+  "desktop": {
+    "width": 1440,
+    "height": 900,
+    "scale": 0.9079445145018915
+  },
+  "regions": [
+    {
+      "id": 0,
+      "name": "header",
+      "x": 0,
+      "y": 0,
+      "w": 1586,
+      "h": 66,
+      "yOffset": 0,
+      "containerWidth": 1540,
+      "gutters": 23,
+      "background": 0,
+      "elements": {
+        "brand": {
+          "x": 1368,
+          "y": 15,
+          "w": 190,
+          "h": 54
+        },
+        "navigation": {
+          "x": 204,
+          "y": 8,
+          "w": 962,
+          "h": 50
+        },
+        "language": {
+          "x": 24,
+          "y": 15,
+          "w": 153,
+          "h": 42
+        }
+      }
+    },
+    {
+      "id": 1,
+      "name": "hero",
+      "x": 0,
+      "y": 66,
+      "w": 1586,
+      "h": 348,
+      "yOffset": 66,
+      "containerWidth": 1540,
+      "gutters": 23,
+      "background": 0,
+      "elements": {
+        "map": {
+          "x": 22,
+          "y": 73,
+          "w": 713,
+          "h": 332
+        },
+        "badge": {
+          "x": 74,
+          "y": 117,
+          "w": 151,
+          "h": 76
+        },
+        "title": {
+          "x": 1049,
+          "y": 100,
+          "w": 479,
+          "h": 126
+        },
+        "description": {
+          "x": 1070,
+          "y": 255,
+          "w": 448,
+          "h": 55
+        },
+        "search": {
+          "x": 801,
+          "y": 325,
+          "w": 732,
+          "h": 65
+        },
+        "button": {
+          "x": 801,
+          "y": 325,
+          "w": 151,
+          "h": 65
+        },
+        "city": {
+          "x": 580,
+          "y": 88,
+          "w": 480,
+          "h": 230
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "categories",
+      "x": 0,
+      "y": 414,
+      "w": 1586,
+      "h": 109,
+      "yOffset": 414,
+      "containerWidth": 1540,
+      "gutters": 23,
+      "background": 0,
+      "elements": {
+        "strip": {
+          "x": 23,
+          "y": 417,
+          "w": 1540,
+          "h": 103
+        },
+        "back": {
+          "x": 37,
+          "y": 450,
+          "w": 40,
+          "h": 40
+        },
+        "justice": {
+          "x": 101,
+          "y": 419,
+          "w": 166,
+          "h": 97
+        },
+        "transport": {
+          "x": 281,
+          "y": 419,
+          "w": 166,
+          "h": 97
+        },
+        "payments": {
+          "x": 461,
+          "y": 419,
+          "w": 202,
+          "h": 97
+        },
+        "work": {
+          "x": 675,
+          "y": 419,
+          "w": 166,
+          "h": 97
+        },
+        "education": {
+          "x": 850,
+          "y": 419,
+          "w": 161,
+          "h": 97
+        },
+        "health": {
+          "x": 1027,
+          "y": 419,
+          "w": 157,
+          "h": 97
+        },
+        "housing": {
+          "x": 1201,
+          "y": 419,
+          "w": 159,
+          "h": 97
+        },
+        "identity": {
+          "x": 1375,
+          "y": 419,
+          "w": 181,
+          "h": 97
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "panels",
+      "x": 0,
+      "y": 523,
+      "w": 1586,
+      "h": 363,
+      "yOffset": 523,
+      "containerWidth": 1540,
+      "gutters": 23,
+      "background": 0,
+      "elements": {
+        "trust": {
+          "x": 23,
+          "y": 548,
+          "w": 335,
+          "h": 229
+        },
+        "install": {
+          "x": 23,
+          "y": 790,
+          "w": 335,
+          "h": 87
+        },
+        "services": {
+          "x": 378,
+          "y": 548,
+          "w": 903,
+          "h": 309
+        },
+        "unemployment": {
+          "x": 395,
+          "y": 609,
+          "w": 201,
+          "h": 228
+        },
+        "chifa": {
+          "x": 617,
+          "y": 609,
+          "w": 202,
+          "h": 228
+        },
+        "housing": {
+          "x": 840,
+          "y": 609,
+          "w": 202,
+          "h": 228
+        },
+        "birth": {
+          "x": 1062,
+          "y": 609,
+          "w": 202,
+          "h": 228
+        },
+        "wilaya": {
+          "x": 1301,
+          "y": 548,
+          "w": 262,
+          "h": 309
+        },
+        "select": {
+          "x": 1317,
+          "y": 610,
+          "w": 231,
+          "h": 43
+        },
+        "city": {
+          "x": 1303,
+          "y": 659,
+          "w": 258,
+          "h": 172
+        },
+        "explore": {
+          "x": 1326,
+          "y": 794,
+          "w": 216,
+          "h": 43
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "footer",
+      "x": 0,
+      "y": 886,
+      "w": 1586,
+      "h": 106,
+      "yOffset": 886,
+      "containerWidth": 1540,
+      "gutters": 23,
+      "background": 0,
+      "elements": {
+        "city": {
+          "x": 0,
+          "y": 887,
+          "w": 336,
+          "h": 105
+        },
+        "tagline": {
+          "x": 1338,
+          "y": 923,
+          "w": 232,
+          "h": 44
+        },
+        "features": {
+          "x": 330,
+          "y": 925,
+          "w": 1000,
+          "h": 49
+        }
+      }
+    }
+  ],
+  "samples": {
+    "bg": [
+      {
+        "x": 5,
+        "y": 5,
+        "hex": "#030225"
+      },
+      {
+        "x": 800,
+        "y": 14,
+        "hex": "#07042B"
+      },
+      {
+        "x": 1100,
+        "y": 90,
+        "hex": "#0B0432"
+      }
+    ],
+    "surface": [
+      {
+        "x": 180,
+        "y": 455,
+        "hex": "#2A1EB6"
+      },
+      {
+        "x": 1400,
+        "y": 580,
+        "hex": "#564779"
+      },
+      {
+        "x": 450,
+        "y": 600,
+        "hex": "#221650"
+      }
+    ],
+    "border": [
+      {
+        "x": 280,
+        "y": 415,
+        "hex": "#170A75"
+      },
+      {
+        "x": 110,
+        "y": 650,
+        "hex": "#0E0936"
+      },
+      {
+        "x": 1320,
+        "y": 855,
+        "hex": "#B761E2"
+      }
+    ],
+    "text": [
+      {
+        "x": 1445,
+        "y": 135,
+        "hex": "#0C0232"
+      },
+      {
+        "x": 723,
+        "y": 482,
+        "hex": "#180F48"
+      },
+      {
+        "x": 1413,
+        "y": 582,
+        "hex": "#180C49"
+      }
+    ],
+    "accent": [
+      {
+        "x": 888,
+        "y": 355,
+        "hex": "#5805CE"
+      },
+      {
+        "x": 1230,
+        "y": 802,
+        "hex": "#5104BF"
+      },
+      {
+        "x": 430,
+        "y": 928,
+        "hex": "#0A022F"
+      }
+    ],
+    "glow": [
+      {
+        "x": 606,
+        "y": 254,
+        "hex": "#3E06C3"
+      },
+      {
+        "x": 400,
+        "y": 320,
+        "hex": "#280C96"
+      },
+      {
+        "x": 1475,
+        "y": 548,
+        "hex": "#A453D5"
+      }
+    ]
+  },
+  "colors": {
+    "bg": "#08031F",
+    "surface": "#1B1046",
+    "surface2": "#291663",
+    "border": "#65439F",
+    "text": "#FBF8FF",
+    "muted": "#D6CCE8",
+    "accent": "#AC43FF",
+    "glow": "#9F2CFF",
+    "hover": "#BD71FF",
+    "cyan": "#68F4E3",
+    "map": "#6D19F5",
+    "side": "#24005C"
+  },
+  "type": {
+    "display": {
+      "px": 52,
+      "capHeight": 37,
+      "capHeightRatio": 0.7115,
+      "weight": 700,
+      "lineHeight": 1.28,
+      "letterSpacing": 0,
+      "face": 1
+    },
+    "section": {
+      "px": 24,
+      "capHeight": 17,
+      "capHeightRatio": 0.7083,
+      "weight": 700,
+      "lineHeight": 1.35,
+      "letterSpacing": 0,
+      "face": 1
+    },
+    "card": {
+      "px": 18,
+      "capHeight": 13,
+      "capHeightRatio": 0.7222,
+      "weight": 700,
+      "lineHeight": 1.4,
+      "letterSpacing": 0,
+      "face": 1
+    },
+    "body": {
+      "px": 17,
+      "capHeight": 12,
+      "capHeightRatio": 0.7059,
+      "weight": 400,
+      "lineHeight": 1.55,
+      "letterSpacing": 0,
+      "face": 1
+    },
+    "navigation": {
+      "px": 16,
+      "capHeight": 11,
+      "capHeightRatio": 0.6875,
+      "weight": 400,
+      "lineHeight": 1.4,
+      "letterSpacing": 0,
+      "face": 1
+    },
+    "small": {
+      "px": 14,
+      "capHeight": 10,
+      "capHeightRatio": 0.7143,
+      "weight": 400,
+      "lineHeight": 1.5,
+      "letterSpacing": 0,
+      "face": 1
+    }
+  },
+  "scale": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    40,
+    44,
+    48,
+    52,
+    64,
+    80,
+    96,
+    128,
+    160,
+    192,
+    256,
+    320,
+    384
+  ],
+  "radii": {
+    "card": 20,
+    "panel": 20,
+    "pill": 32,
+    "chip": 16
+  },
+  "border": 1,
+  "shadow": {
+    "x": 0,
+    "y": 12,
+    "blur": 30,
+    "spread": 0,
+    "alpha": 0.38
+  },
+  "glow": {
+    "x": 0,
+    "y": 0,
+    "blur": 22,
+    "spread": 0,
+    "alpha": 0.45
+  },
+  "gradient": {
+    "angle": 150,
+    "stops": [
+      0,
+      0.62,
+      1
+    ],
+    "alpha": [
+      1,
+      1,
+      1
+    ]
+  },
+  "grain": {
+    "alpha": 0,
+    "blur": 0
+  },
+  "map": {
+    "mode": 3,
+    "projection": 0,
+    "tilt": 58,
+    "rotation": -12,
+    "extrusion": 28,
+    "fill": "#6D19F5",
+    "side": "#24005C",
+    "stroke": "#EEC6FF",
+    "strokeWidth": 1.4,
+    "light": {
+      "x": -1,
+      "y": -1,
+      "z": 1
+    },
+    "shadow": {
+      "x": 0,
+      "y": 10,
+      "blur": 18,
+      "spread": 0
+    },
+    "hover": {
+      "fill": "#BD71FF",
+      "duration": 180
+    },
+    "label": {
+      "x": 426,
+      "y": 181,
+      "w": 28,
+      "h": 42
+    },
+    "rings": {
+      "cx": 380,
+      "cy": 285,
+      "rx": 330,
+      "ry": 100,
+      "rotation": -9
+    }
+  },
+  "responsive": {
+    "desktop": {
+      "w": 1440,
+      "h": 900,
+      "scale": 0.9079445145018915,
+      "columns": 2,
+      "gutters": 20.882723833543505
+    },
+    "tablet": {
+      "w": 768,
+      "h": 1024,
+      "typeScale": 0.72,
+      "gutters": 24,
+      "columns": 1,
+      "mapMode": 3
+    },
+    "mobile": {
+      "w": 390,
+      "h": 844,
+      "typeScale": 0.6,
+      "gutters": 24,
+      "columns": 1,
+      "mapMode": 3
+    },
+    "sectionOrder": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "states": {
+    "hoverStep": 1,
+    "focus": {
+      "width": 2,
+      "offset": 2
+    },
+    "motion": {
+      "duration": 180,
+      "reduced": 0
+    }
+  }
+}
