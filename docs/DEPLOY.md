@@ -1,14 +1,14 @@
-# Deployment
+# Cloudflare Pages — static deployment
 
-Mihwar is static and targets Cloudflare Pages Free. It uses no Worker, D1, R2, Turnstile, paid service or payment method. Current documented Pages limits are unlimited static requests and 500 builds per month; verify current limits in Cloudflare's dashboard before deployment.
+1. Create a Cloudflare account using the free plan.
+2. In Workers & Pages, create a Pages project and connect the GitHub repository.
+3. Choose the Astro framework preset. Set `SITE_URL` to the actual Pages origin and Node 24. No bindings or Functions are required.
+4. Set build command `pnpm build`, output directory `dist`, and deploy only after the release checks pass.
 
-## Dashboard steps
+For an authenticated CLI: `pnpm exec wrangler whoami`, then `pnpm build` and `pnpm deploy`. `wrangler.jsonc` declares the static output. `_headers` disables stale HTML caching; `404.html` prevents the default SPA catch-all. Real routes need no redirects file. A French explicit 404 is available at `/fr/404/`; unknown paths use the Arabic Pages error document.
 
-1. Create a free Cloudflare account.
-2. Connect the public GitHub repository to Pages.
-3. Choose Astro as the framework preset.
-4. Set build command to `pnpm build` and output directory to `dist`.
+The default `mihwar-dz.pages.dev` origin in configuration is a proposed project address, not a verified deployment. Set `SITE_URL` before a production build. There is no backend, paid plan, trial or payment configuration.
 
-The default hostname is `<project>.pages.dev`. `*.eu.org` may be available free to non-commercial open-source projects after manual approval (often about 14 days). `*.is-a.dev` is available to qualifying open-source developer projects through a pull request. A `.dz` domain is not free. Buy nothing for this project.
+`pages.dev` is free. `*.eu.org` offers free names for non-commercial open-source projects, subject to manual approval (the brief estimates about 14 days; approval and timing are not guaranteed). `*.is-a.dev` offers names for open-source developer projects through a pull request subject to its rules. A `.dz` domain is not free. No domain has been purchased.
 
-The local CLI command is `pnpm deploy` after `wrangler.jsonc` is added in P8 and Wrangler is authenticated with `wrangler login`. No hosted preview is claimed until a real deployment has completed.
+Offline works after the service worker has installed. A first-ever visit without a network connection cannot load a site that the browser has never downloaded.
