@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { PageView } from '../components/PageView';
+import { Header } from '../components/Header';
+import { Footer } from '../components/Footer';
+import { AppSheet } from '../components/AppSheet';
+import { EmptyState } from '../components/EmptyState';
+import MapIsland from '../components/MapIsland';
+import SearchIsland from '../components/SearchIsland';
+import SheetIsland from '../components/SheetIsland';
+import { APPS } from '../data/apps';
+import { WILAYAS } from '../data/wilayas';
+import { STRINGS } from '../data/i18n';
+import { countAppsByWilaya } from '../utils/directory';
+import type { Lang } from '../types/mihwar';
+
+export function getStaticPaths() {
+  return (['ar','fr'] as const).flatMap(lang=>{
+    const prefix=lang==='fr'?'fr/':'';
+    const routes=[['','home'],['apps','search'],['search','search'],['404','not-found'],...WILAYAS.map(w=>[`wilaya/${String(w.code).padStart(2,'0')}`,'wilaya']),...APPS.map(a=>[`app/${a.id}`,'product'])];
+    return routes.map(([path,view])=>({params:{route:(prefix+path)||undefined},props:{lang,view,code:path.startsWith('wilaya/')?Number(path.split('/')[1]):null,slug:path.startsWith('app/')?path.split('/')[1]:null}}));
+  });
+}
+const {lang,view,code,slug}=Astro.props as {lang:Lang;view:string;code:number|null;slug:string|null};
+const t=STRINGS[lang];
+const app=APPS.find(a=>a.id===slug);
+const title=app?(lang==='fr'?app.nameFr:app.nameAr):view==='wilaya'?t.wilayaViewTitle(lang==='fr'?WILAYAS[code!-1].nameFr:WILAYAS[code!-1].nameAr,code!):view==='search'?t.resultsTitle:view==='not-found'?t.emptyErrorTitle:t.heroTitle;
+const description=app?(lang==='fr'?app.descriptionFr:app.descriptionAr):t.heroSubtitle;
+const path=Astro.url.pathname;
+const alternate=lang==='ar'?'/fr'+path:path.replace(/^\/fr/,'');
+const noop=()=>{};
+---
+<Base lang={lang} title={title} description={description} path={path}>
+  <PageView lang={lang} route={view} selectedWilaya={code} apps={APPS}>
+    <Header slot="header" lang={lang} route={view as any} alternate={alternate} onToggleLang={noop} onNavigate={noop} onSearchChange={noop} />
+    <Footer slot="footer" lang={lang} onNavigateNotFound={noop}/>
+    {(view==='home'||view==='wilaya') && <MapIsland slot="map" lang={lang} selected={code} appCounts={countAppsByWilaya(APPS,WILAYAS)} compact={view==='wilaya'} client:idle/>}
+    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="search" lang={lang} apps={APPS} home={view==='home'} selectedWilaya={code} client:visible/>}
+    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="filtersUI" lang={lang} apps={APPS} home={view==='home'} selectedWilaya={code} controlsOnly client:visible/>}
+    {app && <AppSheet app={app} lang={lang} open standalone onClose={noop}/>}
+  </PageView>
+  <SheetIsland apps={APPS} lang={lang} client:idle/>
+</Base>

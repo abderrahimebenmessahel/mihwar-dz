@@ -1,0 +1,222 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-arabic);
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="fr"] {
+    font-family: var(--font-latin);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--surface-canvas);
+    background-image:
+      radial-gradient(ellipse 66% 44% at 15% 6%, rgba(236, 72, 153, 0.24), transparent 62%),
+      radial-gradient(ellipse 68% 48% at 86% 12%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(ellipse 74% 52% at 50% 34%, rgba(139, 92, 246, 0.26), transparent 72%),
+      radial-gradient(ellipse 58% 42% at 24% 82%, rgba(99, 102, 241, 0.16), transparent 65%),
+      radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+    color: var(--text-primary);
+    line-height: var(--leading-body-ar);
+    overflow-x: clip;
+  }
+
+  html[lang="fr"] body {
+    line-height: var(--leading-body-fr);
+  }
+
+  button,
+  a,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--glow-focus-ring);
+  }
+}
+
+/* ─── 2026 Glassmorphism Surface & Tactile Micro-interactions ─── */
+.surface-glass {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.095) 0%, rgba(139, 92, 246, 0.055) 55%, rgba(255, 255, 255, 0.035) 100%);
+  backdrop-filter: blur(14px) saturate(145%);
+  -webkit-backdrop-filter: blur(14px) saturate(145%);
+  box-shadow: var(--shadow-card);
+}
+
+.surface-glass-interactive {
+  position: relative;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.088) 0%, rgba(139, 92, 246, 0.052) 52%, rgba(15, 10, 36, 0.44) 100%);
+  backdrop-filter: blur(14px) saturate(145%);
+  -webkit-backdrop-filter: blur(14px) saturate(145%);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--duration-hover) var(--ease-spring),
+    background var(--duration-hover) var(--ease-settle),
+    border-color var(--duration-hover) var(--ease-settle),
+    box-shadow var(--duration-hover) var(--ease-settle);
+}
+
+.surface-glass-interactive::before {
+  content: "";
+  position: absolute;
+  inset: 0 10% auto 10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+  pointer-events: none;
+  opacity: 0.78;
+  transition: opacity var(--duration-hover) var(--ease-settle);
+}
+
+.surface-glass-interactive:hover {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.14) 0%, rgba(168, 85, 247, 0.11) 54%, rgba(56, 189, 248, 0.075) 100%);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.surface-glass-interactive:hover::before {
+  opacity: 1;
+}
+
+.surface-glass-interactive:active {
+  transform: scale(0.982);
+}
+
+.hero-pearlescent {
+  background: linear-gradient(135deg, #FFFFFF 14%, #F3E8FF 52%, #BAE6FD 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ─── Motion Keyframes ─── */
+@keyframes wilaya-illuminate {
+  0% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes list-stagger-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sheet-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes count-roll {
+  from {
+    opacity: 0.45;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wilaya-node {
+  opacity: 1;
+  animation: wilaya-illuminate 320ms var(--ease-settle) backwards;
+  animation-delay: calc(var(--wilaya-index, 0) * var(--duration-stagger-step));
+  transition:
+    fill var(--duration-hover) var(--ease-settle),
+    stroke var(--duration-hover) var(--ease-settle),
+    filter var(--duration-hover) var(--ease-settle);
+  cursor: pointer;
+}
+
+.wilaya-node:hover,
+.wilaya-node:focus-visible {
+  filter: drop-shadow(0 0 10px rgba(221, 214, 254, 0.85));
+  outline: none;
+}
+
+.wilaya-node[data-selected="true"] {
+  filter: drop-shadow(0 0 14px rgba(216, 180, 254, 0.98));
+}
+
+.atlas-perspective-stage {
+  perspective: 1080px;
+}
+
+.atlas-plate-3d {
+  transform: rotateX(26deg) rotateZ(-2deg);
+  transition: transform 280ms var(--ease-settle);
+}
+
+@media (max-width: 767px) {
+  .atlas-plate-3d {
+    transform: rotateX(18deg) rotateZ(-1deg);
+  }
+}
+
+.list-item-stagger {
+  animation: list-stagger-in 240ms var(--ease-settle) backwards;
+  animation-delay: calc(var(--item-index, 0) * var(--duration-list-step));
+}
+
+.sheet-panel-enter {
+  animation: sheet-rise var(--duration-sheet) var(--ease-spring) both;
+}
+
+.count-roll-enter {
+  animation: count-roll 180ms var(--ease-settle) both;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wilaya-node,
+  .list-item-stagger,
+  .sheet-panel-enter,
+  .count-roll-enter {
+    animation: none !important;
+  }
+
+  .wilaya-node,
+  .atlas-plate-3d,
+  .surface-glass-interactive,
+  * {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

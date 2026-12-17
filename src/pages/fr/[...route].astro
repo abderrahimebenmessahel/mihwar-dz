@@ -1,0 +1,8 @@
+---
+// Explicit peer routes prevent Astro's fallback rewrite from duplicating /fr/fr.
+import Page, { getStaticPaths as allPaths } from '../[...route].astro';
+export function getStaticPaths() {
+  return allPaths().filter(entry=>entry.props.lang==='fr').map(entry=>({ ...entry, params: { route: entry.params.route?.replace(/^fr\/?/,'') || undefined } }));
+}
+---
+<Page {...Astro.props}/>

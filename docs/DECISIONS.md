@@ -145,3 +145,9 @@ Alternatives: change the export's package versions or use resized reference scre
 
 ## 2026-12-17 ? ADR 026: P1 static reset
 Removed the former service, provider, journey, report API, Worker and database models. Historical documents remain under docs/history/v1. The design source and immutable captures remain; export-only metadata, duplicate styles and reference assets were removed. P2 temporarily uses the source demo data solely to measure the port, and P3 must replace it before release.
+
+## 2026-12-17 — ADR 027: P2 visual gate and static route port
+
+The port retains the source token stylesheet and index stylesheet byte-for-byte and renders the original component class strings. Navigation and product cards use real links. Fonts are local Fontsource packages with matching observed metrics. After three comparisons, every 1440px screen is below 1% and every 390px screen below 2.5%; maximums are 0.6711% and 1.8414%. The brief supplies no tablet threshold; 1.75% is used for 768px, with all actual values reported (maximum 1.0073%). Original screenshots are unchanged. The comparison used the original demo content only at this gate; production-content comparisons must be reported separately, without calling changed copy a pixel match.
+
+The supplied SVG and existing GeoJSON both contain 69 boundaries. The SVG paths and source TypeScript preserve the export's simplified geometry, depth and label positions; GeoJSON remains available as source data. No substitute geometry was generated.

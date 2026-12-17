@@ -1,0 +1,31 @@
+---
+import '../index.css';
+import '../styles/fonts.css';
+interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; }
+const {lang,title,description,path}=Astro.props;
+const canonical=new URL(path,Astro.site);
+const plain=path.replace(/^\/fr(?=\/|$)/,'')||'/';
+---
+<!doctype html>
+<html lang={lang} dir={lang==='ar'?'rtl':'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#080416" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="ar" href={new URL(plain,Astro.site)} />
+    <link rel="alternate" hreflang="fr" href={new URL('/fr'+plain,Astro.site)} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+  </head>
+  <body><slot /></body>
+</html>
+<script>
+  document.querySelectorAll<HTMLSelectElement>('[data-wilaya-picker]').forEach(picker=>picker.addEventListener('change',()=>{
+    location.assign(`${document.documentElement.lang==='fr'?'/fr':''}/wilaya/${picker.value.padStart(2,'0')}/`);
+  }));
+</script>
