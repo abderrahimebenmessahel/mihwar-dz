@@ -26,7 +26,7 @@ fs.mkdirSync('content',{recursive:true});fs.writeFileSync('content/apps.json',JS
 fs.writeFileSync('src/data/apps.ts',"import records from '../../content/apps.json';\nimport type { App } from '../types/mihwar';\nexport const APPS = records as App[];\n");
 fs.writeFileSync('design/ai-studio/src/data/apps.ts',"// Production records replace the original demo catalogue after the P2 gate.\nexport { APPS } from '../../../../src/data/apps';\n");
 const seedText=fs.readFileSync('docs/SEED-SERVICES.md','utf8');
-const ids=[...seedText.matchAll(/^\| ([a-z0-9-]+) \|/gm)].map(m=>m[1]);
+const ids=[...seedText.matchAll(/^\| ([a-z][a-z0-9-]+) \|/gm)].map(m=>m[1]);
 const backlog=ids.filter(id=>!apps.some(a=>a.id===id));
 fs.writeFileSync('docs/BACKLOG.md','# Unpublished products\n\nThese products generate no pages. Checks made on 2026-12-17.\n\n| Product | Reason |\n|---|---|\n'+backlog.map(id=>`| ${id} | ${['yassir','temtem'].includes(id)?'Exact Google Play listing fetched and developer confirmed; application interface language support is not verified.':id==='ouedkniss'?'Browser redirected to an unlisted CAPTCHA host; product interface could not be reviewed.':id==='joradp'?'Frameset fetched; substantive page and language coverage not reviewed.':(checks.find(r=>r.id===id)?.error??`HTTP ${checks.find(r=>r.id===id)?.status??'unknown'}; insufficient product evidence.`)} |`).join('\n')+'\n');
 const all=[...checks,...extra].map(({id,url,requested,finalUrl,status,error,fetchedAt,sha256})=>({id,requested:requested??url,finalUrl:finalUrl??url,status,error,fetchedAt,sha256}));

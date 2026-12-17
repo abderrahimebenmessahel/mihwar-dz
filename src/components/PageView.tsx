@@ -30,7 +30,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
     <div className="min-h-screen flex flex-col bg-[var(--surface-canvas)] text-[var(--text-primary)]">
 {header}
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-7">
+      <main id="main" className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-7">
         {route === 'not-found' && (
           <section className="max-w-2xl mx-auto py-8">
             <EmptyState kind="error" lang={lang} onAction={navigateHome} />
@@ -265,7 +265,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
                 <h1 className="text-[length:var(--text-h1)] font-bold text-[var(--text-primary)]">
                   {t.resultsTitle}
                 </h1>
-                <p data-result-count className="text-[length:var(--text-sm)] text-[var(--text-secondary)] tabular-nums">
+                <p data-result-count aria-live="polite" className="text-[length:var(--text-sm)] text-[var(--text-secondary)] tabular-nums">
                   {t.resultsCount(searchResults.length)}
                 </p>
               </div>
@@ -333,7 +333,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
             )}
           </div>
         )}
-        {route === 'search' && <div data-empty hidden><EmptyState kind="no-results" lang={lang} onAction={navigateHome}/></div>}
+        {(route === 'search'||route === 'wilaya') && <div data-empty hidden><EmptyState kind="no-results" lang={lang} onAction={navigateHome}/></div>}
         {children}
       </main>
 

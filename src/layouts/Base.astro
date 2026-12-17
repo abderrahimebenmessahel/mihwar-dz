@@ -1,6 +1,7 @@
 ---
 import '../index.css';
 import '../styles/fonts.css';
+import '../styles/accessibility.css';
 interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; }
 const {lang,title,description,path}=Astro.props;
 const canonical=new URL(path,Astro.site);
@@ -22,9 +23,17 @@ const plain=path.replace(/^\/fr(?=\/|$)/,'')||'/';
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
   </head>
-  <body><slot /></body>
+  <body><a class="skip-link" href="#main">{lang==='fr'?'Aller au contenu':'انتقل إلى المحتوى'}</a><slot /></body>
 </html>
 <script>
+  document.querySelector('main')?.setAttribute('id','main');
+  document.addEventListener('keydown',event=>{
+    const anchor=(event.target as HTMLElement).closest<HTMLAnchorElement>('[data-results] a[data-app]');
+    if(!anchor||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(event.key))return;
+    const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-results] article:not([hidden]) a[data-app]'));
+    event.preventDefault();const step=event.key==='ArrowUp'||event.key==='ArrowLeft'?-1:1;
+    links[(links.indexOf(anchor)+step+links.length)%links.length]?.focus();
+  });
   document.querySelectorAll<HTMLSelectElement>('[data-wilaya-picker]').forEach(picker=>picker.addEventListener('change',()=>{
     location.assign(`${document.documentElement.lang==='fr'?'/fr':''}/wilaya/${picker.value.padStart(2,'0')}/`);
   }));

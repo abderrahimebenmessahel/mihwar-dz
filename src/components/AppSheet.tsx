@@ -23,14 +23,14 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
   const panel = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!open || standalone) return;
+    if (!open || !app || standalone) return;
     const previous = document.activeElement as HTMLElement | null;
     const root = panel.current;
     const focusable = () => Array.from(root?.querySelectorAll<HTMLElement>('a[href],button,input,select,[tabindex="0"]') ?? []).filter(el=>!el.hasAttribute('disabled'));
     focusable()[0]?.focus();
     const oldOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const background = Array.from(document.querySelectorAll<HTMLElement>('header,main,footer,body > nav'));
+    const background = Array.from(document.querySelectorAll<HTMLElement>('header,main,footer,nav'));
     background.forEach(el=>el.inert=true);
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -45,13 +45,14 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => { window.removeEventListener('keydown', onKeyDown); background.forEach(el=>el.inert=false); document.body.style.overflow=oldOverflow; previous?.focus(); };
-  }, [open, onClose, standalone]);
+  }, [open, app?.id, onClose, standalone]);
 
   if (!open || !app) {
     return null;
   }
 
   const name = lang === 'fr' ? app.nameFr : app.nameAr;
+  const Heading = standalone ? 'h1' : 'h2';
   const tagline = lang === 'fr' ? app.taglineFr : app.taglineAr;
   const description = lang === 'fr' ? app.descriptionFr : app.descriptionAr;
   const who = lang === 'fr' ? app.whoFr : app.whoAr;
@@ -116,12 +117,12 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
               <p className="text-[11px] font-semibold text-[var(--accent-bright)]">
                 {ownerLabel} · {categoryLabel}
               </p>
-              <h2
+              <Heading
                 id="app-sheet-title"
                 className="mt-1 text-[length:var(--text-h2)] font-bold text-[var(--text-primary)] leading-[var(--leading-heading)]"
               >
                 {name}
-              </h2>
+              </Heading>
               <p className="mt-0.5 text-[length:var(--text-xs)] text-[var(--text-secondary)]">
                 {tagline}
               </p>

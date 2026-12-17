@@ -38,6 +38,7 @@ export function SearchBar({ value, onChange, onSubmit, lang = 'ar' }: SearchBarP
         type="search"
         value={value}
         onChange={(e) => onChange(e.target.value)}
+        onKeyDown={e=>{if(e.key==='ArrowDown'){const first=document.querySelector<HTMLAnchorElement>('[data-results] article:not([hidden]) a[data-app]');if(first){e.preventDefault();first.focus();}}}}
         placeholder={t.searchPlaceholder}
         className="w-full min-h-[42px] bg-transparent text-[var(--text-primary)] placeholder:text-[var(--text-muted)] text-[length:var(--text-sm)] focus:outline-none"
       />

@@ -4,7 +4,6 @@ These products generate no pages. Checks made on 2026-12-17.
 
 | Product | Reason |
 |---|---|
-| --- | HTTP unknown; insufficient product evidence. |
 | bawabatic-catalogue | fetch failed |
 | interieur-services | fetch failed |
 | casnos-eservices | fetch failed |

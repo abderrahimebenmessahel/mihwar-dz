@@ -3,7 +3,7 @@ import { useMemo, useState } from 'react';
 import { STRINGS } from '../data/i18n';
 import { ALGERIA_OUTLINE_PATH, WILAYA_BY_CODE, WILAYA_CENTERS } from '../data/wilayas';
 import type { Lang, WilayaItem } from '../types/mihwar';
-import { countAppsByWilaya, filterWilayasList } from '../utils/directory';
+import { filterWilayasList } from '../utils/directory';
 import { ChevronDownIcon, CloseIcon, MapPinIcon, SearchIcon } from './Icons';
 
 export interface WilayaMapProps {
@@ -27,7 +27,6 @@ export function WilayaMap({
 }: WilayaMapProps) {
   const t = STRINGS[lang];
   const [hoveredCode, setHoveredCode] = useState<number | null>(null);
-  const [pickerOpen, setPickerOpen] = useState(false);
   const [listFilter, setListFilter] = useState('');
 
   const computedCounts = useMemo(
@@ -112,11 +111,8 @@ export function WilayaMap({
           compact ? 'max-w-[500px]' : 'max-w-[540px]'
         }`}
       >
-        <div className="relative flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setPickerOpen((prev) => !prev)}
-            aria-expanded={pickerOpen}
+        <details className="relative flex items-center gap-2" data-wilaya-list>
+          <summary
             className="min-h-[38px] px-3.5 py-1.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.085] hover:bg-white/[0.14] hover:border-[var(--border-accent)] text-[length:var(--text-xs)] font-semibold text-[var(--text-primary)] inline-flex items-center gap-2 transition-all duration-200 active:scale-[0.97] cursor-pointer backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]"
           >
             <MapPinIcon className="w-3.5 h-3.5 text-[var(--accent-bright)] shrink-0" />
@@ -128,10 +124,10 @@ export function WilayaMap({
                 : t.mapTitle}
             </span>
             <ChevronDownIcon className="w-3.5 h-3.5 text-[var(--text-muted)] shrink-0" />
-          </button>
+          </summary>
 
           {/* Searchable 69-Wilaya Popover */}
-          {pickerOpen && (
+          {(
             <div className="absolute top-full mt-2 start-0 w-72 sm:w-80 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[#140A32]/92 backdrop-blur-md shadow-[var(--shadow-sheet)] p-3 z-30">
               <div className="relative mb-2.5">
                 <SearchIcon className="w-4 h-4 text-[var(--accent-bright)] absolute top-1/2 -translate-y-1/2 start-3 pointer-events-none" />
@@ -160,7 +156,7 @@ export function WilayaMap({
 
               <div
                 className="max-h-60 overflow-y-auto divide-y divide-[var(--border-hairline)] pe-1"
-                role="list"
+                role="navigation"
                 aria-label={t.mapTitle}
               >
                 {filteredList.map((wilaya) => {
@@ -168,14 +164,10 @@ export function WilayaMap({
                   const count = computedCounts[wilaya.code] ?? 0;
                   const labelName = lang === 'fr' ? wilaya.nameFr : wilaya.nameAr;
                   return (
-                    <button
+                    <a
                       key={wilaya.code}
-                      type="button"
-                      onClick={() => {
-                        onSelect(wilaya.code);
-                        setPickerOpen(false);
-                      }}
-                      aria-pressed={isSel}
+                      href={`${lang==='fr'?'/fr':''}/wilaya/${String(wilaya.code).padStart(2,'0')}/`}
+                      aria-current={isSel?'page':undefined}
                       className={`w-full min-h-[40px] px-2.5 py-1.5 rounded-[var(--radius-xs)] flex items-center justify-between gap-2 text-start text-[length:var(--text-sm)] transition-colors cursor-pointer ${
                         isSel
                           ? 'bg-[var(--accent-tint-strong)] text-[var(--text-primary)] font-semibold'
@@ -191,7 +183,7 @@ export function WilayaMap({
                       <span className="text-[length:var(--text-xs)] text-[var(--text-muted)] tabular-nums shrink-0">
                         {count}
                       </span>
-                    </button>
+                    </a>
                   );
                 })}
                 {filteredList.length === 0 && (
@@ -202,16 +194,15 @@ export function WilayaMap({
               </div>
             </div>
           )}
-        </div>
+        </details>
 
         {selected !== null && (
-          <button
-            type="button"
-            onClick={() => onSelect(null)}
+          <a
+            href={lang==='fr'?'/fr/':'/'}
             className="min-h-[38px] px-3.5 py-1.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.085] hover:bg-white/[0.14] hover:border-[var(--border-accent)] text-[length:var(--text-xs)] font-semibold text-[var(--text-primary)] cursor-pointer transition-all duration-200 active:scale-[0.97] backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]"
           >
             {t.mapResetNational}
-          </button>
+          </a>
         )}
       </div>
 
@@ -239,7 +230,7 @@ export function WilayaMap({
           <div className="relative atlas-plate-3d">
             <svg
               viewBox="0 0 600 540"
-              role="img"
+              role="group"
               aria-label={t.mapTitle}
               className="w-full h-auto block select-none overflow-visible"
             >
@@ -305,7 +296,7 @@ export function WilayaMap({
                       stroke={stroke}
                       strokeWidth={isSelected ? 1.85 : isHovered ? 1.4 : 0.68}
                       strokeLinejoin="round"
-                      tabIndex={0}
+                      tabIndex={wilaya.code === (hoveredCode ?? selected ?? 1) ? 0 : -1}
                       role="button"
                       aria-pressed={isSelected}
                       aria-label={ariaText}
@@ -323,6 +314,13 @@ export function WilayaMap({
                         setHoveredCode((curr) => (curr === wilaya.code ? null : curr))
                       }
                       onKeyDown={(e) => {
+                        if (['ArrowRight','ArrowLeft','ArrowDown','ArrowUp','Home','End'].includes(e.key)) {
+                          e.preventDefault();
+                          const step = e.key==='ArrowDown'||e.key==='ArrowRight'?1:-1;
+                          const next = e.key==='Home'?0:e.key==='End'?wilayas.length-1:(index+step+wilayas.length)%wilayas.length;
+                          const target=e.currentTarget.ownerSVGElement?.querySelector<SVGElement>(`[data-wilaya-code="${wilayas[next].code}"]`);
+                          target?.focus();
+                        }
                         if (e.key === 'Enter' || e.key === ' ') {
                           e.preventDefault();
                           onSelect(wilaya.code);

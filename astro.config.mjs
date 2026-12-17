@@ -6,7 +6,10 @@ export default defineConfig({
   site: process.env.SITE_URL || 'https://mihwar-dz.pages.dev',
   output: 'static',
   trailingSlash: 'always',
-  integrations: [react()],
+  integrations: [react(), { name:'mihwar-islands', hooks:{'astro:config:setup':({addClientDirective})=>{
+    addClientDirective({name:'visible-idle',entrypoint:new URL('./src/lib/visible-idle.js',import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1')});
+    addClientDirective({name:'interaction',entrypoint:new URL('./src/lib/interaction.js',import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1')});
+  }}}],
   vite: { plugins: [tailwindcss()] },
   i18n: {
     locales: ['ar', 'fr'], defaultLocale: 'ar',

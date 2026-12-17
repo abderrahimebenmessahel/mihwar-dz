@@ -4,7 +4,6 @@ import { PageView } from '../components/PageView';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { AppSheet } from '../components/AppSheet';
-import { EmptyState } from '../components/EmptyState';
 import MapIsland from '../components/MapIsland';
 import SearchIsland from '../components/SearchIsland';
 import SheetIsland from '../components/SheetIsland';
@@ -34,10 +33,10 @@ const noop=()=>{};
   <PageView lang={lang} route={view} selectedWilaya={code} apps={APPS}>
     <Header slot="header" lang={lang} route={view as any} alternate={alternate} onToggleLang={noop} onNavigate={noop} onSearchChange={noop} />
     <Footer slot="footer" lang={lang} onNavigateNotFound={noop}/>
-    {(view==='home'||view==='wilaya') && <MapIsland slot="map" lang={lang} selected={code} appCounts={countAppsByWilaya(APPS,WILAYAS)} compact={view==='wilaya'} client:idle/>}
+    {(view==='home'||view==='wilaya') && <MapIsland slot="map" lang={lang} selected={code} appCounts={countAppsByWilaya(APPS,WILAYAS)} compact={view==='wilaya'} client:visible-idle/>}
     {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="search" lang={lang} apps={APPS} home={view==='home'} selectedWilaya={code} client:visible/>}
     {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="filtersUI" lang={lang} apps={APPS} home={view==='home'} selectedWilaya={code} controlsOnly client:visible/>}
     {app && <AppSheet app={app} lang={lang} open standalone onClose={noop}/>}
   </PageView>
-  <SheetIsland apps={APPS} lang={lang} client:idle/>
+  <SheetIsland apps={APPS} lang={lang} client:interaction/>
 </Base>

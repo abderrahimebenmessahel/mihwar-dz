@@ -1,4 +1,9 @@
 import type { App, FilterState, WilayaItem } from '../types/mihwar';
+import { CATEGORIES } from '../data/categories';
+
+export function normalizeSearch(value: string): string {
+  return value.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').trim().toLowerCase();
+}
 
 export function isAppAvailableInWilaya(app: App, wilayaCode: number): boolean {
   if (app.coverage === 'national') {
@@ -30,14 +35,14 @@ export function filterApps(
     wilayas?: WilayaItem[];
   }
 ): App[] {
-  const rawQuery = (options.query ?? '').trim().toLowerCase();
+  const rawQuery = normalizeSearch(options.query ?? '');
   const matchedWilayaCodes =
     rawQuery && options.wilayas
       ? options.wilayas
           .filter(
             (w) =>
-              w.nameAr.toLowerCase().includes(rawQuery) ||
-              w.nameFr.toLowerCase().includes(rawQuery) ||
+              normalizeSearch(w.nameAr).includes(rawQuery) ||
+              normalizeSearch(w.nameFr).includes(rawQuery) ||
               String(w.code).padStart(2, '0') === rawQuery ||
               String(w.code) === rawQuery
           )
@@ -54,18 +59,16 @@ export function filterApps(
     if (options.filters.arabicOnly && app.arabicSupport === 'none') {
       return false;
     }
-    if (options.filters.wilayaOnly && options.selectedWilaya !== null) {
-      if (!isAppAvailableInWilaya(app, options.selectedWilaya)) {
-        return false;
-      }
-    } else if (options.selectedWilaya !== null && !rawQuery && !options.filters.category) {
+    if (options.selectedWilaya !== null) {
       if (!isAppAvailableInWilaya(app, options.selectedWilaya)) {
         return false;
       }
     }
 
     if (rawQuery) {
-      const haystack = [
+      const category = CATEGORIES.find(c=>c.id===app.category);
+      const haystack = normalizeSearch([
+        app.category, category?.labelAr, category?.labelFr,
         app.nameAr,
         app.nameFr,
         app.taglineAr,
@@ -75,8 +78,7 @@ export function filterApps(
         app.whoAr,
         app.whoFr,
       ]
-        .join(' ')
-        .toLowerCase();
+        .join(' '));
 
       const textMatches = haystack.includes(rawQuery);
       const wilayaMatches = matchedWilayaCodes.some((code) => isAppAvailableInWilaya(app, code));
@@ -101,14 +103,14 @@ export function sortWilayaApps(apps: App[], wilayaCode: number | null): App[] {
 }
 
 export function filterWilayasList(wilayas: WilayaItem[], query: string): WilayaItem[] {
-  const q = query.trim().toLowerCase();
+  const q = normalizeSearch(query);
   if (!q) {
     return wilayas;
   }
   return wilayas.filter(
     (w) =>
-      w.nameAr.toLowerCase().includes(q) ||
-      w.nameFr.toLowerCase().includes(q) ||
+      normalizeSearch(w.nameAr).includes(q) ||
+      normalizeSearch(w.nameFr).includes(q) ||
       String(w.code).padStart(2, '0').includes(q) ||
       String(w.code) === q
   );
