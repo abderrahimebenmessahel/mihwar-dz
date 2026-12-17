@@ -130,3 +130,15 @@ Decision: use three.js and R3F only after map interaction, on-demand rendering, 
 
 Decision: publish ten additional bilingual records without changing the evidence model. AADL/BAC remain press; Sakani supports OPGI–AADL login existence, not the different FNPOS host; Edahabia uses the working Poste FAQ for card ordering because the supplied mobile-subscription page redirects to /404. Keep Bawabatic/CASNOS unverified after DNS/TLS failures. Arkami retains its required official_url as citation metadata but no web transaction CTA. Alternative: equate portal access with procedure verification, infer costs/delays, or upgrade press claims; rejected.
 
+## 2026-12-17 — ADR 024: reset product scope to the attached v2 brief
+
+Decision: use `Finalv.md` verbatim as the new `AGENTS.md`, build a static bilingual product directory, and remove the former service, procedure and journey model during P1. The owner-provided AI Studio export is the visual authority; it was moved intact from its nested `docs/design/ai-studio/` location to `design/ai-studio/` before cleanup. The older design report is retained under `docs/history/v1/`.
+Reason: the attached brief explicitly replaces the previous constitution and product definition. The briefs conflict on backend, product model and visual identity, so only the newly attached constitution governs this rebuild.
+Alternatives: preserve the service portal or merge its content model into the product catalogue; rejected because both are explicitly prohibited by the new brief.
+
+## 2026-12-17 — ADR 025: establish immutable original-design baselines first
+
+Decision: capture 36 full-page screenshots from the unmodified export before porting. Store them by locale, screen and viewport; recapture into a temporary directory for verification and never overwrite an existing baseline. Keep the original export's dependency files untouched.
+Reason: the measured comparison needs to distinguish implementation changes from the source UI. `npm install` required `--legacy-peer-deps` because the export resolves Vite 8.4.4 with an optional esbuild peer range that excludes its declared esbuild 0.25; the original production build then passed.
+Alternatives: change the export's package versions or use resized reference screenshots; rejected because either changes the source or weakens the visual contract.
+
