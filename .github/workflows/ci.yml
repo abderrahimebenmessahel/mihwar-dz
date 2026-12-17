@@ -32,7 +32,7 @@ jobs:
         if: always()
         with:
           name: visual-diff
-          path: docs/design/diff/
+          path: design/diff/
           retention-days: 14
   quality:
     runs-on: ubuntu-latest
@@ -49,7 +49,6 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm check
-      - run: pnpm exec wrangler pages functions build --outdir artifacts/worker
       - uses: actions/upload-artifact@v4
         if: always()
         with:
