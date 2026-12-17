@@ -53,6 +53,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
 
   const name = lang === 'fr' ? app.nameFr : app.nameAr;
   const Heading = standalone ? 'h1' : 'h2';
+  const SectionHeading = standalone ? 'h2' : 'h3';
   const tagline = lang === 'fr' ? app.taglineFr : app.taglineAr;
   const description = lang === 'fr' ? app.descriptionFr : app.descriptionAr;
   const who = lang === 'fr' ? app.whoFr : app.whoAr;
@@ -158,27 +159,27 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
           </div>
 
           <section className="space-y-1">
-            <h3 className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
+            <SectionHeading className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
               {t.sheetWhatItDoes}:
-            </h3>
+            </SectionHeading>
             <p className="text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed">
               {description}
             </p>
           </section>
 
           <section className="space-y-1 pt-3 border-t border-[var(--border-hairline)]">
-            <h3 className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
+            <SectionHeading className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
               {t.sheetWhoFor}:
-            </h3>
+            </SectionHeading>
             <p className="text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed">
               {who}
             </p>
           </section>
 
           <section className="space-y-1 pt-3 border-t border-[var(--border-hairline)]">
-            <h3 className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
+            <SectionHeading className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
               {t.sheetHowToStart}:
-            </h3>
+            </SectionHeading>
             <p className="text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed">
               {howToStart}
             </p>

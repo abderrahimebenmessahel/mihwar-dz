@@ -106,7 +106,7 @@ export function Header({
 
             <a
               href={alternate ?? (lang === "ar" ? "/fr/" : "/")}
-              aria-label={t.langToggleAria}
+              aria-label={`العربية / FR — ${t.langToggleAria}`}
               className="min-h-[34px] p-1 rounded-[var(--radius-pill)] border border-[var(--border-hairline)] bg-white/[0.06] hover:border-[var(--border-subtle)] inline-flex items-center gap-0.5 text-[length:var(--text-xs)] font-semibold whitespace-nowrap shrink-0 transition-all active:scale-[0.96] cursor-pointer"
             >
               <span

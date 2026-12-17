@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-17",
+  "releaseEligible": false,
+  "products": 12,
+  "backlogged": 18,
+  "failedVisual": 34,
+  "perScreen": [
+    {
+      "screen": "home",
+      "desktop": 9.2181,
+      "mobile": 23.7629
+    },
+    {
+      "screen": "wilaya",
+      "desktop": 34.6184,
+      "mobile": 38.5514
+    },
+    {
+      "screen": "all-apps",
+      "desktop": 36.4275,
+      "mobile": 45.371
+    },
+    {
+      "screen": "app-sheet",
+      "desktop": 12.2255,
+      "mobile": 26.8169
+    },
+    {
+      "screen": "empty-state",
+      "desktop": 2.2061,
+      "mobile": 16.1564
+    },
+    {
+      "screen": "404",
+      "desktop": 1.4863,
+      "mobile": 3.9813
+    }
+  ],
+  "lighthouse": [
+    {
+      "route": "/",
+      "status": 200,
+      "performance": 65,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/wilaya/31/",
+      "status": 200,
+      "performance": 64,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/app/baridimob/",
+      "status": 404,
+      "result": "unpublished"
+    },
+    {
+      "route": "/fr/",
+      "status": 200,
+      "performance": 79,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/fr/wilaya/31/",
+      "status": 200,
+      "performance": 76,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/fr/app/baridimob/",
+      "status": 404,
+      "result": "unpublished"
+    },
+    {
+      "route": "/app/cnas/",
+      "status": 200,
+      "performance": 73,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/fr/app/cnas/",
+      "status": 200,
+      "performance": 94,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  ],
+  "js": [
+    {
+      "lang": "ar",
+      "gzipKiB": 93.23
+    },
+    {
+      "lang": "fr",
+      "gzipKiB": 93.23
+    }
+  ]
+}

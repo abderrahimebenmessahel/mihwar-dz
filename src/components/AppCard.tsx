@@ -59,7 +59,8 @@ export function AppCard({
 
   const isFree = app.cost === 'free';
   const dir = lang === 'fr' ? 'ltr' : 'rtl';
-  const toneClass = BRAND_TONE[app.category] ?? BRAND_TONE.civic;
+  const toneCategory=({money:'finance',social:'health',work:'commerce',market:'commerce',documents:'civic',reference:'civic',safety:'civic'} as Record<string,string>)[app.category]??app.category;
+  const toneClass = BRAND_TONE[toneCategory] ?? BRAND_TONE.civic;
   const downloadUrl = app.androidUrl ?? app.iosUrl;
 
   if (variant === 'compact') {
@@ -99,9 +100,9 @@ export function AppCard({
               <CategoryGlyph name={categoryObj?.icon ?? 'compass'} className="w-5 h-5" />
             </div>
             <div className="min-w-0 flex-1">
-              <h3 className="text-[length:var(--text-h3)] font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-bright)] transition-colors">
+              <h2 className="text-[length:var(--text-h3)] font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-bright)] transition-colors">
                 {primaryTitle}
-              </h3>
+              </h2>
               <p className="mt-0.5 text-[length:var(--text-xs)] text-[var(--text-secondary)] line-clamp-1">
                 {tagline}
               </p>

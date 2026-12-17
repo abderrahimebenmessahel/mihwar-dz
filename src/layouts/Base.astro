@@ -2,6 +2,10 @@
 import '../index.css';
 import '../styles/fonts.css';
 import '../styles/accessibility.css';
+import arabicBody from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
+import arabicHeading from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-700-normal.woff2?url';
+import frenchBody from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-400-normal.woff2?url';
+import frenchHeading from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2?url';
 interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; category?: string; items?: {name:string;url:string}[]; }
 const {lang,title,description,path,category='directory',items}=Astro.props;
 const canonical=new URL(path,Astro.site);
@@ -16,6 +20,8 @@ const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwa
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#080416" />
+    <link rel="preload" href={lang==='ar'?arabicBody:frenchBody} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={lang==='ar'?arabicHeading:frenchHeading} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href={lang==='fr'?'/manifest-fr.webmanifest':'/manifest.webmanifest'} />
     <link rel="canonical" href={canonical} />

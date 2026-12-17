@@ -1,0 +1,67 @@
+{
+  "throttling": {
+    "rttMs": 300,
+    "throughputKbps": 700,
+    "cpuSlowdownMultiplier": 4
+  },
+  "rows": [
+    {
+      "route": "/",
+      "status": 200,
+      "performance": 65,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/wilaya/31/",
+      "status": 200,
+      "performance": 64,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/app/baridimob/",
+      "status": 404,
+      "result": "unpublished"
+    },
+    {
+      "route": "/fr/",
+      "status": 200,
+      "performance": 79,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/fr/wilaya/31/",
+      "status": 200,
+      "performance": 76,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/fr/app/baridimob/",
+      "status": 404,
+      "result": "unpublished"
+    },
+    {
+      "route": "/app/cnas/",
+      "status": 200,
+      "performance": 73,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    {
+      "route": "/fr/app/cnas/",
+      "status": 200,
+      "performance": 94,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  ]
+}

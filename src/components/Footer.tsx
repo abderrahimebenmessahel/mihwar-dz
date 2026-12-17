@@ -16,9 +16,12 @@ export function Footer({ lang, onNavigateNotFound }: FooterProps) {
         className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent"
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-24 md:pb-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[length:var(--text-sm)] text-[var(--text-secondary)]">
-        <p className="max-w-3xl leading-[var(--leading-body-ar)] text-[var(--text-secondary)]">
-          {t.footerDisclaimer}
-        </p>
+        <div className="max-w-3xl leading-[var(--leading-body-ar)] text-[var(--text-secondary)]">
+          <p>{t.footerDisclaimer}</p>
+          <p data-link-context="attribution" className="text-[length:var(--text-xs)] text-[var(--text-secondary)]">
+            {lang==='fr'?'Carte : © contributeurs ':'الخريطة: © مساهمو '}<a href="https://www.openstreetmap.org/copyright" data-link-tier="attribution" rel="noopener noreferrer" className="underline">OpenStreetMap</a>{' · '}<a href="https://opendatacommons.org/licenses/odbl/1-0/" data-link-tier="attribution" rel="noopener noreferrer" className="underline">ODbL</a>
+          </p>
+        </div>
         <a
           href={`https://github.com/abderrahimebenmessahel/mihwar-dz/issues/new?title=${encodeURIComponent(lang==='fr'?'Correction du répertoire':'تصحيح الدليل')}&body=${encodeURIComponent(lang==='fr'?'Produit concerné :\nCorrection proposée :\nSource officielle :\nN’incluez aucune donnée personnelle.':'المنتج المعني:\nالتصحيح المقترح:\nالمصدر الرسمي:\nلا تذكر بيانات شخصية.')}`}
           data-link-tier="feedback" rel="noopener noreferrer"
@@ -28,9 +31,6 @@ export function Footer({ lang, onNavigateNotFound }: FooterProps) {
           {lang==='fr'?'Signaler une correction':'اقتراح تصحيح'}
         </a>
       </div>
-      <p data-link-context="attribution" className="max-w-7xl mx-auto px-4 sm:px-6 pb-24 md:pb-8 text-[length:var(--text-xs)] text-[var(--text-secondary)]">
-        {lang==='fr'?'Carte : © contributeurs ':'الخريطة: © مساهمو '}<a href="https://www.openstreetmap.org/copyright" data-link-tier="attribution" rel="noopener noreferrer" className="underline">OpenStreetMap</a>{' · '}<a href="https://opendatacommons.org/licenses/odbl/1-0/" data-link-tier="attribution" rel="noopener noreferrer" className="underline">ODbL</a>
-      </p>
     </footer>
   );
 }

@@ -17,7 +17,6 @@ export function CategoryRail({
   return (
     <div
       className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3"
-      role="list"
     >
       {categories.map((cat) => {
         const isActive = selectedId === cat.id;
@@ -28,7 +27,7 @@ export function CategoryRail({
             key={cat.id}
             href={`${lang === "fr" ? "/fr" : ""}/apps/?category=${cat.id}`}
             
-            aria-pressed={isActive}
+            aria-current={isActive?'page':undefined}
             className={`group surface-glass-interactive min-h-[88px] sm:min-h-[96px] p-3 sm:p-3.5 rounded-[var(--radius-md)] border flex flex-col items-center justify-center gap-2.5 text-center hover:-translate-y-1 cursor-pointer ${
               isActive
                 ? 'bg-[image:var(--gradient-cta)] border-transparent text-[var(--text-on-accent)] shadow-[var(--glow-button)]'

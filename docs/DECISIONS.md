@@ -169,3 +169,11 @@ GET search forms and the complete catalogue remain available without JavaScript,
 Use vite-plugin-pwa's Workbox manifest injector after Astro's static build. The project service worker caches local assets and the bilingual catalogue shell, uses network-first HTML, retains the last 20 page responses and removes prior versions on activation. A never-visited page gets the designed offline fallback after installation. A first-ever visit to the origin while offline cannot work: no browser has downloaded a service worker yet. No claim of that impossible cold start is made.
 
 The required feedback link conflicts with the three listed tiers, which omit GitHub. Add a fourth `feedback` tier, restricted in code to this repository's exact `/issues/new` path, derived from the existing Git remote. This is an explicit narrow allowlist exception for the required feedback channel. OSM/ODbL footer credit replaces the export's missing attribution and adds visible text, counted in the final visual report.
+
+## 2026-12-17 — ADR 031: verification corrections
+
+Replace link-only `aria-pressed` with `aria-current`, fix category navigation semantics, include the visible language labels in the accessible name, and keep heading levels sequential. These corrections preserve styling. The final source token and main stylesheets still match the export. All 69 `wilaya-01` through `wilaya-69` path strings in the authoritative SVG are present unchanged in the port's geometry file; GeoJSON also contains 69 features, but no independent survey of boundary accuracy is claimed.
+
+Inline generated CSS to remove a blocking request, disable Vite's inline font data and import only the Arabic/Latin subsets used by the bilingual UI. Families and weights are unchanged; source font files are neither modified nor subsetted. Lighthouse uses mobile simulation with 300ms RTT, 700 Kbit/s throughput and 4× CPU slowdown. Persist failures rather than substituting an easier profile.
+
+Wrangler `whoami` returned unauthenticated. P8 therefore stops at configuration and instructions, as the brief requires. GitHub is authenticated, but no release merge or tag is authorized by a failing release gate. The review branch may be pushed with its explicit release hold.

@@ -161,7 +161,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
                     <a
                       key={quickCode}
                       href={`${prefix}/wilaya/${String(quickCode).padStart(2,"0")}/`}
-                      aria-pressed={isSel}
+                      aria-current={isSel?'page':undefined}
                       className={`min-h-[32px] px-2.5 py-1 rounded-[var(--radius-pill)] border text-[11px] font-semibold transition-all duration-200 active:scale-95 cursor-pointer ${
                         isSel
                           ? 'bg-[image:var(--gradient-cta)] border-transparent text-white shadow-[var(--glow-button)]'

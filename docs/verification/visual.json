@@ -1,0 +1,338 @@
+[
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "1440x900",
+    "diffPercent": 8.5079,
+    "expectedHeight": 1652,
+    "actualHeight": 1762,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "1440x900",
+    "diffPercent": 32.9373,
+    "expectedHeight": 4235,
+    "actualHeight": 2901,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "1440x900",
+    "diffPercent": 33.502,
+    "expectedHeight": 2448,
+    "actualHeight": 1686,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "1440x900",
+    "diffPercent": 11.0444,
+    "expectedHeight": 1652,
+    "actualHeight": 1762,
+    "limit": 1,
+    "baselineProduct": "baridimob",
+    "actualProduct": "cnas-elhanaa"
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "1440x900",
+    "diffPercent": 1.441,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "1440x900",
+    "diffPercent": 0.9725,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "768x1024",
+    "diffPercent": 8.258,
+    "expectedHeight": 2009,
+    "actualHeight": 2139,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "768x1024",
+    "diffPercent": 29.9097,
+    "expectedHeight": 4830,
+    "actualHeight": 3496,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "768x1024",
+    "diffPercent": 41.61,
+    "expectedHeight": 2433,
+    "actualHeight": 1725,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "768x1024",
+    "diffPercent": 12.1233,
+    "expectedHeight": 2009,
+    "actualHeight": 2139,
+    "limit": 1.75,
+    "baselineProduct": "baridimob",
+    "actualProduct": "cnas-elhanaa"
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "768x1024",
+    "diffPercent": 1.8452,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "768x1024",
+    "diffPercent": 1.1909,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "390x844",
+    "diffPercent": 23.7629,
+    "expectedHeight": 1819,
+    "actualHeight": 2094,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "390x844",
+    "diffPercent": 38.5514,
+    "expectedHeight": 4652,
+    "actualHeight": 3455,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "390x844",
+    "diffPercent": 45.371,
+    "expectedHeight": 4335,
+    "actualHeight": 2983,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "390x844",
+    "diffPercent": 26.8169,
+    "expectedHeight": 1819,
+    "actualHeight": 2094,
+    "limit": 2.5,
+    "baselineProduct": "baridimob",
+    "actualProduct": "cnas-elhanaa"
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "390x844",
+    "diffPercent": 16.1564,
+    "expectedHeight": 930,
+    "actualHeight": 996,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "390x844",
+    "diffPercent": 2.5152,
+    "expectedHeight": 844,
+    "actualHeight": 844,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "1440x900",
+    "diffPercent": 9.2181,
+    "expectedHeight": 1678,
+    "actualHeight": 1807,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "1440x900",
+    "diffPercent": 34.6184,
+    "expectedHeight": 4111,
+    "actualHeight": 2869,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "1440x900",
+    "diffPercent": 36.4275,
+    "expectedHeight": 2379,
+    "actualHeight": 1691,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "1440x900",
+    "diffPercent": 12.2255,
+    "expectedHeight": 1678,
+    "actualHeight": 1807,
+    "limit": 1,
+    "baselineProduct": "baridimob",
+    "actualProduct": "cnas-elhanaa"
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "1440x900",
+    "diffPercent": 2.2061,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "1440x900",
+    "diffPercent": 1.4863,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "768x1024",
+    "diffPercent": 9.9806,
+    "expectedHeight": 2130,
+    "actualHeight": 2217,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "768x1024",
+    "diffPercent": 31.0579,
+    "expectedHeight": 4730,
+    "actualHeight": 3440,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "768x1024",
+    "diffPercent": 33.4126,
+    "expectedHeight": 3045,
+    "actualHeight": 2460,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "768x1024",
+    "diffPercent": 14.5732,
+    "expectedHeight": 2130,
+    "actualHeight": 2217,
+    "limit": 1.75,
+    "baselineProduct": "baridimob",
+    "actualProduct": "cnas-elhanaa"
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "768x1024",
+    "diffPercent": 3.0613,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "768x1024",
+    "diffPercent": 2.056,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "390x844",
+    "diffPercent": 16.2249,
+    "expectedHeight": 1906,
+    "actualHeight": 2153,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "390x844",
+    "diffPercent": 31.0987,
+    "expectedHeight": 5447,
+    "actualHeight": 4623,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "390x844",
+    "diffPercent": 37.3303,
+    "expectedHeight": 5168,
+    "actualHeight": 4038,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "390x844",
+    "diffPercent": 25.1317,
+    "expectedHeight": 1906,
+    "actualHeight": 2153,
+    "limit": 2.5,
+    "baselineProduct": "baridimob",
+    "actualProduct": "cnas-elhanaa"
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "390x844",
+    "diffPercent": 5.5984,
+    "expectedHeight": 1014,
+    "actualHeight": 1034,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "390x844",
+    "diffPercent": 3.9813,
+    "expectedHeight": 844,
+    "actualHeight": 844,
+    "limit": 2.5
+  }
+]

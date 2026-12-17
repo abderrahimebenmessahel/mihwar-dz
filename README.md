@@ -12,7 +12,7 @@ Mihwar DZ est un répertoire indépendant de produits numériques algériens. Ch
 
 ## English (development)
 
-Static Astro 5, TypeScript, Tailwind CSS v4 and React islands. Bilingual product records are YAML validated with Zod. Search uses a static index. Hosting target: Cloudflare Pages free tier.
+Static Astro 5, TypeScript, Tailwind CSS v4 and React islands. The 12 evidenced bilingual records in `content/apps.json` are validated with Zod; 18 seeds remain unpublished in `docs/BACKLOG.md`. Search filters the static catalogue in the browser. Hosting target: Cloudflare Pages free tier. Release status and unmet requirements are in `docs/VERIFICATION.md`; no v2 release is claimed until its gates pass.
 
 ```sh
 pnpm install --frozen-lockfile

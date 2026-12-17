@@ -6,17 +6,19 @@ import pixelmatch from 'pixelmatch';
 import { PNG } from 'pngjs';
 
 const run=(file,args)=>new Promise((resolve,reject)=>{const child=spawn(file,args,{stdio:'inherit',shell:process.platform==='win32'});child.on('exit',code=>code?reject(new Error(`${file} exited ${code}`)):resolve());});
-if(!process.argv.includes('--no-build')) await run('pnpm',['exec','astro','build']);
+if(!process.argv.includes('--no-build')) await run('pnpm',['build']);
 const server=spawn(process.execPath,['node_modules/astro/astro.js','preview','--host','127.0.0.1','--port','4322'],{stdio:['ignore','pipe','pipe']});
 await new Promise((resolve,reject)=>{server.stdout.on('data',data=>{if(data.toString().includes('4322'))resolve();});server.on('exit',code=>reject(new Error(`Preview exited ${code}`)));});
 const browser=await chromium.launch();
 const output='design/diff';
 const rows=[];
+const products=JSON.parse(await fs.readFile('content/apps.json','utf8'));
+const sheetSlug=products.some(a=>a.id==='baridimob')?'baridimob':'cnas-elhanaa';
 try {
   for(const lang of ['ar','fr']) for(const [width,height] of [[1440,900],[768,1024],[390,844]]) {
-    const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1});
+    const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1,serviceWorkers:'block'});
     for(const screen of ['home','wilaya','all-apps','app-sheet','empty-state','404']) {
-      const route={home:'',wilaya:'wilaya/31/','all-apps':'apps/','app-sheet':'?app=baridimob','empty-state':'apps/','404':'404/'}[screen];
+      const route={home:'',wilaya:'wilaya/31/','all-apps':'apps/','app-sheet':`?app=${sheetSlug}`,'empty-state':'apps/','404':'404/'}[screen];
       await page.goto(`http://127.0.0.1:4322/${lang==='fr'?'fr/':''}${route}`,{waitUntil:'networkidle'});
       await page.evaluate(()=>document.fonts.ready);
       if(screen==='app-sheet') await page.getByRole('dialog').waitFor();
@@ -34,7 +36,7 @@ try {
       const count=pixelmatch(pad(expected).data,pad(actual).data,diff.data,w,h,{threshold:0.1,includeAA:true});
       const diffPath=path.join(output,relative);
       await fs.mkdir(path.dirname(diffPath),{recursive:true});await fs.writeFile(diffPath,PNG.sync.write(diff));
-      rows.push({lang,screen,viewport:`${width}x${height}`,diffPercent:Number((100*count/(w*h)).toFixed(4)),expectedHeight:expected.height,actualHeight:actual.height,limit:width===390?2.5:width===768?1.75:1});
+      rows.push({lang,screen,viewport:`${width}x${height}`,diffPercent:Number((100*count/(w*h)).toFixed(4)),expectedHeight:expected.height,actualHeight:actual.height,limit:width===390?2.5:width===768?1.75:1,...(screen==='app-sheet'?{baselineProduct:'baridimob',actualProduct:sheetSlug}: {})});
     }
     await page.close();
   }

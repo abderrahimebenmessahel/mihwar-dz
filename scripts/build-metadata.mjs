@@ -6,6 +6,7 @@ const apps=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
 fs.writeFileSync('dist/catalogue.json',JSON.stringify(apps));
 // Cloudflare Pages recognizes this file as the static error document.
 fs.copyFileSync('dist/404/index.html','dist/404.html');
+fs.mkdirSync('dist/maps',{recursive:true});fs.copyFileSync('design/ai-studio/public/maps/wilayas-69.svg','dist/maps/wilayas-69.svg');
 const origin=process.env.SITE_URL||'https://mihwar-dz.pages.dev';
 const routes=files('dist').filter(file=>file.endsWith('index.html')).map(file=>'/'+path.relative('dist',file).replaceAll(path.sep,'/').replace(/index.html$/,'')).filter(route=>!/(404|offline)\//.test(route));
 const xml=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
