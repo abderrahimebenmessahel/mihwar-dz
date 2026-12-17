@@ -142,3 +142,6 @@ Decision: capture 36 full-page screenshots from the unmodified export before por
 Reason: the measured comparison needs to distinguish implementation changes from the source UI. `npm install` required `--legacy-peer-deps` because the export resolves Vite 8.4.4 with an optional esbuild peer range that excludes its declared esbuild 0.25; the original production build then passed.
 Alternatives: change the export's package versions or use resized reference screenshots; rejected because either changes the source or weakens the visual contract.
 
+
+## 2026-12-17 ? ADR 026: P1 static reset
+Removed the former service, provider, journey, report API, Worker and database models. Historical documents remain under docs/history/v1. The design source and immutable captures remain; export-only metadata, duplicate styles and reference assets were removed. P2 temporarily uses the source demo data solely to measure the port, and P3 must replace it before release.

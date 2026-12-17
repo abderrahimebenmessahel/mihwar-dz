@@ -1,8 +1,0 @@
----
-import JourneyPage from '../../components/JourneyPage.astro';
-import { loadContent } from '../../lib/content.mjs';
-import { loadJourneys } from '../../lib/journeys.mjs';
-export function getStaticPaths() { const journeys = loadJourneys(loadContent().published.map(s => s.id)); return journeys.map(j => ({ params: { journey: j.id } })); }
-const { journey } = Astro.params;
----
-<JourneyPage locale="ar" journeyId={journey} />

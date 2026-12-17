@@ -1,9 +1,17 @@
-# Data model
+# Product data model
 
-Service YAML is validated by strict Zod schemas. Immutable ASCII IDs match filenames; scope, family, wilayas and providers are checked across collections. Arabic is required and French can be pending only with an explicit flag and visible fallback notice.
+One YAML file under `content/apps/` represents one product. Its stable ASCII `id` is not reused. The same record contains Arabic and French content.
 
-`evidence_level`: official_page, official_statement, press or unverified. `evidence[]`: URL, publisher, observed publication date (nullable), short quotation, claim and source level. Multiple claim levels render separately, particularly 12S acceptance versus availability. Unknown costs remain null; editorial prerequisites state uncertainty.
+Required fields:
 
-`link_checked_at` is the last successful HTTP observation, nullable. `link_status` is live, redirect, unknown or broken. `reviewed_at` is a human editorial review date, null until a human records a review. Status is derived: unverified => draft; evidenced => published; evidenced with broken link => published_with_notice. Neither link failures nor age remove evidence-backed content.
+- `id`, `category`, and `owner` (`government`, `public_enterprise`, or `private`).
+- `coverage`: `national` or a list of two-digit wilaya codes supported by a source.
+- `platforms`: any confirmed values from `web`, `android`, `ios`, and `ussd`.
+- `cost`: `free`, `freemium`, or `paid`, supported by a source; never infer a price from a working link.
+- `arabicSupport`: `full`, `partial`, or `none`, based on the product interface or an official source.
+- `links`: CTA URLs with a `kind` such as `web`, `android`, or `ios`; each must use the service allowlist tier.
+- `sources`: URLs actually opened to support factual claims, with a tier and short claim description.
+- `lastChecked`: ISO date when the source was fetched.
+- `i18n.ar` and `i18n.fr`, each with `name`, `tagline`, `description`, `who`, and `howToStart`.
 
-All 23 seed records are retained. The three host tiers govern rendered CTAs, citations and attribution. Data coordinates are boundary bounding-box centres, not office locations. Codes 01–69 are unique and stable.
+The build validates IDs, enums, translations, URLs, wilaya references, date shape, and all source/CTA host tiers with Zod and custom checks. Editorial copy stays neutral and concise. There are no fee, delay, legal-validity, evidence-level, provider, prerequisite or journey fields.
