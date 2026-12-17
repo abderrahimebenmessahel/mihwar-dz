@@ -25,7 +25,8 @@ export default function SearchIsland({ lang, apps, home = false, selectedWilaya 
   ];
   useEffect(()=>{
     const params = new URLSearchParams(location.search);
-    setQuery(params.get('q') ?? '');
+    const typed=document.querySelector<HTMLInputElement>('#mihwar-global-search')?.value;
+    setQuery(typed || params.get('q') || '');
     setFilters({category:params.get('category'),freeOnly:params.has('free'),arabicOnly:params.has('arabic'),wilayaOnly:params.has('wilaya')});
     const code=Number(params.get('wilaya'));
     if(code>=1&&code<=69) setFilterWilaya(code);

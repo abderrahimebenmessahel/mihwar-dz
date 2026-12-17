@@ -38,3 +38,6 @@ aps.dz
 joradp.dz
 lnr-dz.com
 horizons.dz
+
+[feedback]
+github.com

@@ -4,6 +4,7 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
     await page.goto(`${prefix}/apps/`);
     await expect(page.locator('html')).toHaveAttribute('dir',lang==='ar'?'rtl':'ltr');
     const search=page.locator('#mihwar-global-search');
+    await search.locator('xpath=ancestor::astro-island').evaluate(async el=>{if(!el.hasAttribute('ssr'))return;await new Promise(resolve=>el.addEventListener('astro:hydrate',resolve,{once:true}));});
     await search.fill('CNAS');
     await expect(page.locator('[data-results] article:visible')).toHaveCount(3);
     await search.press('ArrowDown');

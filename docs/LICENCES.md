@@ -1,5 +1,13 @@
-# Licence scope
+# Shipped dependency licences
 
-Application code is MIT (`LICENSE`). Original editorial content is CC-BY-4.0 (`CONTENT-LICENSE`). OSM-derived boundaries retain ODbL attribution in `data/GEODATA-LICENSE.md` and in the visible site footer.
+Scope: browser modules captured from the Vite client bundle and the three self-hosted font packages. Build/test tools are exempt; none of their executables ship. Code is MIT; original editorial text CC-BY-4.0; OSM-derived geometry ODbL with visible footer attribution. The service worker is project code; Workbox injects a static manifest but no Workbox runtime is shipped. Notices are served under /licences/.
 
-Production-distributed dependencies and assets must use MIT, Apache-2.0, ISC or OFL-compatible terms. Astro, Vite, TypeScript, test runners, Playwright, Lighthouse, image generation and other build/test-only tools are not copied into production output; their licence scope is recorded separately from shipped browser assets. The licence audit checks the generated bundle and local fonts, not only direct package manifests.
+| Package | Version | Licence |
+|---|---|---|
+| @astrojs/react | 4.4.2 | MIT |
+| @fontsource/ibm-plex-sans-arabic | 5.3.1 | OFL-1.1 |
+| @fontsource/jetbrains-mono | 5.3.1 | OFL-1.1 |
+| @fontsource/plus-jakarta-sans | 5.3.1 | OFL-1.1 |
+| react | 19.3.1 | MIT |
+| react-dom | 19.3.1 | MIT |
+| scheduler | 0.28.0 | MIT |

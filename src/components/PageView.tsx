@@ -31,9 +31,9 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
 {header}
 
       <main id="main" className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-7">
-        {route === 'not-found' && (
+        {(route === 'not-found'||route==='offline') && (
           <section className="max-w-2xl mx-auto py-8">
-            <EmptyState kind="error" lang={lang} onAction={navigateHome} />
+            <EmptyState kind={route==='offline'?'offline':'error'} lang={lang} onAction={navigateHome} />
           </section>
         )}
 

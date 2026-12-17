@@ -163,3 +163,9 @@ Remove the unsupported popularity claim from the featured row. These copy correc
 The map emits the SVG poster and a native details disclosure containing 69 real wilaya links at build time. Its island hydrates only after intersection and idle. The sheet loads on the first card activation or an explicit `?app=` deep link. Search islands hydrate when visible. Mobile navigation is static links, so it requires no hydration. Arabic normalization removes hamza and vowel marks; French normalization removes accents. A selected wilaya remains a constraint across all searches.
 
 GET search forms and the complete catalogue remain available without JavaScript, as permitted by P4's GET-form minimum. Arbitrary query filtering requires JavaScript on this static-only deployment; without it visitors can use browser Find. No server-rendered query filtering is claimed. Native wilaya links and product pages work without JavaScript.
+
+## 2026-12-17 — ADR 030: offline lifecycle and footer requirements
+
+Use vite-plugin-pwa's Workbox manifest injector after Astro's static build. The project service worker caches local assets and the bilingual catalogue shell, uses network-first HTML, retains the last 20 page responses and removes prior versions on activation. A never-visited page gets the designed offline fallback after installation. A first-ever visit to the origin while offline cannot work: no browser has downloaded a service worker yet. No claim of that impossible cold start is made.
+
+The required feedback link conflicts with the three listed tiers, which omit GitHub. Add a fourth `feedback` tier, restricted in code to this repository's exact `/issues/new` path, derived from the existing Git remote. This is an explicit narrow allowlist exception for the required feedback channel. OSM/ODbL footer credit replaces the export's missing attribution and adds visible text, counted in the final visual report.

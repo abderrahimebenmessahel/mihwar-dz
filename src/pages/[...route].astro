@@ -16,7 +16,7 @@ import type { Lang } from '../types/mihwar';
 export function getStaticPaths() {
   return (['ar','fr'] as const).flatMap(lang=>{
     const prefix=lang==='fr'?'fr/':'';
-    const routes=[['','home'],['apps','search'],['search','search'],['404','not-found'],...WILAYAS.map(w=>[`wilaya/${String(w.code).padStart(2,'0')}`,'wilaya']),...APPS.map(a=>[`app/${a.id}`,'product'])];
+    const routes=[['','home'],['apps','search'],['search','search'],['404','not-found'],['offline','offline'],...WILAYAS.map(w=>[`wilaya/${String(w.code).padStart(2,'0')}`,'wilaya']),...APPS.map(a=>[`app/${a.id}`,'product'])];
     return routes.map(([path,view])=>({params:{route:(prefix+path)||undefined},props:{lang,view,code:path.startsWith('wilaya/')?Number(path.split('/')[1]):null,slug:path.startsWith('app/')?path.split('/')[1]:null}}));
   });
 }
@@ -24,12 +24,12 @@ const {lang,view,code,slug}=Astro.props as {lang:Lang;view:string;code:number|nu
 const t=STRINGS[lang];
 const app=APPS.find(a=>a.id===slug);
 const title=app?(lang==='fr'?app.nameFr:app.nameAr):view==='wilaya'?t.wilayaViewTitle(lang==='fr'?WILAYAS[code!-1].nameFr:WILAYAS[code!-1].nameAr,code!):view==='search'?t.resultsTitle:view==='not-found'?t.emptyErrorTitle:t.heroTitle;
-const description=app?(lang==='fr'?app.descriptionFr:app.descriptionAr):t.heroSubtitle;
+const description=app?(lang==='fr'?app.descriptionFr:app.descriptionAr):view==='wilaya'?`${title}. ${t.wilayaNationalNote}`:t.heroSubtitle;
 const path=Astro.url.pathname;
 const alternate=lang==='ar'?'/fr'+path:path.replace(/^\/fr/,'');
 const noop=()=>{};
 ---
-<Base lang={lang} title={title} description={description} path={path}>
+<Base lang={lang} title={title} description={description} path={path} category={app?.category} items={view==='search'?APPS.map(a=>({name:lang==='fr'?a.nameFr:a.nameAr,url:`${lang==='fr'?'/fr':''}/app/${a.id}/` })):undefined}>
   <PageView lang={lang} route={view} selectedWilaya={code} apps={APPS}>
     <Header slot="header" lang={lang} route={view as any} alternate={alternate} onToggleLang={noop} onNavigate={noop} onSearchChange={noop} />
     <Footer slot="footer" lang={lang} onNavigateNotFound={noop}/>
