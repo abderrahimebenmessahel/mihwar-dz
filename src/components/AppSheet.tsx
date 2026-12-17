@@ -75,7 +75,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
     app.coverage === 'national'
       ? t.sheetCoverageNational
       : t.sheetCoverageLocal(app.coverage.length);
-  const howToStart = app.needsAccount ? t.sheetStartNeedsAccount : t.sheetStartOpen;
+  const howToStart = lang === 'fr' ? app.howToStartFr : app.howToStartAr;
   const downloadUrl = app.androidUrl ?? app.iosUrl;
   const downloadButtonLabel = mobilePlatforms
     ? `${t.sheetDownloadApp} (${mobilePlatforms})`
@@ -128,14 +128,14 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={onClose}
+          <a
+            href={`${lang==='fr'?'/fr':''}/apps/`}
+            onClick={e=>{if(!standalone){e.preventDefault();onClose();}}}
             aria-label={t.sheetClose}
             className="min-w-[38px] min-h-[38px] inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-hairline)] bg-white/[0.07] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-white/[0.14] hover:border-[var(--border-accent)] shrink-0 transition-all active:scale-95 cursor-pointer"
           >
             <CloseIcon className="w-4 h-4" />
-          </button>
+          </a>
         </div>
 
         {/* Scrollable Editorial Details */}
@@ -184,6 +184,9 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
             <p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
               {coverageLabel}
             </p>
+            <p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
+              {lang==='fr'?'Page publique consultée le ':'آخر فحص للصفحة العامة: '}{new Intl.DateTimeFormat(lang==='fr'?'fr-DZ':'ar-DZ-u-nu-latn',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(app.lastChecked+'T00:00:00Z'))}
+            </p>
           </section>
         </div>
 
@@ -192,7 +195,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
           {downloadUrl && (
             <a
               href={downloadUrl}
-              target="_blank"
+              data-link-tier="service" target="_blank"
               rel="noopener noreferrer"
               className="w-full min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] bg-[image:var(--gradient-cta)] hover:bg-[image:var(--gradient-cta-hover)] shadow-[var(--glow-button)] text-[var(--text-on-accent)] text-[length:var(--text-sm)] font-semibold inline-flex items-center justify-center gap-2 whitespace-nowrap transition-all"
             >
@@ -204,7 +207,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
           {app.webUrl && (
             <a
               href={app.webUrl}
-              target="_blank"
+              data-link-tier="service" target="_blank"
               rel="noopener noreferrer"
               className={`w-full min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] border text-[length:var(--text-sm)] font-semibold inline-flex items-center justify-center gap-2 whitespace-nowrap transition-all ${
                 downloadUrl

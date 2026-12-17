@@ -14,7 +14,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
   const dir = lang === 'fr' ? 'ltr' : 'rtl';
   const t = STRINGS[lang];
   const activeWilayaInfo = selectedWilaya === null ? null : WILAYA_BY_CODE[selectedWilaya];
-  const mostUsedApps = ['baridimob','elhanaa','yassir','my-idoom','progres'].map(id=>APPS.find(a=>a.id===id)).filter((a): a is App=>!!a);
+  const mostUsedApps = ['cnas-elhanaa','algerie-telecom','dzds-portal','aadl','progres'].map(id=>APPS.find(a=>a.id===id)).filter((a): a is App=>!!a);
   const searchResults = APPS;
   const wilayaApps = sortWilayaApps(APPS.filter(a=>selectedWilaya===null || isAppAvailableInWilaya(a,selectedWilaya)),selectedWilaya);
   const filters = {category:null,freeOnly:false,arabicOnly:false,wilayaOnly:false};

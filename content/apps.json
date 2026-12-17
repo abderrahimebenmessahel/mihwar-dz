@@ -1,0 +1,338 @@
+[
+  {
+    "id": "dzds-portal",
+    "category": "documents",
+    "owner": "government",
+    "arabicSupport": "full",
+    "nameAr": "البوابة الوطنية للخدمات الرقمية",
+    "nameFr": "Portail national des services numériques",
+    "taglineAr": "البحث عن المنصات الحكومية حسب القطاع",
+    "taglineFr": "Rechercher les plateformes publiques par secteur",
+    "descriptionAr": "تجد في البوابة روابط المنصات الحكومية مرتبة حسب القطاع والفئة. يشمل الوصف هنا التصفح العام المتاح دون دفع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez des liens vers les plateformes publiques classés par secteur et public. Cette fiche décrit la consultation publique accessible sans paiement. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن نقطة دخول إلى المنصات الحكومية.",
+    "whoFr": "Pour vous si vous cherchez un point d’entrée vers les plateformes publiques.",
+    "howToStartAr": "افتح البوابة واختر القطاع أو استخدم البحث.",
+    "howToStartFr": "Ouvrez le portail et choisissez un secteur ou utilisez sa recherche.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://dzds.dz/ar-dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://dzds.dz/ar-dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "cnas",
+    "category": "social",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "الصندوق الوطني للتأمينات الاجتماعية",
+    "nameFr": "CNAS",
+    "taglineAr": "معلومات الصندوق وروابط منصاته",
+    "taglineFr": "Informations de la caisse et accès à ses plateformes",
+    "descriptionAr": "تقرأ معلومات الصندوق وتجد روابط الهناء والتصريح عن بعد. التصفح العام للمعلومات متاح دون دفع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations de la caisse et ses liens vers El Hanaa et la télédéclaration. La consultation des informations publiques est accessible sans paiement. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مؤمناً له أو تبحث عن معلومات الصندوق.",
+    "whoFr": "Pour vous si vous êtes assuré ou recherchez des informations sur la caisse.",
+    "howToStartAr": "افتح الموقع واختر قسم المعلومات أو المنصة التي تبحث عنها.",
+    "howToStartFr": "Ouvrez le site et sélectionnez la rubrique ou la plateforme recherchée.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://cnas.dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://cnas.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "cnas-elhanaa",
+    "category": "social",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "فضاء الهناء",
+    "nameFr": "Espace El Hanaa",
+    "taglineAr": "فضاء المؤمن لهم اجتماعياً",
+    "taglineFr": "Espace des assurés sociaux",
+    "descriptionAr": "تعرض الهناء فضاءً للاطلاع على معلومات المؤمن له والتعويضات. يمكنك قراءة تقديم المنصة دون دفع؛ لم يُفحص محتوى الحساب. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "El Hanaa présente un espace de consultation des informations de l’assuré et des remboursements. Vous pouvez lire sa présentation sans paiement ; le contenu du compte n’a pas été examiné. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مؤمناً له لدى الصندوق الوطني للتأمينات الاجتماعية.",
+    "whoFr": "Pour vous si vous êtes assuré auprès de la CNAS.",
+    "howToStartAr": "افتح المنصة واقرأ تعليمات الدخول أو التسجيل.",
+    "howToStartFr": "Ouvrez la plateforme et consultez les indications de connexion ou d’inscription.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://elhanaa.cnas.dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://elhanaa.cnas.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "cnas-teletransmission",
+    "category": "social",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "التصريح عن بعد — CNAS",
+    "nameFr": "Télédéclaration CNAS",
+    "taglineAr": "بوابة المستخدمين لدى الصندوق",
+    "taglineFr": "Portail des employeurs de la caisse",
+    "descriptionAr": "تعرض البوابة أدوات التصريح والاطلاع على بيانات العمال للمستخدمين. يمكنك قراءة تقديمها دون دفع؛ لم يُفحص محتوى الحساب. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Le portail présente des outils de déclaration et de consultation des salariés pour les employeurs. Vous pouvez lire sa présentation sans paiement ; le contenu du compte n’a pas été examiné. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مستخدماً تتعامل مع الصندوق.",
+    "whoFr": "Pour vous si vous êtes employeur en relation avec la CNAS.",
+    "howToStartAr": "افتح بوابة المستخدم واتبع التعليمات المنشورة للحصول على بيانات الدخول.",
+    "howToStartFr": "Ouvrez l’espace employeur et suivez les indications publiées pour obtenir vos accès.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://teledeclaration.cnas.dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://teledeclaration.cnas.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "mtess",
+    "category": "work",
+    "owner": "government",
+    "arabicSupport": "full",
+    "nameAr": "وزارة العمل والتشغيل والضمان الاجتماعي",
+    "nameFr": "Ministère du Travail, de l’Emploi et de la Sécurité sociale",
+    "taglineAr": "معلومات قطاع العمل ومنصاته",
+    "taglineFr": "Informations du secteur du travail et de ses plateformes",
+    "descriptionAr": "تقرأ معلومات قطاع العمل والتشغيل والضمان الاجتماعي وروابط هيئاته. التصفح العام للمعلومات متاح دون دفع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations du secteur du travail, de l’emploi et de la sécurité sociale et les liens de ses organismes. La consultation des informations publiques est accessible sans paiement. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات القطاع أو إحدى هيئاته.",
+    "whoFr": "Pour vous si vous recherchez des informations sur le secteur ou ses organismes.",
+    "howToStartAr": "افتح الموقع واختر القسم المرتبط بموضوعك.",
+    "howToStartFr": "Ouvrez le site et choisissez la rubrique correspondant à votre sujet.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://www.mtess.gov.dz/ar/",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://www.mtess.gov.dz/ar/"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "aadl",
+    "category": "housing",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "بوابة عدل",
+    "nameFr": "Portail AADL",
+    "taglineAr": "مدخل منصة عدل 3",
+    "taglineFr": "Accès à la plateforme AADL 3",
+    "descriptionAr": "تعرض صفحة عدل مدخلاً إلى منصة عدل 3. صفحة الدخول متاحة دون دفع؛ لم تُختبر الوظائف داخل الحساب. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "La page AADL donne accès à la plateforme AADL 3. La page d’entrée est accessible sans paiement ; les fonctions du compte n’ont pas été testées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن المدخل الرسمي لمنصة عدل.",
+    "whoFr": "Pour vous si vous cherchez l’entrée officielle de la plateforme AADL.",
+    "howToStartAr": "افتح البوابة ثم استخدم رابط الدخول المعروض.",
+    "howToStartFr": "Ouvrez le portail puis utilisez le lien de connexion affiché.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://aadl.dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://aadl.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "sakani",
+    "category": "housing",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "سكني",
+    "nameFr": "Sakani",
+    "taglineAr": "فضاء مجموعة OPGI–AADL",
+    "taglineFr": "Espace du groupement OPGI–AADL",
+    "descriptionAr": "تعرض سكني صفحة دخول باسم مجموعة OPGI–AADL مع اختيار اللغة. صفحة الدخول متاحة دون دفع؛ لم تُختبر وظائف الحساب أو التغطية المحلية. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Sakani présente une page de connexion du groupement OPGI–AADL avec un choix de langue. Cette page est accessible sans paiement ; les fonctions du compte et la couverture locale n’ont pas été vérifiées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كانت لديك بيانات دخول لفضاء سكني.",
+    "whoFr": "Pour vous si vous disposez d’identifiants pour l’espace Sakani.",
+    "howToStartAr": "افتح الموقع واختر اللغة ثم اتبع تعليمات الدخول.",
+    "howToStartFr": "Ouvrez le site, choisissez la langue puis suivez les indications de connexion.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://sakani.dz/login",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://sakani.dz/login"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "ade",
+    "category": "utilities",
+    "owner": "public_enterprise",
+    "arabicSupport": "partial",
+    "nameAr": "الجزائرية للمياه",
+    "nameFr": "Algérienne des Eaux",
+    "taglineAr": "معلومات المياه والوكالات",
+    "taglineFr": "Informations sur l’eau et les agences",
+    "descriptionAr": "تجد معلومات الجزائرية للمياه وروابط الوكالات وفضاء الزبون. التصفح العام متاح دون دفع؛ التغطية في كل ولاية غير مؤكدة. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations de l’Algérienne des Eaux et ses accès aux agences et à l’espace client. La consultation publique est accessible sans paiement ; la couverture de chaque wilaya n’est pas confirmée. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات الجزائرية للمياه.",
+    "whoFr": "Pour vous si vous recherchez des informations de l’Algérienne des Eaux.",
+    "howToStartAr": "افتح الموقع واختر المعلومات أو الوكالة التي تبحث عنها.",
+    "howToStartFr": "Ouvrez le site et sélectionnez les informations ou l’agence recherchée.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://ade.dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://ade.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "algerie-telecom",
+    "category": "utilities",
+    "owner": "public_enterprise",
+    "arabicSupport": "partial",
+    "nameAr": "اتصالات الجزائر",
+    "nameFr": "Algérie Télécom",
+    "taglineAr": "معلومات العروض وروابط الزبون",
+    "taglineFr": "Informations sur les offres et accès client",
+    "descriptionAr": "تقرأ معلومات اتصالات الجزائر وتجد روابط الدفع وفضاء الزبون. التصفح العام متاح دون دفع؛ توفر الاتصال محلياً غير مؤكد. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations d’Algérie Télécom et ses liens vers le paiement et l’espace client. La consultation publique est accessible sans paiement ; la disponibilité locale de la connexion n’est pas confirmée. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت زبوناً أو تبحث عن معلومات اتصالات الجزائر.",
+    "whoFr": "Pour vous si vous êtes client ou recherchez des informations d’Algérie Télécom.",
+    "howToStartAr": "افتح الموقع واختر القسم أو رابط الزبون المعروض.",
+    "howToStartFr": "Ouvrez le site et choisissez la rubrique ou l’accès client affiché.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://www.algerietelecom.dz/fr/",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://www.algerietelecom.dz/fr/"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "at-payment",
+    "category": "utilities",
+    "owner": "public_enterprise",
+    "arabicSupport": "partial",
+    "nameAr": "الدفع والتعبئة — اتصالات الجزائر",
+    "nameFr": "Paiement et rechargement — Algérie Télécom",
+    "taglineAr": "مدخل الدفع والتعبئة",
+    "taglineFr": "Accès au paiement et au rechargement",
+    "descriptionAr": "تعرض البوابة مداخل دفع الفواتير وتعبئة الإنترنت. فتح صفحة الاختيار متاح دون دفع؛ العمليات المالية داخلها غير مشمولة بوصف المجانية. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Le portail présente les accès au paiement des factures et au rechargement Internet. L’ouverture de la page de choix est accessible sans paiement ; les opérations financières sont exclues de cette indication de gratuité. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن بوابة دفع اتصالات الجزائر.",
+    "whoFr": "Pour vous si vous cherchez le portail de paiement d’Algérie Télécom.",
+    "howToStartAr": "افتح البوابة واختر العملية ثم راجع التعليمات الرسمية.",
+    "howToStartFr": "Ouvrez le portail, choisissez l’opération puis consultez les indications officielles.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "bac-onec",
+    "category": "education",
+    "owner": "government",
+    "arabicSupport": "full",
+    "nameAr": "نتائج البكالوريا — ONEC",
+    "nameFr": "Résultats du baccalauréat — ONEC",
+    "taglineAr": "صفحة نتائج امتحان البكالوريا",
+    "taglineFr": "Page des résultats du baccalauréat",
+    "descriptionAr": "تعرض الصفحة مدخلاً للاطلاع على نتائج البكالوريا وحقول بيانات المترشح. فتح الصفحة متاح دون دفع؛ قد يتغير محتواها حسب دورة الامتحان. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "La page présente un accès aux résultats du baccalauréat et les champs d’identification du candidat. Son ouverture est accessible sans paiement ; son contenu peut changer selon la session. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مترشحاً لامتحان البكالوريا.",
+    "whoFr": "Pour vous si vous êtes candidat au baccalauréat.",
+    "howToStartAr": "افتح الموقع واقرأ التعليمات الخاصة بالدورة المعروضة.",
+    "howToStartFr": "Ouvrez le site et consultez les indications de la session affichée.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://bac.onec.dz",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://bac.onec.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  },
+  {
+    "id": "progres",
+    "category": "education",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "بروغرس — مدخل الوزارة",
+    "nameFr": "PROGRES — accès depuis le ministère",
+    "taglineAr": "رابط بروغرس من موقع الوزارة",
+    "taglineFr": "Lien PROGRES depuis le site du ministère",
+    "descriptionAr": "تجد رابط بروغرس في موقع وزارة التعليم العالي والبحث العلمي. يصف هذا السجل المدخل العام المتاح دون دفع؛ وظائف الحساب غير متحققة. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous trouvez un lien PROGRES sur le site du ministère de l’Enseignement supérieur et de la Recherche scientifique. Cette fiche décrit l’accès public sans paiement ; les fonctions du compte n’ont pas été vérifiées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن مدخل بروغرس من موقع الوزارة.",
+    "whoFr": "Pour vous si vous cherchez l’accès PROGRES depuis le site du ministère.",
+    "howToStartAr": "افتح موقع الوزارة وابحث عن رابط بروغرس.",
+    "howToStartFr": "Ouvrez le site du ministère et recherchez le lien PROGRES.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "webUrl": "https://www.mesrs.dz/",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://www.mesrs.dz/"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false
+  }
+]

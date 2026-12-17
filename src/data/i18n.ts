@@ -35,12 +35,12 @@ export const STRINGS = {
       if (n >= 3 && n <= 10) return `${name} — ${n} تطبيقات`;
       return `${name} — ${n} تطبيقاً`;
     },
-    mostUsedTitle: 'الأكثر استخداماً',
+    mostUsedTitle: 'من الدليل',
     mostUsedAction: 'تصفّح الدليل الكامل',
     categoriesTitle: 'القطاعات',
     wilayaBreadcrumbRoot: 'الجزائر',
-    wilayaViewTitle: (name: string, code: number) => `تطبيقات متاحة في ${name} (${String(code).padStart(2, '0')})`,
-    wilayaNationalNote: 'تشمل النتائج التطبيقات الوطنية والخدمات المحلية الخاصة بهذه الولاية.',
+    wilayaViewTitle: (name: string, code: number) => `دليل ${name} (${String(code).padStart(2, '0')})`,
+    wilayaNationalNote: 'لا توجد تغطية محلية موثقة؛ تُعرض المنصات المصنفة وطنياً.',
     resultsTitle: 'نتائج البحث والتصفية',
     resultsCount: (n: number) => {
       if (n === 0) return 'لا توجد نتائج';
@@ -52,7 +52,7 @@ export const STRINGS = {
     clearFilters: 'إعادة ضبط الفلاتر',
     allCategories: 'كل الفئات',
     filterCategoryLabel: 'الفئة',
-    filterFreeLabel: 'مجاني',
+    filterFreeLabel: 'تصفح مجاني',
     filterArabicLabel: 'عربي',
     filterWilayaLabel: (wilayaName?: string) => (wilayaName ? `ولايتي: ${wilayaName}` : 'ولايتي'),
     sheetWhatItDoes: 'ماذا يقدم',
@@ -63,7 +63,7 @@ export const STRINGS = {
     sheetOpenWeb: 'افتح الموقع',
     sheetDownloadApp: 'حمّل التطبيق',
     sheetClose: 'إغلاق التفاصيل',
-    sheetCoverageNational: 'متاح في كافة الولايات الـ69',
+    sheetCoverageNational: 'تصنيف وطني؛ التوفر المحلي غير مؤكد',
     sheetCoverageLocal: (count: number) => {
       if (count === 1) return 'تغطية محلية في ولاية واحدة';
       if (count === 2) return 'تغطية جهوية في ولايتين';
@@ -109,18 +109,18 @@ export const STRINGS = {
     mapSearchPlaceholder: 'Filtrer par nom ou code (ex: 31 Oran)...',
     mapAppsCount: (n: number) => (n <= 1 ? `${n} application` : `${n} applications`),
     mapAppsLabel: (name: string, n: number) => `${name} — ${n} applications`,
-    mostUsedTitle: 'Les plus utilisées',
+    mostUsedTitle: 'Dans le répertoire',
     mostUsedAction: 'Voir tout le répertoire',
     categoriesTitle: 'Secteurs',
     wilayaBreadcrumbRoot: 'Algérie',
-    wilayaViewTitle: (name: string, code: number) => `Disponibles à ${name} (${String(code).padStart(2, '0')})`,
-    wilayaNationalNote: 'Inclut les plateformes nationales et les services locaux de cette wilaya.',
+    wilayaViewTitle: (name: string, code: number) => `Répertoire de ${name} (${String(code).padStart(2, '0')})`,
+    wilayaNationalNote: 'Aucune couverture locale vérifiée ; les plateformes classées nationales sont affichées.',
     resultsTitle: 'Résultats et filtres',
     resultsCount: (n: number) => `${n} produits numériques`,
     clearFilters: 'Réinitialiser les filtres',
     allCategories: 'Toutes les catégories',
     filterCategoryLabel: 'Catégorie',
-    filterFreeLabel: 'Gratuit',
+    filterFreeLabel: 'Consultation gratuite',
     filterArabicLabel: 'Arabe',
     filterWilayaLabel: (wilayaName?: string) => (wilayaName ? `Ma wilaya : ${wilayaName}` : 'Ma wilaya'),
     sheetWhatItDoes: 'Ce qu\'elle propose',
@@ -131,7 +131,7 @@ export const STRINGS = {
     sheetOpenWeb: 'Ouvrir le site',
     sheetDownloadApp: 'Télécharger l\'app',
     sheetClose: 'Fermer',
-    sheetCoverageNational: 'Disponible dans les 69 wilayas',
+    sheetCoverageNational: 'Classement national ; disponibilité locale non confirmée',
     sheetCoverageLocal: (count: number) => `Couverture régionale (${count} wilayas)`,
     emptyNoResultsTitle: 'Aucun produit ne correspond à votre recherche',
     emptyNoResultsBody:
@@ -162,7 +162,7 @@ export function formatOwner(owner: AppOwner, lang: Lang): string {
 
 export function formatCost(cost: AppCost, lang: Lang): string {
   const map: Record<AppCost, { ar: string; fr: string }> = {
-    free: { ar: 'مجاني', fr: 'Gratuit' },
+    free: { ar: 'تصفح عام مجاني', fr: 'Consultation publique gratuite' },
     freemium: { ar: 'مجاني جزئياً', fr: 'Freemium' },
     paid: { ar: 'مدفوع', fr: 'Payant' },
   };

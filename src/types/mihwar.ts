@@ -20,7 +20,12 @@ export interface App {
   coverage: 'national' | number[];
   platforms: AppPlatform[];
   cost: AppCost;
-  needsAccount: boolean;
+  howToStartAr: string;
+  howToStartFr: string;
+  lastChecked: string;
+  sources: string[];
+  costScope: 'public-entry-page';
+  coverageVerified: boolean;
   arabicSupport: ArabicSupport;
   webUrl?: string;
   androidUrl?: string;

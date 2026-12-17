@@ -13,3 +13,4 @@ artifacts/
 worker/catalog.json
 *.log
 docs/design/reference.png
+design/diff/
