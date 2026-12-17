@@ -1,0 +1,326 @@
+[
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "1440x900",
+    "diffPercent": 8.73746097649874,
+    "maskedPixels": 328675,
+    "comparedPixels": 2208605,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "1440x900",
+    "diffPercent": 35.62383305765286,
+    "maskedPixels": 752633,
+    "comparedPixels": 8440327,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "1440x900",
+    "diffPercent": 31.055471659381432,
+    "maskedPixels": 616922,
+    "comparedPixels": 4345318,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "1440x900",
+    "diffPercent": 9.31513673057048,
+    "maskedPixels": 389260,
+    "comparedPixels": 2148020,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "1440x900",
+    "diffPercent": 2.4799587575718522,
+    "maskedPixels": 132150,
+    "comparedPixels": 1163850,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "1440x900",
+    "diffPercent": 0.3899475515287836,
+    "maskedPixels": 59167,
+    "comparedPixels": 1236833,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "768x1024",
+    "diffPercent": 8.691202460974186,
+    "maskedPixels": 290442,
+    "comparedPixels": 1352310,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "768x1024",
+    "diffPercent": 33.72368978028297,
+    "maskedPixels": 731965,
+    "comparedPixels": 4627907,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "768x1024",
+    "diffPercent": 47.98376614130769,
+    "maskedPixels": 698982,
+    "comparedPixels": 2177178,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "768x1024",
+    "diffPercent": 9.650700960999322,
+    "maskedPixels": 360441,
+    "comparedPixels": 1282311,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "768x1024",
+    "diffPercent": 2.3316662371022066,
+    "maskedPixels": 95810,
+    "comparedPixels": 690622,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "768x1024",
+    "diffPercent": 0.3494639739356986,
+    "maskedPixels": 51020,
+    "comparedPixels": 735412,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "390x844",
+    "diffPercent": 24.708011842657864,
+    "maskedPixels": 233028,
+    "comparedPixels": 576222,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "390x844",
+    "diffPercent": 49.62243375996626,
+    "maskedPixels": 772348,
+    "comparedPixels": 2048912,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "390x844",
+    "diffPercent": 50.408778002021776,
+    "maskedPixels": 695123,
+    "comparedPixels": 1955707,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "390x844",
+    "diffPercent": 23.87257475086372,
+    "maskedPixels": 308219,
+    "comparedPixels": 501031,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "390x844",
+    "diffPercent": 16.269102262146028,
+    "maskedPixels": 96328,
+    "comparedPixels": 292112,
+    "informational": true
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "390x844",
+    "diffPercent": 0.47226568287016124,
+    "maskedPixels": 52409,
+    "comparedPixels": 276751,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "1440x900",
+    "diffPercent": 9.003961069216189,
+    "maskedPixels": 363543,
+    "comparedPixels": 2238537,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "1440x900",
+    "diffPercent": 39.325023009668385,
+    "maskedPixels": 1002353,
+    "comparedPixels": 7984687,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "1440x900",
+    "diffPercent": 38.288986002261396,
+    "maskedPixels": 847933,
+    "comparedPixels": 4040867,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "1440x900",
+    "diffPercent": 9.646932574493038,
+    "maskedPixels": 434562,
+    "comparedPixels": 2167518,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "1440x900",
+    "diffPercent": 2.6352849179011133,
+    "maskedPixels": 165534,
+    "comparedPixels": 1130466,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "1440x900",
+    "diffPercent": 0.4589815083569663,
+    "maskedPixels": 79829,
+    "comparedPixels": 1216171,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "768x1024",
+    "diffPercent": 9.038669432983543,
+    "maskedPixels": 386345,
+    "comparedPixels": 1316311,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "768x1024",
+    "diffPercent": 34.309681756121876,
+    "maskedPixels": 834108,
+    "comparedPixels": 4397508,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "768x1024",
+    "diffPercent": 45.101474253456004,
+    "maskedPixels": 802802,
+    "comparedPixels": 2713102,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "768x1024",
+    "diffPercent": 9.959328667655145,
+    "maskedPixels": 469109,
+    "comparedPixels": 1233547,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "768x1024",
+    "diffPercent": 2.560821401258452,
+    "maskedPixels": 126097,
+    "comparedPixels": 660335,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "768x1024",
+    "diffPercent": 0.45145375626787093,
+    "maskedPixels": 68086,
+    "comparedPixels": 718346,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "390x844",
+    "diffPercent": 13.256760799279343,
+    "maskedPixels": 247987,
+    "comparedPixels": 591683,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "390x844",
+    "diffPercent": 48.65169959564128,
+    "maskedPixels": 892521,
+    "comparedPixels": 2397129,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "390x844",
+    "diffPercent": 46.48463716659053,
+    "maskedPixels": 770529,
+    "comparedPixels": 2305011,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "390x844",
+    "diffPercent": 18.89643956554568,
+    "maskedPixels": 323160,
+    "comparedPixels": 516510,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "390x844",
+    "diffPercent": 4.8338114001233645,
+    "maskedPixels": 106579,
+    "comparedPixels": 296681,
+    "informational": true
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "390x844",
+    "diffPercent": 0.5184218986139697,
+    "maskedPixels": 58531,
+    "comparedPixels": 270629,
+    "informational": true
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "version": "abeb91eb4118d96e",
+  "precached": 29,
+  "bytes": 565715,
+  "routes": [
+    "/",
+    "/fr/",
+    "/apps/",
+    "/fr/apps/",
+    "/search/",
+    "/fr/search/",
+    "/offline/",
+    "/fr/offline/"
+  ]
+}

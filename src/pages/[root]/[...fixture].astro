@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import FixturePage from '../../components/FixturePage';
+export function getStaticPaths(){return (['ar','fr'] as const).flatMap(lang=>['home','wilaya','all-apps','app-sheet','empty-state','404'].map(screen=>({params:{root:'__fixture',fixture:`${lang}/${screen}`},props:{lang,screen}})));}
+const {lang,screen}=Astro.props;
+---
+<Base lang={lang} title="Mihwar — fixture" description="Design verification fixture" path={Astro.url.pathname} fixture>
+  <FixturePage lang={lang} screen={screen} client:idle/>
+</Base>

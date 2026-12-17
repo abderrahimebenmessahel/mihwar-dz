@@ -13,10 +13,9 @@ export function violations(html, tiers, origin) {
       for (const raw of (name === 'srcset' ? attrs[name].split(',').map(x => x.trim().split(/\s+/)[0]) : [attrs[name]])) {
         let u; try { u = new URL(raw, origin); } catch { bad.push(raw); continue; }
         if (u.origin === origin && !u.username && !u.password) continue;
-        // The only remote script is the explicitly required, user-triggered Turnstile widget.
-        if (node.tagName === 'script' && name === 'src' && u.href === 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit') continue;
+        if(node.tagName==='link'&&['canonical','alternate'].includes(attrs.rel)&&u.origin===origin)continue;
         const tier = attrs['data-link-tier'];
-        if (name !== 'href' || node.tagName !== 'a' || !['service', 'evidence', 'attribution'].includes(tier) || !allowed(u.href, tier, tiers)) { bad.push(raw); continue; }
+        if (name !== 'href' || node.tagName !== 'a' || !['service', 'evidence', 'attribution','feedback'].includes(tier) || !allowed(u.href, tier, tiers)) { bad.push(raw); continue; }
         if (tier === 'evidence' && (area !== 'evidence' || !attrs.rel?.includes('nofollow') || !attrs.rel?.includes('noopener') || attrs.class?.includes('button') || attrs.role === 'button')) bad.push(raw);
         if (tier === 'attribution' && area !== 'attribution') bad.push(raw);
       }
@@ -27,9 +26,9 @@ export function violations(html, tiers, origin) {
   walk(parse(html)); return bad;
 }
 export function files(dir) { return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? files(path.join(dir, e.name)) : [path.join(dir, e.name)]); }
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const origin = new URL(process.env.SITE_URL || 'https://mihwar-dz.pages.dev').origin;
   const errors = files('dist').filter(f => f.endsWith('.html')).flatMap(f => violations(fs.readFileSync(f, 'utf8'), readTiers(), origin).map(v => `${f}: ${v}`));
   if (errors.length) throw new Error(`Forbidden rendered URLs:\n${errors.join('\n')}`);
-  console.log('Three-tier rendered link and local asset audit passed.');
+  console.log('Rendered link tiers, restricted feedback and local asset audit passed.');
 }

@@ -1,62 +1,61 @@
 ---
-import '../styles/global.css';
-import '../styles/reference.css';
-import contract from '../../docs/design/CONTRACT.json';
-import Icon from '../components/Icon.astro';
-import { cityScene } from '../lib/reference-art.mjs';
-import { words, pathFor, otherLanguage, type Locale } from '../lib/i18n';
-interface Props { locale: Locale; title: string; description?: string; }
-const { locale, title, description } = Astro.props;
-const t = words[locale];
-const current = Astro.url.pathname;
-const home = current === '/' || current === '/fr/';
-const tokens = Object.entries(contract.colors).map(([k,v])=>`--ref-${k}:${v}`).join(';');
-const arPath = current.replace(/^\/fr(?=\/|$)/, '') || '/';
-const frPath = `/fr${arPath}`;
-const site = Astro.site!;
+import '../index.css';
+import '../styles/fonts.css';
+import '../styles/accessibility.css';
+import '../styles/performance.css';
+import frenchBody from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
+interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; category?: string; items?: {name:string;url:string}[]; fixture?: boolean; }
+const {lang,title,description,path,category='directory',items,fixture=false}=Astro.props;
+const canonical=new URL(path,Astro.site);
+const plain=path.replace(/^\/fr(?=\/|$)/,'')||'/';
+const mapCode=plain.match(/^\/wilaya\/(\d+)/)?.[1];
+const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwar DZ',url:Astro.site?.href,inLanguage:['ar','fr'],potentialAction:{'@type':'SearchAction',target:{'@type':'EntryPoint',urlTemplate:new URL(`${lang==='fr'?'/fr':''}/search/?q={search_term_string}`,Astro.site).href.replaceAll('%7B','{').replaceAll('%7D','}')},'query-input':'required name=search_term_string'}},...(items?[{'@context':'https://schema.org','@type':'ItemList',numberOfItems:items.length,itemListElement:items.map((item,index)=>({'@type':'ListItem',position:index+1,name:item.name,url:new URL(item.url,Astro.site).href}))}]:[])];
 ---
 <!doctype html>
-<html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'}>
+<html lang={lang} dir={lang==='ar'?'rtl':'ltr'}>
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description || t.tagline} />
-    <meta name="theme-color" content="#08031f" />
-    <title>{title} · {t.brand}</title>
-    <link rel="canonical" href={new URL(current, site)} />
-    <link rel="alternate" hreflang="ar" href={new URL(arPath, site)} />
-    <link rel="alternate" hreflang="fr" href={new URL(frPath, site)} />
-    <link rel="alternate" hreflang="x-default" href={new URL(arPath, site)} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="manifest" href={locale === 'ar' ? '/manifest.webmanifest' : '/manifest-fr.webmanifest'} />
-    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {fixture&&<meta name="robots" content="noindex,nofollow"/>}
+    <meta name="theme-color" content="#080416" />
+    <link rel="preload" href={lang==='ar'?'/fonts/ibm-plex-sans-arabic-400.woff2':frenchBody} as="font" type="font/woff2" crossorigin />
+    {(plain==='/'||mapCode)&&<link rel="preload" as="image" href={`/maps/wilayas-69${mapCode?`-${Number(mapCode)}`:''}.svg`} fetchpriority="high"/>}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href={lang==='fr'?'/manifest-fr.webmanifest':'/manifest.webmanifest'} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="ar" href={new URL(plain,Astro.site)} />
+    <link rel="alternate" hreflang="fr" href={new URL('/fr'+plain,Astro.site)} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang==='ar'?'ar_DZ':'fr_DZ'} />
+    <meta property="og:image" content={new URL(`/og/${category}.png`,Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <script type="application/ld+json" set:html={JSON.stringify(structured).replaceAll('<','\\u003c')} />
   </head>
-  <body class:list={{ 'reference-home': home }} style={tokens}>
-    <a class="skip" href="#main">{t.skip}</a>
-    <header data-design-region={home ? 'header' : undefined}>
-      <div class="container header-inner">
-        <a class="brand" href={pathFor(locale)}><span>{t.brand} <bdi>DZ</bdi></span><svg class="brand-mark" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 39 17l-5 19-15 7L5 31l3-19Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 27Q24 36 42 17M12 34Q28 39 41 23" fill="none" stroke="currentColor" stroke-width="2"/><path d="m30 7 3-5 3 6 6 1-5 4 1 6-5-3-5 3 1-6-4-4z" fill="currentColor"/></svg></a>
-        <nav aria-label={locale === 'ar' ? 'التنقل الرئيسي' : 'Navigation principale'}>
-          <a href={pathFor(locale)} aria-current={current === pathFor(locale) ? 'page' : undefined}><Icon name="home" />{t.home}</a>
-          <a href={pathFor(locale, 'services')} aria-current={current.includes('/services') ? 'page' : undefined}><Icon name="grid" />{t.services}</a>
-          <a href={pathFor(locale, 'journeys')} aria-current={current.includes('/journeys') ? 'page' : undefined}><Icon name="flow" />{locale === 'ar' ? 'مسارات الإجراءات' : 'Parcours'}</a>
-          <a href={pathFor(locale, 'wilayas')} aria-current={current.includes('/wilayas') ? 'page' : undefined}><Icon name="local_wilaya" />{t.wilayas}</a>
-          <a href={pathFor(locale, 'about')}><Icon name="social_security" />{locale === 'ar' ? 'كيف نتحقق؟' : 'Nos sources'}</a>
-        </nav>
-        <a class="language" href={otherLanguage(current, locale)} lang={locale === 'ar' ? 'fr' : 'ar'} hreflang={locale === 'ar' ? 'fr' : 'ar'}>{home ? <><span lang="ar">العربية</span><span lang="fr">FR</span></> : t.localeName}</a>
-      </div>
-    </header>
-    <div class="container"><p class="notice" data-offline hidden role="status">{locale === 'ar' ? 'أنت دون اتصال. النسخة المحفوظة قد تكون قديمة؛ راجع تاريخ فحص الرابط واتصل بالمصدر الرسمي قبل التنقل.' : 'Vous êtes hors connexion. Les copies peuvent être anciennes ; consultez la date du lien et confirmez auprès de la source officielle avant de vous déplacer.'}</p></div>
-    <main id="main" class="container" tabindex="-1"><slot /></main>
-    <footer data-design-region={home ? 'footer' : undefined}>
-      {home && <div class="reference-footer"><div class="footer-city" set:html={cityScene('footer-city')} /><i>{locale === 'ar' ? 'مع مِحور DZ … حياتك أسهل' : 'Avec Mihwar DZ… votre quotidien'}</i><span><Icon name="wifi" />{locale === 'ar' ? 'يعمل دون إنترنت' : 'Hors connexion'}</span><span><Icon name="social_security" />{locale === 'ar' ? 'معلومات موثوقة ومحدثة' : 'Informations sourcées'}</span><span><Icon name="utilities_billing" />{locale === 'ar' ? 'سريع وسهل الاستخدام' : 'Simple à utiliser'}</span><span><Icon name="health" />{locale === 'ar' ? 'من أجل مواطن أذكى' : 'Pour chaque citoyen'}</span></div>}
-      <div class="container legal-footer">
-      <p>{t.independent}</p>
-      <p>{t.noPersonal}</p>
-      <button data-install hidden type="button">{locale === 'ar' ? 'ثبّت مِحور على جهازك' : 'Installer Mihwar'}</button>
-      <p>{locale === 'ar' ? 'بعد الزيارة، تُحفظ بعض الصفحات على جهازك لمدة تصل إلى 7 أيام؛ الخدمات الحكومية والإبلاغ يحتاجان اتصالًا.' : 'Après consultation, certaines pages sont conservées sur votre appareil jusqu’à 7 jours ; services officiels et signalement nécessitent une connexion.'}</p>
-      <p data-link-context="attribution">{t.geocredit} <a data-link-tier="attribution" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a data-link-tier="attribution" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> · <a href={pathFor(locale, 'credits')}>{t.credits}</a></p>
-    </div></footer>
-    <script>import '../scripts/pwa';</script>
-  </body>
+  <body><a class="skip-link" href="#main">{lang==='fr'?'Aller au contenu':'انتقل إلى المحتوى'}</a><slot /></body>
 </html>
+<script>
+  if('serviceWorker' in navigator)window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(async registration=>{
+      await registration.update();await navigator.serviceWorker.ready;
+      if(!navigator.serviceWorker.controller)await new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
+      if(/\/(wilaya|app)\//.test(location.pathname))await fetch(location.pathname,{headers:{'X-Mihwar-Cache':'page'}});
+    }).catch(()=>{});
+  },{once:true});
+  document.querySelector('main')?.setAttribute('id','main');
+  document.addEventListener('keydown',event=>{
+    const anchor=(event.target as HTMLElement).closest<HTMLAnchorElement>('[data-results] a[data-app]');
+    if(!anchor||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(event.key))return;
+    const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-results] article:not([hidden]) a[data-app]'));
+    event.preventDefault();const step=event.key==='ArrowUp'||event.key==='ArrowLeft'?-1:1;
+    links[(links.indexOf(anchor)+step+links.length)%links.length]?.focus();
+  });
+  document.querySelectorAll<HTMLSelectElement>('[data-wilaya-picker]').forEach(picker=>picker.addEventListener('change',()=>{
+    location.assign(`${document.documentElement.lang==='fr'?'/fr':''}/wilaya/${picker.value.padStart(2,'0')}/`);
+  }));
+</script>

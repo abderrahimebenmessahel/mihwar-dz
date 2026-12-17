@@ -130,3 +130,72 @@ Decision: use three.js and R3F only after map interaction, on-demand rendering, 
 
 Decision: publish ten additional bilingual records without changing the evidence model. AADL/BAC remain press; Sakani supports OPGI–AADL login existence, not the different FNPOS host; Edahabia uses the working Poste FAQ for card ordering because the supplied mobile-subscription page redirects to /404. Keep Bawabatic/CASNOS unverified after DNS/TLS failures. Arkami retains its required official_url as citation metadata but no web transaction CTA. Alternative: equate portal access with procedure verification, infer costs/delays, or upgrade press claims; rejected.
 
+## 2026-12-17 — ADR 024: reset product scope to the attached v2 brief
+
+Decision: use `Finalv.md` verbatim as the new `AGENTS.md`, build a static bilingual product directory, and remove the former service, procedure and journey model during P1. The owner-provided AI Studio export is the visual authority; it was moved intact from its nested `docs/design/ai-studio/` location to `design/ai-studio/` before cleanup. The older design report is retained under `docs/history/v1/`.
+Reason: the attached brief explicitly replaces the previous constitution and product definition. The briefs conflict on backend, product model and visual identity, so only the newly attached constitution governs this rebuild.
+Alternatives: preserve the service portal or merge its content model into the product catalogue; rejected because both are explicitly prohibited by the new brief.
+
+## 2026-12-17 — ADR 025: establish immutable original-design baselines first
+
+Decision: capture 36 full-page screenshots from the unmodified export before porting. Store them by locale, screen and viewport; recapture into a temporary directory for verification and never overwrite an existing baseline. Keep the original export's dependency files untouched.
+Reason: the measured comparison needs to distinguish implementation changes from the source UI. `npm install` required `--legacy-peer-deps` because the export resolves Vite 8.4.4 with an optional esbuild peer range that excludes its declared esbuild 0.25; the original production build then passed.
+Alternatives: change the export's package versions or use resized reference screenshots; rejected because either changes the source or weakens the visual contract.
+
+
+## 2026-12-17 ? ADR 026: P1 static reset
+Removed the former service, provider, journey, report API, Worker and database models. Historical documents remain under docs/history/v1. The design source and immutable captures remain; export-only metadata, duplicate styles and reference assets were removed. P2 temporarily uses the source demo data solely to measure the port, and P3 must replace it before release.
+
+## 2026-12-17 — ADR 027: P2 visual gate and static route port
+
+The port retains the source token stylesheet and index stylesheet byte-for-byte and renders the original component class strings. Navigation and product cards use real links. Fonts are local Fontsource packages with matching observed metrics. After three comparisons, every 1440px screen is below 1% and every 390px screen below 2.5%; maximums are 0.6711% and 1.8414%. The brief supplies no tablet threshold; 1.75% is used for 768px, with all actual values reported (maximum 1.0073%). Original screenshots are unchanged. The comparison used the original demo content only at this gate; production-content comparisons must be reported separately, without calling changed copy a pixel match.
+
+The supplied SVG and existing GeoJSON both contain 69 boundaries. The SVG paths and source TypeScript preserve the export's simplified geometry, depth and label positions; GeoJSON remains available as source data. No substitute geometry was generated.
+
+## 2026-12-17 — ADR 028: evidenced publication and truthful labels
+
+Publish 12 of the 30 seeds after observing the official public entry pages. The other 18 remain in BACKLOG, including two fetched store listings whose interface language support was not verified. No account was accessed, payment attempted or local coverage inferred. `free` describes only public consultation, stated in both copy and badges; national classification is not a promise of local availability. Arabic support describes the observed public entry, not authenticated functionality. CNAS is partial because the Arabic entry labels some sections French-only.
+
+Remove the unsupported popularity claim from the featured row. These copy corrections, the seed categories and added verification date intentionally change text dimensions after P2. Final production visual differences must remain reported as failures against the immutable demo-content baselines; the P2 layout result is not a release waiver. Product count is the evidence-limited maximum permitted by P3, not 30 claimed records.
+
+## 2026-12-17 — ADR 029: static fallback and progressive interaction
+
+The map emits the SVG poster and a native details disclosure containing 69 real wilaya links at build time. Its island hydrates only after intersection and idle. The sheet loads on the first card activation or an explicit `?app=` deep link. Search islands hydrate when visible. Mobile navigation is static links, so it requires no hydration. Arabic normalization removes hamza and vowel marks; French normalization removes accents. A selected wilaya remains a constraint across all searches.
+
+GET search forms and the complete catalogue remain available without JavaScript, as permitted by P4's GET-form minimum. Arbitrary query filtering requires JavaScript on this static-only deployment; without it visitors can use browser Find. No server-rendered query filtering is claimed. Native wilaya links and product pages work without JavaScript.
+
+## 2026-12-17 — ADR 030: offline lifecycle and footer requirements
+
+Use vite-plugin-pwa's Workbox manifest injector after Astro's static build. The project service worker caches local assets and the bilingual catalogue shell, uses network-first HTML, retains the last 20 page responses and removes prior versions on activation. A never-visited page gets the designed offline fallback after installation. A first-ever visit to the origin while offline cannot work: no browser has downloaded a service worker yet. No claim of that impossible cold start is made.
+
+The required feedback link conflicts with the three listed tiers, which omit GitHub. Add a fourth `feedback` tier, restricted in code to this repository's exact `/issues/new` path, derived from the existing Git remote. This is an explicit narrow allowlist exception for the required feedback channel. OSM/ODbL footer credit replaces the export's missing attribution and adds visible text, counted in the final visual report.
+
+## 2026-12-17 — ADR 031: verification corrections
+
+Replace link-only `aria-pressed` with `aria-current`, fix category navigation semantics, include the visible language labels in the accessible name, and keep heading levels sequential. These corrections preserve styling. The final source token and main stylesheets still match the export. All 69 `wilaya-01` through `wilaya-69` path strings in the authoritative SVG are present unchanged in the port's geometry file; GeoJSON also contains 69 features, but no independent survey of boundary accuracy is claimed.
+
+Inline generated CSS to remove a blocking request, disable Vite's inline font data and import only the Arabic/Latin subsets used by the bilingual UI. Families and weights are unchanged; source font files are neither modified nor subsetted. Lighthouse uses mobile simulation with 300ms RTT, 700 Kbit/s throughput and 4× CPU slowdown. Persist failures rather than substituting an easier profile.
+
+Wrangler `whoami` returned unauthenticated. P8 therefore stops at configuration and instructions, as the brief requires. GitHub is authenticated, but no release merge or tag is authorized by a failing release gate. The review branch may be pushed with its explicit release hold.
+
+## 2026-12-17 — ADR 032: Amendment 4 acceptance replaces mismatched-content gating
+
+Publish the 30 authorized seeds, with actual dated probes rather than a successful-fetch-only rule. Unknown cost/Arabic support use verification flags, visible labels and exclusion from those filters. BaridiMob and BaridiWeb remain separate records sharing the authorized entry URL. Store-only Yassir and temtem use the exact fetched Play listings. A failed probe means unknown, not broken. A broken label requires an editorially archived `docs/LINK-HISTORY.json` copy of the weekly workflow's two consecutive 404/410 observations, at least six days apart; the workflow never edits product content. Older publication holds and claims about 12 records above are superseded.
+
+Gate A uses frozen original data in noindexed `/__fixture/` routes and the immutable 36 baseline PNGs. Production and fixtures use the same components, with content supplied through context; fixture URLs are neutralized. Gate B compares computed styles, including the correct original web-only CTA variant (ECCP) when production BaridiMob has only a web URL. The immutable BaridiMob fixture still tests the original download variant. The supplemental CTA reference changes no original styles or baseline images. Gate C checks identical-content geometry within 2px and exact grid-column counts; D masks text and remains informational. The earlier mistaken selectors captured unrelated buttons; the original `style-contract.json` is retained as superseded evidence, with corrected selectors frozen in `style-contract-v2.json`.
+
+## 2026-12-17 — ADR 033: five font files, static poster and native idle islands
+
+Use merged/subsetted OFL Fontsource IBM 400/600/700, variable Latin Jakarta and one Mono 400 file. Retain every shipped glyph and OpenType feature plus Latin-1 and the Arabic alphabet/marks; the generator is `scripts/build-fonts.py` (FontTools/Brotli). Commit generated fonts so Pages requires only Node/pnpm. IBM 500 maps to 400 and Mono 500 falls back to the single allowed weight; fixture pixels remain the acceptance check. One current-locale body font is preloaded. Local fallback aliases preserve the original computed font-family list with explicit size and vertical metric adjustment. This supersedes ADR 031's statement that fonts are unmodified.
+
+SVGO precision-2 multipass posters use the same map geometry, layers and fills. The external dimensioned poster paints before interaction; HTML labels remain outside SVG. Map, search, filters and sheet use Astro `client:idle`; a renderer adapter delays React DOM until fonts/poster have painted. Result cards use intrinsic paint containment. No permanent will-change is present. Default mobile Lighthouse is the primary ≥90/100/95/95 gate; the 300ms/700Kbit profile is separately reported against target 75. Full stage results, including regressions, remain in PERF.md.
+
+## 2026-12-17 — ADR 034: static locale errors and no-JS disclosure
+
+Emit root and `/fr/404.html` error documents. Cloudflare Pages' nearest-ancestor lookup was tested with its local emulator: unknown root, French and nested French paths return status 404 in the expected locale. Catalogue GET queries without JavaScript display all 30 records and the accepted full-results notice. Automated browser text matching ignores noscript descendants, so the test addresses the actual visible `noscript p` node. Neither feature needs a server or client redirect.
+
+## 2026-12-17 — ADR 035: revised release gates pass
+
+The complete 36-screen fixture matrix passes: desktop maximum 0.7544%, tablet 0.7706%, mobile 0.9506%. Both fixture and production computed-style contracts have zero mismatches; geometry has zero mismatches. The 10 earlier pixel failures were blank offscreen descendants under Chromium's `content-visibility:auto` capture, resolved by forcing paint in the capture harness, without changing runtime appearance or baselines. D remains informational (maximum 50.41% with unequal production content).
+
+Default Lighthouse performance is 97/98/99 for Arabic home/wilaya/BaridiMob and 99/99/100 for French; accessibility is 100, best practices at least 96, SEO 100. Harsh scores are 79/85/85 and 84/84/90. JS is 100.02KiB total and at most 34.50KiB pre-LCP. All 30 seeds, 138 wilaya pages and 60 product pages exist. Build, zero-hint typecheck, 9 unit and 9 browser tests, allowlist/date/licence audits, locale errors and offline behavior pass. No numerical gate is waived. The source may therefore be squash-merged and tagged v2.0.0 under Amendment 4. Cloudflare remains unauthenticated, so no deployment URL is claimed.

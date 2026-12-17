@@ -1,22 +1,79 @@
-# Design measurements and outcome — 2026-12-16
+# Design source and measured contract
 
-Amendment 3 supersedes the earlier palette-only design. Source: the owner's 1586×992 PNG. The measured contract and five ordered crops were committed as `9d4a7ad` before component changes. Crop reconstruction matches the original RGBA pixels exactly. The source image is never used as an app background or page content.
+The sole editable visual reference is the owner-provided React export in `design/ai-studio/`. The source styles were read from `src/styles/tokens.css`, `src/index.css`, and the map and layout components. The immutable originals captured before the port are in `design/baseline/{ar,fr}/{screen}/{viewport}.png`.
 
-`design/CONTRACT.json` records element boxes, three samples per surface role, type/cap-height estimates, radii, shadows, gradients and map projection. Measurements are image observations, not access to the original font or camera. `Base.astro` exposes contract colors as custom properties; `reference.css` controls homepage composition. The implementation still contains values outside the contract and does not meet the all-token requirement.
+## Palette and surfaces
 
-| Element | Measured intent / implementation |
+| Token | Value | Use |
+| --- | --- | --- |
+| `--surface-canvas` | `#080416` | Page background |
+| `--surface-plate` | `rgba(16, 10, 38, 0.72)` | Deep panels |
+| `--surface-card` | `rgba(255, 255, 255, 0.055)` | Cards |
+| `--surface-card-hover` | `rgba(255, 255, 255, 0.105)` | Hovered cards |
+| `--surface-sheet` | `rgba(16, 10, 38, 0.88)` | Product sheet |
+| `--surface-input` | `rgba(255, 255, 255, 0.065)` | Inputs |
+| `--surface-overlay` | `rgba(5, 2, 16, 0.76)` | Modal backdrop |
+| `--border-hairline` | `rgba(255, 255, 255, 0.14)` | Card and section rules |
+| `--border-subtle` | `rgba(255, 255, 255, 0.22)` | Controls and active surfaces |
+| `--border-strong` | `rgba(221, 214, 254, 0.38)` | Emphasized boundaries |
+| `--border-accent` | `rgba(216, 180, 254, 0.78)` | Hover and focus boundary |
+| `--text-primary` | `#FFFFFF` | Headings and primary copy |
+| `--text-secondary` | `#E4DEF9` | Descriptions |
+| `--text-muted` | `#B8AEDB` | Metadata and captions |
+| `--accent-primary` | `#8B5CF6` | Main violet |
+| `--accent-hover` | `#A855F7` | Hover violet |
+| `--accent-bright` | `#E2C6FF` | Icons, labels, focus accent |
+| `--accent-cyan` | `#38BDF8` | Cool ambient accent |
+| `--accent-magenta` | `#EC4899` | Warm ambient accent |
+| `--status-success` | `#34D399` | Explicit free status |
+| `--status-warning` | `#FBBF24` | Warning status |
+| `--status-error` | `#FB7185` | Error status |
+| `--gradient-cta` | `#EC4899 → #8B5CF6 → #4F46E5` | Primary actions and selected navigation |
+
+The page canvas is layered with pink, cyan, violet and indigo radial gradients and a 28px white-dot grid. Glass surfaces use a 155-degree translucent gradient, 14px backdrop blur and the card shadow. The sheet has a darker translucent fill and a larger shadow.
+
+## Typography and dimensions
+
+| Role | Family | Size / line height |
+| --- | --- | --- |
+| Arabic | IBM Plex Sans Arabic, Tajawal, Noto Sans Arabic, system sans-serif | body `0.95rem`, `1.72` |
+| French | Plus Jakarta Sans, IBM Plex Sans, system sans-serif | body `0.95rem`, `1.56` |
+| Codes and counts | JetBrains Mono, system monospace | tabular numerals |
+| Hero | locale family | `clamp(1.75rem, 3.1vw, 2.65rem)`, `1.3` |
+| H1 | locale family | `clamp(1.38rem, 2.3vw, 1.92rem)`, `1.4` |
+| H2 / H3 | locale family | `1.18rem` / `0.98rem` |
+| Small / extra small | locale family | `0.83rem` / `0.75rem` |
+
+Spacing follows 4, 8, 12, 16, 20, 24, 32, 40, 48 and 64px. Surface radii are 8, 12, 18, 24 and 28px; pills use `9999px`.
+
+## Map anatomy
+
+The map is the original inline SVG assembled from 69 administrative paths in a `600 × 540` viewBox. Four offset silhouette copies form the dark extruded slab; the top layer has a violet gradient and bright rim. Focusable paths sit above the slab. Curved, luminous network arcs radiate from Algiers to 12 regional hubs, with beacon circles at the endpoints. The 3D plate uses CSS perspective with `rotateX(26deg) rotateZ(-2deg)`, changing to `rotateX(18deg) rotateZ(-1deg)` below 768px. All labels are HTML callouts over the SVG; they are not SVG text. A searchable 69-wilaya list is available separately.
+
+## Motion
+
+| Interaction | Timing |
 | --- | --- |
-| Composition | Header, hero, categories, three lower panels, footer; desktop scale 1440/1586 |
-| Palette | Contract samples for page/surface/border/text/accent/glow; violet map top #3E06C3 and side #24005C |
-| Type | Local Noto Sans Arabic/Noto Sans 400/700; measured title 52 source px; requested responsive factors .72/.60 are incompletely applied |
-| Shape | Contract card/panel radius 20, pill 32, chip 16, border 1 source px |
-| Effects | Contract shadow offset 0/12, blur 30, alpha .38; glow blur 22, alpha .45; implementation approximation is documented |
-| States | 180ms transitions, zero under reduced motion; 2px accent focus outline/offset; hover in the violet family |
-| Responsive | 24px gutters and stacked major sections; category grid and inconsistent text scaling remain deviations |
+| Wilaya reveal | 9ms per-path stagger, 320ms settle |
+| Card and control hover | 160–240ms |
+| Sheet entrance | 260ms |
+| List entrance | 240ms, 24ms per-item stagger |
+| Press scale | `0.982` |
 
-The homepage uses three.js + R3F extrusion only after pointer/focus interaction, rendering on demand. Its SVG poster shares the 69 real source paths and oblique matrix, with hero-only 2-unit display simplification and depth 28. SVG links remain keyboard operable above the solids; a text/list equivalent remains reachable. The directory map and source geodata keep their existing resolution and ODbL credit. Reduced motion or unavailable WebGL retains SVG. Initial page and service-worker JavaScript totals 29,177 gzip bytes; the WebGL chunk is deferred and excluded from precache.
+The source uses `cubic-bezier(0.16, 1, 0.3, 1)` for settling and `cubic-bezier(0.22, 1.08, 0.36, 1)` for the sheet. `prefers-reduced-motion: reduce` disables animation and reduces transition duration to near zero.
 
-City/coast/monument/card imagery is approximated with inline SVG. Local fonts, geographic boundaries and truthful evidence wording visibly differ from the mockup. These differences, and implementation gaps, are listed in `design/DEVIATIONS.md`.
+## Baseline record
 
-The 12-iteration loop is exhausted: desktop 37.357%, tablet 52.818%, mobile 43.586%, versus limits 1.5%/3%/3%. WebGL/poster difference is 1.081%. This is a failed fidelity attempt, not an accepted M2 reproduction. See `design/diff/ACCEPTANCE.md` for the five largest regions and the three diff images. No v0.2.0 tag was created.
+P0 captured home, wilaya, catalogue, open product sheet, empty search and 404 screens for Arabic and French at 1440×900, 768×1024 and 390×844. `scripts/capture-baseline.mjs --verify` independently recaptured and pixel-compared all 36 screens; all measured 0.00% against the untouched source export. Baselines are read-only and are committed separately from implementation changes.
 
+## Amendment 4 repeatable gates
+
+`design/fixtures/{apps,i18n,categories}.fixture.ts` freezes the original `b6080b9` content. `/__fixture/{ar,fr}/{screen}/` renders the production components with that content and neutralized outbound URLs. Fixture pages are noindexed and excluded from sitemap generation. Astro's French fallback may also emit noindexed `/fr/__fixture/` copies; these are excluded identically.
+
+- A: `pnpm visual:diff` builds and compares the 36 same-content screenshots against immutable PNGs.
+- B/C: `pnpm visual:contract` compares exact typography, surfaces, borders, padding, gaps, shadows and backdrop filters, then geometry within 2px and exact column counts. `pnpm visual:contract --production` checks production styles too, using the matching original web-only CTA variant.
+- D: start the original export at port 3000, then `pnpm visual:production`. It compares production screenshots with original PNGs after masking text rectangles from both renders; this is informational only.
+
+Computed contracts are write-once files. The retained first contract had incorrect generic selectors; `style-contract-v2.json` captures the corrected original components, and `web-button-contract.json` records the original ECCP web-only primary action. Both freeze scripts refuse overwrites. No baseline PNG has been modified.
+
+For full-page capture, scripts force `content-visibility:visible` on result cards so Chromium paints offscreen descendants. This only removes offscreen paint skipping during capture; it does not change styles, layout, text or pixels already rendered. Gate A has no image/text masking. Performance tests retain runtime `content-visibility:auto`.

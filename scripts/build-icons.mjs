@@ -1,18 +1,7 @@
 import fs from 'node:fs';
-import { deflateSync } from 'node:zlib';
-function crc32(bytes) { let crc = 0xffffffff; for (const b of bytes) { crc ^= b; for (let bit = 0; bit < 8; bit++) crc = (crc >>> 1) ^ (0xedb88320 & -(crc & 1)); } return (crc ^ 0xffffffff) >>> 0; }
-function chunk(type, data) { const name = Buffer.from(type); const size = Buffer.alloc(4); size.writeUInt32BE(data.length); const crc = Buffer.alloc(4); crc.writeUInt32BE(crc32(Buffer.concat([name, data]))); return Buffer.concat([size, name, data, crc]); }
-// Original simple orbit symbol, drawn as pixels; no remote image or third-party art.
-for (const size of [192, 512]) {
-  const bytes = Buffer.alloc((size * 4 + 1) * size);
-  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
-    const dx = (x - size / 2) / size; const dy = (y - size / 2) / size;
-    const orbit = Math.abs(Math.hypot(dx / .29, dy / .17) - 1) < .1;
-    const center = Math.hypot(dx, dy) < .095; const dot = Math.hypot(dx - .22, dy + .11) < .035;
-    const color = center || dot ? [112,245,218,255] : orbit ? [214,168,255,255] : [24,16,59,255];
-    bytes.set(color, y * (size * 4 + 1) + 1 + x * 4);
-  }
-  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(size); ihdr.writeUInt32BE(size, 4); ihdr[8] = 8; ihdr[9] = 6;
-  fs.mkdirSync('public/icons', { recursive: true });
-  fs.writeFileSync(`public/icons/icon-${size}.png`, Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]), chunk('IHDR', ihdr), chunk('IDAT', deflateSync(bytes)), chunk('IEND', Buffer.alloc(0))]));
-}
+import sharp from 'sharp';
+// Exact mark from the design's MihwarLogoMark, on the canvas colour.
+const mark=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect width="36" height="36" fill="#080416"/><defs><linearGradient id="mihwar-logo-grad" x1="6" y1="4" x2="30" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#DDD6FE"/><stop offset="55%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient></defs><polygon points="18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5" fill="url(#mihwar-logo-grad)" fill-opacity="0.22" stroke="url(#mihwar-logo-grad)" stroke-width="1.6"/><circle cx="18" cy="18" r="3" fill="#FFFFFF"/><path d="M18 18L11.5 12.5M18 18L24.5 12.5M18 18L18 26.5" stroke="#DDD6FE" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/><circle cx="11.5" cy="12.5" r="1.5" fill="#C4B5FD"/><circle cx="24.5" cy="12.5" r="1.5" fill="#C4B5FD"/><circle cx="18" cy="26.5" r="1.5" fill="#C4B5FD"/></svg>`;
+fs.mkdirSync('public/icons',{recursive:true});fs.writeFileSync('public/favicon.svg',mark);
+for(const size of [192,512])await sharp(Buffer.from(mark)).resize(size,size).png().toFile(`public/icons/icon-${size}.png`);
+for(const lang of ['ar','fr'])fs.writeFileSync(`public/manifest${lang==='fr'?'-fr':''}.webmanifest`,JSON.stringify({id:'/',name:lang==='ar'?'مِحور — دليل المنتجات الرقمية':'Mihwar — Répertoire numérique',short_name:lang==='ar'?'مِحور':'Mihwar',lang,dir:lang==='ar'?'rtl':'ltr',start_url:lang==='ar'?'/':'/fr/',scope:'/',display:'standalone',background_color:'#080416',theme_color:'#080416',icons:[192,512].map(size=>({src:`/icons/icon-${size}.png`,sizes:`${size}x${size}`,type:'image/png',purpose:'any'}))},null,2));

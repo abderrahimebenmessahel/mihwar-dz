@@ -1,7 +1,5 @@
 # Security and privacy
 
-Mihwar has no accounts, identity forms or transactions. The only application write route is `/api/report`, protected by server-verified Turnstile. Its exact four-key body contains a known service ID, built path and two fixed enums; D1 adds an ID and timestamp. No free text, IP, user agent, token, email or name is stored or logged by application code. See docs/RECORDS.md.
+Mihwar DZ is a static directory. It has no accounts, forms, cookies, tracking analytics, server-side storage or personal-data collection.
 
-Cloudflare/Turnstile and network providers may process connection metadata outside application control. This project never queries their edge logs or forwards an IP to Siteverify. Offline caches are local to the device, bounded and versioned; report requests and official transactions are never cached. Analytics is unconfigured.
-
-Never send identity documents, credentials or card details in issues. For a vulnerability use GitHub private vulnerability reporting if enabled; do not publish sensitive data. Rendered external links pass the three-tier host audit; redirects are observed separately and availability is not editorial verification.
+Report a code or security issue through the linked GitHub issue page. Do not include personal or sensitive data in public reports. The site has no backend.

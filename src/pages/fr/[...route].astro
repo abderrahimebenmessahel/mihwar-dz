@@ -1,12 +1,8 @@
 ---
-import DirectoryPage from '../../components/DirectoryPage.astro';
-import { loadContent } from '../../lib/content.mjs';
+// Explicit peer routes prevent Astro's fallback rewrite from duplicating /fr/fr.
+import Page, { getStaticPaths as allPaths } from '../[...route].astro';
 export function getStaticPaths() {
-  const { published, wilayas } = loadContent();
-  const routes = ['', 'services', 'wilayas', 'about', 'credits', ...published.map(s => `services/${s.id}`), ...wilayas.map(w => `wilayas/${w.code}`)];
-  return routes.map(route => ({ params: { route: route || undefined }, props: { route } }));
+  return allPaths().filter(entry=>entry.props.lang==='fr').map(entry=>({ ...entry, params: { route: entry.params.route?.replace(/^fr\/?/,'') || undefined } }));
 }
-interface Props { route: string; }
-const { route } = Astro.props;
 ---
-<DirectoryPage locale="fr" route={route} />
+<Page {...Astro.props}/>

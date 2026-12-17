@@ -1,0 +1,1406 @@
+[
+  {
+    "stage": "before",
+    "profile": "default",
+    "route": "/",
+    "performance": 75,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "lcpMs": 3390,
+    "lcpElement": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Element"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,0,SECTION,2,P",
+              "selector": "main#main > div.space-y-10 > section.max-w-3xl > p.text-[length:var(--text-sm)]",
+              "boundingRect": {
+                "top": 197,
+                "bottom": 220,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 23
+              },
+              "snippet": "<p class=\"text-[length:var(--text-sm)] sm:text-[length:var(--text-body)] text-[var(-…\">",
+              "nodeLabel": "تطبيقات حكومية، عمومية، وخاصة مفيدة في منصة واحدة مستقلة"
+            }
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "phase",
+            "valueType": "text",
+            "label": "Phase"
+          },
+          {
+            "key": "percent",
+            "valueType": "text",
+            "label": "% of LCP"
+          },
+          {
+            "key": "timing",
+            "valueType": "ms",
+            "label": "Timing"
+          }
+        ],
+        "items": [
+          {
+            "phase": "TTFB",
+            "timing": 450,
+            "percent": "13%"
+          },
+          {
+            "phase": "Load Delay",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timing": 2940,
+            "percent": "87%"
+          }
+        ]
+      }
+    ],
+    "lcpBreakdown": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 17.623
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 1351.885
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,0,SECTION,2,P",
+          "selector": "main#main > div.space-y-10 > section.max-w-3xl > p.text-[length:var(--text-sm)]",
+          "boundingRect": {
+            "top": 197,
+            "bottom": 220,
+            "left": 16,
+            "right": 396,
+            "width": 380,
+            "height": 23
+          },
+          "snippet": "<p class=\"text-[length:var(--text-sm)] sm:text-[length:var(--text-body)] text-[var(-…\">",
+          "nodeLabel": "تطبيقات حكومية، عمومية، وخاصة مفيدة في منصة واحدة مستقلة"
+        }
+      ]
+    },
+    "offenders": [
+      {
+        "id": "unused-javascript",
+        "ms": 300,
+        "bytes": 36628
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4328/",
+        "bytes": 309911,
+        "transfer": 46578,
+        "type": "Document"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-400-normal.CyU-ddYS.woff2",
+        "bytes": 42848,
+        "transfer": 43168,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-700-normal.DrtBj6UE.woff2",
+        "bytes": 44280,
+        "transfer": 44600,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Base.astro_astro_type_script_index_0_lang._dkY_I6D.js",
+        "bytes": 1122,
+        "transfer": 968,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/manifest.webmanifest",
+        "bytes": 537,
+        "transfer": 816,
+        "type": "Manifest"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-400-normal.Bo5KPYvw.woff2",
+        "bytes": 19164,
+        "transfer": 19484,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-700-normal.BzSf6GNr.woff2",
+        "bytes": 19504,
+        "transfer": 19824,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-600-normal.KrqB56Mw.woff2",
+        "bytes": 20500,
+        "transfer": 20820,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/jetbrains-mono-latin-400-normal.V6pRDFza.woff2",
+        "bytes": 21168,
+        "transfer": 21488,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-600-normal.0pRdybE_.woff2",
+        "bytes": 45688,
+        "transfer": 46008,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/SearchIsland.CM_eSipT.js",
+        "bytes": 8079,
+        "transfer": 3240,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/client.C5RI7xnT.js",
+        "bytes": 215568,
+        "transfer": 67506,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/favicon.svg",
+        "bytes": 856,
+        "transfer": 1123,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/icons/icon-192.png",
+        "bytes": 11610,
+        "transfer": 11877,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Icons.B7r1Zl8O.js",
+        "bytes": 14023,
+        "transfer": 5293,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/index.DLkBFFtG.js",
+        "bytes": 8199,
+        "transfer": 3538,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/directory.Ql7GLLjC.js",
+        "bytes": 41476,
+        "transfer": 13286,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/MapIsland.HlYDFUcf.js",
+        "bytes": 11165,
+        "transfer": 0,
+        "type": "Script"
+      }
+    ],
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "stage": "before",
+    "profile": "default",
+    "route": "/wilaya/31/",
+    "performance": 88,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "lcpMs": 3458.0464500000007,
+    "lcpElement": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Element"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,1,DIV,1,DIV,0,DIV,1,P",
+              "selector": "div.grid > div.order-2 > div.space-y-1 > p.text-[length:var(--text-xs)]",
+              "boundingRect": {
+                "top": 712,
+                "bottom": 732,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 21
+              },
+              "snippet": "<p class=\"text-[length:var(--text-xs)] text-[var(--text-secondary)]\">",
+              "nodeLabel": "لا توجد تغطية محلية موثقة؛ تُعرض المنصات المصنفة وطنياً."
+            }
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "phase",
+            "valueType": "text",
+            "label": "Phase"
+          },
+          {
+            "key": "percent",
+            "valueType": "text",
+            "label": "% of LCP"
+          },
+          {
+            "key": "timing",
+            "valueType": "ms",
+            "label": "Timing"
+          }
+        ],
+        "items": [
+          {
+            "phase": "TTFB",
+            "timing": 452.68215,
+            "percent": "13%"
+          },
+          {
+            "phase": "Load Delay",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timing": 3005.3643000000006,
+            "percent": "87%"
+          }
+        ]
+      }
+    ],
+    "lcpBreakdown": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 5.273
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 340.502
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,1,DIV,1,DIV,0,DIV,1,P",
+          "selector": "div.grid > div.order-2 > div.space-y-1 > p.text-[length:var(--text-xs)]",
+          "boundingRect": {
+            "top": 712,
+            "bottom": 732,
+            "left": 16,
+            "right": 396,
+            "width": 380,
+            "height": 21
+          },
+          "snippet": "<p class=\"text-[length:var(--text-xs)] text-[var(--text-secondary)]\">",
+          "nodeLabel": "لا توجد تغطية محلية موثقة؛ تُعرض المنصات المصنفة وطنياً."
+        }
+      ]
+    },
+    "offenders": [
+      {
+        "id": "unused-javascript",
+        "ms": 300,
+        "bytes": 34231
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4328/wilaya/31/",
+        "bytes": 336606,
+        "transfer": 48393,
+        "type": "Document"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-400-normal.CyU-ddYS.woff2",
+        "bytes": 42848,
+        "transfer": 43168,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-700-normal.DrtBj6UE.woff2",
+        "bytes": 44280,
+        "transfer": 44600,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Base.astro_astro_type_script_index_0_lang._dkY_I6D.js",
+        "bytes": 1122,
+        "transfer": 968,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/manifest.webmanifest",
+        "bytes": 537,
+        "transfer": 816,
+        "type": "Manifest"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-600-normal.KrqB56Mw.woff2",
+        "bytes": 20500,
+        "transfer": 20820,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-400-normal.Bo5KPYvw.woff2",
+        "bytes": 19164,
+        "transfer": 19484,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-700-normal.BzSf6GNr.woff2",
+        "bytes": 19504,
+        "transfer": 19824,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/jetbrains-mono-latin-400-normal.V6pRDFza.woff2",
+        "bytes": 21168,
+        "transfer": 21488,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/jetbrains-mono-latin-500-normal.BWZEU5yA.woff2",
+        "bytes": 21832,
+        "transfer": 22152,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-600-normal.0pRdybE_.woff2",
+        "bytes": 45688,
+        "transfer": 46008,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/SearchIsland.CM_eSipT.js",
+        "bytes": 8079,
+        "transfer": 3240,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/client.C5RI7xnT.js",
+        "bytes": 215568,
+        "transfer": 67506,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/favicon.svg",
+        "bytes": 856,
+        "transfer": 1123,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/icons/icon-192.png",
+        "bytes": 11610,
+        "transfer": 11877,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Icons.B7r1Zl8O.js",
+        "bytes": 14023,
+        "transfer": 5293,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/index.DLkBFFtG.js",
+        "bytes": 8199,
+        "transfer": 179,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/directory.Ql7GLLjC.js",
+        "bytes": 41476,
+        "transfer": 13286,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/MapIsland.HlYDFUcf.js",
+        "bytes": 11165,
+        "transfer": 0,
+        "type": "Script"
+      }
+    ],
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "stage": "before",
+    "profile": "default",
+    "route": "/app/cnas/",
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "lcpMs": 2402.7073,
+    "lcpElement": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Element"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,1,DIV,2,MAIN,0,DIV,0,DIV,3,DIV,1,SECTION,1,P",
+              "selector": "div.sheet-panel-enter > div.px-5 > section.space-y-1 > p.text-[length:var(--text-sm)]",
+              "boundingRect": {
+                "top": 331,
+                "bottom": 395,
+                "left": 37,
+                "right": 375,
+                "width": 338,
+                "height": 65
+              },
+              "snippet": "<p class=\"text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed\">",
+              "nodeLabel": "تقرأ معلومات الصندوق وتجد روابط الهناء والتصريح عن بعد. التصفح العام للمعلومات …"
+            }
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "phase",
+            "valueType": "text",
+            "label": "Phase"
+          },
+          {
+            "key": "percent",
+            "valueType": "text",
+            "label": "% of LCP"
+          },
+          {
+            "key": "timing",
+            "valueType": "ms",
+            "label": "Timing"
+          }
+        ],
+        "items": [
+          {
+            "phase": "TTFB",
+            "timing": 451.35365,
+            "percent": "19%"
+          },
+          {
+            "phase": "Load Delay",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timing": 1951.35365,
+            "percent": "81%"
+          }
+        ]
+      }
+    ],
+    "lcpBreakdown": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 4.254
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 119.108
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,1,DIV,2,MAIN,0,DIV,0,DIV,3,DIV,1,SECTION,1,P",
+          "selector": "div.sheet-panel-enter > div.px-5 > section.space-y-1 > p.text-[length:var(--text-sm)]",
+          "boundingRect": {
+            "top": 331,
+            "bottom": 395,
+            "left": 37,
+            "right": 375,
+            "width": 338,
+            "height": 65
+          },
+          "snippet": "<p class=\"text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed\">",
+          "nodeLabel": "تقرأ معلومات الصندوق وتجد روابط الهناء والتصريح عن بعد. التصفح العام للمعلومات …"
+        }
+      ]
+    },
+    "offenders": [],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4328/app/cnas/",
+        "bytes": 110421,
+        "transfer": 22025,
+        "type": "Document"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-400-normal.CyU-ddYS.woff2",
+        "bytes": 42848,
+        "transfer": 43168,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-700-normal.DrtBj6UE.woff2",
+        "bytes": 44280,
+        "transfer": 44600,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Base.astro_astro_type_script_index_0_lang._dkY_I6D.js",
+        "bytes": 1122,
+        "transfer": 968,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/manifest.webmanifest",
+        "bytes": 537,
+        "transfer": 816,
+        "type": "Manifest"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-400-normal.Bo5KPYvw.woff2",
+        "bytes": 19164,
+        "transfer": 19484,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-700-normal.BzSf6GNr.woff2",
+        "bytes": 19504,
+        "transfer": 19824,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-latin-600-normal.KrqB56Mw.woff2",
+        "bytes": 20500,
+        "transfer": 20820,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/ibm-plex-sans-arabic-arabic-600-normal.0pRdybE_.woff2",
+        "bytes": 45688,
+        "transfer": 46008,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/favicon.svg",
+        "bytes": 856,
+        "transfer": 1123,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/icons/icon-192.png",
+        "bytes": 11610,
+        "transfer": 11877,
+        "type": "Other"
+      }
+    ],
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "stage": "before",
+    "profile": "default",
+    "route": "/fr/",
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "lcpMs": 2257.5475500000002,
+    "lcpElement": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Element"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,0,SECTION,2,P",
+              "selector": "main#main > div.space-y-10 > section.max-w-3xl > p.text-[length:var(--text-sm)]",
+              "boundingRect": {
+                "top": 231,
+                "bottom": 273,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 41
+              },
+              "snippet": "<p class=\"text-[length:var(--text-sm)] sm:text-[length:var(--text-body)] text-[var(-…\">",
+              "nodeLabel": "Applications publiques, d'entreprises et privées utiles réunies sur une platefo…"
+            }
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "phase",
+            "valueType": "text",
+            "label": "Phase"
+          },
+          {
+            "key": "percent",
+            "valueType": "text",
+            "label": "% of LCP"
+          },
+          {
+            "key": "timing",
+            "valueType": "ms",
+            "label": "Timing"
+          }
+        ],
+        "items": [
+          {
+            "phase": "TTFB",
+            "timing": 452.51585,
+            "percent": "20%"
+          },
+          {
+            "phase": "Load Delay",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timing": 1805.0317000000002,
+            "percent": "80%"
+          }
+        ]
+      }
+    ],
+    "lcpBreakdown": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 7.071
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 106.934
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,0,SECTION,2,P",
+          "selector": "main#main > div.space-y-10 > section.max-w-3xl > p.text-[length:var(--text-sm)]",
+          "boundingRect": {
+            "top": 231,
+            "bottom": 273,
+            "left": 16,
+            "right": 396,
+            "width": 380,
+            "height": 41
+          },
+          "snippet": "<p class=\"text-[length:var(--text-sm)] sm:text-[length:var(--text-body)] text-[var(-…\">",
+          "nodeLabel": "Applications publiques, d'entreprises et privées utiles réunies sur une platefo…"
+        }
+      ]
+    },
+    "offenders": [
+      {
+        "id": "unused-javascript",
+        "ms": 300,
+        "bytes": 34231
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4328/fr/",
+        "bytes": 307714,
+        "transfer": 46274,
+        "type": "Document"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-400-normal.Dhut76fR.woff2",
+        "bytes": 11816,
+        "transfer": 12136,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-700-normal.CfpNZvy6.woff2",
+        "bytes": 12244,
+        "transfer": 12564,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Base.astro_astro_type_script_index_0_lang._dkY_I6D.js",
+        "bytes": 1122,
+        "transfer": 968,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/manifest-fr.webmanifest",
+        "bytes": 514,
+        "transfer": 793,
+        "type": "Manifest"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-600-normal.DLTa1BUW.woff2",
+        "bytes": 12188,
+        "transfer": 12508,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/SearchIsland.CM_eSipT.js",
+        "bytes": 8079,
+        "transfer": 3240,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/client.C5RI7xnT.js",
+        "bytes": 215568,
+        "transfer": 67506,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/jetbrains-mono-latin-400-normal.V6pRDFza.woff2",
+        "bytes": 21168,
+        "transfer": 21488,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Icons.B7r1Zl8O.js",
+        "bytes": 14023,
+        "transfer": 5293,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/index.DLkBFFtG.js",
+        "bytes": 8199,
+        "transfer": 3538,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/directory.Ql7GLLjC.js",
+        "bytes": 41476,
+        "transfer": 13286,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/favicon.svg",
+        "bytes": 856,
+        "transfer": 1123,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/icons/icon-192.png",
+        "bytes": 11610,
+        "transfer": 11877,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/MapIsland.HlYDFUcf.js",
+        "bytes": 11165,
+        "transfer": 179,
+        "type": "Script"
+      }
+    ],
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "stage": "before",
+    "profile": "default",
+    "route": "/fr/wilaya/31/",
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "lcpMs": 2557.2936,
+    "lcpElement": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Element"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,1,DIV,1,DIV,0,DIV,1,P",
+              "selector": "div.grid > div.order-2 > div.space-y-1 > p.text-[length:var(--text-xs)]",
+              "boundingRect": {
+                "top": 708,
+                "bottom": 745,
+                "left": 16,
+                "right": 396,
+                "width": 380,
+                "height": 37
+              },
+              "snippet": "<p class=\"text-[length:var(--text-xs)] text-[var(--text-secondary)]\">",
+              "nodeLabel": "Aucune couverture locale vérifiée ; les plateformes classées nationales sont af…"
+            }
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "phase",
+            "valueType": "text",
+            "label": "Phase"
+          },
+          {
+            "key": "percent",
+            "valueType": "text",
+            "label": "% of LCP"
+          },
+          {
+            "key": "timing",
+            "valueType": "ms",
+            "label": "Timing"
+          }
+        ],
+        "items": [
+          {
+            "phase": "TTFB",
+            "timing": 452.4312,
+            "percent": "18%"
+          },
+          {
+            "phase": "Load Delay",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timing": 2104.8624,
+            "percent": "82%"
+          }
+        ]
+      }
+    ],
+    "lcpBreakdown": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 5.624
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 134.146
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,5,DIV,2,MAIN,0,DIV,1,DIV,1,DIV,0,DIV,1,P",
+          "selector": "div.grid > div.order-2 > div.space-y-1 > p.text-[length:var(--text-xs)]",
+          "boundingRect": {
+            "top": 708,
+            "bottom": 745,
+            "left": 16,
+            "right": 396,
+            "width": 380,
+            "height": 37
+          },
+          "snippet": "<p class=\"text-[length:var(--text-xs)] text-[var(--text-secondary)]\">",
+          "nodeLabel": "Aucune couverture locale vérifiée ; les plateformes classées nationales sont af…"
+        }
+      ]
+    },
+    "offenders": [
+      {
+        "id": "unused-javascript",
+        "ms": 300,
+        "bytes": 34285
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4328/fr/wilaya/31/",
+        "bytes": 334105,
+        "transfer": 47972,
+        "type": "Document"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-400-normal.Dhut76fR.woff2",
+        "bytes": 11816,
+        "transfer": 12136,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-700-normal.CfpNZvy6.woff2",
+        "bytes": 12244,
+        "transfer": 12564,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Base.astro_astro_type_script_index_0_lang._dkY_I6D.js",
+        "bytes": 1122,
+        "transfer": 968,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/manifest-fr.webmanifest",
+        "bytes": 514,
+        "transfer": 793,
+        "type": "Manifest"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-600-normal.DLTa1BUW.woff2",
+        "bytes": 12188,
+        "transfer": 12508,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/SearchIsland.CM_eSipT.js",
+        "bytes": 8079,
+        "transfer": 3240,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/client.C5RI7xnT.js",
+        "bytes": 215568,
+        "transfer": 67506,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/jetbrains-mono-latin-400-normal.V6pRDFza.woff2",
+        "bytes": 21168,
+        "transfer": 21488,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/jetbrains-mono-latin-500-normal.BWZEU5yA.woff2",
+        "bytes": 21832,
+        "transfer": 22152,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Icons.B7r1Zl8O.js",
+        "bytes": 14023,
+        "transfer": 5293,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/index.DLkBFFtG.js",
+        "bytes": 8199,
+        "transfer": 3538,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/directory.Ql7GLLjC.js",
+        "bytes": 41476,
+        "transfer": 13286,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/favicon.svg",
+        "bytes": 856,
+        "transfer": 1123,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/icons/icon-192.png",
+        "bytes": 11610,
+        "transfer": 11877,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/MapIsland.HlYDFUcf.js",
+        "bytes": 11165,
+        "transfer": 179,
+        "type": "Script"
+      }
+    ],
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "stage": "before",
+    "profile": "default",
+    "route": "/fr/app/cnas/",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "lcpMs": 1352.8784,
+    "lcpElement": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Element"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,1,DIV,2,MAIN,0,DIV,0,DIV,3,DIV,1,SECTION,1,P",
+              "selector": "div.sheet-panel-enter > div.px-5 > section.space-y-1 > p.text-[length:var(--text-sm)]",
+              "boundingRect": {
+                "top": 333,
+                "bottom": 441,
+                "left": 37,
+                "right": 375,
+                "width": 338,
+                "height": 108
+              },
+              "snippet": "<p class=\"text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed\">",
+              "nodeLabel": "Vous consultez les informations de la caisse et ses liens vers El Hanaa et la t…"
+            }
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "phase",
+            "valueType": "text",
+            "label": "Phase"
+          },
+          {
+            "key": "percent",
+            "valueType": "text",
+            "label": "% of LCP"
+          },
+          {
+            "key": "timing",
+            "valueType": "ms",
+            "label": "Timing"
+          }
+        ],
+        "items": [
+          {
+            "phase": "TTFB",
+            "timing": 451.4392,
+            "percent": "33%"
+          },
+          {
+            "phase": "Load Delay",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timing": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timing": 901.4392,
+            "percent": "67%"
+          }
+        ]
+      }
+    ],
+    "lcpBreakdown": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 4.746
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 93.676
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,1,DIV,2,MAIN,0,DIV,0,DIV,3,DIV,1,SECTION,1,P",
+          "selector": "div.sheet-panel-enter > div.px-5 > section.space-y-1 > p.text-[length:var(--text-sm)]",
+          "boundingRect": {
+            "top": 333,
+            "bottom": 441,
+            "left": 37,
+            "right": 375,
+            "width": 338,
+            "height": 108
+          },
+          "snippet": "<p class=\"text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed\">",
+          "nodeLabel": "Vous consultez les informations de la caisse et ses liens vers El Hanaa et la t…"
+        }
+      ]
+    },
+    "offenders": [],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4328/fr/app/cnas/",
+        "bytes": 109724,
+        "transfer": 21831,
+        "type": "Document"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-400-normal.Dhut76fR.woff2",
+        "bytes": 11816,
+        "transfer": 12136,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-700-normal.CfpNZvy6.woff2",
+        "bytes": 12244,
+        "transfer": 12564,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/Base.astro_astro_type_script_index_0_lang._dkY_I6D.js",
+        "bytes": 1122,
+        "transfer": 968,
+        "type": "Script"
+      },
+      {
+        "url": "http://127.0.0.1:4328/manifest-fr.webmanifest",
+        "bytes": 514,
+        "transfer": 793,
+        "type": "Manifest"
+      },
+      {
+        "url": "http://127.0.0.1:4328/_astro/plus-jakarta-sans-latin-600-normal.DLTa1BUW.woff2",
+        "bytes": 12188,
+        "transfer": 12508,
+        "type": "Font"
+      },
+      {
+        "url": "http://127.0.0.1:4328/favicon.svg",
+        "bytes": 856,
+        "transfer": 1123,
+        "type": "Other"
+      },
+      {
+        "url": "http://127.0.0.1:4328/icons/icon-192.png",
+        "bytes": 11610,
+        "transfer": 11877,
+        "type": "Other"
+      }
+    ],
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  }
+]

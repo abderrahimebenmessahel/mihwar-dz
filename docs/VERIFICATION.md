@@ -1,32 +1,56 @@
-# Amendment 3 verification — 2026-12-16
+# Verification — 2026-12-17 (Amendment 4)
 
-The accepted v0.1.0 foundation remains in Git history. Current functional checks pass, but Amendment 3 visual acceptance fails and v0.2.0 is not tagged. Existing `validate:release` checks cover content/runtime requirements only; the new separate visual CI job is blocking on release tags.
+Release gates: **PASS**. Deployment is unavailable: Cloudflare CLI is unauthenticated.
 
-Local environment: Windows, Node 26.13.1, pnpm 12.18.0, Astro 5.18.2, Chromium 160. CI targets Ubuntu and Node 24.
+| Check | Observed result |
+|---|---|
+| pnpm build | PASS; static output, content, allowlist and shipped licence audits |
+| astro check | PASS; 0 errors, 0 warnings, 0 hints |
+| Vitest | PASS; 9 tests |
+| Playwright | PASS; 9 tests, both languages, keyboard/focus/history/no-JS/offline |
+| Products / backlog | 30 / 0; dated probes validated |
+| Routes | 138 wilaya pages, 60 product pages; 208 production index documents |
+| A: identical-content pixels | 0/36 failures; immutable baseline preserved: true |
+| B: computed styles | 0 fixture, 0 production mismatches |
+| C: geometry | 0 mismatches; ≤2px bounds/width/hero height, exact columns |
+| D: masked production | Informational; table below |
+| JavaScript, including inline | ar: total 100.02, pre-LCP 2.19 KiB gzip; fr: total 100.02, pre-LCP 34.50 KiB gzip |
+| External assets / automated WCAG violations | 0 / 0 on home/catalogue, both languages |
+| PWA | 192/512 icons; 29 precached assets; version abeb91eb4118d96e |
+| Offline | Visited wilaya/app readable; unvisited page gets localized offline fallback after SW installation |
+| Static error documents | Root, French and nested French unknown paths return 404 in correct locale (Pages emulator) |
+| No-JS query | Full 30-product catalogue and visible localized full-results notice |
 
-| Gate | Observed release result |
-| --- | --- |
-| Production build / Astro typecheck | Passed; 212 generated routes/resources; zero diagnostics |
-| Vitest | 24 passed, including evidence limitations and real local Workers D1 persistence/204 with a test-only Turnstile verifier |
-| Playwright | 27 passed, including axe on nine static routes and a journey; press/USSD limitations and deferred map enhancement |
-| Search | ميلاد, acte de naissance and naissance return the birth-record card; filters intersect/reset |
-| Map / language | 69 paths and focusable named links, list equivalent, server HTML directions, same-page switch, Western date digits |
-| PWA | Manifest/icon metadata, service offline after one visit, French uncached fallback, repeated search offline |
-| Update lifecycle | A second simulated deployment replaces cached service content, removes old runtime caches and reloads controlled clients |
-| Publication / hosts | 21 published, 2 excluded; service/evidence/attribution tiers pass; Arabic/French hierarchical 404.html files built |
-| Browser licences | 16 shipped package entries; notices served locally, including upstream MIT notice for R3F 9.8.2; build/test tools exempt |
-| Worker bundle | Wrangler Pages Function compilation passed |
-| Mobile Lighthouse home / 12S / French wilaya 69 | Performance 94 / 100 / 100; accessibility 100 / 100 / 100 |
-| First-load JS | 29,177 gzip bytes including inline/initial service-worker code; WebGL chunk deferred |
-| Visual acceptance | Failed: desktop 37.357%, tablet 52.818%, mobile 43.586%; 12 iterations, no masks |
-| WebGL vs SVG | 1.081% mismatch; real draw calls and zero captured browser errors at all three viewports |
+## Visual matrix
 
-The current local quality run is recorded in `artifacts/amend3-check.log`; first-load measurement is in `artifacts/home-js.json`. The final visual gate exited 1 as expected; committed results are in `design/diff/iterations/12.json`. In the earlier M6 run, an isolated stale/broken 12S fixture retained working bilingual journey links and displayed both notices; only that isolated fixture was changed (`artifacts/stale-journey.json`).
+| Screen | A desktop % | A tablet % | A mobile % | D masked max % (informational) |
+|---|---:|---:|---:|---:|
+| home | 0.1422 | 0.1671 | 0.1095 | 24.71 |
+| wilaya | 0.0873 | 0.1227 | 0.4275 | 49.62 |
+| all-apps | 0.1019 | 0.1122 | 0.5816 | 50.41 |
+| app-sheet | 0.0795 | 0.1056 | 0.1277 | 23.87 |
+| empty-state | 0.7544 | 0.7706 | 0.7118 | 16.27 |
+| 404 | 0.3531 | 0.3910 | 0.9506 | 0.52 |
 
-M5 remote runs passed: CI [49730566089](https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/49730566089) and weekly observations [49730559969](https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/49730559969). The latter committed its baseline and opened [issue #1](https://github.com/abderrahimebenmessahel/mihwar-dz/issues/1). Release-commit checks are separately visible on the Actions page.
+Gate A limits: 1% at 1440, 2.5% at 390; the retained tablet limit is 1.75%. Baselines are unchanged. B uses the original web-only CTA variant for the web-only production record; fixture BaridiMob retains the download variant. D masks text rectangles in both images, with full unequal-page extents preserved; content-driven layout differences remain visible. Full JSON and per-screen tables: verification/.
 
-Lighthouse uses 150 ms RTT, 1638.4 kbps throughput and 4× CPU slowdown on mobile simulation. PWA install metadata and lifecycle are tested directly because Lighthouse 12 removed its PWA category. These are laboratory results, not production latency, a real handset test or a manual accessibility certification.
+## Lighthouse mobile
 
-The weekly workflow records public GET results in LINK-REPORT.md and persists only its observations in data/link-history.json. Only consecutive weekly 404/410 responses establish broken. Citation failure keeps 12S availability unknown under Amendment 2, even when its portal check succeeds; the last successful portal-check date is retained. Evidence levels never change because of network outcomes.
+| Route | Before → final performance | LCP ms before → final | A11y / BP / SEO | Harsh performance |
+|---|---:|---:|---|---:|
+| / | 75 → 97 | 3390 → 2280 | 100 / 100 / 100 | 79 |
+| /wilaya/31/ | 88 → 98 | 3458 → 2110 | 100 / 96 / 100 | 85 |
+| /app/baridimob/ | 97 → 99 | 2403 → 1803 | 100 / 100 / 100 | 85 |
+| /fr/ | 98 → 99 | 2258 → 1805 | 100 / 100 / 100 | 84 |
+| /fr/wilaya/31/ | 96 → 99 | 2557 → 1803 | 100 / 100 / 100 | 84 |
+| /fr/app/baridimob/ | 100 → 100 | 1353 → 1504 | 100 / 100 / 100 | 90 |
 
-No live Cloudflare deployment, remote D1 test, Turnstile production verification or analytics collection is claimed. OSM code 65 uses upstream `Aïn Oussara`; the decree excerpt uses `Aïn Ouessara`. Source geometry is retained, but topology and administrative competence are not independently certified.
+Before product sample is CNAS because BaridiMob was absent; the final product is BaridiMob. These are explicitly different product comparators. Default mobile is primary (90/100/95/95); 300ms RTT, 700Kbit/s, 4× CPU is secondary (target 75). All measurements use local static preview, not deployed hosting. The unchanged design's 11px text yields BP 96 on Arabic wilaya.
+
+## Limitations and citizen risks
+
+1. National classification is not verified local availability.
+2. Several entry links did not respond; availability is unknown and external pages can change.
+3. Public entry/store pages do not verify authenticated features, paid functions or interface language; unverified values are labeled.
+
+No-JS queries show the complete catalogue, not filtered results. First-ever offline visits cannot work before the origin's assets/service worker have been downloaded. Installability and keyboard behavior are browser-tested; no physical-device or human assistive-technology audit is claimed. Cloudflare deployment was skipped; instructions are in DEPLOY.md.

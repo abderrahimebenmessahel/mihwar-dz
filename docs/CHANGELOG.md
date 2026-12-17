@@ -83,6 +83,14 @@ Expanded release validation to require bilingual evidence, install assets, ten d
 Counted inline/worker code in the JavaScript budget and verified cache replacement plus stale/broken bilingual journey rendering.
 Local build/typecheck, 22 unit tests, 25 browser tests and mobile Lighthouse 97/99/99 with accessibility 100 all pass; v0.1.0 remains a source release without Cloudflare deployment.
 
+## 2026-12-17 — P0 original-design baseline
+
+- Replaced the project constitution with the attached full rebuild brief and created branch `v2`.
+- Located and moved the supplied AI Studio export intact to `design/ai-studio/`.
+- Built and served the original export without changing its source files.
+- Captured 36 immutable screenshots across two locales, six screens and three viewports; independent pixel comparison returned 0.00% for every screen.
+- P0 is complete; product reset, static routes and content migration have not yet started.
+
 ## 2026-12-16 — Amendment 3 evidence expansion
 Added ten bilingual evidenced records, bringing published coverage to 21 of 23 seeds.
 Preserved press labels for AADL/BAC, exact unknown-field wording and null human review dates.

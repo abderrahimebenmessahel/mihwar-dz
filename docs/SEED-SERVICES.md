@@ -1,30 +1,38 @@
-# Seed table — owner brief v1, preserved 2026-12-16
+# Seed product list (v2)
 
-The supplied heading says 22; this table actually contains 23 rows. Its notes are
-**unverified input**, not a published endorsement or editorial certification.
+This versioned list authorizes publication of all 30 seeds under Amendment 4. A failed network probe annotates availability; it does not disprove the product. Unknown cost, language support and local coverage are explicitly unverified in the data and UI.
 
-| id | family | scope | official_url | notes for content |
-|---|---|---|---|---|
-| dzds-portal | identity_documents | national | https://dzds.dz | National unified portal. Requires an account plus in-person activation of the digital identity before most services; explain this prerequisite explicitly. |
-| acte-naissance-12s | identity_documents | national | https://dzds.dz | Birth certificate 12S, digital extraction, accepted by administrations per official instruction. |
-| acte-mariage | identity_documents | national | https://dzds.dz | Electronic marriage certificate. |
-| acte-deces | identity_documents | national | https://dzds.dz | Death certificate. |
-| casier-judiciaire | justice | national | https://dzds.dz | Bulletin n°3. |
-| certificat-nationalite | justice | national | https://dzds.dz | Nationality certificate. |
-| interieur-etat-civil | identity_documents | national | https://services.interieur.gov.dz | Ministry of Interior civil-status portal, Arabic/French/Tamazight UI. |
-| bawabatic-catalogue | identity_documents | national | https://bawabatic.dz | Older national catalogue of procedures, useful for reading requirements, not for transactions. |
-| cnas-assure | social_security | national | https://cnas.dz | Salaried workers' social insurance: services list and access points. |
-| cnas-elhanaa | social_security | national | https://elhanaa.cnas.dz | Insured person space: reimbursements, attestations, dependants. |
-| cnas-teletransmission | social_security | national | https://teledeclaration.cnas.dz | Employer tele-declaration and online payment. |
-| casnos-eservices | social_security | national | https://eservices.casnos.com.dz | Non-salaried workers: contributions, Damancom and Himayati apps. |
-| baridimob | money_payments | national | https://www.poste.dz | Postal banking app, CCP balance, transfers, card blocking. |
-| baridiweb | money_payments | national | https://baridiweb.poste.dz | Web version of the same service. |
-| edahabia-adhesion | money_payments | national | https://edcarte.poste.dz | How to subscribe to the Edahabia card and mobile banking. |
-| aadl-plateforme | housing | national | https://aadl.dz | AADL rent-to-own programme: account activation, file upload, instalments. |
-| sakani | housing | national | https://sakani.dz | Unified registration for LPA and FNPOS housing. |
-| housing-e-portals | housing | national | https://plateforme.mhuv.gov.dz | e-Housing, e-Primmob, e-Agimmob entry points. |
-| ade-water-bill | utilities_billing | national | https://www.ade.dz | Water bill payment with CIB; explain the 25-character electronic key. |
-| algie-telecom-payment | utilities_billing | national | https://paiement.algerietelecom.dz | Landline/internet bill payment and recharging. |
-| progres-orientation | education | national | https://mesrs.dz | University orientation, registration and results platform. |
-| bac-registration | education | national | https://bac.onec.dz | Baccalaureate registration and results. |
-| arkami-sim-check | digital_safety | national | https://arpce.dz | USSD *254# to list SIM cards registered in your name (channel: ussd, no URL). |
+| ID | Category | Primary URL |
+| --- | --- | --- |
+| dzds-portal | documents | https://dzds.dz |
+| bawabatic-catalogue | documents | https://bawabatic.dz |
+| interieur-services | documents | https://services.interieur.gov.dz |
+| cnas | social | https://cnas.dz |
+| cnas-elhanaa | social | https://elhanaa.cnas.dz |
+| cnas-teletransmission | social | https://teledeclaration.cnas.dz |
+| casnos-eservices | social | https://eservices.casnos.com.dz |
+| mtess | work | https://mtess.gov.dz |
+| algerie-poste | money | https://poste.dz |
+| baridimob | money | https://baridiweb.poste.dz |
+| baridiweb | money | https://baridiweb.poste.dz |
+| edahabia | money | https://edcarte.poste.dz |
+| aadl | housing | https://aadl.dz |
+| sakani | housing | https://sakani.dz |
+| mhuv-portal | housing | https://plateforme.mhuv.gov.dz |
+| ade | utilities | https://ade.dz |
+| algerie-telecom | utilities | https://algerietelecom.dz |
+| at-payment | utilities | https://paiement.algerietelecom.dz |
+| progres | education | https://mesrs.dz |
+| orientation | education | https://circulaire.mesrs.dz |
+| bac-onec | education | https://bac.onec.dz |
+| espace-parents | education | https://awlyaa.education.dz |
+| arpce | safety | https://arpce.dz |
+| arkami | safety | https://arpce.dz |
+| ons | reference | https://ons.dz |
+| nic-dz | reference | https://nic.dz |
+| joradp | reference | https://joradp.dz |
+| ouedkniss | market | https://ouedkniss.com |
+| yassir | transport | https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=fr&gl=DZ |
+| temtem | market | https://play.google.com/store/apps/details?id=com.temtemone&hl=fr&gl=DZ |
+
+Both exact store listings were fetched on 2026-12-17; the retained observations are in `SOURCE-CHECKS.json`. The temtem listing is temtem ONE (shopping/delivery), hence `market` rather than an unevidenced passenger-transport claim.

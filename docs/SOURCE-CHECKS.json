@@ -1,0 +1,261 @@
+[
+  {
+    "id": "bawabatic-catalogue",
+    "requested": "https://bawabatic.dz",
+    "finalUrl": "https://bawabatic.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:23.850Z"
+  },
+  {
+    "id": "interieur-services",
+    "requested": "https://services.interieur.gov.dz",
+    "finalUrl": "https://services.interieur.gov.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:23.852Z"
+  },
+  {
+    "id": "cnas-teletransmission",
+    "requested": "https://teledeclaration.cnas.dz",
+    "finalUrl": "https://teledeclaration.cnas.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:23.855Z",
+    "sha256": "1e3ce2947c74dc67662993a257567a0e30df4eaca04fd3f5e1d0a9b8bdcafac6"
+  },
+  {
+    "id": "cnas-elhanaa",
+    "requested": "https://elhanaa.cnas.dz",
+    "finalUrl": "https://elhanaa.cnas.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:23.854Z",
+    "sha256": "b833aea00c2779cf414c08c91f31007103ff6a1f7fce11af2600d716a72d8ea6"
+  },
+  {
+    "id": "cnas",
+    "requested": "https://cnas.dz",
+    "finalUrl": "https://cnas.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:23.853Z",
+    "sha256": "3f60022ca742149f43b98141ba4b2be1abbd8f31564384a9fec5ef9afc84a55c"
+  },
+  {
+    "id": "dzds-portal",
+    "requested": "https://dzds.dz",
+    "finalUrl": "https://dzds.dz/ar-dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:23.798Z",
+    "sha256": "809a8b28022b8de673fafccdbfdd391ee9456898ab3230457938deb878e6d9e9"
+  },
+  {
+    "id": "algerie-poste",
+    "requested": "https://poste.dz",
+    "finalUrl": "https://poste.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:24.657Z"
+  },
+  {
+    "id": "casnos-eservices",
+    "requested": "https://eservices.casnos.com.dz",
+    "finalUrl": "https://eservices.casnos.com.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:24.655Z"
+  },
+  {
+    "id": "baridimob",
+    "requested": "https://baridiweb.poste.dz",
+    "finalUrl": "https://baridiweb.poste.dz",
+    "status": 503,
+    "fetchedAt": "2026-12-17T08:03:24.658Z",
+    "sha256": "5c71462b2675d8c99fca75166a15f3e4066a5ea01b7eb61a9ea67e5938f592d4"
+  },
+  {
+    "id": "edahabia",
+    "requested": "https://edcarte.poste.dz",
+    "finalUrl": "https://edcarte.poste.dz",
+    "error": "Redirect outside allowlist: https://eccp.poste.dz/commande-edahabia",
+    "fetchedAt": "2026-12-17T08:03:24.658Z"
+  },
+  {
+    "id": "baridiweb",
+    "requested": "https://baridiweb.poste.dz",
+    "finalUrl": "https://baridiweb.poste.dz",
+    "status": 503,
+    "fetchedAt": "2026-12-17T08:03:24.658Z",
+    "sha256": "5c71462b2675d8c99fca75166a15f3e4066a5ea01b7eb61a9ea67e5938f592d4"
+  },
+  {
+    "id": "mtess",
+    "requested": "https://mtess.gov.dz",
+    "finalUrl": "https://www.mtess.gov.dz/ar/",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:24.656Z",
+    "sha256": "6ba5070f4003b278c7a2d898341155d354e2b2de07d36c2231c7feb8346e64d4"
+  },
+  {
+    "id": "mhuv-portal",
+    "requested": "https://plateforme.mhuv.gov.dz",
+    "finalUrl": "https://plateforme.mhuv.gov.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:27.436Z"
+  },
+  {
+    "id": "sakani",
+    "requested": "https://sakani.dz",
+    "finalUrl": "https://sakani.dz/login",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:27.435Z",
+    "sha256": "44fd094147bf06737eaa198e249988546f93dee449b768f9e62a9bcdfcd1608f"
+  },
+  {
+    "id": "aadl",
+    "requested": "https://aadl.dz",
+    "finalUrl": "https://aadl.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:27.434Z",
+    "sha256": "56e9406556a131cc55021e23f96a5d683e542e07fbec8c1abd71db470b49c115"
+  },
+  {
+    "id": "ade",
+    "requested": "https://ade.dz",
+    "finalUrl": "https://ade.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:27.436Z",
+    "sha256": "ae39277aeae44002eec8b0a48831a43079f4d2b9615bf60a4fe9930bf1a47ddb"
+  },
+  {
+    "id": "at-payment",
+    "requested": "https://paiement.algerietelecom.dz",
+    "finalUrl": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:27.437Z",
+    "sha256": "a943a7b9a1e5650c21ccb66e8b0f7e50700e766f683ca6a1fd322fc859c2976c"
+  },
+  {
+    "id": "algerie-telecom",
+    "requested": "https://algerietelecom.dz",
+    "finalUrl": "https://www.algerietelecom.dz/fr/",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:27.437Z",
+    "sha256": "e165b2ad0f5853d4eb4d96c0186cc651963c9b3d26917b32c0268c03c9ea201a"
+  },
+  {
+    "id": "progres",
+    "requested": "https://mesrs.dz",
+    "finalUrl": "https://mesrs.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:28.568Z"
+  },
+  {
+    "id": "arpce",
+    "requested": "https://arpce.dz",
+    "finalUrl": "https://arpce.dz",
+    "status": 503,
+    "fetchedAt": "2026-12-17T08:03:28.571Z",
+    "sha256": "5ef85cda1085b27fca7032ea8bd04792ccf42e50a09c299a4386c421ce21fb3c"
+  },
+  {
+    "id": "arkami",
+    "requested": "https://arpce.dz",
+    "finalUrl": "https://arpce.dz",
+    "status": 503,
+    "fetchedAt": "2026-12-17T08:03:28.571Z",
+    "sha256": "5ef85cda1085b27fca7032ea8bd04792ccf42e50a09c299a4386c421ce21fb3c"
+  },
+  {
+    "id": "bac-onec",
+    "requested": "https://bac.onec.dz",
+    "finalUrl": "https://bac.onec.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:28.570Z",
+    "sha256": "b640038a0df2c12b4f8cfdff57c29dfc61812bcaf299ab0db150c1131ff75b19"
+  },
+  {
+    "id": "orientation",
+    "requested": "https://circulaire.mesrs.dz",
+    "finalUrl": "https://circulaire.mesrs.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:28.569Z"
+  },
+  {
+    "id": "espace-parents",
+    "requested": "https://awlyaa.education.dz",
+    "finalUrl": "https://awlyaa.education.dz",
+    "error": "The operation was aborted due to timeout",
+    "fetchedAt": "2026-12-17T08:03:28.570Z"
+  },
+  {
+    "id": "ons",
+    "requested": "https://ons.dz",
+    "finalUrl": "https://ons.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:41.279Z"
+  },
+  {
+    "id": "nic-dz",
+    "requested": "https://nic.dz",
+    "finalUrl": "https://nic.dz",
+    "error": "fetch failed",
+    "fetchedAt": "2026-12-17T08:03:41.280Z"
+  },
+  {
+    "id": "joradp",
+    "requested": "https://joradp.dz",
+    "finalUrl": "https://joradp.dz",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:41.280Z",
+    "sha256": "320afa2a525e75728979680bbc4a0da64107055cd988c2ef42a7b65aefc2bcd7"
+  },
+  {
+    "id": "ouedkniss",
+    "requested": "https://ouedkniss.com",
+    "finalUrl": "https://www.ouedkniss.com/",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:03:41.280Z",
+    "sha256": "eb7b6d93302a3ff50f90e50c6d5bc22312a3a5a9f6bebaa6b735b2cd3de3a6e6"
+  },
+  {
+    "id": "yassir",
+    "requested": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=fr&gl=DZ",
+    "finalUrl": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=fr&gl=DZ",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:08:08.712Z"
+  },
+  {
+    "id": "temtem",
+    "requested": "https://play.google.com/store/apps/details?id=com.temtemone&hl=fr&gl=DZ",
+    "finalUrl": "https://play.google.com/store/apps/details?id=com.temtemone&hl=fr&gl=DZ",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:08:08.883Z"
+  },
+  {
+    "id": "algerie-poste",
+    "requested": "https://www.poste.dz",
+    "finalUrl": "https://www.poste.dz",
+    "error": "fetch failed"
+  },
+  {
+    "id": "progres",
+    "requested": "https://www.mesrs.dz",
+    "finalUrl": "https://www.mesrs.dz/",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:08:10.615Z"
+  },
+  {
+    "id": "ons",
+    "requested": "https://www.ons.dz",
+    "finalUrl": "https://www.ons.dz",
+    "error": "fetch failed"
+  },
+  {
+    "id": "bawabatic-catalogue",
+    "requested": "https://www.bawabatic.dz",
+    "finalUrl": "https://www.bawabatic.dz",
+    "error": "fetch failed"
+  },
+  {
+    "id": "joradp",
+    "requested": "https://www.joradp.dz/HAR/Index.htm",
+    "finalUrl": "https://www.joradp.dz/HAR/Index.htm",
+    "status": 200,
+    "fetchedAt": "2026-12-17T08:08:08.820Z"
+  }
+]

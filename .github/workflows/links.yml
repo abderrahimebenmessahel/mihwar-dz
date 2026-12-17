@@ -4,7 +4,7 @@ on:
     - cron: '15 6 * * 1'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
   issues: write
 concurrency:
   group: weekly-link-observations
@@ -16,17 +16,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
-        with:
-          version: 12.18.0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - uses: actions/cache/restore@v4
+        with:
+          path: artifacts/link-history.json
+          key: link-observations-${{ github.run_id }}
+          restore-keys: link-observations-
       - run: pnpm check:links --weekly
-      - run: pnpm validate:content
-      - run: pnpm build
-      - name: Record observations and open a report when needed
+      - uses: actions/cache/save@v4
+        with:
+          path: artifacts/link-history.json
+          key: link-observations-${{ github.run_id }}
+      - name: Update the single observation issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/publish-link-report.mjs
