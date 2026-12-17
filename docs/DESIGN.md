@@ -65,3 +65,15 @@ The source uses `cubic-bezier(0.16, 1, 0.3, 1)` for settling and `cubic-bezier(0
 ## Baseline record
 
 P0 captured home, wilaya, catalogue, open product sheet, empty search and 404 screens for Arabic and French at 1440×900, 768×1024 and 390×844. `scripts/capture-baseline.mjs --verify` independently recaptured and pixel-compared all 36 screens; all measured 0.00% against the untouched source export. Baselines are read-only and are committed separately from implementation changes.
+
+## Amendment 4 repeatable gates
+
+`design/fixtures/{apps,i18n,categories}.fixture.ts` freezes the original `b6080b9` content. `/__fixture/{ar,fr}/{screen}/` renders the production components with that content and neutralized outbound URLs. Fixture pages are noindexed and excluded from sitemap generation. Astro's French fallback may also emit noindexed `/fr/__fixture/` copies; these are excluded identically.
+
+- A: `pnpm visual:diff` builds and compares the 36 same-content screenshots against immutable PNGs.
+- B/C: `pnpm visual:contract` compares exact typography, surfaces, borders, padding, gaps, shadows and backdrop filters, then geometry within 2px and exact column counts. `pnpm visual:contract --production` checks production styles too, using the matching original web-only CTA variant.
+- D: start the original export at port 3000, then `pnpm visual:production`. It compares production screenshots with original PNGs after masking text rectangles from both renders; this is informational only.
+
+Computed contracts are write-once files. The retained first contract had incorrect generic selectors; `style-contract-v2.json` captures the corrected original components, and `web-button-contract.json` records the original ECCP web-only primary action. Both freeze scripts refuse overwrites. No baseline PNG has been modified.
+
+For full-page capture, scripts force `content-visibility:visible` on result cards so Chromium paints offscreen descendants. This only removes offscreen paint skipping during capture; it does not change styles, layout, text or pixels already rendered. Gate A has no image/text masking. Performance tests retain runtime `content-visibility:auto`.

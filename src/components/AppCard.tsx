@@ -1,8 +1,6 @@
-import { CATEGORIES } from '../data/categories';
+import { useDesignContent } from './DesignContent';
 import {
-  STRINGS,
   formatArabicSupport,
-  formatCost,
   formatOwner,
   formatPlatform,
 } from '../data/i18n';
@@ -31,10 +29,10 @@ const BRAND_TONE: Record<string, string> = {
 export function AppCard({
   app,
   variant = 'tile',
-  onOpen,
   lang = 'ar',
   index = 0,
 }: AppCardProps) {
+  const {strings:STRINGS,categories:CATEGORIES,formatCost}=useDesignContent();
   const t = STRINGS[lang];
   const name = lang === 'fr' ? app.nameFr : app.nameAr;
   const splitParts = app.nameAr.split('—');
@@ -50,8 +48,8 @@ export function AppCard({
     : app.category;
 
   const ownerLabel = formatOwner(app.owner, lang);
-  const costLabel = formatCost(app.cost, lang);
-  const arabicLabel = formatArabicSupport(app.arabicSupport, lang);
+  const costLabel = app.costVerified===false?(lang==='fr'?'Coût non vérifié':'التكلفة غير متحققة'):formatCost(app.cost, lang);
+  const arabicLabel = app.arabicSupportVerified===false?(lang==='fr'?'Arabe non vérifié':'دعم العربية غير متحقق'):formatArabicSupport(app.arabicSupport, lang);
   const platformSummary = app.platforms
     .slice(0, 2)
     .map((p) => formatPlatform(p, lang))

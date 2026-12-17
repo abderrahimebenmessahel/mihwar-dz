@@ -2,14 +2,13 @@
 import '../index.css';
 import '../styles/fonts.css';
 import '../styles/accessibility.css';
-import arabicBody from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
-import arabicHeading from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-700-normal.woff2?url';
-import frenchBody from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-400-normal.woff2?url';
-import frenchHeading from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2?url';
-interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; category?: string; items?: {name:string;url:string}[]; }
-const {lang,title,description,path,category='directory',items}=Astro.props;
+import '../styles/performance.css';
+import frenchBody from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
+interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; category?: string; items?: {name:string;url:string}[]; fixture?: boolean; }
+const {lang,title,description,path,category='directory',items,fixture=false}=Astro.props;
 const canonical=new URL(path,Astro.site);
 const plain=path.replace(/^\/fr(?=\/|$)/,'')||'/';
+const mapCode=plain.match(/^\/wilaya\/(\d+)/)?.[1];
 const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwar DZ',url:Astro.site?.href,inLanguage:['ar','fr'],potentialAction:{'@type':'SearchAction',target:{'@type':'EntryPoint',urlTemplate:new URL(`${lang==='fr'?'/fr':''}/search/?q={search_term_string}`,Astro.site).href.replaceAll('%7B','{').replaceAll('%7D','}')},'query-input':'required name=search_term_string'}},...(items?[{'@context':'https://schema.org','@type':'ItemList',numberOfItems:items.length,itemListElement:items.map((item,index)=>({'@type':'ListItem',position:index+1,name:item.name,url:new URL(item.url,Astro.site).href}))}]:[])];
 ---
 <!doctype html>
@@ -19,9 +18,10 @@ const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwa
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {fixture&&<meta name="robots" content="noindex,nofollow"/>}
     <meta name="theme-color" content="#080416" />
-    <link rel="preload" href={lang==='ar'?arabicBody:frenchBody} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={lang==='ar'?arabicHeading:frenchHeading} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={lang==='ar'?'/fonts/ibm-plex-sans-arabic-400.woff2':frenchBody} as="font" type="font/woff2" crossorigin />
+    {(plain==='/'||mapCode)&&<link rel="preload" as="image" href={`/maps/wilayas-69${mapCode?`-${Number(mapCode)}`:''}.svg`} fetchpriority="high"/>}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href={lang==='fr'?'/manifest-fr.webmanifest':'/manifest.webmanifest'} />
     <link rel="canonical" href={canonical} />

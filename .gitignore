@@ -14,3 +14,6 @@ worker/catalog.json
 *.log
 docs/design/reference.png
 design/diff/
+# Selected/fixture posters are reproducible build outputs; retain the base asset.
+public/maps/wilayas-69-*.svg
+public/maps/fixture-*.svg

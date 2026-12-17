@@ -5,9 +5,9 @@ Scope: browser modules captured from the Vite client bundle and the three self-h
 | Package | Version | Licence |
 |---|---|---|
 | @astrojs/react | 4.4.2 | MIT |
+| @fontsource-variable/plus-jakarta-sans | 5.3.1 | OFL-1.1 |
 | @fontsource/ibm-plex-sans-arabic | 5.3.1 | OFL-1.1 |
 | @fontsource/jetbrains-mono | 5.3.1 | OFL-1.1 |
-| @fontsource/plus-jakarta-sans | 5.3.1 | OFL-1.1 |
 | react | 19.3.1 | MIT |
 | react-dom | 19.3.1 | MIT |
 | scheduler | 0.28.0 | MIT |

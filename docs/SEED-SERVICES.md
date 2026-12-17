@@ -1,6 +1,6 @@
 # Seed product list (v2)
 
-This versioned list is the full publication ceiling from the rebuild brief. Product inclusion does not itself verify the description, cost, language support, platform availability or local coverage. Unsupported records stay in `docs/BACKLOG.md`.
+This versioned list authorizes publication of all 30 seeds under Amendment 4. A failed network probe annotates availability; it does not disprove the product. Unknown cost, language support and local coverage are explicitly unverified in the data and UI.
 
 | ID | Category | Primary URL |
 | --- | --- | --- |
@@ -32,5 +32,7 @@ This versioned list is the full publication ceiling from the rebuild brief. Prod
 | nic-dz | reference | https://nic.dz |
 | joradp | reference | https://joradp.dz |
 | ouedkniss | market | https://ouedkniss.com |
-| yassir | transport | store listing only; confirm exact listing before publishing |
-| temtem | transport | store listing only; confirm exact listing before publishing |
+| yassir | transport | https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=fr&gl=DZ |
+| temtem | market | https://play.google.com/store/apps/details?id=com.temtemone&hl=fr&gl=DZ |
+
+Both exact store listings were fetched on 2026-12-17; the retained observations are in `SOURCE-CHECKS.json`. The temtem listing is temtem ONE (shopping/delivery), hence `market` rather than an unevidenced passenger-transport claim.

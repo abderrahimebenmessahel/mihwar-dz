@@ -1,4 +1,4 @@
-import { STRINGS } from '../data/i18n';
+import { useDesignContent } from './DesignContent';
 import type { FilterGroup, FilterState, Lang } from '../types/mihwar';
 import { ChevronDownIcon } from './Icons';
 
@@ -10,6 +10,7 @@ export interface FilterChipsProps {
 }
 
 export function FilterChips({ groups, value, onChange, lang = 'ar' }: FilterChipsProps) {
+  const {strings:STRINGS}=useDesignContent();
   const t = STRINGS[lang];
 
   const handleToggle = (groupId: string, optionId: string) => {

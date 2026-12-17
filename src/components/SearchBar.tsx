@@ -1,5 +1,5 @@
-import type { FormEvent } from 'react';
-import { STRINGS } from '../data/i18n';
+import type { SyntheticEvent } from 'react';
+import { useDesignContent } from './DesignContent';
 import type { Lang } from '../types/mihwar';
 import { CloseIcon, SearchIcon } from './Icons';
 
@@ -11,9 +11,10 @@ export interface SearchBarProps {
 }
 
 export function SearchBar({ value, onChange, onSubmit, lang = 'ar' }: SearchBarProps) {
+  const {strings:STRINGS}=useDesignContent();
   const t = STRINGS[lang];
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: SyntheticEvent<HTMLFormElement>) => {
     e.preventDefault();
     onSubmit(value);
   };

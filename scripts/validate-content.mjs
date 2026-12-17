@@ -9,13 +9,18 @@ export const Product=z.object({
  nameAr:copy,nameFr:copy,taglineAr:copy,taglineFr:copy,descriptionAr:copy,descriptionFr:copy,whoAr:copy,whoFr:copy,howToStartAr:copy,howToStartFr:copy,
  webUrl:z.string().url().optional(),androidUrl:z.string().url().optional(),iosUrl:z.string().url().optional(),
  lastChecked:z.string().regex(/^\d{4}-\d{2}-\d{2}$/),sources:z.array(z.string().url()).min(1),costScope:z.literal('public-entry-page'),coverageVerified:z.boolean(),
+ linkStatus:z.enum(['live','unknown','broken']),costVerified:z.boolean(),arabicSupportVerified:z.boolean(),
 }).strict();
 export function validate(records){
  const tiers=readTiers();const ids=new Set();const seeds=new Set([...fs.readFileSync('docs/SEED-SERVICES.md','utf8').matchAll(/^\| ([a-z0-9-]+) \|/gm)].map(m=>m[1]));
  const checks=JSON.parse(fs.readFileSync('docs/SOURCE-CHECKS.json','utf8'));
  for(const raw of records){const app=Product.parse(raw);if(ids.has(app.id)||!seeds.has(app.id))throw Error('Invalid seed '+app.id);ids.add(app.id);
   for(const url of [app.webUrl,app.androidUrl,app.iosUrl].filter(Boolean))if(!allowed(url,'service',tiers))throw Error('Forbidden CTA '+url);
-  for(const url of app.sources){if(!allowed(url,'service',tiers)&&!allowed(url,'evidence',tiers))throw Error('Forbidden source '+url);if(!checks.some(r=>r.status===200&&r.finalUrl===url&&r.fetchedAt?.slice(0,10)===app.lastChecked))throw Error('No recorded fetch '+url);}
+  for(const url of app.sources){if(!allowed(url,'service',tiers)&&!allowed(url,'evidence',tiers))throw Error('Forbidden source '+url);if(!checks.some(r=>(r.requested===url||r.finalUrl===url)&&r.fetchedAt?.slice(0,10)===app.lastChecked))throw Error('No recorded probe '+url);}
+  if(app.linkStatus==='broken'){
+    const state=fs.existsSync('docs/LINK-HISTORY.json')?JSON.parse(fs.readFileSync('docs/LINK-HISTORY.json','utf8')):{};
+    if(!app.sources.some(url=>{const gone=state[`service:${url}`]?.observations??[];return gone.length===2&&gone.every(r=>[404,410].includes(r.http))&&Date.parse(gone[1].checkedAt)-Date.parse(gone[0].checkedAt)>=6*86400000;}))throw Error('Broken status requires consecutive weekly observations');
+  }
   if(app.lastChecked>new Date().toISOString().slice(0,10))throw Error('Future date');
  }return records;
 }

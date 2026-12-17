@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { allowed,readTiers } from '../src/lib/allowlist.mjs';
-export function classifyCheck(http,redirected,previous){
+export function classifyCheck(http,redirected,previous,checkedAt=new Date().toISOString()){
   if(http>=200&&http<300)return redirected?'redirect':'live';
-  if([404,410].includes(http)&&[404,410].includes(previous?.http))return 'broken';
+  if([404,410].includes(http)&&[404,410].includes(previous?.http)&&Date.parse(checkedAt)-Date.parse(previous.checkedAt)>=6*86400000)return 'broken';
   return 'unknown';
 }
 export async function checkUrl(url,tier,tiers,fetcher=fetch){
@@ -23,7 +23,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   for(const [tier,hosts] of Object.entries(tiers))if(tier!=='feedback')for(const host of hosts)add(`https://${host}`,tier);
   for(const app of apps)for(const url of [app.webUrl,app.androidUrl,app.iosUrl].filter(Boolean))add(url,'service');
   const queue=[...tasks];const results=[];const checkedAt=new Date().toISOString();
-  await Promise.all(Array.from({length:8},async()=>{while(queue.length){const [key,task]=queue.shift();const result=await checkUrl(task.url,task.tier,tiers);results.push({...task,...result,status:classifyCheck(result.http,result.hops.length>1,weekly?history[key]:null)});if(weekly)history[key]={http:result.http,checkedAt};}}));
+  await Promise.all(Array.from({length:8},async()=>{while(queue.length){const [key,task]=queue.shift();const result=await checkUrl(task.url,task.tier,tiers);results.push({...task,...result,status:classifyCheck(result.http,result.hops.length>1,weekly?(history[key]?.observations?.at(-1)??history[key]):null,checkedAt)});if(weekly){const prior=history[key]?.observations??(history[key]?[history[key]]:[]);history[key]={observations:[...prior,{http:result.http,checkedAt}].slice(-2)};}}}));
   fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/link-check.json',JSON.stringify({checkedAt,weekly,results},null,2));
   if(weekly)fs.writeFileSync(stateFile,JSON.stringify(history,null,2));
   console.log(`${results.length} GET checks: ${['live','redirect','unknown','broken'].map(status=>`${status}=${results.filter(r=>r.status===status).length}`).join(', ')}.`);

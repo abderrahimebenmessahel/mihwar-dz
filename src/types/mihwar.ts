@@ -26,6 +26,9 @@ export interface App {
   sources: string[];
   costScope: 'public-entry-page';
   coverageVerified: boolean;
+  linkStatus?: 'live' | 'unknown' | 'broken';
+  costVerified?: boolean;
+  arabicSupportVerified?: boolean;
   arabicSupport: ArabicSupport;
   webUrl?: string;
   androidUrl?: string;

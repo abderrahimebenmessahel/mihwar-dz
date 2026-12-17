@@ -30,4 +30,5 @@ self.addEventListener('fetch',event=>{
     })());return;
   }
   if(assets.has(url.pathname))event.respondWith((async()=>await (await caches.open(shellName)).match(url.pathname)||fetch(event.request))());
+  else if(url.pathname.startsWith('/maps/'))event.respondWith((async()=>{const cache=await caches.open(shellName);const saved=await cache.match(event.request);if(saved)return saved;const response=await fetch(event.request);if(response.ok)await cache.put(event.request,response.clone());return response;})());
 });

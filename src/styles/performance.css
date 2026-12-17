@@ -1,0 +1,5 @@
+/* Paint containment affects only card results; dimensions/styles stay on the originals. */
+[data-results] > article {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 190px;
+}

@@ -1,109 +1,66 @@
 {
   "date": "2026-12-17",
-  "releaseEligible": false,
-  "products": 12,
-  "backlogged": 18,
-  "failedVisual": 34,
+  "releaseEligible": true,
+  "products": 30,
+  "backlogged": 0,
+  "failedVisual": 0,
+  "styleMismatches": 0,
   "perScreen": [
     {
       "screen": "home",
-      "desktop": 9.2181,
-      "mobile": 23.7629
+      "desktop": 0.1422,
+      "tablet": 0.1671,
+      "mobile": 0.1095,
+      "maskedMax": 24.708011842657864
     },
     {
       "screen": "wilaya",
-      "desktop": 34.6184,
-      "mobile": 38.5514
+      "desktop": 0.0873,
+      "tablet": 0.1227,
+      "mobile": 0.4275,
+      "maskedMax": 49.62243375996626
     },
     {
       "screen": "all-apps",
-      "desktop": 36.4275,
-      "mobile": 45.371
+      "desktop": 0.1019,
+      "tablet": 0.1122,
+      "mobile": 0.5816,
+      "maskedMax": 50.408778002021776
     },
     {
       "screen": "app-sheet",
-      "desktop": 12.2255,
-      "mobile": 26.8169
+      "desktop": 0.0795,
+      "tablet": 0.1056,
+      "mobile": 0.1277,
+      "maskedMax": 23.87257475086372
     },
     {
       "screen": "empty-state",
-      "desktop": 2.2061,
-      "mobile": 16.1564
+      "desktop": 0.7544,
+      "tablet": 0.7706,
+      "mobile": 0.7118,
+      "maskedMax": 16.269102262146028
     },
     {
       "screen": "404",
-      "desktop": 1.4863,
-      "mobile": 3.9813
-    }
-  ],
-  "lighthouse": [
-    {
-      "route": "/",
-      "status": 200,
-      "performance": 65,
-      "accessibility": 100,
-      "best-practices": 100,
-      "seo": 100
-    },
-    {
-      "route": "/wilaya/31/",
-      "status": 200,
-      "performance": 64,
-      "accessibility": 100,
-      "best-practices": 100,
-      "seo": 100
-    },
-    {
-      "route": "/app/baridimob/",
-      "status": 404,
-      "result": "unpublished"
-    },
-    {
-      "route": "/fr/",
-      "status": 200,
-      "performance": 79,
-      "accessibility": 100,
-      "best-practices": 100,
-      "seo": 100
-    },
-    {
-      "route": "/fr/wilaya/31/",
-      "status": 200,
-      "performance": 76,
-      "accessibility": 100,
-      "best-practices": 100,
-      "seo": 100
-    },
-    {
-      "route": "/fr/app/baridimob/",
-      "status": 404,
-      "result": "unpublished"
-    },
-    {
-      "route": "/app/cnas/",
-      "status": 200,
-      "performance": 73,
-      "accessibility": 100,
-      "best-practices": 100,
-      "seo": 100
-    },
-    {
-      "route": "/fr/app/cnas/",
-      "status": 200,
-      "performance": 94,
-      "accessibility": 100,
-      "best-practices": 100,
-      "seo": 100
+      "desktop": 0.3531,
+      "tablet": 0.391,
+      "mobile": 0.9506,
+      "maskedMax": 0.5184218986139697
     }
   ],
   "js": [
     {
       "lang": "ar",
-      "gzipKiB": 93.23
+      "gzipKiB": 100.0185546875,
+      "criticalGzipKiB": 2.189453125
     },
     {
       "lang": "fr",
-      "gzipKiB": 93.23
+      "gzipKiB": 100.0185546875,
+      "criticalGzipKiB": 34.4990234375
     }
-  ]
+  ],
+  "wilayas": 138,
+  "productPages": 60
 }

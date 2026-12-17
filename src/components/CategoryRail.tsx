@@ -10,7 +10,6 @@ export interface CategoryRailProps {
 
 export function CategoryRail({
   categories,
-  onSelect,
   selectedId = null,
   lang = 'ar',
 }: CategoryRailProps) {

@@ -1,0 +1,29 @@
+// Selectors address design elements, independent of link/button semantics and content.
+export const selectors={hero:'.hero-pearlescent',search:'main form[role="search"]',chips:'main select:not(#wilaya-top-picker)',card:'main .list-item-stagger',category:'main [role="list"] .surface-glass-interactive, main a.surface-glass-interactive[href*="?category="]',sheet:'.sheet-panel-enter',button:'.sheet-panel-enter > div:last-child a',footer:'footer',map:'.atlas-plate-3d',label:'.atlas-perspective-stage .pointer-events-none.absolute.inset-0 > div'};
+export const properties=['fontFamily','fontSize','fontWeight','lineHeight','letterSpacing','color','backgroundColor','backgroundImage','borderTopWidth','borderTopColor','borderTopLeftRadius','borderTopRightRadius','borderBottomLeftRadius','paddingTop','paddingRight','paddingBottom','paddingLeft','gap','boxShadow','backdropFilter'];
+export async function measure(page){return page.evaluate(({selectors,properties})=>{
+  const styles={};for(const [name,selector] of Object.entries(selectors)){const el=document.querySelector(selector);if(el){const c=getComputedStyle(el);styles[name]=Object.fromEntries(properties.map(p=>[p,c[p]]));}}
+  const box=selector=>{const el=document.querySelector(selector);if(!el)return null;const r=el.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};};
+  const card=document.querySelector('main .list-item-stagger');let grid=card?.parentElement;while(grid&&getComputedStyle(grid).display!=='grid'&&grid.tagName!=='MAIN')grid=grid.parentElement;const columns=grid?getComputedStyle(grid).gridTemplateColumns:null;
+  return {styles,geometry:{hero:box('.hero-pearlescent')?.height??null,map:box('.atlas-perspective-stage'),card:box('main .list-item-stagger')?.width??null,columns:columns&&columns!=='none'?columns.split(' ').length:null}};
+},{selectors,properties});}
+export async function originalScreen(page,origin,lang,screen){
+  await page.goto(origin,{waitUntil:'networkidle'});
+  if(lang==='fr')await page.getByRole('button',{name:'التبديل إلى اللغة الفرنسية'}).click();
+  const nav=async name=>page.getByRole('button',{name,exact:true}).click();
+  if(screen==='wilaya')await nav(lang==='fr'?'Wilayas':'الولايات');
+  if(['all-apps','empty-state','404'].includes(screen))await nav(lang==='fr'?'Catalogue':'كل التطبيقات');
+  if(screen==='app-sheet'){await page.locator('main').getByRole('button').filter({hasText:/بريدي موب|BaridiMob/}).first().click();await page.getByRole('dialog').waitFor();}
+  if(['empty-state','404'].includes(screen)){await page.locator('#mihwar-global-search').fill('mihwar-empty-state-no-match-9841');await page.getByRole('status').waitFor();}
+  if(screen==='404')await nav(lang==='fr'?'Aperçu page 404':'معاينة صفحة 404');
+  await settle(page);
+}
+export async function settle(page){await page.evaluate(()=>document.fonts.ready);await page.mouse.move(0,0);await page.evaluate(async()=>{
+  // Full-page screenshots do not paint content-visibility:auto regions outside
+  // Chromium's viewport margin, even after scrolling. Force paint, not geometry
+  // or visual styling, for all captured cards. No text/pixel mask is applied.
+  for(const card of document.querySelectorAll('[data-results] > article'))card.style.contentVisibility='visible';
+  await new Promise(requestAnimationFrame);scrollTo(0,0);
+});await page.waitForTimeout(900);}
+export const screens=['home','wilaya','all-apps','app-sheet','empty-state','404'];
+export const viewports=[[1440,900],[768,1024],[390,844]];

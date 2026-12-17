@@ -1,9 +1,7 @@
 import { useEffect, useRef } from 'react';
-import { CATEGORIES } from '../data/categories';
+import { useDesignContent } from './DesignContent';
 import {
-  STRINGS,
   formatArabicSupport,
-  formatCost,
   formatOwner,
   formatPlatform,
 } from '../data/i18n';
@@ -19,6 +17,7 @@ export interface AppSheetProps {
 }
 
 export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }: AppSheetProps) {
+  const {strings:STRINGS,categories:CATEGORIES,formatCost,fixture}=useDesignContent();
   const t = STRINGS[lang];
   const panel = useRef<HTMLDivElement>(null);
 
@@ -65,8 +64,8 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
       : categoryObj.labelAr
     : app.category;
 
-  const costLabel = formatCost(app.cost, lang);
-  const arabicLabel = formatArabicSupport(app.arabicSupport, lang);
+  const costLabel = app.costVerified===false?(lang==='fr'?'Coût non vérifié':'التكلفة غير متحققة'):formatCost(app.cost, lang);
+  const arabicLabel = app.arabicSupportVerified===false?(lang==='fr'?'Arabe non vérifié':'دعم العربية غير متحقق'):formatArabicSupport(app.arabicSupport, lang);
   const ownerLabel = formatOwner(app.owner, lang);
   const mobilePlatforms = app.platforms
     .filter((p) => p === 'android' || p === 'ios')
@@ -142,6 +141,8 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
 
         {/* Scrollable Editorial Details */}
         <div className="px-5 sm:px-6 py-4 overflow-y-auto space-y-4 text-[length:var(--text-sm)]">
+          {app.linkStatus==='broken'&&<p role="status">{lang==='fr'?'Lien indisponible lors de deux contrôles hebdomadaires consécutifs.':'الرابط غير متاح في فحصين أسبوعيين متتاليين.'}</p>}
+          {app.linkStatus==='unknown'&&<p className="text-[length:var(--text-xs)] text-[var(--text-muted)]">{lang==='fr'?'Disponibilité du lien non confirmée.':'توفر الرابط غير مؤكد.'}</p>}
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[length:var(--text-xs)] text-[var(--text-muted)]">
             <span
               className={
@@ -186,9 +187,9 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
             <p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
               {coverageLabel}
             </p>
-            <p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
-              {lang==='fr'?'Page publique consultée le ':'آخر فحص للصفحة العامة: '}{new Intl.DateTimeFormat(lang==='fr'?'fr-DZ':'ar-DZ-u-nu-latn',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(app.lastChecked+'T00:00:00Z'))}
-            </p>
+            {!fixture&&<p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
+              {lang==='fr'?'Dernier contrôle du lien : ':'آخر فحص للرابط: '}{new Intl.DateTimeFormat(lang==='fr'?'fr-DZ':'ar-DZ-u-nu-latn',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(app.lastChecked+'T00:00:00Z'))}
+            </p>}
           </section>
         </div>
 

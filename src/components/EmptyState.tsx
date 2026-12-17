@@ -1,4 +1,4 @@
-import { STRINGS } from '../data/i18n';
+import { useDesignContent } from './DesignContent';
 import type { Lang } from '../types/mihwar';
 import { AtlasEmblemIcon } from './Icons';
 
@@ -9,6 +9,7 @@ export interface EmptyStateProps {
 }
 
 export function EmptyState({ kind, lang = 'ar', onAction }: EmptyStateProps) {
+  const {strings:STRINGS}=useDesignContent();
   const t = STRINGS[lang];
 
   const copy =

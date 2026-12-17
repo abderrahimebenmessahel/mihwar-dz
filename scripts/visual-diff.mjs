@@ -4,6 +4,7 @@ import { spawn } from 'node:child_process';
 import { chromium } from '@playwright/test';
 import pixelmatch from 'pixelmatch';
 import { PNG } from 'pngjs';
+import {settle} from './visual-contract.mjs';
 
 const run=(file,args)=>new Promise((resolve,reject)=>{const child=spawn(file,args,{stdio:'inherit',shell:process.platform==='win32'});child.on('exit',code=>code?reject(new Error(`${file} exited ${code}`)):resolve());});
 if(!process.argv.includes('--no-build')) await run('pnpm',['build']);
@@ -12,19 +13,19 @@ await new Promise((resolve,reject)=>{server.stdout.on('data',data=>{if(data.toSt
 const browser=await chromium.launch();
 const output='design/diff';
 const rows=[];
-const products=JSON.parse(await fs.readFile('content/apps.json','utf8'));
-const sheetSlug=products.some(a=>a.id==='baridimob')?'baridimob':'cnas-elhanaa';
+const sheetSlug='baridimob';
+const production=process.argv.includes('--production');
 try {
   for(const lang of ['ar','fr']) for(const [width,height] of [[1440,900],[768,1024],[390,844]]) {
     const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1,serviceWorkers:'block'});
     for(const screen of ['home','wilaya','all-apps','app-sheet','empty-state','404']) {
       const route={home:'',wilaya:'wilaya/31/','all-apps':'apps/','app-sheet':`?app=${sheetSlug}`,'empty-state':'apps/','404':'404/'}[screen];
-      await page.goto(`http://127.0.0.1:4322/${lang==='fr'?'fr/':''}${route}`,{waitUntil:'networkidle'});
+      await page.goto(production?`http://127.0.0.1:4322/${lang==='fr'?'fr/':''}${route}`:`http://127.0.0.1:4322/__fixture/${lang}/${screen}/${screen==='app-sheet'?'?app=baridimob':''}`,{waitUntil:'networkidle'});
       await page.evaluate(()=>document.fonts.ready);
       if(screen==='app-sheet') await page.getByRole('dialog').waitFor();
       if(screen==='empty-state') { await page.locator('#mihwar-global-search').fill('mihwar-empty-state-no-match-9841'); await page.locator('[data-empty]:not([hidden])').waitFor(); }
-      await page.mouse.move(0,0);
-      await page.waitForTimeout(900);
+      await settle(page);
+      if(screen==='404'&&!production)await page.locator('#mihwar-header-search').evaluate(el=>el.value='mihwar-empty-state-no-match-9841');
       const relative=`${lang}/${screen}/${width}x${height}.png`;
       const actualPath=path.join(output,'actual',relative);
       await fs.mkdir(path.dirname(actualPath),{recursive:true});
@@ -44,7 +45,7 @@ try {
 await fs.writeFile(path.join(output,'report.json'),JSON.stringify(rows,null,2)+'\n');
 await fs.writeFile(path.join(output,'REPORT.md'),'| Language | Screen | Viewport | Diff % | Heights expected/actual |\n|---|---|---|---:|---|\n'+rows.map(r=>`| ${r.lang} | ${r.screen} | ${r.viewport} | ${r.diffPercent.toFixed(2)} | ${r.expectedHeight}/${r.actualHeight} |`).join('\n')+'\n');
 console.table(rows);
-if(rows.some(r=>r.diffPercent>r.limit)) process.exitCode=1;
+if(!production&&rows.some(r=>r.diffPercent>r.limit)) process.exitCode=1;
 await fs.mkdir(path.join(output,'iterations'),{recursive:true});
 const iterations=(await fs.readdir(path.join(output,'iterations'))).filter(n=>n.endsWith('.json')).length;
 await fs.writeFile(path.join(output,'iterations',`${String(iterations+1).padStart(2,'0')}.json`),JSON.stringify(rows,null,2)+'\n');

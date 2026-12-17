@@ -1,5 +1,5 @@
 
-import { STRINGS } from '../data/i18n';
+import { useDesignContent } from './DesignContent';
 import type { Lang } from '../types/mihwar';
 import { GridIcon, HomeIcon, MapPinIcon, MihwarLogoMark, SearchIcon } from './Icons';
 
@@ -18,14 +18,12 @@ export interface HeaderProps {
 
 export function Header({
   lang,
-  onToggleLang,
   route,
-  onNavigate,
   alternate,
   searchValue = '',
   onSearchChange,
-  onSearchSubmit,
 }: HeaderProps) {
+  const {strings:STRINGS}=useDesignContent();
   const t = STRINGS[lang];
 
   const prefix = lang === 'fr' ? '/fr' : '';

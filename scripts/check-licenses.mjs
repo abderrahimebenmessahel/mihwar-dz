@@ -3,7 +3,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 const require=createRequire(import.meta.url);
 const packages=JSON.parse(fs.readFileSync('artifacts/client-modules.json','utf8'));
-for(const name of ['@fontsource/ibm-plex-sans-arabic','@fontsource/plus-jakarta-sans','@fontsource/jetbrains-mono']) packages.push(path.dirname(require.resolve(`${name}/package.json`)));
+for(const name of ['@fontsource/ibm-plex-sans-arabic','@fontsource-variable/plus-jakarta-sans','@fontsource/jetbrains-mono']) packages.push(path.dirname(require.resolve(`${name}/package.json`)));
 fs.mkdirSync('dist/licences',{recursive:true});const rows=[];
 for(const root of [...new Set(packages)]){
   const p=JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8'));

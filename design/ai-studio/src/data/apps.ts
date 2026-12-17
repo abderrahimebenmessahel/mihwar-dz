@@ -1,2 +1,2 @@
-// Production records replace the original demo catalogue after the P2 gate.
-export { APPS } from '../../../../src/data/apps';
+// Frozen original dataset, used only by the reference export and fixture tests.
+export { APPS } from '../../../fixtures/apps.fixture';

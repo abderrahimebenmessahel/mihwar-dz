@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { SearchBar } from './SearchBar';
 import { FilterChips } from './FilterChips';
-import { CATEGORIES } from '../data/categories';
-import { STRINGS } from '../data/i18n';
+import { useDesignContent } from './DesignContent';
 import { WILAYAS } from '../data/wilayas';
 import { filterApps } from '../utils/directory';
 import type { App, FilterGroup, FilterState, Lang } from '../types/mihwar';
@@ -10,6 +9,7 @@ import type { App, FilterGroup, FilterState, Lang } from '../types/mihwar';
 export default function SearchIsland({ lang, apps, home = false, selectedWilaya = null, controlsOnly = false }: {
   lang: Lang; apps: App[]; home?: boolean; selectedWilaya?: number | null; controlsOnly?: boolean;
 }) {
+  const {strings:STRINGS,categories:CATEGORIES}=useDesignContent();
   const t = STRINGS[lang];
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState<FilterState>({ category: null, freeOnly: false, arabicOnly: false, wilayaOnly: false });

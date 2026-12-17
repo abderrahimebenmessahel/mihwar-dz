@@ -3,18 +3,18 @@ import { AppCard } from './AppCard';
 import { CategoryRail } from './CategoryRail';
 import { EmptyState } from './EmptyState';
 import { ArrowDirectionalIcon } from './Icons';
-import { CATEGORIES } from '../data/categories';
-import { STRINGS } from '../data/i18n';
+import { useDesignContent } from './DesignContent';
 import { WILAYAS, WILAYA_BY_CODE } from '../data/wilayas';
 import { sortWilayaApps, isAppAvailableInWilaya } from '../utils/directory';
 import type { App, Lang } from '../types/mihwar';
 interface Props { lang: Lang; route: string; selectedWilaya?: number | null; apps: App[]; header?: ReactNode; footer?: ReactNode; map?: ReactNode; search?: ReactNode; filtersUI?: ReactNode; children?: ReactNode; }
 export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer,map,search,filtersUI,children}:Props) {
+  const {strings:STRINGS,categories:CATEGORIES,fixture}=useDesignContent();
   const prefix = lang === 'fr' ? '/fr' : '';
   const dir = lang === 'fr' ? 'ltr' : 'rtl';
   const t = STRINGS[lang];
   const activeWilayaInfo = selectedWilaya === null ? null : WILAYA_BY_CODE[selectedWilaya];
-  const mostUsedApps = ['cnas-elhanaa','algerie-telecom','dzds-portal','aadl','progres'].map(id=>APPS.find(a=>a.id===id)).filter((a): a is App=>!!a);
+  const mostUsedApps = (fixture?['baridimob','elhanaa','yassir','my-idoom','progres']:['baridimob','cnas-elhanaa','yassir','algerie-telecom','progres']).map(id=>APPS.find(a=>a.id===id)).filter((a): a is App=>!!a);
   const searchResults = APPS;
   const wilayaApps = sortWilayaApps(APPS.filter(a=>selectedWilaya===null || isAppAvailableInWilaya(a,selectedWilaya)),selectedWilaya);
   const filters = {category:null,freeOnly:false,arabicOnly:false,wilayaOnly:false};
@@ -260,6 +260,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
 
         {route === 'search' && (
           <div className="space-y-6">
+            {!fixture&&<noscript><p className="text-[length:var(--text-sm)] text-[var(--text-secondary)]">{lang==='fr'?'Tous les résultats — utilisez la recherche':'النتائج الكاملة — استعمل البحث للتصفية'}</p></noscript>}
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="space-y-1">
                 <h1 className="text-[length:var(--text-h1)] font-bold text-[var(--text-primary)]">

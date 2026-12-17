@@ -21,7 +21,7 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
   test(`${lang}: map list and arrow navigation`,async({page})=>{
     await page.goto(`${prefix}/`);
     const map=page.locator('[data-wilaya-code="1"]');await map.scrollIntoViewIfNeeded();
-    await page.locator('astro-island[component-export="default"][client="visible-idle"]').evaluate(async el=>{if(!el.hasAttribute('ssr'))return;await new Promise(resolve=>el.addEventListener('astro:hydrate',resolve,{once:true}));});
+    await map.locator('xpath=ancestor::astro-island').evaluate(async el=>{if(!el.hasAttribute('ssr'))return;await new Promise(resolve=>el.addEventListener('astro:hydrate',resolve,{once:true}));});
     await map.focus();await map.press('ArrowRight');await expect(page.locator('[data-wilaya-code="2"]')).toBeFocused();
     await page.locator('[data-wilaya-list] summary').click();
     await expect(page.locator('[data-wilaya-list] a')).toHaveCount(69);
@@ -33,9 +33,24 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
     const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();
     await page.goto(`http://127.0.0.1:4325${prefix}/`);await page.locator('[data-wilaya-list] summary').click();
     await expect(page.locator('[data-wilaya-list] a')).toHaveCount(69);await page.locator('[data-wilaya-list] a[href$="/31/"]').click();
-    await expect(page.locator('[data-results] article')).toHaveCount(12);
+    await expect(page.locator('[data-results] article')).toHaveCount(30);
     await page.locator('a[data-app="cnas"]').first().click();await expect(page).toHaveURL(/\/app\/cnas\//);
     await expect(page.locator('a[data-link-tier="service"]')).toHaveAttribute('href',/cnas\.dz/);
+    await page.goto(`http://127.0.0.1:4325${prefix}/apps/?q=CNAS`);
+    await expect(page.locator('[data-results] article')).toHaveCount(30);
+    const notice=page.locator('noscript p');
+    await expect(notice).toBeVisible();
+    await expect(notice).toHaveText(lang==='fr'?'Tous les résultats — utilisez la recherche':'النتائج الكاملة — استعمل البحث للتصفية');
     await context.close();
   });
 }
+test('all seed pages, fixture isolation and distinct postal products',async({page})=>{
+  for(const prefix of ['','/fr']){
+    for(const slug of ['baridimob','baridiweb','yassir','temtem']){
+      const response=await page.goto(`${prefix}/app/${slug}/`);expect(response?.status()).toBe(200);
+      if(slug.startsWith('baridi'))await expect(page.locator('a[data-link-tier="service"]')).toHaveAttribute('href','https://baridiweb.poste.dz');
+    }
+  }
+  await page.goto('/__fixture/ar/home/');await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content','noindex,nofollow');
+  const sitemap=await page.request.get('/sitemap.xml');expect(await sitemap.text()).not.toContain('__fixture');
+});

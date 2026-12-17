@@ -6,12 +6,12 @@ const apps=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
 fs.writeFileSync('dist/catalogue.json',JSON.stringify(apps));
 // Cloudflare Pages recognizes this file as the static error document.
 fs.copyFileSync('dist/404/index.html','dist/404.html');
-fs.mkdirSync('dist/maps',{recursive:true});fs.copyFileSync('design/ai-studio/public/maps/wilayas-69.svg','dist/maps/wilayas-69.svg');
+fs.copyFileSync('dist/fr/404/index.html','dist/fr/404.html');
 const origin=process.env.SITE_URL||'https://mihwar-dz.pages.dev';
-const routes=files('dist').filter(file=>file.endsWith('index.html')).map(file=>'/'+path.relative('dist',file).replaceAll(path.sep,'/').replace(/index.html$/,'')).filter(route=>!/(404|offline)\//.test(route));
+const routes=files('dist').filter(file=>file.endsWith('index.html')).map(file=>'/'+path.relative('dist',file).replaceAll(path.sep,'/').replace(/index.html$/,'')).filter(route=>!/(404|offline|__fixture)\//.test(route));
 const xml=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 fs.writeFileSync('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+routes.map(route=>`<url><loc>${xml(new URL(route,origin).href)}</loc></url>`).join('')+'</urlset>');
-fs.writeFileSync('dist/robots.txt',`User-agent: *\nAllow: /\nSitemap: ${new URL('/sitemap.xml',origin)}\n`);
+fs.writeFileSync('dist/robots.txt',`User-agent: *\nAllow: /\nDisallow: /__fixture/\nSitemap: ${new URL('/sitemap.xml',origin)}\n`);
 fs.mkdirSync('dist/og',{recursive:true});
 const labels={directory:['مِحور','Mihwar DZ'],documents:['الوثائق','Documents'],social:['الضمان الاجتماعي','Protection sociale'],work:['العمل','Emploi'],money:['المالية والبريد','Finances & Poste'],housing:['السكن','Habitat'],utilities:['الماء والاتصالات','Eau & Télécommunications'],education:['التعليم','Éducation'],safety:['الحماية','Protection'],reference:['المراجع','Références'],market:['التجارة','Commerce'],transport:['النقل','Transport']};
 for(const [id,[ar,fr]] of Object.entries(labels)){

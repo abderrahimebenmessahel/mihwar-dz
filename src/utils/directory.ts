@@ -53,10 +53,10 @@ export function filterApps(
     if (options.filters.category && app.category !== options.filters.category) {
       return false;
     }
-    if (options.filters.freeOnly && app.cost !== 'free') {
+    if (options.filters.freeOnly && (app.cost !== 'free'||app.costVerified===false)) {
       return false;
     }
-    if (options.filters.arabicOnly && app.arabicSupport === 'none') {
+    if (options.filters.arabicOnly && (app.arabicSupport === 'none'||app.arabicSupportVerified===false)) {
       return false;
     }
     if (options.selectedWilaya !== null) {

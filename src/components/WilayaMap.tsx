@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
-import { STRINGS } from '../data/i18n';
+import { useDesignContent } from './DesignContent';
 import { ALGERIA_OUTLINE_PATH, WILAYA_BY_CODE, WILAYA_CENTERS } from '../data/wilayas';
 import type { Lang, WilayaItem } from '../types/mihwar';
 import { filterWilayasList } from '../utils/directory';
@@ -13,6 +13,7 @@ export interface WilayaMapProps {
   lang?: Lang;
   appCounts?: Record<number, number>;
   compact?: boolean;
+  poster?: boolean;
 }
 
 const HUB_TARGETS = [31, 13, 25, 23, 5, 30, 47, 8, 37, 1, 11, 56];
@@ -24,7 +25,11 @@ export function WilayaMap({
   lang = 'ar',
   appCounts,
   compact = false,
+  poster = false,
 }: WilayaMapProps) {
+  const {strings:STRINGS,fixture}=useDesignContent();
+  const [interactive,setInteractive]=useState(!poster);
+  useEffect(()=>{if(!poster)return;const frame=requestAnimationFrame(()=>setInteractive(true));return()=>cancelAnimationFrame(frame);},[poster]);
   const t = STRINGS[lang];
   const [hoveredCode, setHoveredCode] = useState<number | null>(null);
   const [listFilter, setListFilter] = useState('');
@@ -228,7 +233,7 @@ export function WilayaMap({
 
         <div className="relative">
           <div className="relative atlas-plate-3d">
-            <svg
+            {!interactive?<img src={`/maps/${fixture?'fixture-':''}wilayas-69${selected===null?'':`-${selected}`}.svg`} width="600" height="540" alt={t.mapTitle} fetchPriority="high" decoding="async" className="w-full h-auto block select-none overflow-visible"/>:<svg
               viewBox="0 0 600 540"
               role="group"
               aria-label={t.mapTitle}
@@ -414,7 +419,7 @@ export function WilayaMap({
                     </g>
                   )}
               </g>
-            </svg>
+            </svg>}
           </div>
 
           {/* Floating Frosted Glass Callout Labels Anchored to 3D Map Nodes */}

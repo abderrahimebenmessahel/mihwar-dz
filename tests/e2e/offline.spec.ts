@@ -5,8 +5,8 @@ for(const prefix of ['','/fr'])test(`offline ${prefix||'ar'}`,async({page,contex
   await page.goto(`${prefix}/wilaya/31/`);
   await page.goto(`${prefix}/app/cnas/`);
   await context.setOffline(true);
-  await page.goto(`${prefix}/wilaya/31/`);await expect(page.locator('[data-results] article')).toHaveCount(12);
+  await page.goto(`${prefix}/wilaya/31/`);await expect(page.locator('[data-results] article')).toHaveCount(30);
   await page.goto(`${prefix}/app/cnas/`);await expect(page.locator('h1')).toContainText(prefix?'CNAS':'الصندوق');
   await page.goto(`${prefix}/wilaya/69/`);await expect(page.locator('main')).toContainText(prefix?'hors connexion':'غير متصل');
-  await page.goto(`${prefix}/apps/`);await expect(page.locator('[data-results] article')).toHaveCount(12);
+  await page.goto(`${prefix}/apps/`);await expect(page.locator('[data-results] article')).toHaveCount(30);
 });
