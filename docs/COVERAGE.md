@@ -6,7 +6,7 @@ Observed: 2026-12-18T07:56:48.112Z. Unit: a platform key, never a URL. 780 disco
 |---|---:|---:|---:|---:|---|
 | documents | 8 | 8 | 8 | 8 | — |
 | utilities | 13 | 13 | 13 | 5 | — |
-| education | 577 | 577 | 577 | 238 | — |
+| education | 577 | 577 | 577 | 240 | — |
 | social | 26 | 26 | 26 | 14 | — |
 | housing | 0 | 0 | 0 | 0 | No matching platform link captured from https://bawabatic.dz. |
 | health | 3 | 3 | 3 | 1 | — |
@@ -148,7 +148,7 @@ Crawl: 2000/2000 requests, 300ms between starts, directory → root → service 
 | ceil.univ-setif.dz | https://ceil.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
 | celqos.univ-batna.dz | http://celqos.univ-batna.dz/index.php | https://sitefr.univ-batna.dz/ | unknown | auto |
 | centre-univ-mila.dz | http://www.centre-univ-mila.dz/ | https://www.univ-mila.dz/ | unknown | auto |
-| centre.umc.edu.dz | https://centre.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
+| centre.umc.edu.dz | https://centre.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | unknown | auto |
 | cerefe.gov.dz | https://www.cerefe.gov.dz/ | https://www.hns-re2sd.dz/ar/ | live | auto |
 | cerist.dz | https://www.cerist.dz/en/ | https://esas-eloued.dz/ | live | auto |
 | cert-nonrecours.mjustice.dz | https://cert-nonrecours.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
@@ -212,7 +212,7 @@ Crawl: 2000/2000 requests, 300ms between starts, directory → root → service 
 | dgrsdt.dz | https://www.dgrsdt.dz/en | https://www.mesrs.dz/recherche-scientifique-ar/ | live | auto |
 | digiweek.univ-setif.dz | https://digiweek.univ-setif.dz/ | https://foad.umc.edu.dz/ | unknown | auto |
 | dl.crbt.dz | http://dl.crbt.dz/ | https://www.crbt.dz/ | unknown | auto |
-| doc.univ-mila.dz | https://doc.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
+| doc.univ-mila.dz | https://doc.univ-mila.dz/ | https://www.univ-mila.dz/ | unknown | auto |
 | doctorants.univ-guelma.dz | https://doctorants.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
 | documentation.univ-biskra.dz | https://documentation.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
 | doleances.lagh-univ.dz | https://doleances.lagh-univ.dz/ | https://lagh-univ.dz/ | unknown | auto |

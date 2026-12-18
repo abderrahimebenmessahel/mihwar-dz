@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import {z} from 'zod';
 import {allowed,readTiers} from '../src/lib/allowlist.mjs';
 import {normalise,rejection} from './lib/discovery.mjs';
-import {platformKey,readSplits} from './promote.mjs';
+import {platformKey,readSplits,entryStatus} from './promote.mjs';
+import {isBoilerplate} from './lib/platform-editorial.mjs';
 const copy=z.string().trim().min(2),kinds=z.enum(['web','android','ios','ussd','office']);
 export const Product=z.object({
  id:z.string().regex(/^[a-z0-9-]+$/),category:z.enum(['documents','social','work','money','housing','utilities','education','health','business','transport','uncategorised']),
@@ -41,8 +42,9 @@ export function validate(records){
    if(!!channel.insecure!==insecure||channel.tls!==r.tls)throw Error('Transport status mismatch '+channel.url);
   }
    if(!app.sources.every(url=>app.channels.some(c=>c.url===url)||url===app.evidenceUrl))throw Error('Unverified source');
-   const primary=app.channels.find(c=>c.primary),primaryReceipt=receipts[normalise(primary.url)],expectedStatus=primaryReceipt.status===200&&primaryReceipt.document?.title&&!primaryReceipt.error&&primaryReceipt.tls!=='invalid'&&platformKey(primaryReceipt.finalUrl,splits)===app.platformKey?'live':'unknown';
-   if(app.linkStatus!==expectedStatus)throw Error('Inaccurate platform status '+app.id);
+   const primary=app.channels.find(c=>c.primary),primaryReceipt=receipts[normalise(primary.url)],expectedStatus=entryStatus(primaryReceipt,app.platformKey,splits);
+    if(app.linkStatus!==expectedStatus)throw Error('Inaccurate platform status '+app.id);
+    if(isBoilerplate(primaryReceipt.document)&&app.editorialBasis!=='directory-declaration')throw Error('Server boilerplate used as product editorial '+app.id);
   if(app.lastChecked!==app.channels.map(c=>receipts[normalise(c.url)].fetchedAt.slice(0,10)).sort().at(-1)||app.lastChecked>new Date().toISOString().slice(0,10))throw Error('Invalid observation date');
   if(app.related?.some(id=>id===app.id||!records.some(a=>a.id===id)))throw Error('Invalid related product');
  }return records;

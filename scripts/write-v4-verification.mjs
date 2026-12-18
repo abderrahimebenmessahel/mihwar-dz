@@ -13,6 +13,8 @@ const lighthouse=read('artifacts/perf/final/report.json'),browser=read('artifact
 const apps=read('content/apps.json'),icons=read('data/icons.json'),pwa=read('artifacts/pwa.json');
 const errors404=read('artifacts/pages-404.json'),redirects=read('artifacts/redirects.json');
 const audit=read('artifacts/audit-site.json'),links=read('artifacts/link-check.json');
+const evidence=read('artifacts/v4-evidence-bytes.json');
+const editorialRepair=read('artifacts/editorial-repair.json');
 const hosted=read('artifacts/v4-hosted-ci.json');
 const version=read('package.json').version;
 if(version!=='4.0.0')throw Error('This report is for v4.0.0.');
@@ -39,6 +41,8 @@ const checks={
   'lighthouse-scores':primary.length===8&&harsh.length===8&&primary.every(r=>r.performance>=90&&r.accessibility===100&&r['best-practices']>=95&&r.seo>=95)&&harsh.every(r=>r.performance>=75),
   'browser-budgets':browser.length===2&&browser.every(r=>r.js.gzipBytes<=150*1024&&r.js.criticalGzipBytes<=60*1024&&!r.home.length&&!r.catalogue.length&&!r.externalRequests.length),
   'site-audit':!audit.errors.length,
+  'evidence-bytes':evidence.products===apps.length&&evidence.uniquePlatformKeys===apps.length&&evidence.primaryChannels&&evidence.hashMismatches===0&&evidence.receipts.length===new Set(apps.map(a=>a.evidenceSha256)).size,
+  'editorial-invariants':editorialRepair.invariantsPreserved,
   'postal-routes':redirects.length===4&&redirects.every(r=>hasBaridiMob?r.status===301&&r.target===(r.route.startsWith('/fr/')?'/fr/app/baridimob/':'/app/baridimob/'):r.status===404),
   'localized-404':errors404.length===3&&errors404.every(r=>r.status===404&&r.lang===(r.route.startsWith('/fr/')?'fr':'ar')),
 };
@@ -63,11 +67,13 @@ for(const [source,dest] of [
   ['artifacts/perf/final/report.json','lighthouse.json'],['artifacts/browser-verification.json','browser.json'],
   ['artifacts/pwa.json','pwa.json'],['artifacts/pages-404.json','pages-404.json'],
   ['artifacts/redirects.json','redirects.json'],['artifacts/audit-site.json','audit-site.json'],['artifacts/link-check.json','links.json'],
+  ['artifacts/v4-evidence-bytes.json','evidence-sha256.json'],
+  ['artifacts/editorial-repair.json','editorial-repair.json'],
 ])fs.copyFileSync(source,`${target}/${dest}`);
 for(const [source,dest] of [
-  ['verification/artifacts/browser-verification.json','hosted-browser.json'],
-  ['verification/artifacts/perf/final/report.json','hosted-lighthouse.json'],
-  ['visual-diff/report.json','hosted-visual.json'],
+  ['verification-small/browser-verification.json','hosted-browser.json'],
+  ['verification-small/perf/final/report.json','hosted-lighthouse.json'],
+  ['visual-small/report.json','hosted-visual.json'],
 ])fs.copyFileSync(`artifacts/ci-${hosted.databaseId}/${source}`,`${target}/${dest}`);
 for(const name of ['worker-enabled','worker-blocked','disable-gpu','swiftshader'])fs.copyFileSync(`artifacts/perf/diagnostic/${name}-tasks.json`,`${target}/diagnostic-${name}.json`);
 fs.writeFileSync(`${target}/summary.json`,JSON.stringify({date,version,releaseEligible:passed,checks,hostedCI:hosted.url,verifiedSource:hosted.headSha,products:apps.length,backlogged,fetchedIcons,statusCounts,linkCounts,failedVisual,perScreen,wilayas,productPages,totalPages:routes.length,js:browser.map(r=>({lang:r.lang,gzipKiB:r.js.gzipBytes/1024,criticalGzipKiB:r.js.criticalGzipBytes/1024}))},null,2)+'\n');
@@ -84,6 +90,7 @@ ${Object.entries(checks).map(([name,ok])=>`| ${name} | ${ok?'PASS':'FAIL or miss
 | Routes | ${wilayas} wilaya pages; ${productPages} product pages; ${routes.length} total static index pages |
 | Published link status | ${statusCounts.live} live; ${statusCounts.unknown} unknown |
 | Immutable baselines | Original and baseline-v2 unchanged; frozen hashes match |
+| Directory evidence bytes | ${evidence.evidenceHashes} referring-page files hashed; ${evidence.hashMismatches} mismatches |
 | Pixel failures | ${failedVisual} of 36 |
 | Style / geometry mismatches | ${fixture.mismatches.length} fixture; ${production.mismatches.length} production |
 | JavaScript gzip | ${js} |

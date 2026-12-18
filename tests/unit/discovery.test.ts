@@ -1,6 +1,6 @@
 import {describe,it,expect} from 'vitest';
 import {rejection,normalise,documentInfo,titleSimilarity,request,categoryFor} from '../../scripts/lib/discovery.mjs';
-import {platformKey,platformsFrom} from '../../scripts/promote.mjs';
+import {platformKey,platformsFrom,entryStatus} from '../../scripts/promote.mjs';
 import {platformRequest} from '../../scripts/lib/platform-fetch.mjs';
 import {generateEditorial} from '../../scripts/lib/platform-editorial.mjs';
 describe('discovery boundaries',()=>{
@@ -65,9 +65,21 @@ describe('discovery boundaries',()=>{
   expect(seen).toEqual(['https://example.dz/','http://example.dz/']);expect('insecure' in result&&result.insecure).toBe(true);expect(result.finalUrl).toBe('http://example.dz/');
  });
  it('generates source-grounded bilingual editorial without making translation a gate',async()=>{
-  const result=await generateEditorial({key:'ministry.dz',anchor:'Example product'}, {title:'Ministère de Test | Portal',description:'A portal for people.',headings:['Portal'],paragraphs:['This platform lists public information. It links to online resources.']},{translator:async()=> 'نص مترجم.'});
+  const result=await generateEditorial({key:'ministry.dz',anchor:'Example product'}, {title:'Ministère de Test | Portal',description:'A portal for people.',headings:['Portal'],paragraphs:['This platform lists public information. It links to online resources.']},{translator:async(_text:string,to:string)=>to==='ar'?'نص مترجم.':'Cette plateforme répertorie des informations publiques. Elle renvoie vers des ressources en ligne.'});
   expect(result.nameAr).toBe('Portal');expect(result.nameFr).toBe('Portal');expect(result.editorialStatus).toBe('auto');expect(result.translation.status).toBe('auto');expect(result.descriptionAr).not.toBe(result.descriptionFr);
+  expect(result.descriptionFr).toContain('Cette plateforme');expect(result.descriptionFr).not.toContain('This platform');
   const fallback=await generateEditorial({key:'offline.dz',anchor:'Offline service'},null,{translator:async()=>null});
   expect(fallback.descriptionAr).toContain('الدليل');expect(fallback.descriptionFr).toContain('répertoire');expect(fallback.editorialStatus).toBe('auto');expect(fallback.translation.status).toBe('none');
+ });
+ it('does not publish server error or default installation text as product features',async()=>{
+  for(const doc of [
+   {title:'502 Bad Gateway',paragraphs:['The 502 status code indicates an invalid response from an inbound server. This is an error.']},
+    {title:'Apache2 Ubuntu Default Page',paragraphs:['This is the default welcome page used to test the correct operation of the Apache2 server. It is based on Debian.']},
+    {title:'Test Page for the HTTP Server on AlmaLinux',paragraphs:['This page is used to test the proper operation of the HTTP server. The installation works.']},
+  ]){
+   const result=await generateEditorial({key:'library.dz',anchor:'Catalogue'},doc,{translator:async()=>{throw Error('Boilerplate must not be translated');}});
+   expect(result.nameFr).toBe('Catalogue');expect(result.editorialBasis).toBe('directory-declaration');expect(result.descriptionFr).toContain('répertoire');expect(result.descriptionAr).toContain('الدليل');expect(result.descriptionFr).not.toMatch(/Apache|Gateway/);
+   expect(entryStatus({status:200,document:doc,finalUrl:'https://library.dz/'},'library.dz')).toBe('unknown');
+  }
  });
 });

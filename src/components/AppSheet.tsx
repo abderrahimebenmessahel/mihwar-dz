@@ -118,7 +118,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
               <p className="mt-0.5 text-[length:var(--text-xs)] text-[var(--text-secondary)]">
                 {tagline}
               </p>
-              {app.translation?.status==='auto'&&<p className="mt-0.5 text-[10px] text-[var(--text-muted)]">{lang==='fr'?'Description traduite automatiquement ; nom officiel conservé':'وصف مترجم آلياً؛ الاسم الرسمي محفوظ'}</p>}
+              {!!app.translation?.fields.length&&<p className="mt-0.5 text-[10px] text-[var(--text-muted)]">{lang==='fr'?'Texte traduit automatiquement ; nom officiel conservé':'نص مترجم آلياً؛ الاسم الرسمي محفوظ'}</p>}
             </div>
           </div>
 

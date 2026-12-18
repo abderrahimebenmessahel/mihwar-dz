@@ -2,11 +2,15 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 const file='artifacts/platform-translations.json';
 const cache=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{};
-const language=text=>/[\u0600-\u06ff]/.test(text)?'ar':'fr';
 const sentence=text=>text.trim().replace(/[.!?؟]+$/,'')+'.';
 const prohibited=/\b(frais|tarif|gratuit|payant|délai|jours? ouvr|loi|décret|juridique|dinars?|dzd|da\b)|رسوم|مجاني|تكلفة|آجال|أيام|قانون|مرسوم|دينار/i;
+export function isBoilerplate(doc){
+  return /(?:apache2?.*default|default.*apache|test page for the http server|welcome to nginx|bad gateway|service unavailable|access denied|just a moment|^403\b|^404\b|^502\b|^503\b)/i.test(doc?.title??'')||
+    (doc?.paragraphs??[]).some(text=>/default welcome page used to test|invalid response from an inbound server/i.test(text));
+}
 export function sourceCopy(doc){
-  const paragraph=(doc?.paragraphs??[]).find(text=>!prohibited.test(text)&&!/(cookie|copyright|javascript|inscrivez.vous|newsletter)/i.test(text));
+  if(isBoilerplate(doc))return null;
+  const paragraph=(doc?.paragraphs??[]).find(text=>!prohibited.test(text)&&!/(cookie|copyright|all rights reserved|javascript|inscrivez.vous|newsletter)/i.test(text));
   if(!paragraph)return null;
   const parts=paragraph.split(/(?<=[.!?؟])\s+|\s*[;؛]\s*/u).map(s=>s.trim()).filter(Boolean);
   // Extract only source assertions. A translation may rephrase them, never extend them.
@@ -30,17 +34,22 @@ export function cleanTitle(title,fallback){
   return name.length>2&&!/just a moment|access denied|403|404|error|index of|iis windows|under construction/i.test(name)?name:fallback;
 }
 export async function generateEditorial(platform,doc,{translator=translate}={}){
+  if(isBoilerplate(doc))doc=null;
   const name=cleanTitle(doc?.title,platform.anchor&&platform.anchor.length>2?platform.anchor:platform.key);
   const fallback={ar:`يذكر الدليل «${name}» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول.`,fr:`Le répertoire cite « ${name} » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées.`};
   const source=sourceCopy(doc);
   const tag=[doc?.description?.length<=140?doc.description:'',...(doc?.headings??[])].find(value=>value&&value.length<=140&&!prohibited.test(value))?.slice(0,140)??'';
   let translationFailed=false;const translatedFields=[];
   const bilingual=async(text,fallbacks,field)=>{
-    if(!text)return fallbacks;const from=language(text),other=from==='ar'?'fr':'ar',translated=await translator(text,other);
-    if(!translated||prohibited.test(translated)){translationFailed=true;return fallbacks;}translatedFields.push(field);
-    return {[from]:text,[other]:field==='tagline'?translated.slice(0,140):translated};
+    if(!text)return fallbacks;
+    // A Latin-script source can be English or another language. Translate it to
+    // French explicitly rather than treating every non-Arabic paragraph as French.
+    const [ar,fr]=await Promise.all([translator(text,'ar'),translator(text,'fr')]);
+    if(!ar||!fr||prohibited.test(ar)||prohibited.test(fr)){translationFailed=true;return fallbacks;}
+    translatedFields.push(field);
+    return {ar:field==='tagline'?ar.slice(0,140):ar,fr:field==='tagline'?fr.slice(0,140):fr};
   };
   const description=await bilingual(source,fallback,'description');
   const tagline=await bilingual(tag,{ar:'منصة مذكورة في الدليل',fr:'Plateforme citée dans le répertoire'},'tagline');
-  return {nameAr:name,nameFr:name,taglineAr:tagline.ar,taglineFr:tagline.fr,descriptionAr:description.ar,descriptionFr:description.fr,editorialStatus:'auto',editorialBasis:source?'source-paragraph':'directory-declaration',translation:{status:translationFailed?'failed':translatedFields.length?'auto':'none',fields:translatedFields,nameTranslated:false}};
+  return {nameAr:name,nameFr:name,taglineAr:tagline.ar,taglineFr:tagline.fr,descriptionAr:description.ar,descriptionFr:description.fr,editorialStatus:'auto',editorialBasis:source&&description!==fallback?'source-paragraph':'directory-declaration',translation:{status:translationFailed?'failed':translatedFields.length?'auto':'none',fields:translatedFields,nameTranslated:false}};
 }

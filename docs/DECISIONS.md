@@ -353,3 +353,16 @@ summaries. Throttling settings and score thresholds remain unchanged. This stand
 the measurement compositor; it does not establish performance on physical mobile GPUs
 or resolve the observed Windows GPU startup behavior. No production styling or hydration
 change is made for this diagnostic result.
+
+## 2026-12-18 — ADR 044: explicit French translation and non-product page fallback
+
+The editorial audit found English paragraphs copied into French fields because the
+generator treated every Latin-script source as French. Translate source prose explicitly
+to French as well as Arabic, preserving official names. If either translation fails, use
+the bilingual directory-declaration fallback. Server error, default Apache and AlmaLinux
+HTTP test pages are observations of a destination, not product features: keep the
+directory-backed record and receipt, use fallback copy, and mark availability unknown
+even when a boilerplate endpoint returns HTTP 200. Rebuild editorial from existing
+receipts without changing URLs, evidence hashes, coverage or observation dates. The
+earlier hosted run does not verify these corrections; repeat the release checks and
+hosted CI before tagging.

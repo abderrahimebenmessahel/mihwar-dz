@@ -4,7 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {parse as yaml} from 'yaml';
 import {normalise,hostOf,rejection,categoryFor,sectors} from './lib/discovery.mjs';
 import {platformRequest} from './lib/platform-fetch.mjs';
-import {generateEditorial} from './lib/platform-editorial.mjs';
+import {generateEditorial,isBoilerplate} from './lib/platform-editorial.mjs';
 export function readSplits(){return yaml(fs.readFileSync('data/platform-splits.yaml','utf8'));}
 function routeKey(url){const params=new URLSearchParams(url.search);params.sort();return url.pathname+(params.size?'?'+params.toString():'');}
 export function platformKey(raw,splits=readSplits()){
@@ -16,13 +16,16 @@ export function platformKey(raw,splits=readSplits()){
   });
   return prefix?host+'/'+prefix.replace(/^\//,''):host;
 }
-function noteUnverifiedCoverage(text,lang){
+export function noteUnverifiedCoverage(text,lang){
   const note=lang==='ar'?'؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط':' ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement';
   if(text.includes(note.trim()))return text;
   const ending=text.match(/[.!؟]\s*$/)?.[0]??'.';
   return `${text.slice(0,-ending.length)}${note}${ending}`;
 }
 export const allPages=discovery=>[...(discovery.legacy?.pages??[]),...discovery.pages];
+export function entryStatus(receipt,key,splits=readSplits()){
+  return receipt?.status===200&&receipt.document?.title&&!isBoilerplate(receipt.document)&&!receipt.error&&receipt.tls!=='invalid'&&platformKey(receipt.finalUrl,splits)===key?'live':'unknown';
+}
 export function platformsFrom(discovery,splits=readSplits()){
   const pages=allPages(discovery),directoryUrls=new Set((discovery.directories??[]).map(normalise));
   for(const url of discovery.startedFrom??[])directoryUrls.add(normalise(url));
@@ -45,7 +48,7 @@ export function platformsFrom(discovery,splits=readSplits()){
   return [...platforms.values()].sort((a,b)=>a.key.localeCompare(b.key));
 }
 export function chooseEntry(platform,receipts,splits=readSplits()){
-  const rows=Object.values(receipts).filter(r=>platformKey(r.requested,splits)===platform.key&&r.status===200&&r.document?.title&&!r.error);
+  const rows=Object.values(receipts).filter(r=>platformKey(r.requested,splits)===platform.key&&r.status===200&&r.document?.title&&!isBoilerplate(r.document)&&!r.error);
   rows.sort((a,b)=>{
     const root=r=>new URL(r.requested).pathname==='/'&&!new URL(r.requested).search;
     return Number(root(b))-Number(root(a))||new URL(a.requested).pathname.length-new URL(b.requested).pathname.length||a.requested.length-b.requested.length||a.requested.localeCompare(b.requested);
@@ -86,7 +89,7 @@ export async function promote({dryRun=false,refresh=false,publish=false}={}){
    for(const page of allPages(discovery))if(page.requested){const key=normalise(page.requested);if(!receipts[key]||receipts[key].fetchedAt<page.fetchedAt)receipts[key]={...page,document:page.document??(page.title?{title:page.title,description:page.description,paragraphs:page.paragraphs,headings:page.headings,lang:page.lang}:undefined)};if(page.status===200&&page.sha256&&page.finalUrl&&normalise(page.finalUrl)!==key&&!receipts[normalise(page.finalUrl)])receipts[normalise(page.finalUrl)]={...receipts[key],url:page.finalUrl,requested:page.finalUrl};}
    for(const receipt of Object.values(receipts)){if(receipt.finalUrl?.startsWith('http:')||receipt.redirects?.some(url=>url.startsWith('http:')))receipt.insecure=true;else delete receipt.insecure;}
   // Never mutate content, receipts, editorial or coverage during a dry run.
-  if(dryRun){const rows=platforms.map(p=>{const entry=chooseEntry(p,receipts,splits);return {platform:p.key,name:entry.receipt?.document?.title||p.anchor||p.key,entryUrl:entry.url,evidenceUrl:p.evidenceUrl,sector:p.category,linkStatus:entry.receipt?.status===200&&entry.receipt.document?.title?'live':'unknown'};});const sectorsFound=Object.fromEntries(sectors.map(sector=>[sector,rows.filter(row=>row.sector===sector).length]).filter(([,count])=>count));console.log(JSON.stringify({mode:'dry-run',platformsDiscovered:rows.length,expectedPublished:rows.length,withEvidenceUrl:rows.filter(row=>row.evidenceUrl).length,unknownLinks:rows.filter(row=>row.linkStatus==='unknown').length,sectors:sectorsFound,platforms:rows},null,2));console.log('No files written.');return platforms;}
+  if(dryRun){const rows=platforms.map(p=>{const entry=chooseEntry(p,receipts,splits);return {platform:p.key,name:entry.receipt?.document?.title||p.anchor||p.key,entryUrl:entry.url,evidenceUrl:p.evidenceUrl,sector:p.category,linkStatus:entryStatus(entry.receipt,p.key,splits)};});const sectorsFound=Object.fromEntries(sectors.map(sector=>[sector,rows.filter(row=>row.sector===sector).length]).filter(([,count])=>count));console.log(JSON.stringify({mode:'dry-run',platformsDiscovered:rows.length,expectedPublished:rows.length,withEvidenceUrl:rows.filter(row=>row.evidenceUrl).length,unknownLinks:rows.filter(row=>row.linkStatus==='unknown').length,sectors:sectorsFound,platforms:rows},null,2));console.log('No files written.');return platforms;}
    let nextStart=0,position=0,dirty=0;
    const save=()=>{const temporary=`data/verification.json.${process.pid}.tmp`;fs.writeFileSync(temporary,JSON.stringify(receipts,null,2)+'\n');fs.renameSync(temporary,'data/verification.json');dirty=0;};
   await Promise.all(Array.from({length:6},async()=>{while(position<platforms.length){const p=platforms[position++],first=new URL(p.discoveredUrl),urls=[];
@@ -100,7 +103,7 @@ export async function promote({dryRun=false,refresh=false,publish=false}={}){
     const selected=chooseEntry(p,receipts,splits);let {url,receipt:r}=selected;
     if(!r||r.status!==200||!r.document?.title){const candidates=[...new Set([url,...p.urls].filter(candidate=>platformKey(candidate,splits)===p.key).sort((a,b)=>new URL(a).pathname.length-new URL(b).pathname.length||a.length-b.length||a.localeCompare(b)))];for(const candidate of candidates){const observed=receipts[normalise(candidate)];if(observed?.status===200&&observed.document?.title){url=candidate;r=observed;break;}}}
      r=receipts[normalise(url)]??r;
-     const ownStatus=r?.status===200&&r.document?.title&&!r.error&&r.tls!=='invalid'&&platformKey(r.finalUrl,splits)===p.key?'live':'unknown';
+     const ownStatus=entryStatus(r,p.key,splits);
      const previous=old.find(app=>app.channels.some(c=>platformKey(c.url,splits)===p.key||p.urls.includes(c.url)));
      let id=previous?.id??p.key.replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase();if(taken.has(id))id=`${id}-${createHash('sha1').update(p.key).digest('hex').slice(0,8)}`;taken.add(id);
      const editorial=await generateEditorial(p,r?.document),kind=hostOf(url)==='play.google.com'?'android':hostOf(url)==='apps.apple.com'?'ios':'web';
