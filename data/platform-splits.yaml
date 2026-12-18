@@ -1,0 +1,14 @@
+# Only this file can split a web host into multiple catalogue platforms.
+# Prefixes are matched in this declared order, at path boundaries.
+poste.dz: [/baridimob, /baridiweb, /carte-edahabia]
+algerietelecom.dz: [/my-idoom, /e-paiement]
+dzds.dz: []
+mesrs.dz: [/progres]
+play.google.com:
+  - '/store/apps/details?id=com.mesrs.mybus.mybusapp'
+  - '/store/apps/details?id=dz.arpce.jawdati'
+  - '/store/apps/details?id=com.at.dz'
+  - '/store/apps/details?id=dz.cnr.cnr'
+  - '/store/apps/details?hl=fr&id=dz.cnr.mobi_cis'
+  - '/store/apps/details?id=com.moodle.moodlemobile'
+apps.apple.com: [/dz/app/myidoom/id1660522792]

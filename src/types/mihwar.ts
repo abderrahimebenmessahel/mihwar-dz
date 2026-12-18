@@ -1,10 +1,10 @@
 export type Lang = 'ar' | 'fr';
 
-export type AppOwner = 'government' | 'public_enterprise' | 'private' | 'ngo';
+export type AppOwner = 'government' | 'public_enterprise' | 'private' | 'ngo' | 'unknown';
 export type AppPlatform = 'web' | 'android' | 'ios' | 'ussd' | 'office';
 export type AppCost = 'free' | 'freemium' | 'paid';
 export type ArabicSupport = 'full' | 'partial' | 'none';
-export interface Channel { kind: AppPlatform; url: string; label?: {ar: string; fr: string}; primary: boolean; }
+export interface Channel { kind: AppPlatform; url: string; label?: {ar: string; fr: string}; primary: boolean; tls?: 'invalid'; insecure?: boolean; }
 export interface ProductIcon { src: string; credit: string; sourceUrl: string | null; }
 
 export interface App {
@@ -35,6 +35,15 @@ export interface App {
   channels: Channel[];
   icon: ProductIcon;
   editorialStatus: 'auto' | 'reviewed';
+  platformKey?: string;
+  evidenceUrl?: string;
+  evidenceSha256?: string;
+  discoveredUrl?: string;
+  ownerVerified?: boolean;
+  translation?: {status:'auto'|'failed'|'none';fields:string[];nameTranslated:false};
+  editorialBasis?: 'source-paragraph'|'directory-declaration';
+  tls?: 'invalid';
+  insecure?: boolean;
   related?: string[];
 }
 

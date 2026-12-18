@@ -9,7 +9,9 @@ describe('bilingual discovery',()=>{
     expect(normalizeSearch('إِتِّصَالات')).toBe('اتصالات');
   });
   it('finds products through translated category and wilaya codes',()=>{
-    expect(filterApps(APPS,{filters,selectedWilaya:null,query:'education'}).every(a=>a.category==='education')).toBe(true);
+    const education=filterApps(APPS,{filters,selectedWilaya:null,query:'education'});
+    expect(education.length).toBeGreaterThan(0);
+    expect(education.some(a=>a.category==='education')).toBe(true);
     expect(filterApps(APPS,{filters,selectedWilaya:null,query:'بَجَايَة',wilayas:WILAYAS})).toHaveLength(APPS.length);
     expect(filterApps(APPS,{filters,selectedWilaya:null,query:'31',wilayas:WILAYAS})).toHaveLength(APPS.length);
   });

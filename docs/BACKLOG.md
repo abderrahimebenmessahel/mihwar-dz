@@ -1,32 +1,22 @@
-# Product backlog
+# Platform backlog
 
-Publication requires a provenance link from an approved official page, an HTTPS target,
-an HTTP 200 HTML response, and reviewed bilingual copy. The records below remain
-authorized seeds but did not meet all four conditions in the 2026-12-18 discovery run.
+No platform found through the 2,000-page directory crawl is held from publication. The
+780 discovered platform identities are represented in `content/apps.json`, each with the
+directory page URL and SHA-256 receipt recorded in the catalogue and crawl data.
 
-| Seed | Target | Reason held |
+These store-only candidates remain out of the v4 catalogue because the crawl did not
+record a qualifying directory referral to their exact store listing:
+
+| Candidate | Evidence currently available | Missing publication evidence |
 |---|---|---|
-| cnas | https://cnas.dz | No successful provenance-backed target in this run |
-| aadl | https://aadl.dz | No successful provenance-backed target in this run |
-| sakani | https://sakani.dz/login | No successful provenance-backed target in this run |
-| algerie-telecom | https://www.algerietelecom.dz/fr/ | No reviewed product entry for the corporate root |
-| bac-onec | https://bac.onec.dz | No successful provenance-backed target in this run |
-| bawabatic-catalogue | https://bawabatic.dz | DNS or TLS verification did not produce publishable evidence |
-| interieur-services | https://services.interieur.gov.dz | No successful provenance-backed target in this run |
-| casnos-eservices | https://eservices.casnos.com.dz | TLS verification did not produce publishable evidence |
-| algerie-poste | https://poste.dz | No successful provenance-backed target in this run |
-| edahabia | https://edcarte.poste.dz | Redirected target was not promoted as a reviewed product |
-| mhuv-portal | https://plateforme.mhuv.gov.dz | No successful provenance-backed target in this run |
-| orientation | https://circulaire.mesrs.dz | No successful provenance-backed target in this run |
-| espace-parents | https://awlyaa.education.dz | No successful provenance-backed target in this run |
-| arpce | https://arpce.dz | Corporate root is not a reviewed product entry |
-| arkami | https://arpce.dz | No verified USSD channel in this run |
-| nic-dz | https://nic.dz | No successful provenance-backed target in this run |
-| joradp | https://joradp.dz | Corporate root is not a reviewed product entry |
-| ouedkniss | https://ouedkniss.com | No approved official provenance in this run |
-| yassir | Google Play listing | Store listing was not confirmed as a publishable target |
-| temtem | Google Play listing | Store listing was not confirmed as a publishable target |
+| BaridiMob | Google Play and Apple App Store receipts from earlier work | A qualifying directory page linking to either exact listing |
+| Yassir | Known store listing candidate | A qualifying directory referral and exact listing confirmation |
+| temtem | Known store listing candidate | A qualifying directory referral and exact listing confirmation |
 
-Discovered URLs without reviewed product editorial remain in [docs/COVERAGE.md](COVERAGE.md)
-and are not rendered. BaridiMob is published with the two verified store channels;
-BaridiWeb has no product route and its generated static redirect points to BaridiMob.
+Do not promote a candidate based on a store receipt alone. Add its exact listing route to
+`data/platform-splits.yaml` only when the crawl records that listing from a qualifying
+directory page; then retain the referring page URL, SHA-256 and an observed fetch receipt.
+
+Coverage gaps by sector are recorded in [COVERAGE.md](COVERAGE.md). In this crawl, no
+platform links were captured in housing, transport or money. This reports crawl evidence,
+not a claim that those sectors have no digital products.

@@ -5,7 +5,7 @@
 3. Choose the Astro framework preset. Set `SITE_URL` to the actual Pages origin and Node 24. No bindings or Functions are required.
 4. Set build command `pnpm build`, output directory `dist`, and deploy only after the release checks pass.
 
-For an authenticated CLI: `pnpm exec wrangler whoami`, then `pnpm build` and `pnpm deploy`. `wrangler.jsonc` declares the static output. `_headers` disables stale HTML caching; `404.html` prevents the default SPA catch-all. `_redirects` contains only the permanent BaridiWeb-to-BaridiMob redirects in both languages. The build emits `/fr/404.html`: Cloudflare Pages' nearest-ancestor error lookup serves it for unknown `/fr/` paths, including nested paths, with status 404. The root error document remains Arabic. This is static Pages routing, without Functions or a client-side redirect.
+For an authenticated CLI: `pnpm exec wrangler whoami`, then `pnpm build` and `pnpm deploy`. `wrangler.jsonc` declares the static output. `_headers` disables stale HTML caching; `404.html` prevents the default SPA catch-all. In v4, BaridiMob is backlogged and the former BaridiWeb routes return 404; the build emits no postal redirects. The build emits `/fr/404.html`: Cloudflare Pages' nearest-ancestor error lookup serves it for unknown `/fr/` paths, including nested paths, with status 404. The root error document remains Arabic. This is static Pages routing, without Functions or a client-side redirect.
 
 The default `mihwar-dz.pages.dev` origin in configuration is a proposed project address, not a verified deployment. Set `SITE_URL` before a production build. There is no backend, paid plan, trial or payment configuration.
 

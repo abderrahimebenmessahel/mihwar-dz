@@ -1,0 +1,14 @@
+{
+  "products": 780,
+  "routes": [
+    "/",
+    "/fr/",
+    "/apps/",
+    "/fr/apps/",
+    "/wilaya/31/",
+    "/fr/wilaya/31/",
+    "/app/activite-univ-batna2-dz/",
+    "/fr/app/activite-univ-batna2-dz/"
+  ],
+  "errors": []
+}

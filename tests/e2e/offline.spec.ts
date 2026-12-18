@@ -1,14 +1,21 @@
 import {test,expect} from '@playwright/test';
 import {readFileSync} from 'node:fs';
-const apps=JSON.parse(readFileSync(new URL('../../content/apps.json',import.meta.url),'utf8'));
+import type {App} from '../../src/types/mihwar';
+const apps=JSON.parse(readFileSync(new URL('../../content/apps.json',import.meta.url),'utf8')) as App[];
+const sample=apps.find(app=>app.id==='at-payment')??apps.find(app=>app.channels.some(channel=>channel.kind==='web'))??apps[0];
 for(const prefix of ['','/fr'])test(`offline ${prefix||'ar'}`,async({page,context})=>{
   await page.goto(`${prefix}/`);
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;if(!navigator.serviceWorker.controller)await new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));});
   await page.goto(`${prefix}/wilaya/31/`);
-  await page.goto(`${prefix}/app/cnas-elhanaa/`);
+  await page.goto(`${prefix}/app/${sample.id}/`);
+  const icon=page.locator('img[src^="/icons/"]').first();
+  await expect.poll(()=>icon.evaluate(image=>(image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+  const iconPath=await icon.getAttribute('src');
+  await expect.poll(()=>page.evaluate(async url=>!!await caches.match(url!),iconPath)).toBe(true);
   await context.setOffline(true);
   await page.goto(`${prefix}/wilaya/31/`);await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
-  await page.goto(`${prefix}/app/cnas-elhanaa/`);await expect(page.locator('h1')).toContainText(prefix?'El Hanaa':'الهناء');
+  await page.goto(`${prefix}/app/${sample.id}/`);await expect(page.locator('h1')).toContainText(prefix?sample.nameFr:sample.nameAr);
+  await expect.poll(()=>page.locator('img[src^="/icons/"]').first().evaluate(image=>(image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   await page.goto(`${prefix}/wilaya/69/`);await expect(page.locator('main')).toContainText(prefix?'hors connexion':'غير متصل');
   await page.goto(`${prefix}/apps/`);await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
 });

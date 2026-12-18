@@ -1,0 +1,90 @@
+[
+  {
+    "name": "build",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe build",
+    "code": 0,
+    "startedAt": "2026-12-18T19:47:36.691Z",
+    "finishedAt": "2026-12-18T19:53:10.443Z",
+    "log": "artifacts/v4-build.log"
+  },
+  {
+    "name": "unit",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe test",
+    "code": 0,
+    "startedAt": "2026-12-18T19:59:19.165Z",
+    "finishedAt": "2026-12-18T19:59:22.276Z",
+    "log": "artifacts/v4-unit.log"
+  },
+  {
+    "name": "typecheck",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe typecheck",
+    "code": 0,
+    "startedAt": "2026-12-18T19:59:19.153Z",
+    "finishedAt": "2026-12-18T19:59:29.814Z",
+    "log": "artifacts/v4-typecheck.log"
+  },
+  {
+    "name": "pages-404",
+    "command": "fnm exec --using 24.22.3 node scripts/check-pages-404.mjs",
+    "code": 0,
+    "startedAt": "2026-12-18T19:59:19.189Z",
+    "finishedAt": "2026-12-18T19:59:40.851Z",
+    "log": "artifacts/v4-pages-404.log"
+  },
+  {
+    "name": "links",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe check:links",
+    "code": 0,
+    "startedAt": "2026-12-18T19:59:19.177Z",
+    "finishedAt": "2026-12-18T20:03:59.286Z",
+    "log": "artifacts/v4-links.log"
+  },
+  {
+    "name": "e2e",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe test:e2e",
+    "code": 0,
+    "startedAt": "2026-12-18T20:03:59.287Z",
+    "finishedAt": "2026-12-18T20:04:10.637Z",
+    "log": "artifacts/v4-e2e.log"
+  },
+  {
+    "name": "browser",
+    "command": "fnm exec --using 24.22.3 node scripts/measure-browser.mjs",
+    "code": 0,
+    "startedAt": "2026-12-18T20:04:10.637Z",
+    "finishedAt": "2026-12-18T20:04:23.539Z",
+    "log": "artifacts/v4-browser.log"
+  },
+  {
+    "name": "visual",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe visual:diff --no-build",
+    "code": 0,
+    "startedAt": "2026-12-18T20:04:23.540Z",
+    "finishedAt": "2026-12-18T20:05:48.525Z",
+    "log": "artifacts/v4-visual.log"
+  },
+  {
+    "name": "contract",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe visual:contract",
+    "code": 0,
+    "startedAt": "2026-12-18T20:05:48.526Z",
+    "finishedAt": "2026-12-18T20:06:49.312Z",
+    "log": "artifacts/v4-contract.log"
+  },
+  {
+    "name": "contract-production",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe visual:contract --production",
+    "code": 0,
+    "startedAt": "2026-12-18T20:06:49.313Z",
+    "finishedAt": "2026-12-18T20:08:26.530Z",
+    "log": "artifacts/v4-contract-production.log"
+  },
+  {
+    "name": "lighthouse",
+    "command": "fnm exec --using 24.22.3 C:\\Users\\rimob\\AppData\\Local\\hermes\\node\\node_modules\\pnpm\\pnpm.exe lighthouse",
+    "code": 0,
+    "startedAt": "2026-12-18T20:08:26.530Z",
+    "finishedAt": "2026-12-18T20:12:46.221Z",
+    "log": "artifacts/v4-lighthouse.log"
+  }
+]

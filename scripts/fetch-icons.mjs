@@ -23,7 +23,7 @@ async function monogram(app){
   return sharp({create:{width:128,height:128,channels:4,background:'#140A32'}}).composite([{input:text,gravity:'centre'}]).png().toBuffer();
 }
 for(const app of [...apps,...fixtures]){
-  if(icons[app.id]&&(icons[app.id].kind==='fetched'||process.argv.includes('--monograms-only'))&&fs.existsSync('public'+icons[app.id].src)&&!process.argv.includes('--refresh')){app.icon={src:icons[app.id].src,credit:icons[app.id].credit,sourceUrl:icons[app.id].sourceUrl};continue;}
+  if(icons[app.id]&&['fetched','monogram'].includes(icons[app.id].kind)&&fs.existsSync('public'+icons[app.id].src)&&fs.existsSync(`public/icons/${app.id}-128.webp`)&&!process.argv.includes('--refresh')){app.icon={src:icons[app.id].src,credit:icons[app.id].credit,sourceUrl:icons[app.id].sourceUrl};continue;}
   let image,sourceUrl=null,sourcePage=null;const attempts=[];
   const channels=[...app.channels].sort((a,b)=>(a.kind==='web'?0:1)-(b.kind==='web'?0:1));
   if(!process.argv.includes('--monograms-only'))for(const ch of channels){

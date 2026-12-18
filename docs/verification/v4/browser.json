@@ -1,0 +1,212 @@
+[
+  {
+    "lang": "ar",
+    "js": {
+      "inlineBytes": 3778,
+      "inlineGzip": 1644,
+      "rawBytes": 323494,
+      "gzipBytes": 104924,
+      "criticalGzipBytes": 37832,
+      "lcpMs": 148,
+      "files": [
+        {
+          "url": "http://127.0.0.1:4327/_astro/Base.astro_astro_type_script_index_0_lang.DFICzncx.js",
+          "bytes": 1585,
+          "gzip": 806,
+          "start": 31.5,
+          "end": 60.10000002384186
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/preload-helper.BlTxHScW.js",
+          "bytes": 1110,
+          "gzip": 650,
+          "start": 112.70000004768372,
+          "end": 115.90000009536743
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SheetIsland.DkITJoGg.js",
+          "bytes": 124,
+          "gzip": 121,
+          "start": 126.90000009536743,
+          "end": 131
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/react-idle-client.C1KU-otw.js",
+          "bytes": 1088,
+          "gzip": 620,
+          "start": 126.40000009536743,
+          "end": 131.80000007152557
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/MapIsland.DiiBi7_6.js",
+          "bytes": 11661,
+          "gzip": 4152,
+          "start": 126.70000004768372,
+          "end": 131.60000002384186
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SearchIsland.cQtIbNJv.js",
+          "bytes": 8831,
+          "gzip": 3169,
+          "start": 126.20000004768372,
+          "end": 131.5
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SheetIsland.1SHbTFRD.js",
+          "bytes": 12551,
+          "gzip": 4804,
+          "start": 133.40000009536743,
+          "end": 140.20000004768372
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/Icons.Du_sIXpq.js",
+          "bytes": 17095,
+          "gzip": 5686,
+          "start": 133.5,
+          "end": 140.70000004768372
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/index.DLkBFFtG.js",
+          "bytes": 8199,
+          "gzip": 3168,
+          "start": 133.5,
+          "end": 142
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/directory.DoxKu0Rf.js",
+          "bytes": 1496,
+          "gzip": 712,
+          "start": 135,
+          "end": 142.40000009536743
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/wilayas.D_m8T11f.js",
+          "bytes": 40408,
+          "gzip": 12300,
+          "start": 134.90000009536743,
+          "end": 143.40000009536743
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/client.C5RI7xnT.js",
+          "bytes": 215568,
+          "gzip": 67092,
+          "start": 193.5,
+          "end": 204
+        }
+      ]
+    },
+    "lcpElement": {
+      "tag": "IMG",
+      "html": "<img src=\"/maps/wilayas-69.svg\" width=\"600\" height=\"540\" alt=\"خريطة الولايات الـ69\" fetchpriority=\"high\" decoding=\"async\" class=\"w-full h-auto block select-none overflow-visible\">",
+      "url": "http://127.0.0.1:4327/maps/wilayas-69.svg"
+    },
+    "externalRequests": [],
+    "home": [],
+    "catalogue": []
+  },
+  {
+    "lang": "fr",
+    "js": {
+      "inlineBytes": 3778,
+      "inlineGzip": 1644,
+      "rawBytes": 323494,
+      "gzipBytes": 104924,
+      "criticalGzipBytes": 37832,
+      "lcpMs": 96,
+      "files": [
+        {
+          "url": "http://127.0.0.1:4327/_astro/Base.astro_astro_type_script_index_0_lang.DFICzncx.js",
+          "bytes": 1585,
+          "gzip": 806,
+          "start": 14.699999928474426,
+          "end": 29.399999976158142
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/preload-helper.BlTxHScW.js",
+          "bytes": 1110,
+          "gzip": 650,
+          "start": 32,
+          "end": 39.60000002384186
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/react-idle-client.C1KU-otw.js",
+          "bytes": 1088,
+          "gzip": 620,
+          "start": 80.79999995231628,
+          "end": 86.5
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SheetIsland.DkITJoGg.js",
+          "bytes": 124,
+          "gzip": 121,
+          "start": 81.29999995231628,
+          "end": 86.19999992847443
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SearchIsland.cQtIbNJv.js",
+          "bytes": 8831,
+          "gzip": 3169,
+          "start": 80.60000002384186,
+          "end": 85.79999995231628
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/MapIsland.DiiBi7_6.js",
+          "bytes": 11661,
+          "gzip": 4152,
+          "start": 81.10000002384186,
+          "end": 86.60000002384186
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/directory.DoxKu0Rf.js",
+          "bytes": 1496,
+          "gzip": 712,
+          "start": 88.60000002384186,
+          "end": 95.39999997615814
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SheetIsland.1SHbTFRD.js",
+          "bytes": 12551,
+          "gzip": 4804,
+          "start": 88.29999995231628,
+          "end": 94.39999997615814
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/index.DLkBFFtG.js",
+          "bytes": 8199,
+          "gzip": 3168,
+          "start": 88.39999997615814,
+          "end": 94.69999992847443
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/Icons.Du_sIXpq.js",
+          "bytes": 17095,
+          "gzip": 5686,
+          "start": 88.39999997615814,
+          "end": 95.10000002384186
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/wilayas.D_m8T11f.js",
+          "bytes": 40408,
+          "gzip": 12300,
+          "start": 88.60000002384186,
+          "end": 95.5
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/client.C5RI7xnT.js",
+          "bytes": 215568,
+          "gzip": 67092,
+          "start": 143.19999992847443,
+          "end": 153.29999995231628
+        }
+      ]
+    },
+    "lcpElement": {
+      "tag": "IMG",
+      "html": "<img src=\"/maps/wilayas-69.svg\" width=\"600\" height=\"540\" alt=\"Carte des 69 wilayas\" fetchpriority=\"high\" decoding=\"async\" class=\"w-full h-auto block select-none overflow-visible\">",
+      "url": "http://127.0.0.1:4327/maps/wilayas-69.svg"
+    },
+    "externalRequests": [],
+    "home": [],
+    "catalogue": []
+  }
+]

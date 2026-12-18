@@ -3,7 +3,8 @@ import path from 'node:path';
 import { files } from './check-allowlist.mjs';
 import sharp from 'sharp';
 const apps=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
-fs.writeFileSync('dist/_redirects','/app/baridiweb /app/baridimob/ 301\n/app/baridiweb/ /app/baridimob/ 301\n/fr/app/baridiweb /fr/app/baridimob/ 301\n/fr/app/baridiweb/ /fr/app/baridimob/ 301\n');
+fs.rmSync('dist/_redirects',{force:true});
+if(apps.some(app=>app.id==='baridimob'))fs.writeFileSync('dist/_redirects','/app/baridiweb /app/baridimob/ 301\n/app/baridiweb/ /app/baridimob/ 301\n/fr/app/baridiweb /fr/app/baridimob/ 301\n/fr/app/baridiweb/ /fr/app/baridimob/ 301\n');
 // Cloudflare Pages recognizes this file as the static error document.
 fs.copyFileSync('dist/404/index.html','dist/404.html');
 fs.copyFileSync('dist/fr/404/index.html','dist/fr/404.html');

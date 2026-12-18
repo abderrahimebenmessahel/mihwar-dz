@@ -284,3 +284,107 @@ Version 3.0.0's measurements are archived verbatim from its retained tag. Versio
 3.0.1 supersedes that release after its hosted failures; no threshold is waived.
 The catalogue still contains 25 products, 30 channels and 20 held seeds. Deployment
 remains blocked by unavailable Cloudflare authentication; no preview URL is claimed.
+
+## 2026-12-18 — ADR 040: v4 platform identity and evidence retention
+
+Use the normalized host as the platform identity. Split a host only at an exact declared
+path or exact query-bearing listing route in `data/platform-splits.yaml`. Promote an
+external link only when it came from a qualifying directory page, its parent page was
+retrieved successfully, and the recorded SHA-256 matches that page. Each product retains
+the exact referring page URL and hash as its evidence receipt.
+
+Publish all platforms found within the 2,000-page breadth-first crawl, without a target
+count. A missing title, failed TLS validation, HTTP-only response or unavailable site does
+not remove a directory-backed platform: an unavailable title receives fallback bilingual
+copy, link status remains `unknown`, invalid TLS is explicit, and working HTTP is marked
+`insecure`. A responding sibling host is never substituted as the primary link. Ownership
+stays unknown unless the source establishes it; cost, interface language and local
+availability remain unverified by a public page fetch.
+
+Unknown geographic coverage is stored as `national` for directory grouping, but every
+generated description says that geographic availability was not verified and that the
+national label is for indexing only. Cost and Arabic support use visible unverified labels;
+all product owners remain `unknown` unless a source identifies them.
+
+Google Play and App Store listings become separate platforms only for exact discovered
+listings declared in the split file. Existing BaridiMob store receipts do not establish a
+directory referral, so those listings are not carried into the v4 catalogue without such
+evidence. Generated descriptive translations are marked automatic and official names are
+left unchanged. Release and quality gates remain pending until the catalogue is generated
+and all checks are recorded.
+
+## 2026-12-18 — ADR 041: primary-link status uses the recorded endpoint
+
+Derive status and transport metadata from the exact channel URL receipt. Never promote a
+same-host alias receipt over an independently observed result for that exact URL. A
+successful response is `live` only when it has a title, valid TLS, no fetch error, and its
+final normalized host or declared path split still identifies the same platform. Redirects
+outside that identity remain `unknown`; the catalogue keeps the originally discovered
+platform link rather than substituting a responding sibling.
+
+HTTP flags describe the published channel URL and observed HTTP redirects. A successful
+HTTPS probe that followed an HTTP seed URL is not itself evidence that the HTTP target is
+insecure; use the observed final URL when it stays inside the same platform identity.
+
+## 2026-12-18 — ADR 042: bound PWA installation work
+
+The expanded catalogue made installation precache 1,674 files, including every product
+icon. This installation work grows with catalogue size and is unnecessary for the offline
+contract. Blocking the worker in a separate fresh-browser Lighthouse run did not remove
+the cold-navigation delay, so installation is not recorded as its established cause.
+Precache the application shell, fonts, install icons and the first catalogue chunk in
+each language. Cache product icons, later catalogue chunks and visited pages on demand
+through the existing service worker. A visited wilaya/product remains readable offline;
+an unvisited route uses the localized offline fallback after installation. Include worker
+source and cache policy in the cache version so a policy-only deployment replaces old
+caches. No visual or hydration contract changes are required.
+
+## 2026-12-18 — ADR 043: Lighthouse compositor configuration
+
+Fresh Windows Chrome runs with the host GPU enabled scored 71–89 on Arabic home.
+Blocking the service worker did not remove the delay (78). The trace's 312ms renderer
+task consumed 0.135ms of thread CPU and contained paint notifications, without script
+or layout work. A fresh run with `--disable-gpu` scored 99 with zero simulated blocking
+time; forcing ANGLE SwiftShader scored 64 and lengthened the same empty task to 1,569ms.
+
+Run Lighthouse with `--headless --no-sandbox --disable-gpu` on both local and hosted
+machines, record the flags and blocking time with every result, and retain the diagnostic
+summaries. Throttling settings and score thresholds remain unchanged. This standardizes
+the measurement compositor; it does not establish performance on physical mobile GPUs
+or resolve the observed Windows GPU startup behavior. No production styling or hydration
+change is made for this diagnostic result.
+
+## 2026-12-18 — ADR 044: explicit French translation and non-product page fallback
+
+The editorial audit found English paragraphs copied into French fields because the
+generator treated every Latin-script source as French. Translate source prose explicitly
+to French as well as Arabic, preserving official names. If either translation fails, use
+the bilingual directory-declaration fallback. Server error, default Apache and AlmaLinux
+HTTP test pages are observations of a destination, not product features: keep the
+directory-backed record and receipt, use fallback copy, and mark availability unknown
+even when a boilerplate endpoint returns HTTP 200. Rebuild editorial from existing
+receipts without changing URLs, evidence hashes, coverage or observation dates. The
+earlier hosted run does not verify these corrections; repeat the release checks and
+hosted CI before tagging.
+
+## 2026-12-18 — ADR 045: Amendment 6 release evidence
+
+The final Node 24 build, typecheck, 22 unit tests, 10 browser tests, allowlist, licence,
+site audit, localized 404s, offline behavior and keyboard checks pass. The original and
+baseline-v2 images remain unchanged: all 36 fixture comparisons return 0.00%; fixture
+and production style/geometry contracts have zero mismatches. Local mobile Lighthouse
+performance is 99–100 and the secondary profile is 78–89; hosted performance is 98–100.
+Accessibility, best practices and SEO are 100. Both languages transfer 102.46KiB gzip
+JavaScript, with 36.95KiB before LCP. The compositor limitation in ADR 043 remains.
+
+Hosted quality and visual jobs pass on `365510f` in run `50377064331`. Release receipts
+are retained under `docs/verification/v4/`; only documentation follows that source.
+The catalogue contains 780 directory-backed platforms, 455 with live entry observations
+and 325 with unknown availability; 153 have invalid TLS and 112 are HTTP-only. All 114
+distinct referring-page files match their SHA-256 receipts. The editorial repair changes
+163 records without changing identity, links, coverage or observation dates. BaridiMob,
+Yassir and temtem remain backlogged for missing qualifying referrals.
+
+These gates authorize the existing requested squash merge and `v4.0.0` tag. No threshold
+is waived. Cloudflare authentication is still unavailable: release of source does not
+claim deployment, domain allocation or physical-device performance.

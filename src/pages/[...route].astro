@@ -24,7 +24,7 @@ const pool=code?sortWilayaApps(APPS.filter(a=>isAppAvailableInWilaya(a,code)),co
 // Static routes cannot evaluate request queries. SearchIsland reads them in the browser;
 // the paginated catalogue and its explanatory notice remain available without JavaScript.
 const filteredPool=pool;
-const shown=view==='home'?APPS.filter(a=>['baridimob','cnas-elhanaa','yassir','algerie-telecom','progres'].includes(a.id)):filteredPool.slice((page-1)*48,page*48);
+const shown=view==='home'?APPS.slice(0,5):filteredPool.slice((page-1)*48,page*48);
 const sectionPath=code?'wilaya/'+String(code).padStart(2,'0'):'apps';
 const next=filteredPool.length>page*48?prefix+'/'+sectionPath+'/page/'+(page+1)+'/':undefined;
 const counts: Record<string, number> = {all:pool.length,freeOnly:pool.filter(a=>a.cost==='free'&&a.costVerified!==false).length,arabicOnly:pool.filter(a=>a.arabicSupport==='full'&&a.arabicSupportVerified!==false).length,wilayaOnly:pool.filter(a=>isAppAvailableInWilaya(a,code??31)).length};

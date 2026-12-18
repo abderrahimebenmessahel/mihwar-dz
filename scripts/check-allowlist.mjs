@@ -15,7 +15,8 @@ export function violations(html, tiers, origin) {
         if (u.origin === origin && !u.username && !u.password) continue;
         if(node.tagName==='link'&&['canonical','alternate'].includes(attrs.rel)&&u.origin===origin)continue;
         const tier = attrs['data-link-tier'];
-        if (name !== 'href' || node.tagName !== 'a' || !['service', 'evidence', 'attribution','feedback'].includes(tier) || !allowed(u.href, tier, tiers)) { bad.push(raw); continue; }
+        const insecure=node.attrs?.some(attr=>attr.name==='data-insecure-link'&&attr.value==='true')??false;
+        if (name !== 'href' || node.tagName !== 'a' || !['service', 'evidence', 'attribution','feedback'].includes(tier) || !allowed(u.href, tier, tiers,insecure)) { bad.push(raw); continue; }
         if (tier === 'evidence' && (area !== 'evidence' || !attrs.rel?.includes('nofollow') || !attrs.rel?.includes('noopener') || attrs.class?.includes('button') || attrs.role === 'button')) bad.push(raw);
         if (tier === 'attribution' && area !== 'attribution') bad.push(raw);
       }

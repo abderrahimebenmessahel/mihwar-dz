@@ -4,6 +4,7 @@ import { spawn } from 'node:child_process';
 import { chromium } from '@playwright/test';
 import pixelmatch from 'pixelmatch';
 import { PNG } from 'pngjs';
+import fsSync from 'node:fs';
 import {settle} from './visual-contract.mjs';
 
 const run=(file,args)=>new Promise((resolve,reject)=>{const child=spawn(file,args,{stdio:'inherit',shell:process.platform==='win32'});child.on('exit',code=>code?reject(new Error(`${file} exited ${code}`)):resolve());});
@@ -13,8 +14,9 @@ await new Promise((resolve,reject)=>{server.stdout.on('data',data=>{if(data.toSt
 const browser=await chromium.launch();
 const output='design/diff';
 const rows=[];
-const sheetSlug='baridimob';
 const production=process.argv.includes('--production');
+const apps=JSON.parse(fsSync.readFileSync('content/apps.json','utf8'));
+const sheetSlug=production?(apps.find(app=>app.channels.some(channel=>channel.kind==='web'))??apps[0]).id:'baridimob';
 try {
   for(const lang of ['ar','fr']) for(const [width,height] of [[1440,900],[768,1024],[390,844]]) {
     const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1,serviceWorkers:'block'});
