@@ -8,6 +8,7 @@ Scope: browser modules captured from the Vite client bundle and the three self-h
 | @fontsource-variable/plus-jakarta-sans | 5.3.1 | OFL-1.1 |
 | @fontsource/ibm-plex-sans-arabic | 5.3.1 | OFL-1.1 |
 | @fontsource/jetbrains-mono | 5.3.1 | OFL-1.1 |
+| pagefind | 1.6.0 | MIT |
 | react | 19.3.1 | MIT |
 | react-dom | 19.3.1 | MIT |
 | scheduler | 0.28.0 | MIT |

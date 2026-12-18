@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "dzds-portal",
+    "category": "documents",
+    "owner": "government",
+    "arabicSupport": "full",
+    "nameAr": "البوابة الوطنية للخدمات الرقمية",
+    "nameFr": "Portail national des services numériques",
+    "taglineAr": "البحث عن المنصات الحكومية حسب القطاع",
+    "taglineFr": "Rechercher les plateformes publiques par secteur",
+    "descriptionAr": "تجد في البوابة روابط المنصات الحكومية مرتبة حسب القطاع والفئة. يشمل الوصف هنا التصفح العام المتاح دون دفع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez des liens vers les plateformes publiques classés par secteur et public. Cette fiche décrit la consultation publique accessible sans paiement. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن نقطة دخول إلى المنصات الحكومية.",
+    "whoFr": "Pour vous si vous cherchez un point d’entrée vers les plateformes publiques.",
+    "howToStartAr": "افتح البوابة واختر القطاع أو استخدم البحث.",
+    "howToStartFr": "Ouvrez le portail et choisissez un secteur ou utilisez sa recherche.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://dzds.dz/ar-dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://dzds.dz/ar-dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/dzds-portal-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "cnas",
+    "category": "social",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "الصندوق الوطني للتأمينات الاجتماعية",
+    "nameFr": "CNAS",
+    "taglineAr": "معلومات الصندوق وروابط منصاته",
+    "taglineFr": "Informations de la caisse et accès à ses plateformes",
+    "descriptionAr": "تقرأ معلومات الصندوق وتجد روابط الهناء والتصريح عن بعد. التصفح العام للمعلومات متاح دون دفع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations de la caisse et ses liens vers El Hanaa et la télédéclaration. La consultation des informations publiques est accessible sans paiement. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مؤمناً له أو تبحث عن معلومات الصندوق.",
+    "whoFr": "Pour vous si vous êtes assuré ou recherchez des informations sur la caisse.",
+    "howToStartAr": "افتح الموقع واختر قسم المعلومات أو المنصة التي تبحث عنها.",
+    "howToStartFr": "Ouvrez le site et sélectionnez la rubrique ou la plateforme recherchée.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://cnas.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://cnas.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/cnas-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "related": [
+      "cnas-elhanaa",
+      "cnas-teletransmission"
+    ]
+  },
+  {
+    "id": "cnas-elhanaa",
+    "category": "social",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "فضاء الهناء",
+    "nameFr": "Espace El Hanaa",
+    "taglineAr": "فضاء المؤمن لهم اجتماعياً",
+    "taglineFr": "Espace des assurés sociaux",
+    "descriptionAr": "تعرض الهناء فضاءً للاطلاع على معلومات المؤمن له والتعويضات. يمكنك قراءة تقديم المنصة دون دفع؛ لم يُفحص محتوى الحساب. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "El Hanaa présente un espace de consultation des informations de l’assuré et des remboursements. Vous pouvez lire sa présentation sans paiement ; le contenu du compte n’a pas été examiné. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مؤمناً له لدى الصندوق الوطني للتأمينات الاجتماعية.",
+    "whoFr": "Pour vous si vous êtes assuré auprès de la CNAS.",
+    "howToStartAr": "افتح المنصة واقرأ تعليمات الدخول أو التسجيل.",
+    "howToStartFr": "Ouvrez la plateforme et consultez les indications de connexion ou d’inscription.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://elhanaa.cnas.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://elhanaa.cnas.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/cnas-elhanaa-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "related": [
+      "cnas",
+      "cnas-teletransmission"
+    ]
+  },
+  {
+    "id": "cnas-teletransmission",
+    "category": "social",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "التصريح عن بعد — CNAS",
+    "nameFr": "Télédéclaration CNAS",
+    "taglineAr": "بوابة المستخدمين لدى الصندوق",
+    "taglineFr": "Portail des employeurs de la caisse",
+    "descriptionAr": "تعرض البوابة أدوات التصريح والاطلاع على بيانات العمال للمستخدمين. يمكنك قراءة تقديمها دون دفع؛ لم يُفحص محتوى الحساب. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Le portail présente des outils de déclaration et de consultation des salariés pour les employeurs. Vous pouvez lire sa présentation sans paiement ; le contenu du compte n’a pas été examiné. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مستخدماً تتعامل مع الصندوق.",
+    "whoFr": "Pour vous si vous êtes employeur en relation avec la CNAS.",
+    "howToStartAr": "افتح بوابة المستخدم واتبع التعليمات المنشورة للحصول على بيانات الدخول.",
+    "howToStartFr": "Ouvrez l’espace employeur et suivez les indications publiées pour obtenir vos accès.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://teledeclaration.cnas.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://teledeclaration.cnas.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/cnas-teletransmission-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "related": [
+      "cnas",
+      "cnas-elhanaa"
+    ]
+  },
+  {
+    "id": "mtess",
+    "category": "work",
+    "owner": "government",
+    "arabicSupport": "full",
+    "nameAr": "وزارة العمل والتشغيل والضمان الاجتماعي",
+    "nameFr": "Ministère du Travail, de l’Emploi et de la Sécurité sociale",
+    "taglineAr": "معلومات قطاع العمل ومنصاته",
+    "taglineFr": "Informations du secteur du travail et de ses plateformes",
+    "descriptionAr": "تقرأ معلومات قطاع العمل والتشغيل والضمان الاجتماعي وروابط هيئاته. التصفح العام للمعلومات متاح دون دفع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations du secteur du travail, de l’emploi et de la sécurité sociale et les liens de ses organismes. La consultation des informations publiques est accessible sans paiement. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات القطاع أو إحدى هيئاته.",
+    "whoFr": "Pour vous si vous recherchez des informations sur le secteur ou ses organismes.",
+    "howToStartAr": "افتح الموقع واختر القسم المرتبط بموضوعك.",
+    "howToStartFr": "Ouvrez le site et choisissez la rubrique correspondant à votre sujet.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://www.mtess.gov.dz/ar/"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.mtess.gov.dz/ar/",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/mtess-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "aadl",
+    "category": "housing",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "بوابة عدل",
+    "nameFr": "Portail AADL",
+    "taglineAr": "مدخل منصة عدل 3",
+    "taglineFr": "Accès à la plateforme AADL 3",
+    "descriptionAr": "تعرض صفحة عدل مدخلاً إلى منصة عدل 3. صفحة الدخول متاحة دون دفع؛ لم تُختبر الوظائف داخل الحساب. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "La page AADL donne accès à la plateforme AADL 3. La page d’entrée est accessible sans paiement ; les fonctions du compte n’ont pas été testées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن المدخل الرسمي لمنصة عدل.",
+    "whoFr": "Pour vous si vous cherchez l’entrée officielle de la plateforme AADL.",
+    "howToStartAr": "افتح البوابة ثم استخدم رابط الدخول المعروض.",
+    "howToStartFr": "Ouvrez le portail puis utilisez le lien de connexion affiché.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://aadl.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://aadl.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/aadl-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "sakani",
+    "category": "housing",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "سكني",
+    "nameFr": "Sakani",
+    "taglineAr": "فضاء مجموعة OPGI–AADL",
+    "taglineFr": "Espace du groupement OPGI–AADL",
+    "descriptionAr": "تعرض سكني صفحة دخول باسم مجموعة OPGI–AADL مع اختيار اللغة. صفحة الدخول متاحة دون دفع؛ لم تُختبر وظائف الحساب أو التغطية المحلية. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Sakani présente une page de connexion du groupement OPGI–AADL avec un choix de langue. Cette page est accessible sans paiement ; les fonctions du compte et la couverture locale n’ont pas été vérifiées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كانت لديك بيانات دخول لفضاء سكني.",
+    "whoFr": "Pour vous si vous disposez d’identifiants pour l’espace Sakani.",
+    "howToStartAr": "افتح الموقع واختر اللغة ثم اتبع تعليمات الدخول.",
+    "howToStartFr": "Ouvrez le site, choisissez la langue puis suivez les indications de connexion.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://sakani.dz/login"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://sakani.dz/login",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/sakani-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "ade",
+    "category": "utilities",
+    "owner": "public_enterprise",
+    "arabicSupport": "partial",
+    "nameAr": "الجزائرية للمياه",
+    "nameFr": "Algérienne des Eaux",
+    "taglineAr": "معلومات المياه والوكالات",
+    "taglineFr": "Informations sur l’eau et les agences",
+    "descriptionAr": "تجد معلومات الجزائرية للمياه وروابط الوكالات وفضاء الزبون. التصفح العام متاح دون دفع؛ التغطية في كل ولاية غير مؤكدة. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations de l’Algérienne des Eaux et ses accès aux agences et à l’espace client. La consultation publique est accessible sans paiement ; la couverture de chaque wilaya n’est pas confirmée. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات الجزائرية للمياه.",
+    "whoFr": "Pour vous si vous recherchez des informations de l’Algérienne des Eaux.",
+    "howToStartAr": "افتح الموقع واختر المعلومات أو الوكالة التي تبحث عنها.",
+    "howToStartFr": "Ouvrez le site et sélectionnez les informations ou l’agence recherchée.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://ade.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://ade.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/ade-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "algerie-telecom",
+    "category": "utilities",
+    "owner": "public_enterprise",
+    "arabicSupport": "partial",
+    "nameAr": "اتصالات الجزائر",
+    "nameFr": "Algérie Télécom",
+    "taglineAr": "معلومات العروض وروابط الزبون",
+    "taglineFr": "Informations sur les offres et accès client",
+    "descriptionAr": "تقرأ معلومات اتصالات الجزائر وتجد روابط الدفع وفضاء الزبون. التصفح العام متاح دون دفع؛ توفر الاتصال محلياً غير مؤكد. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez les informations d’Algérie Télécom et ses liens vers le paiement et l’espace client. La consultation publique est accessible sans paiement ; la disponibilité locale de la connexion n’est pas confirmée. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت زبوناً أو تبحث عن معلومات اتصالات الجزائر.",
+    "whoFr": "Pour vous si vous êtes client ou recherchez des informations d’Algérie Télécom.",
+    "howToStartAr": "افتح الموقع واختر القسم أو رابط الزبون المعروض.",
+    "howToStartFr": "Ouvrez le site et choisissez la rubrique ou l’accès client affiché.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://www.algerietelecom.dz/fr/"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.algerietelecom.dz/fr/",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/algerie-telecom-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "at-payment",
+    "category": "utilities",
+    "owner": "public_enterprise",
+    "arabicSupport": "partial",
+    "nameAr": "الدفع والتعبئة — اتصالات الجزائر",
+    "nameFr": "Paiement et rechargement — Algérie Télécom",
+    "taglineAr": "مدخل الدفع والتعبئة",
+    "taglineFr": "Accès au paiement et au rechargement",
+    "descriptionAr": "تعرض البوابة مداخل دفع الفواتير وتعبئة الإنترنت. فتح صفحة الاختيار متاح دون دفع؛ العمليات المالية داخلها غير مشمولة بوصف المجانية. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Le portail présente les accès au paiement des factures et au rechargement Internet. L’ouverture de la page de choix est accessible sans paiement ; les opérations financières sont exclues de cette indication de gratuité. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن بوابة دفع اتصالات الجزائر.",
+    "whoFr": "Pour vous si vous cherchez le portail de paiement d’Algérie Télécom.",
+    "howToStartAr": "افتح البوابة واختر العملية ثم راجع التعليمات الرسمية.",
+    "howToStartFr": "Ouvrez le portail, choisissez l’opération puis consultez les indications officielles.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/at-payment-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "bac-onec",
+    "category": "education",
+    "owner": "government",
+    "arabicSupport": "full",
+    "nameAr": "نتائج البكالوريا — ONEC",
+    "nameFr": "Résultats du baccalauréat — ONEC",
+    "taglineAr": "صفحة نتائج امتحان البكالوريا",
+    "taglineFr": "Page des résultats du baccalauréat",
+    "descriptionAr": "تعرض الصفحة مدخلاً للاطلاع على نتائج البكالوريا وحقول بيانات المترشح. فتح الصفحة متاح دون دفع؛ قد يتغير محتواها حسب دورة الامتحان. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "La page présente un accès aux résultats du baccalauréat et les champs d’identification du candidat. Son ouverture est accessible sans paiement ; son contenu peut changer selon la session. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت مترشحاً لامتحان البكالوريا.",
+    "whoFr": "Pour vous si vous êtes candidat au baccalauréat.",
+    "howToStartAr": "افتح الموقع واقرأ التعليمات الخاصة بالدورة المعروضة.",
+    "howToStartFr": "Ouvrez le site et consultez les indications de la session affichée.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://bac.onec.dz"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://bac.onec.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/bac-onec-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "progres",
+    "category": "education",
+    "owner": "government",
+    "arabicSupport": "partial",
+    "nameAr": "بروغرس — مدخل الوزارة",
+    "nameFr": "PROGRES — accès depuis le ministère",
+    "taglineAr": "رابط بروغرس من موقع الوزارة",
+    "taglineFr": "Lien PROGRES depuis le site du ministère",
+    "descriptionAr": "تجد رابط بروغرس في موقع وزارة التعليم العالي والبحث العلمي. يصف هذا السجل المدخل العام المتاح دون دفع؛ وظائف الحساب غير متحققة. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous trouvez un lien PROGRES sur le site du ministère de l’Enseignement supérieur et de la Recherche scientifique. Cette fiche décrit l’accès public sans paiement ; les fonctions du compte n’ont pas été vérifiées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن مدخل بروغرس من موقع الوزارة.",
+    "whoFr": "Pour vous si vous cherchez l’accès PROGRES depuis le site du ministère.",
+    "howToStartAr": "افتح موقع الوزارة وابحث عن رابط بروغرس.",
+    "howToStartFr": "Ouvrez le site du ministère et recherchez le lien PROGRES.",
+    "coverage": "national",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "lastChecked": "2026-12-17",
+    "sources": [
+      "https://www.mesrs.dz/"
+    ],
+    "costScope": "public-entry-page",
+    "coverageVerified": false,
+    "linkStatus": "live",
+    "costVerified": true,
+    "arabicSupportVerified": true,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.mesrs.dz/",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/progres-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "bawabatic-catalogue",
+    "category": "documents",
+    "owner": "government",
+    "nameAr": "بوابتيك",
+    "nameFr": "Bawabatic",
+    "taglineAr": "فهرس المنصات الرقمية",
+    "taglineFr": "Catalogue de plateformes numériques",
+    "descriptionAr": "تبحث عن منصات رقمية عبر فهرس بوابتيك. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous recherchez des plateformes numériques dans le catalogue Bawabatic. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن مدخل لمنصة عمومية.",
+    "whoFr": "Pour vous si vous cherchez l’accès à une plateforme publique.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://bawabatic.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://bawabatic.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/bawabatic-catalogue-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "interieur-services",
+    "category": "documents",
+    "owner": "government",
+    "nameAr": "منصة وزارة الداخلية",
+    "nameFr": "Plateforme du ministère de l’Intérieur",
+    "taglineAr": "مدخل منصات وزارة الداخلية",
+    "taglineFr": "Accès aux plateformes du ministère de l’Intérieur",
+    "descriptionAr": "تصل إلى المدخل الرقمي لوزارة الداخلية. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au point d’entrée numérique du ministère de l’Intérieur. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن منصة تابعة لوزارة الداخلية.",
+    "whoFr": "Pour vous si vous cherchez une plateforme du ministère de l’Intérieur.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://services.interieur.gov.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://services.interieur.gov.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/interieur-services-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "casnos-eservices",
+    "category": "social",
+    "owner": "government",
+    "nameAr": "الخدمات الإلكترونية — CASNOS",
+    "nameFr": "Services en ligne — CASNOS",
+    "taglineAr": "فضاء غير الأجراء",
+    "taglineFr": "Espace des non-salariés",
+    "descriptionAr": "تصل إلى مدخل الخدمات الإلكترونية للصندوق الوطني للضمان الاجتماعي لغير الأجراء. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez à l’entrée des services en ligne de la CASNOS. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تتعامل مع صندوق غير الأجراء.",
+    "whoFr": "Pour vous si vous êtes en relation avec la caisse des non-salariés.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://eservices.casnos.com.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://eservices.casnos.com.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/casnos-eservices-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "algerie-poste",
+    "category": "money",
+    "owner": "public_enterprise",
+    "nameAr": "بريد الجزائر",
+    "nameFr": "Algérie Poste",
+    "taglineAr": "مدخل معلومات البريد ومنصاته",
+    "taglineFr": "Accès aux informations et plateformes postales",
+    "descriptionAr": "تصل إلى الموقع العام لبريد الجزائر. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au site public d’Algérie Poste. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات بريد الجزائر.",
+    "whoFr": "Pour vous si vous cherchez des informations d’Algérie Poste.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://poste.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://poste.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/algerie-poste-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "baridimob",
+    "category": "money",
+    "owner": "public_enterprise",
+    "nameAr": "بريدي موب",
+    "nameFr": "BaridiMob",
+    "taglineAr": "مدخل بريدي موب لدى بريد الجزائر",
+    "taglineFr": "Accès BaridiMob auprès d’Algérie Poste",
+    "descriptionAr": "يقدم تطبيق BaridiMob خدمات مالية وبريدية إلكترونية من بريد الجزائر، وفق وصف صفحتي المتجر. تجمع البطاقة قناتي Google Play وApp Store المتحقق منهما.",
+    "descriptionFr": "L’application BaridiMob propose des services financiers électroniques et postaux d’Algérie Poste, selon les descriptions des deux stores. Cette fiche regroupe les canaux Google Play et App Store vérifiés.",
+    "whoAr": "تناسبك إذا كنت تبحث عن بريدي موب.",
+    "whoFr": "Pour vous si vous cherchez BaridiMob.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://baridiweb.poste.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://baridiweb.poste.dz",
+        "primary": true,
+        "label": {
+          "ar": "نسخة الويب: بريدي ويب",
+          "fr": "Version web : BaridiWeb"
+        }
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/baridimob-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "edahabia",
+    "category": "money",
+    "owner": "public_enterprise",
+    "nameAr": "الذهبية",
+    "nameFr": "Edahabia",
+    "taglineAr": "مدخل بطاقة الذهبية",
+    "taglineFr": "Accès à la carte Edahabia",
+    "descriptionAr": "تصل إلى مدخل بطاقة الذهبية لدى بريد الجزائر. لم يكتمل فحص وجهة إعادة التوجيه. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au point d’entrée de la carte Edahabia auprès d’Algérie Poste. Le contrôle de la destination de redirection n’a pas abouti. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن مدخل بطاقة الذهبية.",
+    "whoFr": "Pour vous si vous cherchez l’accès à la carte Edahabia.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://edcarte.poste.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://edcarte.poste.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/edahabia-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "mhuv-portal",
+    "category": "housing",
+    "owner": "government",
+    "nameAr": "منصة قطاع السكن",
+    "nameFr": "Plateforme du secteur de l’habitat",
+    "taglineAr": "مدخل منصة الوزارة",
+    "taglineFr": "Accès à la plateforme du ministère",
+    "descriptionAr": "تصل إلى منصة قطاع السكن عبر رابط الوزارة. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez à la plateforme du secteur de l’habitat par le lien du ministère. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن منصة قطاع السكن.",
+    "whoFr": "Pour vous si vous cherchez la plateforme du secteur de l’habitat.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://plateforme.mhuv.gov.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://plateforme.mhuv.gov.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/mhuv-portal-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "orientation",
+    "category": "education",
+    "owner": "government",
+    "nameAr": "التوجيه الجامعي",
+    "nameFr": "Orientation universitaire",
+    "taglineAr": "مدخل منشور التوجيه",
+    "taglineFr": "Accès à la circulaire d’orientation",
+    "descriptionAr": "تصل إلى مدخل منشور التوجيه بوزارة التعليم العالي. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au point d’entrée de la circulaire d’orientation du ministère de l’Enseignement supérieur. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات التوجيه الجامعي.",
+    "whoFr": "Pour vous si vous cherchez des informations sur l’orientation universitaire.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://circulaire.mesrs.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://circulaire.mesrs.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/orientation-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "espace-parents",
+    "category": "education",
+    "owner": "government",
+    "nameAr": "فضاء الأولياء",
+    "nameFr": "Espace des parents",
+    "taglineAr": "مدخل أولياء التلاميذ",
+    "taglineFr": "Accès des parents d’élèves",
+    "descriptionAr": "تصل إلى فضاء الأولياء التابع لوزارة التربية. لم يكتمل الاتصال أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez à l’espace des parents du ministère de l’Éducation. La connexion n’a pas abouti lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت أحد أولياء التلاميذ.",
+    "whoFr": "Pour vous si vous êtes parent d’élève.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://awlyaa.education.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://awlyaa.education.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/espace-parents-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "arpce",
+    "category": "safety",
+    "owner": "government",
+    "nameAr": "سلطة ضبط البريد والاتصالات الإلكترونية",
+    "nameFr": "ARPCE",
+    "taglineAr": "مدخل سلطة الضبط",
+    "taglineFr": "Accès à l’autorité de régulation",
+    "descriptionAr": "تصل إلى موقع سلطة ضبط البريد والاتصالات الإلكترونية. أعاد الموقع استجابة 503 أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au site de l’Autorité de régulation de la poste et des communications électroniques. Le site a renvoyé une réponse 503 lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات سلطة الضبط.",
+    "whoFr": "Pour vous si vous cherchez des informations de l’autorité de régulation.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://arpce.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://arpce.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/arpce-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "arkami",
+    "category": "safety",
+    "owner": "government",
+    "nameAr": "أرقامي",
+    "nameFr": "Arkami",
+    "taglineAr": "مدخل معلومات أرقامي",
+    "taglineFr": "Accès aux informations Arkami",
+    "descriptionAr": "تبحث عن معلومات أرقامي عبر موقع سلطة الضبط؛ قناة الاستخدام هي USSD. أعاد الموقع استجابة 503 أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous recherchez les informations Arkami sur le site de l’autorité de régulation ; le canal d’utilisation est USSD. Le site a renvoyé une réponse 503 lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن أرقامي لدى سلطة الضبط.",
+    "whoFr": "Pour vous si vous cherchez Arkami auprès de l’autorité de régulation.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://arpce.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://arpce.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/arkami-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "ons",
+    "category": "reference",
+    "owner": "government",
+    "nameAr": "الديوان الوطني للإحصائيات",
+    "nameFr": "Office national des statistiques",
+    "taglineAr": "مدخل الإحصائيات",
+    "taglineFr": "Accès aux statistiques",
+    "descriptionAr": "تصل إلى موقع الديوان الوطني للإحصائيات. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au site de l’Office national des statistiques. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن إحصائيات منشورة.",
+    "whoFr": "Pour vous si vous cherchez des statistiques publiées.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://ons.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://ons.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/ons-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "nic-dz",
+    "category": "reference",
+    "owner": "government",
+    "nameAr": "مركز أسماء النطاقات DZ",
+    "nameFr": "NIC DZ",
+    "taglineAr": "مدخل أسماء النطاقات DZ",
+    "taglineFr": "Accès aux noms de domaine DZ",
+    "descriptionAr": "تصل إلى موقع NIC DZ للبحث عن معلومات أسماء النطاقات DZ. لم يستجب الرابط أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au site NIC DZ pour rechercher des informations sur les noms de domaine DZ. Le lien n’a pas répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن معلومات النطاق DZ.",
+    "whoFr": "Pour vous si vous cherchez des informations sur le domaine DZ.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://nic.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "unknown",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://nic.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/nic-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "joradp",
+    "category": "reference",
+    "owner": "government",
+    "nameAr": "الجريدة الرسمية",
+    "nameFr": "Journal officiel",
+    "taglineAr": "مدخل منشورات الجريدة الرسمية",
+    "taglineFr": "Accès aux publications du Journal officiel",
+    "descriptionAr": "تصل إلى موقع الجريدة الرسمية للاطلاع على منشوراتها. استجابت صفحة المدخل أثناء الفحص. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez au site du Journal officiel pour consulter ses publications. La page d’entrée a répondu lors du contrôle. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن منشور في الجريدة الرسمية.",
+    "whoFr": "Pour vous si vous cherchez une publication du Journal officiel.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://joradp.dz"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "live",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://joradp.dz",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/joradp-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "ouedkniss",
+    "category": "market",
+    "owner": "private",
+    "nameAr": "واد كنيس",
+    "nameFr": "Ouedkniss",
+    "taglineAr": "مدخل الإعلانات",
+    "taglineFr": "Accès aux annonces",
+    "descriptionAr": "تصل إلى منصة واد كنيس للبحث عن إعلانات. ظهر تحقق آلي أثناء مراجعة الموقع. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous accédez à Ouedkniss pour rechercher des annonces. Une vérification automatisée est apparue lors de la consultation. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن إعلانات.",
+    "whoFr": "Pour vous si vous cherchez des annonces.",
+    "howToStartAr": "افتح الرابط الرسمي وراجع التعليمات المعروضة.",
+    "howToStartFr": "Ouvrez le lien officiel et consultez les indications affichées.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://ouedkniss.com"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "live",
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://ouedkniss.com",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/ouedkniss-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "yassir",
+    "category": "transport",
+    "owner": "private",
+    "nameAr": "يسير",
+    "nameFr": "Yassir",
+    "taglineAr": "صفحة تطبيق يسير",
+    "taglineFr": "Fiche de l’application Yassir",
+    "descriptionAr": "تقرأ تقديم تطبيق يسير في متجر Google Play قبل تثبيته. لم تُختبر الوظائف داخل التطبيق. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez la présentation de Yassir sur Google Play avant son installation. Les fonctions dans l’application n’ont pas été testées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن تطبيق يسير.",
+    "whoFr": "Pour vous si vous cherchez l’application Yassir.",
+    "howToStartAr": "افتح صفحة المتجر وراجع اسم التطبيق والناشر قبل التثبيت.",
+    "howToStartFr": "Ouvrez la fiche du magasin et vérifiez le nom de l’application et son éditeur avant installation.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "android"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": true,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=fr&gl=DZ"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "live",
+    "channels": [
+      {
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=fr&gl=DZ",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/yassir-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "temtem",
+    "category": "market",
+    "owner": "private",
+    "nameAr": "temtem",
+    "nameFr": "temtem",
+    "taglineAr": "صفحة تطبيق temtem",
+    "taglineFr": "Fiche de l’application temtem",
+    "descriptionAr": "تقرأ تقديم تطبيق temtem في متجر Google Play قبل تثبيته. لم تُختبر الوظائف داخل التطبيق. التصنيف وطني ولا يؤكد التوفر المحلي.",
+    "descriptionFr": "Vous consultez la présentation de temtem sur Google Play avant son installation. Les fonctions dans l’application n’ont pas été testées. Le classement national ne confirme pas une disponibilité locale.",
+    "whoAr": "تناسبك إذا كنت تبحث عن تطبيق temtem.",
+    "whoFr": "Pour vous si vous cherchez l’application temtem.",
+    "howToStartAr": "افتح صفحة المتجر وراجع اسم التطبيق والناشر قبل التثبيت.",
+    "howToStartFr": "Ouvrez la fiche du magasin et vérifiez le nom de l’application et son éditeur avant installation.",
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "android"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": true,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "sources": [
+      "https://play.google.com/store/apps/details?id=com.temtemone&hl=fr&gl=DZ"
+    ],
+    "lastChecked": "2026-12-17",
+    "linkStatus": "live",
+    "channels": [
+      {
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=com.temtemone&hl=fr&gl=DZ",
+        "primary": true
+      }
+    ],
+    "editorialStatus": "auto",
+    "icon": {
+      "src": "/icons/temtem-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    }
+  }
+]

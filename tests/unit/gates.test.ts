@@ -15,14 +15,14 @@ describe('publication boundaries',()=>{
     expect(violations('<a data-link-tier="evidence" href="https://aps.dz">Source</a>',tiers,origin)).toHaveLength(1);
     expect(violations('<footer data-link-context="attribution"><a data-link-tier="attribution" href="https://openstreetmap.org/copyright">OSM</a></footer>',tiers,origin)).toEqual([]);
   });
-  it('requires recorded sources and rejects invented seeds',()=>{
-    expect(APPS).toHaveLength(30);
-    expect(()=>validate(APPS)).not.toThrow();expect(()=>validate([{...APPS[0],id:'invented'}])).toThrow();
+  it('requires recorded discovery and successful GET evidence',()=>{
+    expect(APPS.length).toBeGreaterThan(0);
+    expect(()=>validate(APPS)).not.toThrow();expect(()=>validate([{...APPS[0],channels:[{kind:'web',primary:true,url:'https://cnas.dz/invented'}]}])).toThrow();
     expect(()=>validate([{...APPS[0],lastChecked:'2099-01-01'}])).toThrow();
   });
-  it('retains probe failures without presenting uncertain attributes as verified',()=>{
-    expect(APPS.find(a=>a.id==='baridimob')?.linkStatus).toBe('unknown');
-    expect(APPS.find(a=>a.id==='baridimob')?.webUrl).toBe(APPS.find(a=>a.id==='baridiweb')?.webUrl);
+  it('requires one primary channel and merges the postal web channel',()=>{
+    expect(APPS.some(a=>a.id==='baridiweb')).toBe(false);
+    expect(()=>validate([{...APPS[0],channels:APPS[0].channels.map(c=>({...c,primary:false}))}])).toThrow();
     expect(()=>validate([{...APPS[0],sources:['https://cnas.dz/unopened']}])).toThrow();
   });
 });

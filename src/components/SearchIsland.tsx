@@ -6,8 +6,9 @@ import { WILAYAS } from '../data/wilayas';
 import { filterApps } from '../utils/directory';
 import type { App, FilterGroup, FilterState, Lang } from '../types/mihwar';
 
-export default function SearchIsland({ lang, apps, home = false, selectedWilaya = null, controlsOnly = false }: {
-  lang: Lang; apps: App[]; home?: boolean; selectedWilaya?: number | null; controlsOnly?: boolean;
+const NO_APPS:App[]=[];
+export default function SearchIsland({ lang, apps=NO_APPS, counts={}, home = false, selectedWilaya = null, controlsOnly = false }: {
+  lang: Lang; apps?: App[]; counts?: Record<string,number>; home?: boolean; selectedWilaya?: number | null; controlsOnly?: boolean;
 }) {
   const {strings:STRINGS,categories:CATEGORIES}=useDesignContent();
   const t = STRINGS[lang];
@@ -17,10 +18,10 @@ export default function SearchIsland({ lang, apps, home = false, selectedWilaya 
   const [filterWilaya, setFilterWilaya] = useState(selectedWilaya ?? 31);
   const name = WILAYAS.find(w=>w.code === (selectedWilaya ?? 31));
   const groups: FilterGroup[] = [
-    { id:'category',labelAr:t.filterCategoryLabel,labelFr:STRINGS.fr.filterCategoryLabel,type:'single',options:[{id:'all',labelAr:t.allCategories,labelFr:STRINGS.fr.allCategories},...CATEGORIES.map(c=>({id:c.id,labelAr:c.labelAr,labelFr:c.labelFr}))]},
+    { id:'category',labelAr:t.filterCategoryLabel,labelFr:STRINGS.fr.filterCategoryLabel,type:'single',options:[{id:'all',labelAr:t.allCategories,labelFr:STRINGS.fr.allCategories,count:counts.all},...CATEGORIES.map(c=>({id:c.id,labelAr:c.labelAr,labelFr:c.labelFr,count:counts[c.id]}))]},
     ...(['freeOnly','arabicOnly','wilayaOnly'] as const).filter(id=>selectedWilaya===null || id!=='wilayaOnly').map(id=>{
       const label = id==='freeOnly' ? t.filterFreeLabel : id==='arabicOnly' ? t.filterArabicLabel : t.filterWilayaLabel(lang==='fr'?name?.nameFr:name?.nameAr);
-      return {id,labelAr:label,labelFr:label,type:'toggle' as const,options:[{id,labelAr:label,labelFr:label}]};
+      return {id,labelAr:label,labelFr:label,type:'toggle' as const,options:[{id,labelAr:label,labelFr:label,count:counts[id]}]};
     }),
   ];
   useEffect(()=>{
@@ -53,6 +54,10 @@ export default function SearchIsland({ lang, apps, home = false, selectedWilaya 
   useEffect(()=>{
     if(home || !ready || controlsOnly) return;
     const timer = setTimeout(()=>{
+      if(!apps.length){
+        if(query||filters.category||filters.freeOnly||filters.arabicOnly||filters.wilayaOnly||document.querySelector('[data-results]')?.hasAttribute('data-filtered'))void import('../lib/catalogue-client').then(m=>m.searchCatalogue({query,filters,lang,selectedWilaya:selectedWilaya??(filters.wilayaOnly?filterWilaya:null)}));
+        return;
+      }
       const results = new Set(filterApps(apps,{query,filters,selectedWilaya: selectedWilaya ?? (filters.wilayaOnly ? filterWilaya : null),wilayas:WILAYAS}).map(a=>a.id));
       document.querySelectorAll<HTMLElement>('[data-results] article').forEach(card=>{
         card.hidden = !results.has(card.querySelector<HTMLElement>('[data-app]')?.dataset.app ?? '');
@@ -68,7 +73,7 @@ export default function SearchIsland({ lang, apps, home = false, selectedWilaya 
       history.replaceState(history.state,'',url);
     },180);
     return ()=>clearTimeout(timer);
-  },[query,filters,ready,home,apps,selectedWilaya,filterWilaya,controlsOnly,t]);
+  },[query,filters,ready,home,apps,selectedWilaya,filterWilaya,controlsOnly,t,lang]);
   const chips = <FilterChips groups={groups} value={filters} lang={lang} onChange={next=>home?navigate(query,next):updateFilters(next)}/>;
   if(controlsOnly) return chips;
   if(home) return <SearchBar value={query} onChange={setQuery} onSubmit={q=>navigate(q)} lang={lang}/>;

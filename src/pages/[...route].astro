@@ -10,33 +10,46 @@ import SheetIsland from '../components/SheetIsland';
 import { APPS } from '../data/apps';
 import { WILAYAS } from '../data/wilayas';
 import { STRINGS } from '../data/i18n';
-import { countAppsByWilaya } from '../utils/directory';
+import { countAppsByWilaya,sortWilayaApps,isAppAvailableInWilaya,normalizeSearch } from '../utils/directory';
+import {CATEGORIES} from '../data/categories';
 import type { Lang } from '../types/mihwar';
+import {productPaths} from '../lib/routes';
 
-export function getStaticPaths() {
-  return (['ar','fr'] as const).flatMap(lang=>{
-    const prefix=lang==='fr'?'fr/':'';
-    const routes=[['','home'],['apps','search'],['search','search'],['404','not-found'],['offline','offline'],...WILAYAS.map(w=>[`wilaya/${String(w.code).padStart(2,'0')}`,'wilaya']),...APPS.map(a=>[`app/${a.id}`,'product'])];
-    return routes.map(([path,view])=>({params:{route:(prefix+path)||undefined},props:{lang,view,code:path.startsWith('wilaya/')?Number(path.split('/')[1]):null,slug:path.startsWith('app/')?path.split('/')[1]:null}}));
-  });
-}
-const {lang,view,code,slug}=Astro.props as {lang:Lang;view:string;code:number|null;slug:string|null};
-const t=STRINGS[lang];
+export function getStaticPaths() { return productPaths(); }
+
+const {lang,view,code,slug,page}=Astro.props as {lang:Lang;view:string;page:number;code:number|null;slug:string|null};
+const t=STRINGS[lang],prefix=lang==='fr'?'/fr':'';
 const app=APPS.find(a=>a.id===slug);
+const pool=code?sortWilayaApps(APPS.filter(a=>isAppAvailableInWilaya(a,code)),code):APPS;
+// Static routes cannot evaluate request queries. SearchIsland reads them in the browser;
+// the paginated catalogue and its explanatory notice remain available without JavaScript.
+const filteredPool=pool;
+const shown=view==='home'?APPS.filter(a=>['baridimob','cnas-elhanaa','yassir','algerie-telecom','progres'].includes(a.id)):filteredPool.slice((page-1)*48,page*48);
+const sectionPath=code?'wilaya/'+String(code).padStart(2,'0'):'apps';
+const next=filteredPool.length>page*48?prefix+'/'+sectionPath+'/page/'+(page+1)+'/':undefined;
+const counts: Record<string, number> = {all:pool.length,freeOnly:pool.filter(a=>a.cost==='free'&&a.costVerified!==false).length,arabicOnly:pool.filter(a=>a.arabicSupport==='full'&&a.arabicSupportVerified!==false).length,wilayaOnly:pool.filter(a=>isAppAvailableInWilaya(a,code??31)).length};
+for(const a of pool)counts[a.category]=(counts[a.category]??0)+1;
 const title=app?(lang==='fr'?app.nameFr:app.nameAr):view==='wilaya'?t.wilayaViewTitle(lang==='fr'?WILAYAS[code!-1].nameFr:WILAYAS[code!-1].nameAr,code!):view==='search'?t.resultsTitle:view==='not-found'?t.emptyErrorTitle:t.heroTitle;
 const description=app?(lang==='fr'?app.descriptionFr:app.descriptionAr):view==='wilaya'?`${title}. ${t.wilayaNationalNote}`:t.heroSubtitle;
-const path=Astro.url.pathname;
-const alternate=lang==='ar'?'/fr'+path:path.replace(/^\/fr/,'');
+const path=Astro.url.pathname,alternate=lang==='ar'?'/fr'+path:path.replace(/^\/fr/,'');
 const noop=()=>{};
 ---
-<Base lang={lang} title={title} description={description} path={path} category={app?.category} items={view==='search'?APPS.map(a=>({name:lang==='fr'?a.nameFr:a.nameAr,url:`${lang==='fr'?'/fr':''}/app/${a.id}/` })):undefined}>
-  <PageView lang={lang} route={view} selectedWilaya={code} apps={APPS}>
+<Base lang={lang} title={title} description={description} path={path} category={app?.category} items={view==='search'?shown.map(a=>({name:lang==='fr'?a.nameFr:a.nameAr,url:`${prefix}/app/${a.id}/` })):undefined}>
+  <PageView lang={lang} route={view} selectedWilaya={code} apps={shown} total={filteredPool.length} page={page} next={next}>
     <Header slot="header" lang={lang} route={view as any} alternate={alternate} onToggleLang={noop} onNavigate={noop} onSearchChange={noop} />
     <Footer slot="footer" lang={lang} onNavigateNotFound={noop}/>
     {(view==='home'||view==='wilaya') && <MapIsland slot="map" lang={lang} selected={code} appCounts={countAppsByWilaya(APPS,WILAYAS)} compact={view==='wilaya'} client:idle/>}
-    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="search" lang={lang} apps={APPS} home={view==='home'} selectedWilaya={code} client:idle/>}
-    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="filtersUI" lang={lang} apps={APPS} home={view==='home'} selectedWilaya={code} controlsOnly client:idle/>}
-    {app && <AppSheet app={app} lang={lang} open standalone onClose={noop}/>}
+    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="search" lang={lang} counts={counts} home={view==='home'} selectedWilaya={code} client:idle/>}
+    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="filtersUI" lang={lang} counts={counts} home={view==='home'} selectedWilaya={code} controlsOnly client:idle/>}
+    {app && <section data-pagefind-body>
+      <span hidden data-pagefind-index-attrs="data-terms" data-terms={normalizeSearch([app.nameAr,app.nameFr,app.descriptionAr,app.descriptionFr,app.taglineAr,app.taglineFr,CATEGORIES.find(c=>c.id===app.category)?.labelAr,CATEGORIES.find(c=>c.id===app.category)?.labelFr].join(' '))}></span>
+      <span hidden data-pagefind-filter={`language:${lang}`}></span>
+      <span hidden data-pagefind-filter={`category:${app.category}`}></span>
+      <span hidden data-pagefind-filter={`free:${app.costVerified&&app.cost==='free'?'yes':'no'}`}></span>
+      <span hidden data-pagefind-filter={`arabic:${app.arabicSupportVerified&&app.arabicSupport==='full'?'yes':'no'}`}></span>
+      {(app.coverage==='national'?['national']:app.coverage.map(c=>String(c).padStart(2,'0'))).map(value=><span hidden data-pagefind-filter={`coverage:${value}`}></span>)}
+      <AppSheet app={app} lang={lang} open standalone onClose={noop}/>
+    </section>}
   </PageView>
-  <SheetIsland apps={APPS} lang={lang} client:idle/>
+  <SheetIsland lang={lang} client:idle/>
 </Base>
