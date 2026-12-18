@@ -23,18 +23,8 @@ export const STRINGS = {
       'خريطة تمثيلية للولايات الـ69 في انتظار ملف الحدود الهندسي (wilayas-69.svg).',
     mapResetNational: 'الجزائر ككل',
     mapSearchPlaceholder: 'اكتب اسم ولاية أو رقمها (مثلاً: 31 وهران)...',
-    mapAppsCount: (n: number) => {
-      if (n === 1) return 'تطبيق واحد';
-      if (n === 2) return 'تطبيقان';
-      if (n >= 3 && n <= 10) return `${n} تطبيقات`;
-      return `${n} تطبيقاً`;
-    },
-    mapAppsLabel: (name: string, n: number) => {
-      if (n === 1) return `${name} — تطبيق واحد`;
-      if (n === 2) return `${name} — تطبيقان`;
-      if (n >= 3 && n <= 10) return `${name} — ${n} تطبيقات`;
-      return `${name} — ${n} تطبيقاً`;
-    },
+    mapAppsCount: (n: number) => `${n} منصة في الدليل`,
+    mapAppsLabel: (name: string, n: number) => `${name} — ${n} منصة في الدليل`,
     mostUsedTitle: 'من الدليل',
     mostUsedAction: 'تصفّح الدليل الكامل',
     categoriesTitle: 'القطاعات',
@@ -107,8 +97,8 @@ export const STRINGS = {
       'Grille géométrique de substitution des 69 wilayas en l\'absence du fichier wilayas-69.svg.',
     mapResetNational: 'Toute l\'Algérie',
     mapSearchPlaceholder: 'Filtrer par nom ou code (ex: 31 Oran)...',
-    mapAppsCount: (n: number) => (n <= 1 ? `${n} application` : `${n} applications`),
-    mapAppsLabel: (name: string, n: number) => `${name} — ${n} applications`,
+    mapAppsCount: (n: number) => `${n} plateforme${n === 1 ? '' : 's'} répertoriée${n === 1 ? '' : 's'}`,
+    mapAppsLabel: (name: string, n: number) => `${name} — ${n} plateforme${n === 1 ? '' : 's'} répertoriée${n === 1 ? '' : 's'}`,
     mostUsedTitle: 'Dans le répertoire',
     mostUsedAction: 'Voir tout le répertoire',
     categoriesTitle: 'Secteurs',
@@ -156,6 +146,7 @@ export function formatOwner(owner: AppOwner, lang: Lang): string {
     public_enterprise: { ar: 'مؤسسة وطنية', fr: 'Entreprise publique' },
     private: { ar: 'مبادرة خاصة', fr: 'Secteur privé' },
     ngo: { ar: 'جمعية / مجتمع مدني', fr: 'Association' },
+    unknown: { ar: 'الجهة المالكة غير مؤكدة', fr: 'Propriétaire non confirmé' },
   };
   return map[owner][lang];
 }

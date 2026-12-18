@@ -1,14 +1,16 @@
 import { test,expect } from '@playwright/test';
-import {readFileSync} from 'node:fs';
-const apps=JSON.parse(readFileSync(new URL('../../content/apps.json',import.meta.url),'utf8'));
+import {readFileSync,existsSync} from 'node:fs';
+import type {App} from '../../src/types/mihwar';
+const apps=JSON.parse(readFileSync(new URL('../../content/apps.json',import.meta.url),'utf8')) as App[];
+const sample=apps.find(app=>app.id==='at-payment')??apps.find(app=>app.channels.some(channel=>channel.kind==='web'))??apps[0];
 for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
   test(`${lang}: search, sheet history and keyboard`,async({page})=>{
     await page.goto(`${prefix}/apps/`);
     await expect(page.locator('html')).toHaveAttribute('dir',lang==='ar'?'rtl':'ltr');
     const search=page.locator('#mihwar-global-search');
     await search.locator('xpath=ancestor::astro-island').evaluate(async el=>{if(!el.hasAttribute('ssr'))return;await new Promise(resolve=>el.addEventListener('astro:hydrate',resolve,{once:true}));});
-    await search.fill('CNAS');
-    await expect(page.locator('[data-results] article:visible')).toHaveCount(3);
+    await search.fill(sample.nameFr);
+     await expect(page.locator('[data-results] article:visible').first()).toBeVisible();
     await search.press('ArrowDown');
     const link=page.locator('[data-results] a[data-app]').first();await expect(link).toBeFocused();
     await link.press('Enter');
@@ -36,8 +38,10 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
     await page.goto(`http://127.0.0.1:4325${prefix}/`);await page.locator('[data-wilaya-list] summary').click();
     await expect(page.locator('[data-wilaya-list] a')).toHaveCount(69);await page.locator('[data-wilaya-list] a[href$="/31/"]').click();
     await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
-    await page.locator('a[data-app="cnas-elhanaa"]').first().click();await expect(page).toHaveURL(/\/app\/cnas-elhanaa\//);
-    await expect(page.locator('a[data-link-tier="service"]')).toHaveAttribute('href',/elhanaa\.cnas\.dz/);
+    const firstResult=page.locator('[data-results] a[data-app]').first(),firstId=await firstResult.getAttribute('data-app'),firstApp=apps.find(app=>app.id===firstId);
+    expect(firstApp).toBeTruthy();
+    await firstResult.click();await expect(page).toHaveURL(new RegExp(`/app/${firstId}/`));
+    await expect(page.locator('a[data-link-tier="service"]')).toHaveAttribute('href',firstApp!.channels.find(channel=>channel.primary)!.url);
     await page.goto(`http://127.0.0.1:4325${prefix}/apps/?q=CNAS`);
     await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
     const notice=page.locator('noscript p');
@@ -47,13 +51,16 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
   });
 }
 test('published product pages, fixture isolation and postal redirect',async({page})=>{
+  const slugs=[...new Set(['cnas-elhanaa',sample.id].filter(id=>apps.some(app=>app.id===id)))];
+  const redirectText=existsSync('dist/_redirects')?readFileSync('dist/_redirects','utf8'):'';
   for(const prefix of ['','/fr']){
-    for(const slug of ['cnas-elhanaa','baridimob']){
+    for(const slug of slugs){
       const response=await page.goto(`${prefix}/app/${slug}/`);expect(response?.status()).toBe(200);
     }
     // Astro preview does not apply Pages' _redirects. The Pages emulator gate
     // verifies the actual HTTP 301 response and destination in both locales.
-    expect(readFileSync('dist/_redirects','utf8')).toContain(`${prefix}/app/baridiweb/ ${prefix}/app/baridimob/ 301`);
+    if(apps.some(app=>app.id==='baridimob'))expect(redirectText).toContain(`${prefix}/app/baridiweb/ ${prefix}/app/baridimob/ 301`);
+    else expect(redirectText).not.toContain(`${prefix}/app/baridiweb/`);
   }
   await page.goto('/__fixture/ar/home/');await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content','noindex,nofollow');
   const sitemap=await page.request.get('/sitemap.xml');expect(await sitemap.text()).not.toContain('__fixture');

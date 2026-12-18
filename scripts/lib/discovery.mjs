@@ -36,13 +36,13 @@ export function documentInfo(html,url){
   icons.push(...meta.filter(a=>a.property==='og:image').map(a=>resolve(a.content)));
   return {title,description:compact(description),lang:attrs(all.find(n=>n.tagName==='html')??{}).lang??'',headings:all.filter(n=>/^h[12]$/.test(n.tagName)).map(get).filter(Boolean).slice(0,12),paragraphs:all.filter(n=>n.tagName==='p').map(get).filter(s=>s.length>=50&&!/cookie|javascript|حقوق|droits réservés/i.test(s)).slice(0,12),links,icons:icons.filter(Boolean)};
 }
-export async function request(raw,{accept=(_url)=>Boolean(true),limit=2*1024*1024,fetcher=fetch}={}){
+export async function request(raw,{accept=(_url)=>Boolean(true),limit=2*1024*1024,timeout=10000,fetcher=fetch}={}){
   const fetchedAt=new Date().toISOString(),redirects=[];let url=raw;
   try{
-    const signal=AbortSignal.timeout(10000);
+    const signal=AbortSignal.timeout(timeout);
     for(let hop=0;hop<=3;hop++){
       if(!accept(url))throw Error('redirect-outside-scope');
-      const response=await fetcher(url,{redirect:'manual',signal,headers:{'User-Agent':'Mozilla/5.0 (compatible; MihwarDZ/3.0; directory verification)','Accept-Encoding':'identity','Accept':'text/html,application/xhtml+xml,image/*;q=0.8,*/*;q=0.5'}});
+      const response=await fetcher(url,{redirect:'manual',signal,headers:{'User-Agent':'Mozilla/5.0 (compatible; MihwarDZ/4.0; platform directory)','Accept-Encoding':'identity','Accept':'text/html,application/xhtml+xml,image/*;q=0.8,*/*;q=0.5'}});
       if([301,302,303,307,308].includes(response.status)&&response.headers.has('location')){
         await response.body?.cancel();if(hop===3)throw Error('redirect-limit');url=new URL(response.headers.get('location'),url).href;redirects.push(url);continue;
       }
@@ -57,7 +57,7 @@ export async function request(raw,{accept=(_url)=>Boolean(true),limit=2*1024*102
 }
 export const sectors=['documents','utilities','education','social','housing','health','transport','business','money','work','uncategorised'];
 export function categoryFor(url){const u=new URL(url),s=hostOf(url)+u.pathname.toLowerCase();
-  for(const [category,re] of [['utilities',/sonelgaz|(^|\.)ade\.|telecom/],['education',/edu\.dz|mesrs/],['social',/cnas|casnos|retraite/],['housing',/aadl|sakani|opgi/],['health',/sante|(^|[./-])chu/],['transport',/sntf|(^|[./-])air|transport/],['business',/cnrc|impots|commerce/],['documents',/interieur|interior|poste|finances/],['money',/banque|bank/],['work',/emploi|anem|travail|mtess/]])if(re.test(s))return category;
+  for(const [category,re] of [['utilities',/sonelgaz|(^|\.)ade\.|telecom/],['education',/edu\.dz|mesrs|esss|(^|[.-])univ(?:ersit[eé])?[-.]|(^|[.-])ens[-.]/],['social',/cnas|casnos|cnac|cnr|fnpos|cacobatph|retraite/],['housing',/aadl|sakani|opgi/],['health',/sante|(^|[./-])chu/],['transport',/sntf|(^|[./-])air|transport/],['business',/cnrc|impots|commerce/],['documents',/interieur|interior|poste|finances/],['money',/banque|bank/],['work',/emploi|anem|travail|mtess/]])if(re.test(s))return category;
   return 'uncategorised';
 }
 export function titleSimilarity(a,b){const words=s=>new Set(s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').split(/[^\p{L}\p{N}]+/u).filter(Boolean));const x=words(a),y=words(b);return x.size&&y.size?2*[...x].filter(w=>y.has(w)).length/(x.size+y.size):0;}

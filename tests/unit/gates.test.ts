@@ -8,6 +8,8 @@ describe('publication boundaries',()=>{
   it('rejects host tricks and unlisted subdomains',()=>{
     for(const url of ['https://cnas.dz.evil.test','https://evil.test@cnas.dz','https://account.cnas.dz','http://cnas.dz'])expect(allowed(url,'service')).toBe(false);
     expect(allowed('https://www.cnas.dz/','service')).toBe(true);
+    expect(allowed('http://www.cnas.dz/','service')).toBe(false);
+    expect(allowed('http://www.cnas.dz/','service',readTiers(),true)).toBe(true);
   });
   it('rejects remote assets and misclassified citations',()=>{
     const tiers=readTiers(),origin='https://mihwar-dz.pages.dev';
@@ -17,6 +19,8 @@ describe('publication boundaries',()=>{
   });
   it('requires recorded discovery and successful GET evidence',()=>{
     expect(APPS.length).toBeGreaterThan(0);
+    expect(APPS.every(app=>app.platformKey&&app.evidenceUrl&&app.evidenceSha256&&app.whoAr&&app.whoFr&&app.howToStartAr&&app.howToStartFr)).toBe(true);
+    expect(APPS.every(app=>app.channels.filter(channel=>channel.primary).length===1)).toBe(true);
     expect(()=>validate(APPS)).not.toThrow();expect(()=>validate([{...APPS[0],channels:[{kind:'web',primary:true,url:'https://cnas.dz/invented'}]}])).toThrow();
     expect(()=>validate([{...APPS[0],lastChecked:'2099-01-01'}])).toThrow();
   });
@@ -35,7 +39,7 @@ describe('link observations',()=>{
   });
   it('never follows a redirect outside the original tier',async()=>{
     let calls=0;
-    const result=await checkUrl('https://cnas.dz','service',readTiers(),async()=>{calls++;return new Response(null,{status:302,headers:{location:'https://aps.dz'}});});
+    const result=await checkUrl('https://cnas.dz','service',readTiers(),async()=>{calls++;return new Response(null,{status:302,headers:{location:'https://openstreetmap.org/copyright'}});});
     expect(calls).toBe(1);expect(result.reason).toBe('Redirect outside tier');
   });
 });

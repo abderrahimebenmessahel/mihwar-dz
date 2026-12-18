@@ -284,3 +284,72 @@ Version 3.0.0's measurements are archived verbatim from its retained tag. Versio
 3.0.1 supersedes that release after its hosted failures; no threshold is waived.
 The catalogue still contains 25 products, 30 channels and 20 held seeds. Deployment
 remains blocked by unavailable Cloudflare authentication; no preview URL is claimed.
+
+## 2026-12-18 — ADR 040: v4 platform identity and evidence retention
+
+Use the normalized host as the platform identity. Split a host only at an exact declared
+path or exact query-bearing listing route in `data/platform-splits.yaml`. Promote an
+external link only when it came from a qualifying directory page, its parent page was
+retrieved successfully, and the recorded SHA-256 matches that page. Each product retains
+the exact referring page URL and hash as its evidence receipt.
+
+Publish all platforms found within the 2,000-page breadth-first crawl, without a target
+count. A missing title, failed TLS validation, HTTP-only response or unavailable site does
+not remove a directory-backed platform: an unavailable title receives fallback bilingual
+copy, link status remains `unknown`, invalid TLS is explicit, and working HTTP is marked
+`insecure`. A responding sibling host is never substituted as the primary link. Ownership
+stays unknown unless the source establishes it; cost, interface language and local
+availability remain unverified by a public page fetch.
+
+Unknown geographic coverage is stored as `national` for directory grouping, but every
+generated description says that geographic availability was not verified and that the
+national label is for indexing only. Cost and Arabic support use visible unverified labels;
+all product owners remain `unknown` unless a source identifies them.
+
+Google Play and App Store listings become separate platforms only for exact discovered
+listings declared in the split file. Existing BaridiMob store receipts do not establish a
+directory referral, so those listings are not carried into the v4 catalogue without such
+evidence. Generated descriptive translations are marked automatic and official names are
+left unchanged. Release and quality gates remain pending until the catalogue is generated
+and all checks are recorded.
+
+## 2026-12-18 — ADR 041: primary-link status uses the recorded endpoint
+
+Derive status and transport metadata from the exact channel URL receipt. Never promote a
+same-host alias receipt over an independently observed result for that exact URL. A
+successful response is `live` only when it has a title, valid TLS, no fetch error, and its
+final normalized host or declared path split still identifies the same platform. Redirects
+outside that identity remain `unknown`; the catalogue keeps the originally discovered
+platform link rather than substituting a responding sibling.
+
+HTTP flags describe the published channel URL and observed HTTP redirects. A successful
+HTTPS probe that followed an HTTP seed URL is not itself evidence that the HTTP target is
+insecure; use the observed final URL when it stays inside the same platform identity.
+
+## 2026-12-18 — ADR 042: bound PWA installation work
+
+The expanded catalogue made installation precache 1,674 files, including every product
+icon. This installation work grows with catalogue size and is unnecessary for the offline
+contract. Blocking the worker in a separate fresh-browser Lighthouse run did not remove
+the cold-navigation delay, so installation is not recorded as its established cause.
+Precache the application shell, fonts, install icons and the first catalogue chunk in
+each language. Cache product icons, later catalogue chunks and visited pages on demand
+through the existing service worker. A visited wilaya/product remains readable offline;
+an unvisited route uses the localized offline fallback after installation. Include worker
+source and cache policy in the cache version so a policy-only deployment replaces old
+caches. No visual or hydration contract changes are required.
+
+## 2026-12-18 — ADR 043: Lighthouse compositor configuration
+
+Fresh Windows Chrome runs with the host GPU enabled scored 71–89 on Arabic home.
+Blocking the service worker did not remove the delay (78). The trace's 312ms renderer
+task consumed 0.135ms of thread CPU and contained paint notifications, without script
+or layout work. A fresh run with `--disable-gpu` scored 99 with zero simulated blocking
+time; forcing ANGLE SwiftShader scored 64 and lengthened the same empty task to 1,569ms.
+
+Run Lighthouse with `--headless --no-sandbox --disable-gpu` on both local and hosted
+machines, record the flags and blocking time with every result, and retain the diagnostic
+summaries. Throttling settings and score thresholds remain unchanged. This standardizes
+the measurement compositor; it does not establish performance on physical mobile GPUs
+or resolve the observed Windows GPU startup behavior. No production styling or hydration
+change is made for this diagnostic result.

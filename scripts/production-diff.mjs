@@ -6,6 +6,9 @@ import {PNG} from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import {preview} from './browser-server.mjs';
 import {originalScreen,settle,screens,viewports} from './visual-contract.mjs';
+import fsSync from 'node:fs';
+const apps=JSON.parse(fsSync.readFileSync('content/apps.json','utf8'));
+const sheetSlug=(apps.find(app=>app.channels.some(channel=>channel.kind==='web'))??apps[0]).id;
 const rectangles=page=>page.evaluate(()=>{
  const out=[];const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let node;
  while(node=walker.nextNode()){if(!node.textContent.trim()||node.parentElement.closest('script,style,noscript,option'))continue;const range=document.createRange();range.selectNodeContents(node);for(const r of range.getClientRects())if(r.width&&r.height)out.push({x:r.x+scrollX-2,y:r.y+scrollY-2,width:r.width+4,height:r.height+4});}
@@ -16,7 +19,7 @@ try{for(const lang of ['ar','fr'])for(const [width,height] of viewports){
  const page=await browser.newPage({viewport:{width,height},serviceWorkers:'block'}),reference=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
  for(const screen of screens){
   await originalScreen(reference,process.env.MIHWAR_ORIGINAL_URL||'http://127.0.0.1:3000',lang,screen);const before=await rectangles(reference);
-  const route={home:'',wilaya:'wilaya/31/','all-apps':'apps/','app-sheet':'?app=baridimob','empty-state':'apps/?q=mihwar-empty-state-no-match-9841','404':'404/'}[screen];
+   const route={home:'',wilaya:'wilaya/31/','all-apps':'apps/','app-sheet':`?app=${sheetSlug}`,'empty-state':'apps/?q=mihwar-empty-state-no-match-9841','404':'404/'}[screen];
   await page.goto(`${server.origin}/${lang==='fr'?'fr/':''}${route}`,{waitUntil:'networkidle'});await settle(page);
   const after=await rectangles(page);const relative=`${lang}/${screen}/${width}x${height}.png`;
   const actual=PNG.sync.read(await page.screenshot({fullPage:true,animations:'disabled'})),expected=PNG.sync.read(await fs.readFile(`design/baseline/${relative}`));

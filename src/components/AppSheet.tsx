@@ -118,6 +118,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
               <p className="mt-0.5 text-[length:var(--text-xs)] text-[var(--text-secondary)]">
                 {tagline}
               </p>
+              {app.translation?.status==='auto'&&<p className="mt-0.5 text-[10px] text-[var(--text-muted)]">{lang==='fr'?'Description traduite automatiquement ; nom officiel conservé':'وصف مترجم آلياً؛ الاسم الرسمي محفوظ'}</p>}
             </div>
           </div>
 
@@ -135,6 +136,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
         <div className="px-5 sm:px-6 py-4 overflow-y-auto space-y-4 text-[length:var(--text-sm)]">
           {app.linkStatus==='broken'&&<p role="status">{lang==='fr'?'Lien indisponible lors de deux contrôles hebdomadaires consécutifs.':'الرابط غير متاح في فحصين أسبوعيين متتاليين.'}</p>}
           {app.linkStatus==='unknown'&&<p className="text-[length:var(--text-xs)] text-[var(--text-muted)]">{lang==='fr'?'Disponibilité du lien non confirmée.':'توفر الرابط غير مؤكد.'}</p>}
+          {app.tls==='invalid'&&<p role="status" className="text-[length:var(--text-xs)] text-[var(--status-warning)]">{lang==='fr'?'Le certificat TLS n’a pas pu être validé lors du contrôle.':'تعذر التحقق من شهادة TLS أثناء الفحص.'}</p>}
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[length:var(--text-xs)] text-[var(--text-muted)]">
             <span
               className={
@@ -182,6 +184,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
             {!fixture&&<p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
               {lang==='fr'?'Dernier contrôle du lien : ':'آخر فحص للرابط: '}{new Intl.DateTimeFormat(lang==='fr'?'fr-DZ':'ar-DZ-u-nu-latn',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(app.lastChecked+'T00:00:00Z'))}
             </p>}
+            {app.evidenceUrl&&<p data-link-context="evidence" className="text-[11px] text-[var(--text-muted)] pt-0.5">{lang==='fr'?'Répertoire source : ':'الدليل المصدر: '}<a href={app.evidenceUrl} data-link-tier="evidence" rel="nofollow noopener noreferrer" className="underline">{lang==='fr'?'consulter la page':'عرض الصفحة'}</a></p>}
           </section>
           {!!app.related?.length&&<section><SectionHeading>{lang==='fr'?'Services associés':'خدمات ذات صلة'}</SectionHeading><div className="flex flex-wrap gap-2 mt-2">{app.related.map(id=><a key={id} data-app={id} href={`${lang==='fr'?'/fr':''}/app/${id}/`} className="min-h-[32px] px-2.5 py-1 rounded-[var(--radius-pill)] border border-[var(--border-hairline)] text-[var(--text-secondary)]">{id}</a>)}</div></section>}
         </div>
