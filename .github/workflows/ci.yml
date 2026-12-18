@@ -12,7 +12,9 @@ concurrency:
   cancel-in-progress: true
 jobs:
   visual:
-    runs-on: ubuntu-latest
+    # Immutable baselines were captured with Chromium/DirectWrite on Windows.
+    # Keep rasterization and native form controls on the same platform.
+    runs-on: windows-2025
     timeout-minutes: 15
     continue-on-error: ${{ !startsWith(github.ref, 'refs/tags/v') }}
     steps:

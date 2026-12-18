@@ -19,7 +19,7 @@ try {for(const lang of ['ar','fr']){
   await page.goto(`http://127.0.0.1:4327${prefix}/apps/`,{waitUntil:'networkidle'});
   const catalogue=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();
    const row={lang,js,lcpElement:timing.lcpElement,externalRequests:external,home:home.violations,catalogue:catalogue.violations};rows.push(row);
-  console.log(lang,`${(js.gzipBytes/1024).toFixed(2)} KiB gzip JS`,home.violations.map(v=>({id:v.id,count:v.nodes.length})),catalogue.violations.map(v=>({id:v.id,count:v.nodes.length})));
+  console.log(lang,`${(js.gzipBytes/1024).toFixed(2)} KiB gzip JS; ${(js.criticalGzipBytes/1024).toFixed(2)} KiB before LCP`,home.violations.map(v=>({id:v.id,count:v.nodes.length})),catalogue.violations.map(v=>({id:v.id,count:v.nodes.length})),{externalRequests:external});
   if(js.gzipBytes>150*1024||js.criticalGzipBytes>60*1024||home.violations.length||catalogue.violations.length||external.length)process.exitCode=1;
   await context.close();
 }}finally{await browser.close();server.kill();fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/browser-verification.json',JSON.stringify(rows,null,2));}

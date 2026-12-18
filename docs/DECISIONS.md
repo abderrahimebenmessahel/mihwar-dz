@@ -244,3 +244,21 @@ best practices are 96–100. The secondary profile scores 79–92. First-load Ja
 These measurements authorize the v3 source squash merge and v3.0.0 tag under the
 existing release instruction. No gate threshold is waived. Cloudflare CLI remains
 unauthenticated, so the release includes deployment instructions and no deployment claim.
+
+## 2026-12-18 — ADR 038: hosted CI environment and paint notification
+
+The first hosted v3 run failed despite the local gates. On Ubuntu the React DOM
+request began at 179.7ms, before the map's 180ms LCP timestamp, so the Arabic
+pre-LCP transfer was 101.88KiB. The renderer now waits for the decoded poster's
+buffered LCP notification before idle hydration; a 1.5-second fallback covers
+hidden documents, unsupported cases and posters that are not the largest element.
+The measurement keeps the 60KiB pre-LCP limit and now prints its observed value.
+
+Pixel captures require the Windows rasterizer used for the immutable baselines.
+The visual CI job uses Windows Server 2025; functional, accessibility and performance
+checks continue on Ubuntu. The failed Linux visual evidence is retained in CI run
+50238947033; differences include font rasterization and native form-control metrics.
+Neither screenshot baseline, styling, pixel thresholds nor measured regions change.
+
+The published v3.0.0 tag is retained. The CI corrections will use a v3.0.1 patch
+tag after both hosted jobs pass; no existing release tag is rewritten.
