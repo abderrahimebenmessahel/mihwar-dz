@@ -1,5 +1,28 @@
 # Append-only decisions
 
+## 2026-12-18 — ADR 036: Amendment 5 channels and publication
+
+Amendment 5 supersedes Amendment 4's failed-probe publication rule. A rendered product
+requires successful HTTPS GET evidence, an approved discovery parent (or the two exact
+BaridiMob store listings recorded in ADR-018.md), and bilingual editorial. Channels carry
+exact URLs and one primary action. Localized pages and store platforms are grouped into
+one product. BaridiWeb is represented only by permanent redirects to BaridiMob; its
+unavailable web target is excluded. Unknown cost, Arabic interface support and local
+coverage remain explicitly unverified. The 20 held seeds are listed in BACKLOG.md.
+
+Icons are fetched during authoring and stored locally as 64/128 WebP files. Ten published
+products use generated monograms after unsuccessful image retrieval. Source pages,
+attempts and credits are recorded in data/icons.json; NOTICE states identification use
+and the removal channel. Production requests no remote assets. The owner-authorized
+baseline-v2 is captured once after icon/channel changes; original baselines are retained.
+
+Catalogue HTML and chunk files contain at most 48 records per page. Pagefind is loaded
+only when filtering/searching, and result cards and sheet records are fetched on demand.
+Without JavaScript, static pages remain navigable and disclose that queries need JavaScript.
+Wilaya pagination uses its own sorted/filtered chunks. Synthetic boundary tests are test
+fixtures only, and add no published products. Release eligibility is generated from fresh
+gate receipts in docs/verification/v3; no release waiver is implied by these decisions.
+
 ## 2026-12-16 — ADR 001: retain all 23 seeds
 
 Decision: the table, not the mistaken total of 22, determines the candidate count.
@@ -199,3 +222,25 @@ Emit root and `/fr/404.html` error documents. Cloudflare Pages' nearest-ancestor
 The complete 36-screen fixture matrix passes: desktop maximum 0.7544%, tablet 0.7706%, mobile 0.9506%. Both fixture and production computed-style contracts have zero mismatches; geometry has zero mismatches. The 10 earlier pixel failures were blank offscreen descendants under Chromium's `content-visibility:auto` capture, resolved by forcing paint in the capture harness, without changing runtime appearance or baselines. D remains informational (maximum 50.41% with unequal production content).
 
 Default Lighthouse performance is 97/98/99 for Arabic home/wilaya/BaridiMob and 99/99/100 for French; accessibility is 100, best practices at least 96, SEO 100. Harsh scores are 79/85/85 and 84/84/90. JS is 100.02KiB total and at most 34.50KiB pre-LCP. All 30 seeds, 138 wilaya pages and 60 product pages exist. Build, zero-hint typecheck, 9 unit and 9 browser tests, allowlist/date/licence audits, locale errors and offline behavior pass. No numerical gate is waived. The source may therefore be squash-merged and tagged v2.0.0 under Amendment 4. Cloudflare remains unauthenticated, so no deployment URL is claimed.
+
+## 2026-12-18 — ADR 037: Amendment 5 release evidence
+
+All current release gates pass with 25 evidenced products and 30 channels, 138 wilaya
+pages and 50 product pages. The discovery target of 250 products is not reached:
+the bounded crawl and reviewed editorial support the published set only. Twenty seeds
+remain held; the remaining verified candidate URLs are not automatically product records.
+
+The authorized baseline-v2 was captured once after preflight; all 36 subsequent fixture
+comparisons return 0.00%. Visible-element style and geometry contracts have zero
+mismatches. Hidden fixture cards are excluded from measurement, matching their absent
+production counterparts in empty states. Original baselines and design tokens are unchanged.
+
+Build, typecheck, 14 unit tests, 10 browser tests, static routing, provenance, licence,
+allowlist, site and accessibility audits pass. Default Lighthouse performance is 99 for
+the four Arabic routes and 100 for the four French routes; accessibility and SEO are 100,
+best practices are 96–100. The secondary profile scores 79–92. First-load JavaScript is
+101.88KiB gzip in either language, including inline scripts; 36.36KiB starts before LCP.
+
+These measurements authorize the v3 source squash merge and v3.0.0 tag under the
+existing release instruction. No gate threshold is waived. Cloudflare CLI remains
+unauthenticated, so the release includes deployment instructions and no deployment claim.
