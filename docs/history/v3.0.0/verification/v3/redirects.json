@@ -1,0 +1,22 @@
+[
+  {
+    "route": "/app/baridiweb",
+    "status": 301,
+    "target": "/app/baridimob/"
+  },
+  {
+    "route": "/app/baridiweb/",
+    "status": 301,
+    "target": "/app/baridimob/"
+  },
+  {
+    "route": "/fr/app/baridiweb",
+    "status": 301,
+    "target": "/fr/app/baridimob/"
+  },
+  {
+    "route": "/fr/app/baridiweb/",
+    "status": 301,
+    "target": "/fr/app/baridimob/"
+  }
+]

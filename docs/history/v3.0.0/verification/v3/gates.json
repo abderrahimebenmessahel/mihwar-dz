@@ -1,0 +1,138 @@
+[
+  {
+    "name": "build",
+    "command": "pnpm build",
+    "code": 0,
+    "startedAt": "2026-12-18T03:09:42.401Z",
+    "finishedAt": "2026-12-18T03:10:17.511Z",
+    "log": "artifacts/v3-build.log"
+  },
+  {
+    "name": "typecheck",
+    "command": "pnpm typecheck",
+    "code": 0,
+    "startedAt": "2026-12-18T03:10:17.512Z",
+    "finishedAt": "2026-12-18T03:10:22.736Z",
+    "log": "artifacts/v3-typecheck.log"
+  },
+  {
+    "name": "unit",
+    "command": "pnpm test",
+    "code": 0,
+    "startedAt": "2026-12-18T03:10:22.736Z",
+    "finishedAt": "2026-12-18T03:10:24.772Z",
+    "log": "artifacts/v3-unit.log"
+  },
+  {
+    "name": "pages-404",
+    "command": "node scripts/check-pages-404.mjs",
+    "code": 0,
+    "startedAt": "2026-12-18T03:10:22.768Z",
+    "finishedAt": "2026-12-18T03:10:25.032Z",
+    "log": "artifacts/v3-pages-404.log"
+  },
+  {
+    "name": "links",
+    "command": "pnpm check:links",
+    "code": 0,
+    "startedAt": "2026-12-18T03:10:22.757Z",
+    "finishedAt": "2026-12-18T03:10:33.967Z",
+    "log": "artifacts/v3-links.log"
+  },
+  {
+    "name": "e2e",
+    "command": "pnpm test:e2e",
+    "code": 1,
+    "startedAt": "2026-12-18T03:10:22.746Z",
+    "finishedAt": "2026-12-18T03:10:36.309Z",
+    "log": "artifacts/v3-e2e.log"
+  },
+  {
+    "name": "e2e",
+    "command": "pnpm test:e2e",
+    "code": 0,
+    "startedAt": "2026-12-18T03:12:31.576Z",
+    "finishedAt": "2026-12-18T03:12:40.552Z",
+    "log": "artifacts/v3-e2e.log"
+  },
+  {
+    "name": "browser",
+    "command": "node scripts/measure-browser.mjs",
+    "code": 0,
+    "startedAt": "2026-12-18T03:12:40.554Z",
+    "finishedAt": "2026-12-18T03:12:49.600Z",
+    "log": "artifacts/v3-browser.log"
+  },
+  {
+    "name": "preflight",
+    "command": "node scripts/freeze-baseline-v2.mjs --preflight",
+    "code": 0,
+    "startedAt": "2026-12-18T03:12:49.660Z",
+    "finishedAt": "2026-12-18T03:13:56.726Z",
+    "log": "artifacts/v3-preflight.log"
+  },
+  {
+    "name": "production-preflight",
+    "command": "node scripts/style-contract.mjs --production --preflight",
+    "code": 1,
+    "startedAt": "2026-12-18T03:13:56.728Z",
+    "finishedAt": "2026-12-18T03:15:06.473Z",
+    "log": "artifacts/v3-production-preflight.log"
+  },
+  {
+    "name": "preflight",
+    "command": "node scripts/freeze-baseline-v2.mjs --preflight",
+    "code": 0,
+    "startedAt": "2026-12-18T03:17:23.385Z",
+    "finishedAt": "2026-12-18T03:18:30.733Z",
+    "log": "artifacts/v3-preflight.log"
+  },
+  {
+    "name": "production-preflight",
+    "command": "node scripts/style-contract.mjs --production --preflight",
+    "code": 0,
+    "startedAt": "2026-12-18T03:18:30.734Z",
+    "finishedAt": "2026-12-18T03:19:40.373Z",
+    "log": "artifacts/v3-production-preflight.log"
+  },
+  {
+    "name": "baseline-v2",
+    "command": "node scripts/freeze-baseline-v2.mjs",
+    "code": 0,
+    "startedAt": "2026-12-18T03:19:40.374Z",
+    "finishedAt": "2026-12-18T03:20:47.379Z",
+    "log": "artifacts/v3-baseline-v2.log"
+  },
+  {
+    "name": "visual",
+    "command": "pnpm visual:diff --no-build",
+    "code": 0,
+    "startedAt": "2026-12-18T03:20:47.379Z",
+    "finishedAt": "2026-12-18T03:22:02.889Z",
+    "log": "artifacts/v3-visual.log"
+  },
+  {
+    "name": "contract",
+    "command": "pnpm visual:contract",
+    "code": 0,
+    "startedAt": "2026-12-18T03:22:02.890Z",
+    "finishedAt": "2026-12-18T03:23:01.035Z",
+    "log": "artifacts/v3-contract.log"
+  },
+  {
+    "name": "contract-production",
+    "command": "pnpm visual:contract --production",
+    "code": 0,
+    "startedAt": "2026-12-18T03:23:01.035Z",
+    "finishedAt": "2026-12-18T03:24:10.916Z",
+    "log": "artifacts/v3-contract-production.log"
+  },
+  {
+    "name": "lighthouse",
+    "command": "pnpm lighthouse",
+    "code": 0,
+    "startedAt": "2026-12-18T03:24:10.918Z",
+    "finishedAt": "2026-12-18T03:27:03.386Z",
+    "log": "artifacts/v3-lighthouse.log"
+  }
+]

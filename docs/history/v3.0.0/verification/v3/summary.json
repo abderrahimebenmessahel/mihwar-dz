@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "releaseEligible": true,
+  "products": 25,
+  "backlogged": 20,
+  "fetchedIcons": 15,
+  "failedVisual": 0,
+  "perScreen": [
+    {
+      "screen": "home",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "wilaya",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "all-apps",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "app-sheet",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "empty-state",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "404",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    }
+  ],
+  "wilayas": 138,
+  "productPages": 50,
+  "js": [
+    {
+      "lang": "ar",
+      "gzipKiB": 101.880859375,
+      "criticalGzipKiB": 36.361328125
+    },
+    {
+      "lang": "fr",
+      "gzipKiB": 101.880859375,
+      "criticalGzipKiB": 36.361328125
+    }
+  ]
+}

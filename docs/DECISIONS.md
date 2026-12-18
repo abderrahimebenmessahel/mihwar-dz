@@ -244,3 +244,43 @@ best practices are 96–100. The secondary profile scores 79–92. First-load Ja
 These measurements authorize the v3 source squash merge and v3.0.0 tag under the
 existing release instruction. No gate threshold is waived. Cloudflare CLI remains
 unauthenticated, so the release includes deployment instructions and no deployment claim.
+
+## 2026-12-18 — ADR 038: hosted CI environment and paint notification
+
+The first hosted v3 run failed despite the local gates. On Ubuntu the React DOM
+request began at 179.7ms, before the map's 180ms LCP timestamp, so the Arabic
+pre-LCP transfer was 101.88KiB. The renderer now waits for the decoded poster's
+buffered LCP notification before idle hydration; a 1.5-second fallback covers
+hidden documents, unsupported cases and posters that are not the largest element.
+The measurement keeps the 60KiB pre-LCP limit and now prints its observed value.
+
+Pixel captures require the Windows rasterizer used for the immutable baselines.
+The visual CI job uses Windows Server 2025; functional, accessibility and performance
+checks continue on Ubuntu. The failed Linux visual evidence is retained in CI run
+50238947033; differences include font rasterization and native form-control metrics.
+Neither screenshot baseline, styling, pixel thresholds nor measured regions change.
+
+The published v3.0.0 tag is retained. The CI corrections will use a v3.0.1 patch
+tag after both hosted jobs pass; no existing release tag is rewritten.
+
+The next hosted run passed pixels, style contracts and the JS budget but measured
+0.219 CLS on Arabic home, lowering performance to 88. Lighthouse attributed the
+shift to loading IBM 600/700 after the initial body font. Arabic routes now preload
+the two existing heading/control fonts alongside 400. Font files, weights and
+settled appearance stay identical; all three were already loaded on these routes.
+
+## 2026-12-18 — ADR 039: v3.0.1 release evidence
+
+Hosted CI run 50242473766 passes both jobs on a6af92b: 36 pixel comparisons at
+0.00%, both style contracts with zero mismatches, Lighthouse performance 99–100,
+accessibility 100, best practices 96–100 and SEO 100. Local performance is 97–100;
+the secondary profile is 83–91. Both environments measure 102.05KiB gzip JS and
+36.53KiB before LCP in both languages. Build, typecheck, 14 unit tests, 10 browser
+tests, routing, provenance, allowlist, licences and offline checks pass.
+
+The report validates both hosted job conclusions, the tested application source and
+37 existing baseline-v2 checksums. Original baseline and baseline-v2 remain unchanged.
+Version 3.0.0's measurements are archived verbatim from its retained tag. Version
+3.0.1 supersedes that release after its hosted failures; no threshold is waived.
+The catalogue still contains 25 products, 30 channels and 20 held seeds. Deployment
+remains blocked by unavailable Cloudflare authentication; no preview URL is claimed.
