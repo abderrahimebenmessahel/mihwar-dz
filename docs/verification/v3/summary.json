@@ -1,5 +1,7 @@
 {
   "date": "2026-12-18",
+  "version": "3.0.1",
+  "hostedCI": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50242473766",
   "releaseEligible": true,
   "products": 25,
   "backlogged": 20,
@@ -48,13 +50,13 @@
   "js": [
     {
       "lang": "ar",
-      "gzipKiB": 101.880859375,
-      "criticalGzipKiB": 36.361328125
+      "gzipKiB": 102.0537109375,
+      "criticalGzipKiB": 36.5341796875
     },
     {
       "lang": "fr",
-      "gzipKiB": 101.880859375,
-      "criticalGzipKiB": 36.361328125
+      "gzipKiB": 102.0537109375,
+      "criticalGzipKiB": 36.5341796875
     }
   ]
 }

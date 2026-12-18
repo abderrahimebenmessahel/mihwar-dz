@@ -268,3 +268,19 @@ The next hosted run passed pixels, style contracts and the JS budget but measure
 shift to loading IBM 600/700 after the initial body font. Arabic routes now preload
 the two existing heading/control fonts alongside 400. Font files, weights and
 settled appearance stay identical; all three were already loaded on these routes.
+
+## 2026-12-18 — ADR 039: v3.0.1 release evidence
+
+Hosted CI run 50242473766 passes both jobs on a6af92b: 36 pixel comparisons at
+0.00%, both style contracts with zero mismatches, Lighthouse performance 99–100,
+accessibility 100, best practices 96–100 and SEO 100. Local performance is 97–100;
+the secondary profile is 83–91. Both environments measure 102.05KiB gzip JS and
+36.53KiB before LCP in both languages. Build, typecheck, 14 unit tests, 10 browser
+tests, routing, provenance, allowlist, licences and offline checks pass.
+
+The report validates both hosted job conclusions, the tested application source and
+37 existing baseline-v2 checksums. Original baseline and baseline-v2 remain unchanged.
+Version 3.0.0's measurements are archived verbatim from its retained tag. Version
+3.0.1 supersedes that release after its hosted failures; no threshold is waived.
+The catalogue still contains 25 products, 30 channels and 20 held seeds. Deployment
+remains blocked by unavailable Cloudflare authentication; no preview URL is claimed.

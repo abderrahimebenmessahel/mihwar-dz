@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 — v3.0.1
+
+- Wait for the map poster's paint notification before loading React DOM.
+- Preload existing Arabic heading fonts to prevent a font-swap layout shift.
+- Run pixel comparisons on Windows, the immutable baselines' capture platform; retain Ubuntu functional and performance checks.
+- Require successful hosted quality and visual jobs before generating an eligible release report, and validate existing baseline checksums.
+- Retain v3.0.0 and its failed hosted results without rewriting its tag.
+
 ## 2026-12-18 — v3.0.0 (Amendment 5)
 
 - Publish 25 bilingual products with 30 provenance-backed HTTPS channels; retain 20 seeds in the backlog.

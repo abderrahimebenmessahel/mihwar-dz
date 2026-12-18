@@ -4,94 +4,94 @@
     "js": {
       "inlineBytes": 3778,
       "inlineGzip": 1644,
-      "rawBytes": 321890,
-      "gzipBytes": 104326,
-      "criticalGzipBytes": 37234,
-      "lcpMs": 128,
+      "rawBytes": 322234,
+      "gzipBytes": 104503,
+      "criticalGzipBytes": 37411,
+      "lcpMs": 92,
       "files": [
         {
           "url": "http://127.0.0.1:4327/_astro/Base.astro_astro_type_script_index_0_lang.DFICzncx.js",
           "bytes": 1585,
           "gzip": 806,
-          "start": 19.700000047683716,
-          "end": 31.399999976158142
+          "start": 19.899999976158142,
+          "end": 34.700000047683716
         },
         {
           "url": "http://127.0.0.1:4327/_astro/preload-helper.BlTxHScW.js",
           "bytes": 1110,
           "gzip": 650,
-          "start": 38.799999952316284,
-          "end": 41.10000002384186
-        },
-        {
-          "url": "http://127.0.0.1:4327/_astro/react-idle-client.DKbEMljO.js",
-          "bytes": 744,
-          "gzip": 443,
-          "start": 94.79999995231628,
-          "end": 99.79999995231628
+          "start": 38.700000047683716,
+          "end": 41
         },
         {
           "url": "http://127.0.0.1:4327/_astro/SheetIsland.Cvy6ULIo.js",
           "bytes": 124,
           "gzip": 120,
-          "start": 95.20000004768372,
-          "end": 100.29999995231628
+          "start": 72,
+          "end": 76.60000002384186
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/react-idle-client.C1KU-otw.js",
+          "bytes": 1088,
+          "gzip": 620,
+          "start": 71.60000002384186,
+          "end": 77.20000004768372
         },
         {
           "url": "http://127.0.0.1:4327/_astro/SearchIsland.Da4qX9D-.js",
           "bytes": 8831,
           "gzip": 3170,
-          "start": 94.70000004768372,
-          "end": 100.20000004768372
+          "start": 71.5,
+          "end": 77
         },
         {
           "url": "http://127.0.0.1:4327/_astro/MapIsland.oipjE8-t.js",
           "bytes": 11661,
           "gzip": 4154,
-          "start": 95.10000002384186,
-          "end": 100.29999995231628
+          "start": 71.89999997615814,
+          "end": 77.20000004768372
         },
         {
           "url": "http://127.0.0.1:4327/_astro/directory.DAdUdizV.js",
           "bytes": 1496,
           "gzip": 711,
-          "start": 114.20000004768372,
-          "end": 118.5
+          "start": 80,
+          "end": 85.60000002384186
         },
         {
           "url": "http://127.0.0.1:4327/_astro/SheetIsland.dTTrRrWG.js",
           "bytes": 11270,
           "gzip": 4384,
-          "start": 113.89999997615814,
-          "end": 118
+          "start": 79.60000002384186,
+          "end": 84.89999997615814
         },
         {
           "url": "http://127.0.0.1:4327/_astro/index.DLkBFFtG.js",
           "bytes": 8199,
           "gzip": 3168,
-          "start": 114,
-          "end": 118.10000002384186
+          "start": 79.70000004768372,
+          "end": 85
         },
         {
           "url": "http://127.0.0.1:4327/_astro/Icons.CtkpaHbZ.js",
           "bytes": 17116,
           "gzip": 5684,
-          "start": 113.89999997615814,
-          "end": 118.39999997615814
+          "start": 79.60000002384186,
+          "end": 84.79999995231628
         },
         {
           "url": "http://127.0.0.1:4327/_astro/wilayas.D_m8T11f.js",
           "bytes": 40408,
           "gzip": 12300,
-          "start": 114.10000002384186,
-          "end": 119
+          "start": 79.89999997615814,
+          "end": 85.79999995231628
         },
         {
           "url": "http://127.0.0.1:4327/_astro/client.C5RI7xnT.js",
           "bytes": 215568,
           "gzip": 67092,
-          "start": 151.5,
-          "end": 160.10000002384186
+          "start": 117,
+          "end": 124.60000002384186
         }
       ]
     },
@@ -109,94 +109,94 @@
     "js": {
       "inlineBytes": 3778,
       "inlineGzip": 1644,
-      "rawBytes": 321890,
-      "gzipBytes": 104326,
-      "criticalGzipBytes": 37234,
+      "rawBytes": 322234,
+      "gzipBytes": 104503,
+      "criticalGzipBytes": 37411,
       "lcpMs": 64,
       "files": [
         {
           "url": "http://127.0.0.1:4327/_astro/Base.astro_astro_type_script_index_0_lang.DFICzncx.js",
           "bytes": 1585,
           "gzip": 806,
-          "start": 9.600000023841858,
-          "end": 17.799999952316284
+          "start": 9.300000071525574,
+          "end": 17.200000047683716
         },
         {
           "url": "http://127.0.0.1:4327/_astro/preload-helper.BlTxHScW.js",
           "bytes": 1110,
           "gzip": 650,
-          "start": 22.100000023841858,
-          "end": 23.799999952316284
-        },
-        {
-          "url": "http://127.0.0.1:4327/_astro/react-idle-client.DKbEMljO.js",
-          "bytes": 744,
-          "gzip": 443,
-          "start": 47.39999997615814,
-          "end": 51
+          "start": 21.600000023841858,
+          "end": 23.5
         },
         {
           "url": "http://127.0.0.1:4327/_astro/SheetIsland.Cvy6ULIo.js",
           "bytes": 124,
           "gzip": 120,
-          "start": 47.700000047683716,
-          "end": 51.10000002384186
+          "start": 46.300000071525574,
+          "end": 48.800000071525574
         },
         {
-          "url": "http://127.0.0.1:4327/_astro/MapIsland.oipjE8-t.js",
-          "bytes": 11661,
-          "gzip": 4154,
-          "start": 47.60000002384186,
-          "end": 51.60000002384186
+          "url": "http://127.0.0.1:4327/_astro/react-idle-client.C1KU-otw.js",
+          "bytes": 1088,
+          "gzip": 620,
+          "start": 45.89999997615814,
+          "end": 49.39999997615814
         },
         {
           "url": "http://127.0.0.1:4327/_astro/SearchIsland.Da4qX9D-.js",
           "bytes": 8831,
           "gzip": 3170,
-          "start": 47.299999952316284,
-          "end": 51.5
+          "start": 45.89999997615814,
+          "end": 49.39999997615814
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/MapIsland.oipjE8-t.js",
+          "bytes": 11661,
+          "gzip": 4154,
+          "start": 46.200000047683716,
+          "end": 49.300000071525574
         },
         {
           "url": "http://127.0.0.1:4327/_astro/directory.DAdUdizV.js",
           "bytes": 1496,
           "gzip": 711,
-          "start": 53.39999997615814,
-          "end": 57.799999952316284
-        },
-        {
-          "url": "http://127.0.0.1:4327/_astro/SheetIsland.dTTrRrWG.js",
-          "bytes": 11270,
-          "gzip": 4384,
-          "start": 53,
-          "end": 57.700000047683716
+          "start": 51.10000002384186,
+          "end": 55.89999997615814
         },
         {
           "url": "http://127.0.0.1:4327/_astro/index.DLkBFFtG.js",
           "bytes": 8199,
           "gzip": 3168,
-          "start": 53,
-          "end": 58
+          "start": 50.5,
+          "end": 55.800000071525574
         },
         {
           "url": "http://127.0.0.1:4327/_astro/Icons.CtkpaHbZ.js",
           "bytes": 17116,
           "gzip": 5684,
-          "start": 53,
-          "end": 58.39999997615814
+          "start": 50.5,
+          "end": 55.700000047683716
+        },
+        {
+          "url": "http://127.0.0.1:4327/_astro/SheetIsland.dTTrRrWG.js",
+          "bytes": 11270,
+          "gzip": 4384,
+          "start": 50.39999997615814,
+          "end": 56.300000071525574
         },
         {
           "url": "http://127.0.0.1:4327/_astro/wilayas.D_m8T11f.js",
           "bytes": 40408,
           "gzip": 12300,
-          "start": 53.200000047683716,
-          "end": 58.39999997615814
+          "start": 51,
+          "end": 56.60000002384186
         },
         {
           "url": "http://127.0.0.1:4327/_astro/client.C5RI7xnT.js",
           "bytes": 215568,
           "gzip": 67092,
-          "start": 88.89999997615814,
-          "end": 95.89999997615814
+          "start": 90.5,
+          "end": 97.30000007152557
         }
       ]
     },

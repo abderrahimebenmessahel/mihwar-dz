@@ -1,4 +1,4 @@
-# Verification — 2026-12-18 (Amendment 5)
+# Verification — 2026-12-18 (Amendment 5, v3.0.1)
 
 Release gates: **PASS**. Measurements use the local static build. Deployment status is recorded in DEPLOY.md.
 
@@ -15,6 +15,7 @@ Release gates: **PASS**. Measurements use the local static build. Deployment sta
 | contract | PASS |
 | contract-production | PASS |
 | lighthouse | PASS |
+| hosted-ci | PASS |
 | Unit / browser tests | 14 / 10 |
 | Published / held seeds | 25 / 20 |
 | Source icons / monograms | 15 / 10 |
@@ -22,9 +23,9 @@ Release gates: **PASS**. Measurements use the local static build. Deployment sta
 | Immutable original baseline | unchanged |
 | Pixel failures | 0 of 36 |
 | Style / geometry mismatches | 0 fixture; 0 production |
-| JavaScript gzip | ar: 101.88 KiB total / 36.36 KiB before LCP; fr: 101.88 KiB total / 36.36 KiB before LCP |
+| JavaScript gzip | ar: 102.05 KiB total / 36.53 KiB before LCP; fr: 102.05 KiB total / 36.53 KiB before LCP |
 | Site audit | 0 failures |
-| PWA | 154 precached assets; version 0c53ad1bf3fcd6ef |
+| PWA | 154 precached assets; version d5af2e3670f99f4f |
 | Weekly-style GET observations | 59 responding; 22 unknown; 0 confirmed broken |
 
 ## Visual matrix
@@ -44,13 +45,13 @@ Gate A compares the shared-component frozen fixtures with the owner-authorized b
 
 | Route | Performance | Accessibility | Best practices | SEO | LCP ms | Harsh performance |
 |---|---:|---:|---:|---:|---:|---:|
-| / | 99 | 100 | 100 | 100 | 2010 | 79 |
-| /apps/ | 99 | 100 | 96 | 100 | 1805 | 84 |
-| /wilaya/31/ | 99 | 100 | 96 | 100 | 1954 | 82 |
-| /app/baridimob/ | 99 | 100 | 100 | 100 | 1881 | 82 |
-| /fr/ | 100 | 100 | 100 | 100 | 1655 | 84 |
-| /fr/apps/ | 100 | 100 | 100 | 100 | 1730 | 92 |
-| /fr/wilaya/31/ | 100 | 100 | 100 | 100 | 1654 | 86 |
+| / | 97 | 100 | 100 | 100 | 2328 | 86 |
+| /apps/ | 99 | 100 | 96 | 100 | 1881 | 83 |
+| /wilaya/31/ | 98 | 100 | 96 | 100 | 2407 | 87 |
+| /app/baridimob/ | 99 | 100 | 100 | 100 | 1881 | 85 |
+| /fr/ | 100 | 100 | 100 | 100 | 1503 | 84 |
+| /fr/apps/ | 100 | 100 | 100 | 100 | 1580 | 91 |
+| /fr/wilaya/31/ | 100 | 100 | 100 | 100 | 1655 | 88 |
 | /fr/app/baridimob/ | 100 | 100 | 100 | 100 | 1654 | 89 |
 
 Default mobile is the Amendment 4/5 primary gate: 90/100/95/95. The secondary profile uses 300ms RTT, 700Kbit/s and 4× CPU slowdown; target 75. Resource lists and actual configurations are in verification/v3/lighthouse.json. JS budgets include inline scripts: 150KiB total and 60KiB before LCP.
@@ -62,3 +63,5 @@ The catalogue contains only successfully fetched, provenance-backed HTTPS channe
 Without JavaScript the catalogue is readable in pages of 48; GET queries do not filter static HTML. Search loads Pagefind and result chunks on demand. The keyboard walkthrough covers map arrows, the 69-item text list, result navigation, sheet focus trapping, Escape and history restoration. Offline checks cover previously visited wilaya/product pages and an unvisited-page fallback after service worker installation. A first-ever offline visit is unsupported.
 
 Citizen risks: external channels can become unavailable after checking; national classification does not establish local availability; public pages do not verify authenticated functions, costs or language coverage.
+
+Hosted CI: https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50242473766. Both visual and quality jobs passed on a6af92b3d174e81b299844c0d5ceadee167b339d; only documentation/report-generation changes are permitted after this source check. The earlier v3.0.0 tag is retained with its failed hosted checks; v3.0.1 contains the CI corrections.

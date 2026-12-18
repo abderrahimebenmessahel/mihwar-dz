@@ -1,0 +1,1047 @@
+{
+  "checkedAt": "2026-12-18T03:10:22.904Z",
+  "weekly": false,
+  "results": [
+    {
+      "url": "https://elbahth.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://pnst.cerist.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://epay.arpce.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://epay.arpce.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://epay.arpce.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://prfu-mesrs.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://bac.mesrs.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://bac.mesrs.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://bac.mesrs.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://idoom-market.com.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [
+        {
+          "url": "https://idoom-market.com.dz",
+          "http": 302
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://pnc.cnas.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://pnc.cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://pnc.cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://esvc.arpce.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://esvc.arpce.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://esvc.arpce.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://progres.mesrs.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://sndl.cerist.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://sndl.cerist.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://sndl.cerist.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://bawabatic.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://rag.mesrs.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://rag.mesrs.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://rag.mesrs.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://asjp.cerist.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://asjp.cerist.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://asjp.cerist.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://studyinalgeria.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://studyinalgeria.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://studyinalgeria.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://services.interieur.gov.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://paiement.at.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://paiement.at.dz",
+          "http": 302
+        },
+        {
+          "url": "https://paiement.at.dz/index.php?p=internet_recharge&pr=in",
+          "http": 200
+        }
+      ],
+      "final": "https://paiement.at.dz/index.php?p=internet_recharge&pr=in",
+      "status": "redirect"
+    },
+    {
+      "url": "https://elhanaa.cnas.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://elhanaa.cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://elhanaa.cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://teledeclaration.cnas.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://teledeclaration.cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://teledeclaration.cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://poste.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://eservices.casnos.com.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://store.at.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://store.at.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://store.at.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://dzds.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://dzds.dz",
+          "http": 302
+        },
+        {
+          "url": "https://dzds.dz/ar-dz",
+          "http": 200
+        }
+      ],
+      "final": "https://dzds.dz/ar-dz",
+      "status": "redirect"
+    },
+    {
+      "url": "https://baridiweb.poste.dz",
+      "tier": "service",
+      "http": 503,
+      "hops": [
+        {
+          "url": "https://baridiweb.poste.dz",
+          "http": 503
+        }
+      ],
+      "final": "https://baridiweb.poste.dz",
+      "status": "unknown"
+    },
+    {
+      "url": "https://cnas.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://edcarte.poste.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [
+        {
+          "url": "https://edcarte.poste.dz",
+          "http": 302
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://sakani.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://sakani.dz",
+          "http": 307
+        },
+        {
+          "url": "https://sakani.dz/general-situation",
+          "http": 307
+        },
+        {
+          "url": "https://sakani.dz/login",
+          "http": 200
+        }
+      ],
+      "final": "https://sakani.dz/login",
+      "status": "redirect"
+    },
+    {
+      "url": "https://mesrs.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://paiement.algerietelecom.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://paiement.algerietelecom.dz",
+          "http": 302
+        },
+        {
+          "url": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+          "http": 200
+        }
+      ],
+      "final": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+      "status": "redirect"
+    },
+    {
+      "url": "https://plateforme.mhuv.gov.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://aadl.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://aadl.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://aadl.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://algerietelecom.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [
+        {
+          "url": "https://algerietelecom.dz",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://tasrihatcom.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://tasrihatcom.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://tasrihatcom.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://ade.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://ade.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://ade.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://ons.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://arpce.dz",
+      "tier": "service",
+      "http": 503,
+      "hops": [
+        {
+          "url": "https://arpce.dz",
+          "http": 503
+        }
+      ],
+      "final": "https://arpce.dz",
+      "status": "unknown"
+    },
+    {
+      "url": "https://nic.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://mtess.gov.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://mtess.gov.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.mtess.gov.dz/ar/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.mtess.gov.dz/ar/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://bac.onec.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://bac.onec.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://bac.onec.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com",
+          "http": 301
+        },
+        {
+          "url": "https://apps.apple.com/us/iphone/today",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/us/iphone/today",
+      "status": "redirect"
+    },
+    {
+      "url": "https://joradp.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://joradp.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://joradp.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://opendatacommons.org",
+      "tier": "attribution",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://opendatacommons.org",
+          "http": 200
+        }
+      ],
+      "final": "https://opendatacommons.org",
+      "status": "live"
+    },
+    {
+      "url": "https://aps.dz",
+      "tier": "evidence",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://awlyaa.education.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://awlyaa.education.dz",
+          "http": 302
+        },
+        {
+          "url": "https://awlyaa.education.dz/login",
+          "http": 200
+        }
+      ],
+      "final": "https://awlyaa.education.dz/login",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com",
+          "http": 302
+        },
+        {
+          "url": "https://play.google.com/store",
+          "http": 302
+        },
+        {
+          "url": "https://play.google.com/store/games?device=windows",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/games?device=windows",
+      "status": "redirect"
+    },
+    {
+      "url": "https://joradp.dz",
+      "tier": "evidence",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://joradp.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://joradp.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://lnr-dz.com",
+      "tier": "evidence",
+      "http": 403,
+      "hops": [
+        {
+          "url": "https://lnr-dz.com",
+          "http": 403
+        }
+      ],
+      "final": "https://lnr-dz.com",
+      "status": "unknown"
+    },
+    {
+      "url": "https://openstreetmap.org",
+      "tier": "attribution",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://openstreetmap.org",
+          "http": 301
+        },
+        {
+          "url": "https://www.openstreetmap.org/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.openstreetmap.org/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://dzds.dz/ar-dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://dzds.dz/ar-dz",
+          "http": 200
+        }
+      ],
+      "final": "https://dzds.dz/ar-dz",
+      "status": "live"
+    },
+    {
+      "url": "https://elhanaa.cnas.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://elhanaa.cnas.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://elhanaa.cnas.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://ouedkniss.com",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://ouedkniss.com",
+          "http": 301
+        },
+        {
+          "url": "https://www.ouedkniss.com/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.ouedkniss.com/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://news.radioalgerie.dz",
+      "tier": "evidence",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://news.radioalgerie.dz",
+          "http": 301
+        },
+        {
+          "url": "https://news.radioalgerie.dz/ar",
+          "http": 200
+        }
+      ],
+      "final": "https://news.radioalgerie.dz/ar",
+      "status": "redirect"
+    },
+    {
+      "url": "https://teledeclaration.cnas.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://teledeclaration.cnas.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://teledeclaration.cnas.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/baridimob/id1481839638",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/baridimob/id1481839638",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/baridimob/id1481839638",
+      "status": "live"
+    },
+    {
+      "url": "https://www.ade.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.ade.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.ade.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://store.at.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://store.at.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://store.at.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://circulaire.mesrs.dz",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.mesrs.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.mesrs.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.mesrs.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://www.ons.dz/",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://store.at.dz/1-ar/index.html",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://store.at.dz/1-ar/index.html",
+          "http": 200
+        }
+      ],
+      "final": "https://store.at.dz/1-ar/index.html",
+      "status": "live"
+    },
+    {
+      "url": "https://store.at.dz/1-en/index.html",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://store.at.dz/1-en/index.html",
+          "http": 200
+        }
+      ],
+      "final": "https://store.at.dz/1-en/index.html",
+      "status": "live"
+    },
+    {
+      "url": "https://www.tasrihatcom.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.tasrihatcom.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.tasrihatcom.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://progres.mesrs.dz/rdvdoleance/",
+      "tier": "service",
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://paiement.algerietelecom.dz/index.php?p=voucher_internet&produit=in",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://paiement.algerietelecom.dz/index.php?p=voucher_internet&produit=in",
+          "http": 200
+        }
+      ],
+      "final": "https://paiement.algerietelecom.dz/index.php?p=voucher_internet&produit=in",
+      "status": "live"
+    },
+    {
+      "url": "https://paiement.at.dz/AR/index.php?p=voucher_internet",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://paiement.at.dz/AR/index.php?p=voucher_internet",
+          "http": 200
+        }
+      ],
+      "final": "https://paiement.at.dz/AR/index.php?p=voucher_internet",
+      "status": "live"
+    },
+    {
+      "url": "https://horizons.dz",
+      "tier": "evidence",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://horizons.dz",
+          "http": 301
+        },
+        {
+          "url": "https://www.horizons.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.horizons.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
+      "status": "live"
+    },
+    {
+      "url": "https://epay.arpce.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://epay.arpce.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://epay.arpce.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://studyinalgeria.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://studyinalgeria.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://studyinalgeria.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://www.mtess.gov.dz/ar",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.mtess.gov.dz/ar",
+          "http": 301
+        },
+        {
+          "url": "https://www.mtess.gov.dz/ar/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.mtess.gov.dz/ar/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.prfu-mesrs.dz/index.php?lng=fr",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.prfu-mesrs.dz/index.php?lng=fr",
+          "http": 200
+        }
+      ],
+      "final": "https://www.prfu-mesrs.dz/index.php?lng=fr",
+      "status": "live"
+    },
+    {
+      "url": "https://www.elbahth.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.elbahth.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.elbahth.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.at.dz",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.at.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.at.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/myidoom/id1660522792",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/myidoom/id1660522792",
+          "http": 301
+        },
+        {
+          "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/my-idoom/id1660522792",
+      "status": "redirect"
+    },
+    {
+      "url": "https://pnc.cnas.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://pnc.cnas.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://pnc.cnas.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://www.sndl.cerist.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.sndl.cerist.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.sndl.cerist.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://rag.mesrs.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://rag.mesrs.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://rag.mesrs.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://www.asjp.cerist.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.asjp.cerist.dz/",
+          "http": 301
+        },
+        {
+          "url": "https://asjp.cerist.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://asjp.cerist.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.pnst.cerist.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.pnst.cerist.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.pnst.cerist.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://bac.mesrs.dz/",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://bac.mesrs.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://bac.mesrs.dz/",
+      "status": "live"
+    },
+    {
+      "url": "https://idoom-market.com.dz/fr",
+      "tier": "service",
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://idoom-market.com.dz/fr",
+          "http": 200
+        }
+      ],
+      "final": "https://idoom-market.com.dz/fr",
+      "status": "live"
+    }
+  ]
+}
