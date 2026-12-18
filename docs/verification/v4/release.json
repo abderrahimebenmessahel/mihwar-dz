@@ -1,0 +1,24 @@
+{
+  "version": "4.0.0",
+  "tag": "v4.0.0",
+  "tagObject": "0004df8205b465b8a1154372f930501e6f9fe8d8",
+  "releaseCommit": "e3bafba051d33f4c21cacf8173de215733eb562c",
+  "verifiedSource": "365510f0da6784b42298e87a9b594fa4d4ee6c68",
+  "releasedAt": "2026-12-18T20:17:01.303Z",
+  "tagCI": {
+    "runId": 50380211562,
+    "url": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50380211562",
+    "status": "completed",
+    "conclusion": "success",
+    "completedAt": "2026-12-18T20:30:40Z",
+    "jobs": {
+      "visual": "success",
+      "quality": "success"
+    }
+  },
+  "deployment": {
+    "status": "not-deployed",
+    "reason": "Wrangler is unauthenticated",
+    "previewUrl": null
+  }
+}
