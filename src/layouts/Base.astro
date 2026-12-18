@@ -21,6 +21,7 @@ const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwa
     {fixture&&<meta name="robots" content="noindex,nofollow"/>}
     <meta name="theme-color" content="#080416" />
     <link rel="preload" href={lang==='ar'?'/fonts/ibm-plex-sans-arabic-400.woff2':frenchBody} as="font" type="font/woff2" crossorigin />
+    {lang==='ar'&&[600,700].map(weight=><link rel="preload" href={`/fonts/ibm-plex-sans-arabic-${weight}.woff2`} as="font" type="font/woff2" crossorigin />)}
     {(plain==='/'||mapCode)&&<link rel="preload" as="image" href={`/maps/wilayas-69${mapCode?`-${Number(mapCode)}`:''}.svg`} fetchpriority="high"/>}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href={lang==='fr'?'/manifest-fr.webmanifest':'/manifest.webmanifest'} />

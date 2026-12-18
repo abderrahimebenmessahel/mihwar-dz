@@ -14,17 +14,27 @@ const wilayas=routes.filter(p=>/^(fr\/)?wilaya\/\d+\/index.html$/.test(p)).lengt
 const backlog=fs.readFileSync('docs/BACKLOG.md','utf8').split('\n').filter(l=>/^\| [a-z][a-z0-9-]+ \|/.test(l)).length;
 const oldBaselineClean=execFileSync('git',['diff','0a75c37a9eb5cbe8c3a232a52e4b602242464cfa','--','design/baseline'],{encoding:'utf8'}).trim()==='';
 const expectedGates=['build','typecheck','unit','e2e','pages-404','links','browser','visual','contract','contract-production','lighthouse'];
+expectedGates.push('hosted-ci');
+const hosted=read('artifacts/hosted-ci.json');
+const hostedPassed=hosted.conclusion==='success'&&['quality','visual'].every(name=>hosted.jobs.some(job=>job.name===name&&job.conclusion==='success'&&job.steps.every(step=>['success','skipped'].includes(step.conclusion))));
+if(!hostedPassed)throw Error('Both hosted CI jobs and their checks must pass before release.');
+// Documentation and this report writer do not alter the tested application.
+execFileSync('git',['diff','--exit-code',hosted.headSha,'--','.',':(exclude)docs/**',':(exclude)scripts/write-verification.mjs'],{stdio:'pipe'});
 const primary=lighthouse.filter(r=>r.profile==='default'),harsh=lighthouse.filter(r=>r.profile==='harsh');
 const failedVisual=visual.filter(r=>r.diffPercent>r.limit).length;
 const passed=expectedGates.every(name=>latest(name)?.code===0)&&oldBaselineClean&&visual.length===36&&!failedVisual&&fixture.rows.length===36&&production.rows.length===36&&!fixture.mismatches.length&&!production.mismatches.length&&wilayas===138&&products===apps.length*2&&primary.length===8&&harsh.length===8&&harsh.every(r=>r.performance>=75)&&primary.every(r=>r.performance>=90&&r.accessibility===100&&r['best-practices']>=95&&r.seo>=95)&&browser.length===2&&browser.every(r=>r.js.gzipBytes<=150*1024&&r.js.criticalGzipBytes<=60*1024&&!r.home.length&&!r.catalogue.length&&!r.externalRequests.length)&&!audit.errors.length&&redirects.length===4&&redirects.every(r=>r.status===301&&r.target===(r.route.startsWith('/fr/')?'/fr/app/baridimob/':'/app/baridimob/'))&&errors404.length===3&&errors404.every(r=>r.status===404&&r.lang===(r.route.startsWith('/fr/')?'fr':'ar'));
 const date=new Date().toISOString().slice(0,10),fetchedIcons=apps.filter(a=>icons[a.id]?.kind==='fetched').length;
+const version=read('package.json').version;
 const screens=['home','wilaya','all-apps','app-sheet','empty-state','404'];
 const perScreen=screens.map(screen=>({screen,...Object.fromEntries([['desktop','1440x900'],['tablet','768x1024'],['mobile','390x844']].map(([key,size])=>[key,Math.max(...visual.filter(r=>r.screen===screen&&r.viewport===size).map(r=>r.diffPercent))]))}));
 fs.mkdirSync('docs/verification/v3',{recursive:true});
+fs.copyFileSync('artifacts/hosted-ci.json','docs/verification/v3/hosted-ci.json');
 fs.copyFileSync('artifacts/redirects.json','docs/verification/v3/redirects.json');
 // Git may check JSON out with CRLF on Windows. Hash its canonical LF form;
 // screenshot bytes are hashed unchanged on every platform.
-fs.writeFileSync('docs/verification/v3/baseline-sha256.json',JSON.stringify(Object.fromEntries(files('design/baseline-v2').sort().map(file=>[path.relative('design/baseline-v2',file).replaceAll(path.sep,'/'),createHash('sha256').update(file.endsWith('.json')?fs.readFileSync(file,'utf8').replaceAll('\r\n','\n'):fs.readFileSync(file)).digest('hex')])),null,2)+'\n');
+const baselineHashes=Object.fromEntries(files('design/baseline-v2').sort().map(file=>[path.relative('design/baseline-v2',file).replaceAll(path.sep,'/'),createHash('sha256').update(file.endsWith('.json')?fs.readFileSync(file,'utf8').replaceAll('\r\n','\n'):fs.readFileSync(file)).digest('hex')]));
+const frozenHashes=read('docs/verification/v3/baseline-sha256.json');
+if(Object.keys(baselineHashes).length!==Object.keys(frozenHashes).length||Object.entries(frozenHashes).some(([file,hash])=>baselineHashes[file]!==hash))throw Error('Immutable baseline-v2 checksum mismatch; release held.');
 for(const [source,target] of [['artifacts/v3-gates.json','gates.json'],['design/diff/report.json','visual.json'],['design/diff/REPORT.md','VISUAL.md'],['design/diff/contracts.json','contracts.json'],['design/diff/contracts-production.json','contracts-production.json'],['artifacts/perf/final/report.json','lighthouse.json'],['artifacts/browser-verification.json','browser.json'],['artifacts/pwa.json','pwa.json'],['artifacts/pages-404.json','pages-404.json'],['artifacts/audit-site.json','audit-site.json'],['artifacts/link-check.json','links.json']])fs.copyFileSync(source,'docs/verification/v3/'+target);
 const unit=fs.readFileSync(latest('unit').log,'utf8').replace(/\x1b\[[0-9;]*m/g,''),e2e=fs.readFileSync(latest('e2e').log,'utf8').replace(/\x1b\[[0-9;]*m/g,'');
 const table='| Screen | Desktop % | Tablet % | Mobile % |\n|---|---:|---:|---:|\n'+perScreen.map(r=>`| ${r.screen} | ${r.desktop.toFixed(4)} | ${r.tablet.toFixed(4)} | ${r.mobile.toFixed(4)} |`).join('\n');
@@ -35,7 +45,7 @@ if(!fs.existsSync('docs/history/v2/VERIFICATION.md')){
   fs.mkdirSync('docs/history/v2',{recursive:true});
   fs.writeFileSync('docs/history/v2/VERIFICATION.md',execFileSync('git',['show','0a75c37a9eb5cbe8c3a232a52e4b602242464cfa:docs/VERIFICATION.md'],{encoding:'utf8'}));
 }
-fs.writeFileSync('docs/VERIFICATION.md',report);
+fs.writeFileSync('docs/VERIFICATION.md',report.replace('(Amendment 5)',`(Amendment 5, v${version})`)+`\nHosted CI: ${hosted.url}. Both visual and quality jobs passed on ${hosted.headSha}; only documentation/report-generation changes are permitted after this source check. The earlier v3.0.0 tag is retained with its failed hosted checks; v${version} contains the CI corrections.\n`);
 fs.writeFileSync('docs/verification/v3/summary.json',JSON.stringify({date,releaseEligible:passed,products:apps.length,backlogged:backlog,fetchedIcons,failedVisual,perScreen,wilayas,productPages:products,js:browser.map(r=>({lang:r.lang,gzipKiB:r.js.gzipBytes/1024,criticalGzipKiB:r.js.criticalGzipBytes/1024}))},null,2)+'\n');
 fs.writeFileSync('docs/PERF-V3.md',`# Amendment 5 performance\n\n${perfTable}\n\n${js}. Full resource traces: verification/v3/lighthouse.json and browser.json. Historical v2 measurements remain in PERF.md.\n`);
 console.log(report);if(!passed)process.exitCode=1;

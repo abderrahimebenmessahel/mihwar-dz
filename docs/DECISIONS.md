@@ -262,3 +262,9 @@ Neither screenshot baseline, styling, pixel thresholds nor measured regions chan
 
 The published v3.0.0 tag is retained. The CI corrections will use a v3.0.1 patch
 tag after both hosted jobs pass; no existing release tag is rewritten.
+
+The next hosted run passed pixels, style contracts and the JS budget but measured
+0.219 CLS on Arabic home, lowering performance to 88. Lighthouse attributed the
+shift to loading IBM 600/700 after the initial body font. Arabic routes now preload
+the two existing heading/control fonts alongside 400. Font files, weights and
+settled appearance stay identical; all three were already loaded on these routes.
