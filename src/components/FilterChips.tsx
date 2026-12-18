@@ -65,7 +65,7 @@ export function FilterChips({ groups, value, onChange, lang = 'ar' }: FilterChip
                       ? groupLabel
                       : lang === 'fr' && opt.labelFr
                       ? opt.labelFr
-                      : opt.labelAr}
+                      : opt.labelAr}{opt.count!==undefined?` (${opt.count})`:''}
                   </option>
                 ))}
               </select>
@@ -95,7 +95,7 @@ export function FilterChips({ groups, value, onChange, lang = 'ar' }: FilterChip
                 : 'bg-white/[0.065] border-[var(--border-hairline)] text-[var(--text-secondary)] hover:bg-white/[0.11] hover:text-[var(--text-primary)] hover:border-[var(--border-subtle)]'
             }`}
           >
-            {label}
+            {label}{opt.count!==undefined?` (${opt.count})`:''}
           </button>
         );
       })}

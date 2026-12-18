@@ -8,7 +8,7 @@ export const CATEGORIES: CategoryItem[] = [
   {id:'housing',labelAr:'السكن والعمران',labelFr:'Habitat & Logement',icon:'building'},
   {id:'work',labelAr:'العمل',labelFr:'Emploi',icon:'briefcase'},
   {id:'documents',labelAr:'الوثائق',labelFr:'Documents',icon:'compass'},
-  {id:'safety',labelAr:'الحماية',labelFr:'Protection',icon:'compass'},
-  {id:'reference',labelAr:'المراجع',labelFr:'Références',icon:'book'},
-  {id:'market',labelAr:'التجارة',labelFr:'Commerce',icon:'briefcase'},
+  {id:'health',labelAr:'الصحة',labelFr:'Santé',icon:'heart'},
+  {id:'business',labelAr:'الأعمال',labelFr:'Entreprises',icon:'briefcase'},
+  {id:'uncategorised',labelAr:'غير مصنف',labelFr:'Non classé',icon:'compass'},
 ];

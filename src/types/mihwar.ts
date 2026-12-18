@@ -4,6 +4,8 @@ export type AppOwner = 'government' | 'public_enterprise' | 'private' | 'ngo';
 export type AppPlatform = 'web' | 'android' | 'ios' | 'ussd' | 'office';
 export type AppCost = 'free' | 'freemium' | 'paid';
 export type ArabicSupport = 'full' | 'partial' | 'none';
+export interface Channel { kind: AppPlatform; url: string; label?: {ar: string; fr: string}; primary: boolean; }
+export interface ProductIcon { src: string; credit: string; sourceUrl: string | null; }
 
 export interface App {
   id: string;
@@ -13,15 +15,15 @@ export interface App {
   taglineFr: string;
   descriptionAr: string;
   descriptionFr: string;
-  whoAr: string;
-  whoFr: string;
+  whoAr?: string;
+  whoFr?: string;
   category: string;
   owner: AppOwner;
   coverage: 'national' | number[];
   platforms: AppPlatform[];
   cost: AppCost;
-  howToStartAr: string;
-  howToStartFr: string;
+  howToStartAr?: string;
+  howToStartFr?: string;
   lastChecked: string;
   sources: string[];
   costScope: 'public-entry-page';
@@ -30,9 +32,10 @@ export interface App {
   costVerified?: boolean;
   arabicSupportVerified?: boolean;
   arabicSupport: ArabicSupport;
-  webUrl?: string;
-  androidUrl?: string;
-  iosUrl?: string;
+  channels: Channel[];
+  icon: ProductIcon;
+  editorialStatus: 'auto' | 'reviewed';
+  related?: string[];
 }
 
 export interface WilayaItem {
@@ -53,6 +56,7 @@ export interface FilterOption {
   id: string;
   labelAr: string;
   labelFr?: string;
+  count?: number;
 }
 
 export interface FilterGroup {

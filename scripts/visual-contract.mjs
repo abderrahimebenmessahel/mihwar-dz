@@ -1,10 +1,14 @@
 // Selectors address design elements, independent of link/button semantics and content.
 export const selectors={hero:'.hero-pearlescent',search:'main form[role="search"]',chips:'main select:not(#wilaya-top-picker)',card:'main .list-item-stagger',category:'main [role="list"] .surface-glass-interactive, main a.surface-glass-interactive[href*="?category="]',sheet:'.sheet-panel-enter',button:'.sheet-panel-enter > div:last-child a',footer:'footer',map:'.atlas-plate-3d',label:'.atlas-perspective-stage .pointer-events-none.absolute.inset-0 > div'};
 export const properties=['fontFamily','fontSize','fontWeight','lineHeight','letterSpacing','color','backgroundColor','backgroundImage','borderTopWidth','borderTopColor','borderTopLeftRadius','borderTopRightRadius','borderBottomLeftRadius','paddingTop','paddingRight','paddingBottom','paddingLeft','gap','boxShadow','backdropFilter'];
+Object.assign(selectors,{cardIcon:'main .list-item-stagger [data-product-icon]',sheetIcon:'.sheet-panel-enter [data-product-icon]',channelGlyphs:'main [data-channel-glyphs]',channelWeb:'.sheet-panel-enter [data-channel="web"]',channelAndroid:'.sheet-panel-enter [data-channel="android"]',channelIos:'.sheet-panel-enter [data-channel="ios"]'});
 export async function measure(page){return page.evaluate(({selectors,properties})=>{
-  const styles={};for(const [name,selector] of Object.entries(selectors)){const el=document.querySelector(selector);if(el){const c=getComputedStyle(el);styles[name]=Object.fromEntries(properties.map(p=>[p,c[p]]));}}
-  const box=selector=>{const el=document.querySelector(selector);if(!el)return null;const r=el.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};};
-  const card=document.querySelector('main .list-item-stagger');let grid=card?.parentElement;while(grid&&getComputedStyle(grid).display!=='grid'&&grid.tagName!=='MAIN')grid=grid.parentElement;const columns=grid?getComputedStyle(grid).gridTemplateColumns:null;
+  // Empty fixture searches hide cards; production searches remove their DOM.
+  // Both present the same empty state, so only painted elements define the contract.
+  const visible=selector=>Array.from(document.querySelectorAll(selector)).find(el=>el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden');
+  const styles={};for(const [name,selector] of Object.entries(selectors)){const el=visible(selector);if(el){const c=getComputedStyle(el);styles[name]=Object.fromEntries([...properties,...(/Icon$/.test(name)?['width','height']:name.startsWith('channel')&&name!=='channelGlyphs'?['minHeight']:[])].map(p=>[p,c[p]]));}}
+  const box=selector=>{const el=visible(selector);if(!el)return null;const r=el.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};};
+  const card=visible('main .list-item-stagger');let grid=card?.parentElement;while(grid&&getComputedStyle(grid).display!=='grid'&&grid.tagName!=='MAIN')grid=grid.parentElement;const columns=grid?getComputedStyle(grid).gridTemplateColumns:null;
   return {styles,geometry:{hero:box('.hero-pearlescent')?.height??null,map:box('.atlas-perspective-stage'),card:box('main .list-item-stagger')?.width??null,columns:columns&&columns!=='none'?columns.split(' ').length:null}};
 },{selectors,properties});}
 export async function originalScreen(page,origin,lang,screen){

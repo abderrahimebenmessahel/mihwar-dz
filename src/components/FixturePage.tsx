@@ -11,7 +11,8 @@ import SheetIsland from './SheetIsland';
 import {WILAYAS} from '../data/wilayas';
 import {countAppsByWilaya} from '../utils/directory';
 import type {App,Lang} from '../types/mihwar';
-const apps=originalApps.map(app=>({...app,webUrl:app.webUrl?'#fixture-link':undefined,androidUrl:app.androidUrl?'#fixture-link':undefined,iosUrl:app.iosUrl?'#fixture-link':undefined,howToStartAr:app.needsAccount?STRINGS.ar.sheetStartNeedsAccount:STRINGS.ar.sheetStartOpen,howToStartFr:app.needsAccount?STRINGS.fr.sheetStartNeedsAccount:STRINGS.fr.sheetStartOpen,lastChecked:'',sources:[],costScope:'public-entry-page',coverageVerified:false})) as App[];
+import icons from '../../data/icons.json';
+const apps=originalApps.map(app=>({...app,channels:([['android',app.androidUrl],['ios',app.iosUrl],['web',app.webUrl]] as const).filter(([,url])=>url).map(([kind],i)=>({kind,url:'#fixture-link',primary:i===0})),icon:(icons as Record<string,App['icon']>)[app.id]??{src:`/icons/${app.id}-64.webp`,credit:'Mihwar DZ — monogram',sourceUrl:null},editorialStatus:'auto',howToStartAr:app.needsAccount?STRINGS.ar.sheetStartNeedsAccount:STRINGS.ar.sheetStartOpen,howToStartFr:app.needsAccount?STRINGS.fr.sheetStartNeedsAccount:STRINGS.fr.sheetStartOpen,lastChecked:'',sources:[],costScope:'public-entry-page',coverageVerified:false})) as App[];
 const noop=()=>{};
 export default function FixturePage({lang,screen}:{lang:Lang;screen:string}){
   const route=screen==='wilaya'?'wilaya':screen==='all-apps'||screen==='empty-state'?'search':screen==='404'?'not-found':'home';

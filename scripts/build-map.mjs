@@ -3,7 +3,7 @@ import {createServer} from 'vite';
 import {optimize} from 'svgo';
 import {createElement} from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
-const vite=await createServer({configFile:false,server:{middlewareMode:true},appType:'custom',esbuild:{jsx:'automatic'}});
+const vite=await createServer({configFile:false,server:{middlewareMode:true},appType:'custom',esbuild:{jsx:'automatic'},optimizeDeps:{noDiscovery:true,entries:[]}});
 try{
  const {WilayaMap}=await vite.ssrLoadModule('/src/components/WilayaMap.tsx');
  const {WILAYAS}=await vite.ssrLoadModule('/src/data/wilayas.ts');

@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-18 — v3.0.0 (Amendment 5)
+
+- Publish 25 bilingual products with 30 provenance-backed HTTPS channels; retain 20 seeds in the backlog.
+- Merge localized pages and store listings into product channels with exactly one primary action. Redirect BaridiWeb permanently to BaridiMob in both languages.
+- Self-host 15 retrieved product icons and 10 monogram fallbacks; record source receipts and identification credits.
+- Load Pagefind, product sheets and batches of 48 result cards on demand. Preserve static catalogue pages, keyboard navigation and offline fallbacks.
+- Freeze the authorized 36-image baseline-v2 without changing the original baseline. Pixel, style and geometry comparisons pass.
+- Pass build, typecheck, 14 unit tests, 10 browser tests, link/allowlist/licence/site audits and both Lighthouse profiles. Full measurements are in VERIFICATION.md.
+- Cloudflare authentication is unavailable; no hosted deployment is claimed.
+
 ## 2026-12-16 — M0 preparation (not an accepted milestone)
 
 - Prepared the static bilingual foundation and validation scripts.

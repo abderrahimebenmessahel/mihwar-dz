@@ -1,0 +1,605 @@
+{
+  "dzds-portal": {
+    "src": "/icons/dzds-portal-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:22.044Z",
+    "attempts": []
+  },
+  "cnas": {
+    "src": "/icons/cnas-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.204Z",
+    "attempts": []
+  },
+  "cnas-elhanaa": {
+    "src": "/icons/cnas-elhanaa-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:23.608Z",
+    "attempts": [
+      {
+        "url": "https://elhanaa.cnas.dz/resources/images/favicone.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "cnas-teletransmission": {
+    "src": "/icons/cnas-teletransmission-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:23.981Z",
+    "attempts": [
+      {
+        "url": "https://teledeclaration.cnas.dz/resources/gsamfaces/assets/images/cnas/logo.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "mtess": {
+    "src": "/icons/mtess-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:26.980Z",
+    "attempts": [
+      {
+        "url": "https://www.mtess.gov.dz/ar/favicon.ico?",
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.mtess.gov.dz/ar/",
+        "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 76 on line 110 column 6534 of data: Opening and ending tag mismatch: div line 79 and body"
+      }
+    ]
+  },
+  "aadl": {
+    "src": "/icons/aadl-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.360Z",
+    "attempts": []
+  },
+  "sakani": {
+    "src": "/icons/sakani-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.402Z",
+    "attempts": []
+  },
+  "ade": {
+    "src": "/icons/ade-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:27.009Z",
+    "attempts": []
+  },
+  "algerie-telecom": {
+    "src": "/icons/algerie-telecom-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.478Z",
+    "attempts": []
+  },
+  "at-payment": {
+    "src": "/icons/at-payment-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:29.305Z",
+    "attempts": []
+  },
+  "bac-onec": {
+    "src": "/icons/bac-onec-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.554Z",
+    "attempts": []
+  },
+  "progres": {
+    "src": "/icons/progres-64.webp",
+    "credit": "PROGRES — accès depuis le ministère — titulaire de la marque",
+    "sourceUrl": "https://www.mesrs.dz/wp-content/uploads/2022/07/Embleme-minister.png",
+    "sourcePage": "https://www.mesrs.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:27.719Z",
+    "attempts": []
+  },
+  "bawabatic-catalogue": {
+    "src": "/icons/bawabatic-catalogue-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.634Z",
+    "attempts": []
+  },
+  "interieur-services": {
+    "src": "/icons/interieur-services-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.675Z",
+    "attempts": []
+  },
+  "casnos-eservices": {
+    "src": "/icons/casnos-eservices-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.715Z",
+    "attempts": []
+  },
+  "algerie-poste": {
+    "src": "/icons/algerie-poste-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.748Z",
+    "attempts": []
+  },
+  "baridimob": {
+    "src": "/icons/baridimob-64.webp",
+    "credit": "BaridiMob — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/9hxHLjS9v301vyDOOOs0TMlSXA-38pzBn_Yd8IeUXfVVolSXwcfEPLEY5UwTwzdSRr4GEBXJ1470PLatTBqJ=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:28.465Z",
+    "attempts": [
+      {
+        "url": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "edahabia": {
+    "src": "/icons/edahabia-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.838Z",
+    "attempts": []
+  },
+  "mhuv-portal": {
+    "src": "/icons/mhuv-portal-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.882Z",
+    "attempts": []
+  },
+  "orientation": {
+    "src": "/icons/orientation-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.918Z",
+    "attempts": []
+  },
+  "espace-parents": {
+    "src": "/icons/espace-parents-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:10.955Z",
+    "attempts": []
+  },
+  "arpce": {
+    "src": "/icons/arpce-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:11.006Z",
+    "attempts": []
+  },
+  "arkami": {
+    "src": "/icons/arkami-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:11.054Z",
+    "attempts": []
+  },
+  "ons": {
+    "src": "/icons/ons-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:28.831Z",
+    "attempts": [
+      {
+        "url": "https://www.ons.dz/new-template/favicon.ico",
+        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+      }
+    ]
+  },
+  "nic-dz": {
+    "src": "/icons/nic-dz-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:11.134Z",
+    "attempts": []
+  },
+  "joradp": {
+    "src": "/icons/joradp-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:11.172Z",
+    "attempts": []
+  },
+  "ouedkniss": {
+    "src": "/icons/ouedkniss-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.450Z",
+    "attempts": []
+  },
+  "yassir": {
+    "src": "/icons/yassir-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.347Z",
+    "attempts": []
+  },
+  "temtem": {
+    "src": "/icons/temtem-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T01:22:11.295Z",
+    "attempts": []
+  },
+  "eccp": {
+    "src": "/icons/eccp-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.319Z",
+    "attempts": []
+  },
+  "elhanaa": {
+    "src": "/icons/elhanaa-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.371Z",
+    "attempts": []
+  },
+  "sonelgaz-espace": {
+    "src": "/icons/sonelgaz-espace-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.396Z",
+    "attempts": []
+  },
+  "setram-oran": {
+    "src": "/icons/setram-oran-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.423Z",
+    "attempts": []
+  },
+  "seaal-miyah": {
+    "src": "/icons/seaal-miyah-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.474Z",
+    "attempts": []
+  },
+  "seor-oran": {
+    "src": "/icons/seor-oran-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.498Z",
+    "attempts": []
+  },
+  "emploitic": {
+    "src": "/icons/emploitic-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.523Z",
+    "attempts": []
+  },
+  "aadl-portal": {
+    "src": "/icons/aadl-portal-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.547Z",
+    "attempts": []
+  },
+  "jibayatic": {
+    "src": "/icons/jibayatic-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.577Z",
+    "attempts": []
+  },
+  "heetch-dz": {
+    "src": "/icons/heetch-dz-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.602Z",
+    "attempts": []
+  },
+  "wimpay": {
+    "src": "/icons/wimpay-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.626Z",
+    "attempts": []
+  },
+  "sntf-rail": {
+    "src": "/icons/sntf-rail-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.651Z",
+    "attempts": []
+  },
+  "air-algerie": {
+    "src": "/icons/air-algerie-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.674Z",
+    "attempts": []
+  },
+  "etat-civil-interieur": {
+    "src": "/icons/etat-civil-interieur-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.696Z",
+    "attempts": []
+  },
+  "djezzy-app": {
+    "src": "/icons/djezzy-app-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.722Z",
+    "attempts": []
+  },
+  "my-idoom": {
+    "src": "/icons/my-idoom-64.webp",
+    "credit": "Application MY IDOOM — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/F6Ym9zgwg-gLsz6lkNenrkyt2e0aHAp65QAvuAIv7IdS4MJ5CSYsz7vJAeprdAD5DbvHdEv4JYwNG3zmk2Pyag=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.at.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:46.838Z",
+    "attempts": [
+      {
+        "url": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "tasrihatcom": {
+    "src": "/icons/tasrihatcom-64.webp",
+    "credit": "Tasrihatcom — CACOBATPH — titulaire de la marque",
+    "sourceUrl": "https://www.tasrihatcom.dz/favicon.ico",
+    "sourcePage": "https://www.tasrihatcom.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:29.250Z",
+    "attempts": []
+  },
+  "at-virtual-store": {
+    "src": "/icons/at-virtual-store-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:29.278Z",
+    "attempts": []
+  },
+  "progres-rdv-doleances": {
+    "src": "/icons/progres-rdv-doleances-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:29.728Z",
+    "attempts": [
+      {
+        "url": "https://progres.mesrs.dz/rdvdoleance/resources/images/favicon-GRH.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "study-in-algeria": {
+    "src": "/icons/study-in-algeria-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:29.762Z",
+    "attempts": []
+  },
+  "pnst": {
+    "src": "/icons/pnst-64.webp",
+    "credit": "Portail national de signalement des thèses — titulaire de la marque",
+    "sourceUrl": "https://www.pnst.cerist.dz/images/ff.png",
+    "sourcePage": "https://www.pnst.cerist.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:30.140Z",
+    "attempts": []
+  },
+  "sndl": {
+    "src": "/icons/sndl-64.webp",
+    "credit": "Système national de documentation en ligne — titulaire de la marque",
+    "sourceUrl": "https://www.sndl.cerist.dz/images/logo_sndl_deg_mini.jpg",
+    "sourcePage": "https://www.sndl.cerist.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:30.477Z",
+    "attempts": []
+  },
+  "arpce-online-payment": {
+    "src": "/icons/arpce-online-payment-64.webp",
+    "credit": "Paiement en ligne des factures de l’ARPCE — titulaire de la marque",
+    "sourceUrl": "https://epay.arpce.dz/img/logo-arpce-thumbnail.png",
+    "sourcePage": "https://epay.arpce.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:31.492Z",
+    "attempts": []
+  },
+  "jawdati": {
+    "src": "/icons/jawdati-64.webp",
+    "credit": "Jawdati — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/oa2A7a74Zl3IerQGYOjpooe4ZSlrHIr_P8hrvvnTm3yueIiyqZEdrH1k2IXC_YkG0k_qnVihenkgm_ol0lle=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:32.151Z",
+    "attempts": [
+      {
+        "url": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "prfu": {
+    "src": "/icons/prfu-64.webp",
+    "credit": "Plateforme des projets de recherche et de formation universitaire — titulaire de la marque",
+    "sourceUrl": "https://www.prfu-mesrs.dz/favicon.png",
+    "sourcePage": "https://www.prfu-mesrs.dz/index.php?lng=fr",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:32.818Z",
+    "attempts": [
+      {
+        "url": "https://www.prfu-mesrs.dz/favicon.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "asjp": {
+    "src": "/icons/asjp-64.webp",
+    "credit": "Plateforme des revues scientifiques algériennes — titulaire de la marque",
+    "sourceUrl": "https://asjp.cerist.dz/apple-touch-icon.png",
+    "sourcePage": "https://www.asjp.cerist.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:33.274Z",
+    "attempts": []
+  },
+  "bac-recommender": {
+    "src": "/icons/bac-recommender-64.webp",
+    "credit": "BAC Recommender — titulaire de la marque",
+    "sourceUrl": "https://bac.mesrs.dz/apple-touch-icon.png",
+    "sourcePage": "https://bac.mesrs.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:35.132Z",
+    "attempts": [
+      {
+        "url": "https://bac.mesrs.dz/vite.svg",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "elbahth": {
+    "src": "/icons/elbahth-64.webp",
+    "credit": "ElBahth — services et équipements de laboratoires — titulaire de la marque",
+    "sourceUrl": "https://www.elbahth.dz/icon-192.png",
+    "sourcePage": "https://www.elbahth.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:38.633Z",
+    "attempts": [
+      {
+        "url": "https://www.elbahth.dz/favicon.ico",
+        "error": "Input buffer contains unsupported image format"
+      },
+      {
+        "url": "https://www.elbahth.dz/favicon.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "cnas-conventionnement": {
+    "src": "/icons/cnas-conventionnement-64.webp",
+    "credit": "Portail national de conventionnement — CNAS — titulaire de la marque",
+    "sourceUrl": "https://pnc.cnas.dz/static/assets/img/favicon.png",
+    "sourcePage": "https://pnc.cnas.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:44.648Z",
+    "attempts": []
+  },
+  "idoom-market": {
+    "src": "/icons/idoom-market-64.webp",
+    "credit": "Idoom Market — titulaire de la marque",
+    "sourceUrl": "https://idoom-market.com.dz/imgs/logo-idoomarket.svg",
+    "sourcePage": "https://idoom-market.com.dz/fr",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:49.987Z",
+    "attempts": []
+  },
+  "rag-mesrs": {
+    "src": "/icons/rag-mesrs-64.webp",
+    "credit": "Guide d’inscription universitaire — titulaire de la marque",
+    "sourceUrl": "https://rag.mesrs.dz/Icons/Mascot.svg",
+    "sourcePage": "https://rag.mesrs.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:56.296Z",
+    "attempts": []
+  }
+}

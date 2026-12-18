@@ -6,7 +6,9 @@ import {
   formatPlatform,
 } from '../data/i18n';
 import type { App, Lang } from '../types/mihwar';
-import { CategoryGlyph, CloseIcon, DownloadIcon, ExternalLinkIcon } from './Icons';
+import { CloseIcon } from './Icons';
+import {ProductIcon} from './ProductIcon';
+import {ChannelButton} from './Channels';
 
 export interface AppSheetProps {
   app: App | null;
@@ -67,20 +69,12 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
   const costLabel = app.costVerified===false?(lang==='fr'?'Coût non vérifié':'التكلفة غير متحققة'):formatCost(app.cost, lang);
   const arabicLabel = app.arabicSupportVerified===false?(lang==='fr'?'Arabe non vérifié':'دعم العربية غير متحقق'):formatArabicSupport(app.arabicSupport, lang);
   const ownerLabel = formatOwner(app.owner, lang);
-  const mobilePlatforms = app.platforms
-    .filter((p) => p === 'android' || p === 'ios')
-    .map((p) => formatPlatform(p, lang))
-    .join(' / ');
   const platformsLabel = app.platforms.map((p) => formatPlatform(p, lang)).join(' · ');
   const coverageLabel =
     app.coverage === 'national'
       ? t.sheetCoverageNational
       : t.sheetCoverageLocal(app.coverage.length);
   const howToStart = lang === 'fr' ? app.howToStartFr : app.howToStartAr;
-  const downloadUrl = app.androidUrl ?? app.iosUrl;
-  const downloadButtonLabel = mobilePlatforms
-    ? `${t.sheetDownloadApp} (${mobilePlatforms})`
-    : t.sheetDownloadApp;
 
   return (
     <div
@@ -88,7 +82,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
       className={standalone ? 'flex justify-center py-6' : "fixed inset-0 z-50 flex items-end md:items-center justify-center p-0 md:p-6 bg-[#050214]/76"}
       role={standalone ? undefined : 'dialog'}
       aria-modal={standalone ? undefined : true}
-      aria-labelledby="app-sheet-title"
+      aria-labelledby={standalone?'product-title':'app-sheet-title'}
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           onClose();
@@ -110,15 +104,13 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
         {/* Header */}
         <div className="px-5 sm:px-6 pt-4 md:pt-5 pb-4 border-b border-[var(--border-hairline)] flex items-start justify-between gap-3">
           <div className="flex items-start gap-3.5 min-w-0">
-            <div className="w-11 h-11 rounded-[var(--radius-sm)] border border-white/25 bg-gradient-to-br from-fuchsia-500/30 via-violet-500/25 to-indigo-600/30 flex items-center justify-center text-white shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.28)]">
-              <CategoryGlyph name={categoryObj?.icon ?? 'compass'} className="w-5 h-5" />
-            </div>
+            <ProductIcon app={app} lang={lang} size={56}/>
             <div className="min-w-0">
               <p className="text-[11px] font-semibold text-[var(--accent-bright)]">
                 {ownerLabel} · {categoryLabel}
               </p>
               <Heading
-                id="app-sheet-title"
+                id={standalone?'product-title':'app-sheet-title'}
                 className="mt-1 text-[length:var(--text-h2)] font-bold text-[var(--text-primary)] leading-[var(--leading-heading)]"
               >
                 {name}
@@ -168,22 +160,22 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
             </p>
           </section>
 
-          <section className="space-y-1 pt-3 border-t border-[var(--border-hairline)]">
+          {who&&<section className="space-y-1 pt-3 border-t border-[var(--border-hairline)]">
             <SectionHeading className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
               {t.sheetWhoFor}:
             </SectionHeading>
             <p className="text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed">
               {who}
             </p>
-          </section>
+          </section>}
 
           <section className="space-y-1 pt-3 border-t border-[var(--border-hairline)]">
-            <SectionHeading className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
+            {howToStart&&<><SectionHeading className="text-[length:var(--text-xs)] font-bold text-[var(--text-primary)]">
               {t.sheetHowToStart}:
             </SectionHeading>
             <p className="text-[length:var(--text-sm)] text-[var(--text-secondary)] leading-relaxed">
               {howToStart}
-            </p>
+            </p></>}
             <p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
               {coverageLabel}
             </p>
@@ -191,37 +183,13 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
               {lang==='fr'?'Dernier contrôle du lien : ':'آخر فحص للرابط: '}{new Intl.DateTimeFormat(lang==='fr'?'fr-DZ':'ar-DZ-u-nu-latn',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(app.lastChecked+'T00:00:00Z'))}
             </p>}
           </section>
+          {!!app.related?.length&&<section><SectionHeading>{lang==='fr'?'Services associés':'خدمات ذات صلة'}</SectionHeading><div className="flex flex-wrap gap-2 mt-2">{app.related.map(id=><a key={id} data-app={id} href={`${lang==='fr'?'/fr':''}/app/${id}/`} className="min-h-[32px] px-2.5 py-1 rounded-[var(--radius-pill)] border border-[var(--border-hairline)] text-[var(--text-secondary)]">{id}</a>)}</div></section>}
         </div>
 
         {/* Stacked Full-Width Action Buttons */}
         <div className="px-5 sm:px-6 py-4 border-t border-[var(--border-hairline)] bg-white/[0.02] flex flex-col gap-2.5">
-          {downloadUrl && (
-            <a
-              href={downloadUrl}
-              data-link-tier="service" target="_blank"
-              rel="noopener noreferrer"
-              className="w-full min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] bg-[image:var(--gradient-cta)] hover:bg-[image:var(--gradient-cta-hover)] shadow-[var(--glow-button)] text-[var(--text-on-accent)] text-[length:var(--text-sm)] font-semibold inline-flex items-center justify-center gap-2 whitespace-nowrap transition-all"
-            >
-              <DownloadIcon className="w-4 h-4 shrink-0" />
-              <span>{downloadButtonLabel}</span>
-            </a>
-          )}
-
-          {app.webUrl && (
-            <a
-              href={app.webUrl}
-              data-link-tier="service" target="_blank"
-              rel="noopener noreferrer"
-              className={`w-full min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] border text-[length:var(--text-sm)] font-semibold inline-flex items-center justify-center gap-2 whitespace-nowrap transition-all ${
-                downloadUrl
-                  ? 'border-[var(--border-subtle)] bg-white/[0.04] hover:bg-white/[0.08] hover:border-[var(--border-accent)] text-[var(--text-primary)]'
-                  : 'border-transparent bg-[image:var(--gradient-cta)] hover:bg-[image:var(--gradient-cta-hover)] shadow-[var(--glow-button)] text-[var(--text-on-accent)]'
-              }`}
-            >
-              <ExternalLinkIcon className="w-4 h-4 shrink-0" />
-              <span>{t.sheetOpenWeb}</span>
-            </a>
-          )}
+          {app.channels.map(c=><ChannelButton key={c.kind+c.url} channel={c} lang={lang}/>)}
+          <p className="text-[11px] text-[var(--text-muted)]">{lang==='fr'?"Les icônes appartiennent à leurs titulaires, usage d'identification":"الأيقونات ملك لأصحابها وتُستعمل للتعريف فقط"} <a data-link-tier="feedback" href="https://github.com/abderrahimebenmessahel/mihwar-dz/issues/new?title=Icon%20removal" className="underline">{lang==='fr'?'Demander un retrait':'طلب إزالة'}</a></p>
         </div>
       </div>
     </div>

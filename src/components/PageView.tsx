@@ -7,8 +7,8 @@ import { useDesignContent } from './DesignContent';
 import { WILAYAS, WILAYA_BY_CODE } from '../data/wilayas';
 import { sortWilayaApps, isAppAvailableInWilaya } from '../utils/directory';
 import type { App, Lang } from '../types/mihwar';
-interface Props { lang: Lang; route: string; selectedWilaya?: number | null; apps: App[]; header?: ReactNode; footer?: ReactNode; map?: ReactNode; search?: ReactNode; filtersUI?: ReactNode; children?: ReactNode; }
-export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer,map,search,filtersUI,children}:Props) {
+interface Props { lang: Lang; route: string; selectedWilaya?: number | null; apps: App[]; total?:number; page?:number; next?:string; header?: ReactNode; footer?: ReactNode; map?: ReactNode; search?: ReactNode; filtersUI?: ReactNode; children?: ReactNode; }
+export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.length,page=1,next,header,footer,map,search,filtersUI,children}:Props) {
   const {strings:STRINGS,categories:CATEGORIES,fixture}=useDesignContent();
   const prefix = lang === 'fr' ? '/fr' : '';
   const dir = lang === 'fr' ? 'ltr' : 'rtl';
@@ -173,7 +173,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
                   );
                 })}
                 <span className="ms-1 text-[length:var(--text-xs)] text-[var(--text-muted)] tabular-nums">
-                  {t.resultsCount(wilayaApps.length)}
+                  {t.resultsCount(total)}
                 </span>
               </div>
             </div>
@@ -226,7 +226,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
                             variant="row"
                             onOpen={setActiveApp}
                             lang={lang}
-                            index={i}
+                            index={(page-1)*48+i}
                           />
                         ))}
                       </div>
@@ -260,14 +260,14 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
 
         {route === 'search' && (
           <div className="space-y-6">
-            {!fixture&&<noscript><p className="text-[length:var(--text-sm)] text-[var(--text-secondary)]">{lang==='fr'?'Tous les résultats — utilisez la recherche':'النتائج الكاملة — استعمل البحث للتصفية'}</p></noscript>}
+            {!fixture&&<noscript><p className="text-[length:var(--text-sm)] text-[var(--text-secondary)]">{lang==='fr'?'Tous les résultats, par pages de 48. La recherche nécessite JavaScript.':'النتائج الكاملة، 48 في كل صفحة. يتطلب البحث تشغيل JavaScript.'}</p></noscript>}
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="space-y-1">
                 <h1 className="text-[length:var(--text-h1)] font-bold text-[var(--text-primary)]">
                   {t.resultsTitle}
                 </h1>
                 <p data-result-count aria-live="polite" className="text-[length:var(--text-sm)] text-[var(--text-secondary)] tabular-nums">
-                  {t.resultsCount(searchResults.length)}
+                  {t.resultsCount(total)}
                 </p>
               </div>
               <a
@@ -313,7 +313,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
                     variant="row"
                     onOpen={setActiveApp}
                     lang={lang}
-                    index={i}
+                    index={(page-1)*48+i}
                   />
                 ))}
               </div>
@@ -334,7 +334,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,header,footer
             )}
           </div>
         )}
-        {(route === 'search'||route === 'wilaya') && <div data-empty hidden><EmptyState kind="no-results" lang={lang} onAction={navigateHome}/></div>}
+        {(route === 'search'||route === 'wilaya') && <><div data-empty hidden><EmptyState kind="no-results" lang={lang} onAction={navigateHome}/></div><p data-search-error hidden role="status">{lang==='fr'?'Recherche indisponible. Consultez les pages du catalogue.':'البحث غير متاح. تصفّح صفحات الدليل.'}</p><a data-load-more hidden={!next} data-chunk={`/catalogue/${lang}/${selectedWilaya===null?'':`wilaya/${String(selectedWilaya).padStart(2,'0')}/`}pages/${page+1}.json`} href={next??`${prefix}/apps/`} className="my-6 min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] text-[var(--text-primary)] inline-flex items-center justify-center">{lang==='fr'?'Afficher plus':'عرض المزيد'}</a></>}
         {children}
       </main>
 

@@ -48,6 +48,11 @@ const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwa
     }).catch(()=>{});
   },{once:true});
   document.querySelector('main')?.setAttribute('id','main');
+  document.addEventListener('click',event=>{
+    const anchor=(event.target as HTMLElement).closest<HTMLAnchorElement>('[data-load-more]');
+    if(!anchor||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();void import('../lib/catalogue-client').then(m=>m.loadMore(anchor));
+  });
   document.addEventListener('keydown',event=>{
     const anchor=(event.target as HTMLElement).closest<HTMLAnchorElement>('[data-results] a[data-app]');
     if(!anchor||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(event.key))return;
