@@ -1,0 +1,22 @@
+[
+  {
+    "route": "/app/baridiweb",
+    "status": 404,
+    "target": "/"
+  },
+  {
+    "route": "/app/baridiweb/",
+    "status": 404,
+    "target": "/"
+  },
+  {
+    "route": "/fr/app/baridiweb",
+    "status": 404,
+    "target": "/"
+  },
+  {
+    "route": "/fr/app/baridiweb/",
+    "status": 404,
+    "target": "/"
+  }
+]

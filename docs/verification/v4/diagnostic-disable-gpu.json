@@ -1,0 +1,95 @@
+{
+  "name": "disable-gpu",
+  "score": 99,
+  "lcp": 1935,
+  "tbt": 0,
+  "tasks": [
+    {
+      "ms": 52.571,
+      "pid": 38324,
+      "tid": 31888,
+      "events": [
+        {
+          "name": "Layout",
+          "ms": 33.366,
+          "args": {
+            "beginData": {
+              "dirtyObjects": 382,
+              "frame": "79EB37EEAC1ABEB55FB6920F1474B2AE",
+              "partialLayout": false,
+              "sampleTraceId": 2843339261283384,
+              "totalObjects": 382
+            },
+            "endData": {
+              "layoutRoots": [
+                {
+                  "depth": 1,
+                  "nodeId": 3,
+                  "nodeName": "#document",
+                  "quads": [
+                    [
+                      0,
+                      0,
+                      412,
+                      0,
+                      412,
+                      823,
+                      0,
+                      823
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "ms": 9.925,
+          "args": {
+            "beginData": {
+              "frame": "79EB37EEAC1ABEB55FB6920F1474B2AE",
+              "sampleTraceId": 2843339261283781
+            },
+            "elementCount": 356
+          }
+        },
+        {
+          "name": "Paint",
+          "ms": 5.771,
+          "args": {
+            "data": {
+              "clip": [
+                0,
+                0,
+                412,
+                0,
+                412,
+                2150,
+                0,
+                2150
+              ],
+              "frame": "79EB37EEAC1ABEB55FB6920F1474B2AE",
+              "layerId": 0,
+              "nodeId": 3,
+              "nodeName": "#document",
+              "sampleTraceId": 2843339261283372
+            }
+          }
+        },
+        {
+          "name": "PrePaint",
+          "ms": 1.081,
+          "args": {
+            "data": {
+              "frame": "79EB37EEAC1ABEB55FB6920F1474B2AE",
+              "isMainFrame": true,
+              "isOutermostMainFrame": true,
+              "page": "79EB37EEAC1ABEB55FB6920F1474B2AE"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "worker-enabled",
+  "score": 81,
+  "lcp": 2406.717,
+  "tbt": 654.6415,
+  "tasks": [
+    {
+      "ms": 261.031,
+      "pid": 25396,
+      "tid": 38668,
+      "events": []
+    },
+    {
+      "ms": 51.68,
+      "pid": 25396,
+      "tid": 38668,
+      "events": [
+        {
+          "name": "Layout",
+          "ms": 32.835,
+          "args": {
+            "beginData": {
+              "dirtyObjects": 382,
+              "frame": "8B674B89E2D6E00315BF0BE919C52778",
+              "partialLayout": false,
+              "sampleTraceId": 1537487902316216,
+              "totalObjects": 382
+            },
+            "endData": {
+              "layoutRoots": [
+                {
+                  "depth": 1,
+                  "nodeId": 3,
+                  "nodeName": "#document",
+                  "quads": [
+                    [
+                      0,
+                      0,
+                      412,
+                      0,
+                      412,
+                      823,
+                      0,
+                      823
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Layout",
+          "ms": 7.21,
+          "args": {
+            "beginData": {
+              "dirtyObjects": 575,
+              "frame": "8B674B89E2D6E00315BF0BE919C52778",
+              "partialLayout": false,
+              "sampleTraceId": 1537487902316249,
+              "totalObjects": 946
+            },
+            "endData": {
+              "layoutRoots": [
+                {
+                  "depth": 1,
+                  "nodeId": 3,
+                  "nodeName": "#document",
+                  "quads": [
+                    [
+                      0,
+                      0,
+                      412,
+                      0,
+                      412,
+                      823,
+                      0,
+                      823
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "ms": 7.175,
+          "args": {
+            "beginData": {
+              "frame": "8B674B89E2D6E00315BF0BE919C52778",
+              "sampleTraceId": 1537487902316211
+            },
+            "elementCount": 356
+          }
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "ms": 1.816,
+          "args": {
+            "beginData": {
+              "frame": "8B674B89E2D6E00315BF0BE919C52778",
+              "sampleTraceId": 1537487902316246
+            },
+            "elementCount": 355
+          }
+        }
+      ]
+    }
+  ]
+}

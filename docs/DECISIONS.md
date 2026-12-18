@@ -366,3 +366,25 @@ even when a boilerplate endpoint returns HTTP 200. Rebuild editorial from existi
 receipts without changing URLs, evidence hashes, coverage or observation dates. The
 earlier hosted run does not verify these corrections; repeat the release checks and
 hosted CI before tagging.
+
+## 2026-12-18 — ADR 045: Amendment 6 release evidence
+
+The final Node 24 build, typecheck, 22 unit tests, 10 browser tests, allowlist, licence,
+site audit, localized 404s, offline behavior and keyboard checks pass. The original and
+baseline-v2 images remain unchanged: all 36 fixture comparisons return 0.00%; fixture
+and production style/geometry contracts have zero mismatches. Local mobile Lighthouse
+performance is 99–100 and the secondary profile is 78–89; hosted performance is 98–100.
+Accessibility, best practices and SEO are 100. Both languages transfer 102.46KiB gzip
+JavaScript, with 36.95KiB before LCP. The compositor limitation in ADR 043 remains.
+
+Hosted quality and visual jobs pass on `365510f` in run `50377064331`. Release receipts
+are retained under `docs/verification/v4/`; only documentation follows that source.
+The catalogue contains 780 directory-backed platforms, 455 with live entry observations
+and 325 with unknown availability; 153 have invalid TLS and 112 are HTTP-only. All 114
+distinct referring-page files match their SHA-256 receipts. The editorial repair changes
+163 records without changing identity, links, coverage or observation dates. BaridiMob,
+Yassir and temtem remain backlogged for missing qualifying referrals.
+
+These gates authorize the existing requested squash merge and `v4.0.0` tag. No threshold
+is waived. Cloudflare authentication is still unavailable: release of source does not
+claim deployment, domain allocation or physical-device performance.

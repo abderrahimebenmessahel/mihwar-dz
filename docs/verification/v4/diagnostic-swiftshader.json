@@ -1,0 +1,111 @@
+{
+  "name": "swiftshader",
+  "score": 64,
+  "lcp": 2370,
+  "tbt": 5868,
+  "tasks": [
+    {
+      "ms": 1569.376,
+      "pid": 7468,
+      "tid": 26516,
+      "events": []
+    },
+    {
+      "ms": 60.169,
+      "pid": 7468,
+      "tid": 26516,
+      "events": [
+        {
+          "name": "Layout",
+          "ms": 34.85,
+          "args": {
+            "beginData": {
+              "dirtyObjects": 382,
+              "frame": "F76F664D66C9B4A41C2D53EB11075E1D",
+              "partialLayout": false,
+              "sampleTraceId": 6219841459920147,
+              "totalObjects": 382
+            },
+            "endData": {
+              "layoutRoots": [
+                {
+                  "depth": 1,
+                  "nodeId": 3,
+                  "nodeName": "#document",
+                  "quads": [
+                    [
+                      0,
+                      0,
+                      412,
+                      0,
+                      412,
+                      823,
+                      0,
+                      823
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "ms": 10.514,
+          "args": {
+            "beginData": {
+              "frame": "F76F664D66C9B4A41C2D53EB11075E1D",
+              "sampleTraceId": 6219841459920234
+            },
+            "elementCount": 356
+          }
+        },
+        {
+          "name": "Layout",
+          "ms": 9.672,
+          "args": {
+            "beginData": {
+              "dirtyObjects": 575,
+              "frame": "F76F664D66C9B4A41C2D53EB11075E1D",
+              "partialLayout": false,
+              "sampleTraceId": 6219841459920131,
+              "totalObjects": 946
+            },
+            "endData": {
+              "layoutRoots": [
+                {
+                  "depth": 1,
+                  "nodeId": 3,
+                  "nodeName": "#document",
+                  "quads": [
+                    [
+                      0,
+                      0,
+                      412,
+                      0,
+                      412,
+                      823,
+                      0,
+                      823
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "ms": 2.292,
+          "args": {
+            "beginData": {
+              "frame": "F76F664D66C9B4A41C2D53EB11075E1D",
+              "sampleTraceId": 6219841459920156
+            },
+            "elementCount": 355
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-18",
+  "version": "4.0.0",
+  "releaseEligible": true,
+  "checks": {
+    "build": true,
+    "typecheck": true,
+    "unit": true,
+    "e2e": true,
+    "pages-404": true,
+    "links": true,
+    "browser": true,
+    "visual": true,
+    "contract": true,
+    "contract-production": true,
+    "lighthouse": true,
+    "hosted-ci": true,
+    "baseline-integrity": true,
+    "visual-matrix": true,
+    "route-counts": true,
+    "lighthouse-scores": true,
+    "browser-budgets": true,
+    "site-audit": true,
+    "evidence-bytes": true,
+    "editorial-invariants": true,
+    "postal-routes": true,
+    "localized-404": true
+  },
+  "hostedCI": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50377064331",
+  "verifiedSource": "365510f0da6784b42298e87a9b594fa4d4ee6c68",
+  "products": 780,
+  "backlogged": [
+    "BaridiMob",
+    "Yassir",
+    "temtem"
+  ],
+  "fetchedIcons": 13,
+  "statusCounts": {
+    "live": 455,
+    "unknown": 325
+  },
+  "linkCounts": {
+    "live": 826,
+    "redirect": 193,
+    "unknown": 667,
+    "broken": 0
+  },
+  "failedVisual": 0,
+  "perScreen": [
+    {
+      "screen": "home",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "wilaya",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "all-apps",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "app-sheet",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "empty-state",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "404",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    }
+  ],
+  "wilayas": 138,
+  "productPages": 1560,
+  "totalPages": 3972,
+  "js": [
+    {
+      "lang": "ar",
+      "gzipKiB": 102.46484375,
+      "criticalGzipKiB": 36.9453125
+    },
+    {
+      "lang": "fr",
+      "gzipKiB": 102.46484375,
+      "criticalGzipKiB": 36.9453125
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "checkedAt": "2026-12-18T19:31:57.328Z",
+  "products": 780,
+  "uniquePlatformKeys": 780,
+  "primaryChannels": true,
+  "evidenceHashes": 114,
+  "hashMismatches": 0,
+  "publishedStatuses": {
+    "live": 455,
+    "unknown": 325
+  },
+  "tlsInvalid": 153,
+  "http": 112,
+  "backlogged": true,
+  "receipts": [
+    {
+      "sha256": "337c062022f0c2ab42b4aa92aa3cabbb79127d2468b0f6e4d8d155b5be8c5310",
+      "url": "https://univ-batna2.dz/",
+      "status": 200,
+      "bytes": 242475
+    },
+    {
+      "sha256": "4efc93aafad439621e6cd54bace81d5f9ee89e68655fbea5b630456ca3d6630d",
+      "url": "https://www.msnfcf.gov.dz/",
+      "status": 200,
+      "bytes": 63726
+    },
+    {
+      "sha256": "8a8b5456de58681964141dcfdc61253808b23264b08983202f4254f5e7961183",
+      "url": "https://www.arpce.dz/ar",
+      "status": 200,
+      "bytes": 121855
+    },
+    {
+      "sha256": "1a60b1f4876f3e1fc1af3392fe8e02cd8a46090f588e9745a5e9ced455e13998",
+      "url": "https://www.crasc.dz/fr/home",
+      "status": 200,
+      "bytes": 178775
+    },
+    {
+      "sha256": "62d18f3de0d93c795b59707429f70f0759e2def5fa3d41a9bb031752b3294c5f",
+      "url": "https://www.arpce.dz/ar/topic/ce",
+      "status": 200,
+      "bytes": 53460
+    },
+    {
+      "sha256": "dd565889bdb0d1bad1b1d32b0c9abedb2842659b1ae997ad52f1759b33668e72",
+      "url": "https://univ-constantine3.dz/",
+      "status": 200,
+      "bytes": 255540
+    },
+    {
+      "sha256": "d90f565410b6c14030094d941d77408a00750c0b21ccb257f0dd53742dd63eda",
+      "url": "https://www.atrssv.dz/",
+      "status": 200,
+      "bytes": 224580
+    },
+    {
+      "sha256": "0630973ccb08d80a475a6ec7a1340a10e2420c88f5a434bf16fecf5f77031bd4",
+      "url": "https://www.univ-usto.dz/",
+      "status": 200,
+      "bytes": 281987
+    },
+    {
+      "sha256": "75b85d2ae3802e2152af17dc2f9a6ac2827835569f892c680e34a18292c7b50e",
+      "url": "https://www.mesrs.dz/",
+      "status": 200,
+      "bytes": 1482554
+    },
+    {
+      "sha256": "303f0c399bebc2a3438107955d3a0d25b727de94407741076d217b9d78e99c3f",
+      "url": "https://client.at.dz/en",
+      "status": 200,
+      "bytes": 9531
+    },
+    {
+      "sha256": "fb8c230ececa39cc2394f67390cc34d694a3f78a1ccaf208d87c2c6a5169ed12",
+      "url": "https://www.univ-annaba.dz/",
+      "status": 200,
+      "bytes": 661126
+    },
+    {
+      "sha256": "014c1bd7186e8ce06751e04e5d122959231e287ade4a416af4c726592d30c5ba",
+      "url": "https://www.univ-bejaia.dz/",
+      "status": 200,
+      "bytes": 75397
+    },
+    {
+      "sha256": "7c7631bcdacd96fc0df7e551fabf92229741c87c976028f448ddb52a3f3e4faa",
+      "url": "https://www.univ-dbkm.dz/",
+      "status": 200,
+      "bytes": 433942
+    },
+    {
+      "sha256": "12e99007c823499910902ccb03570a47da5152ab168c969e9c15b1de731fc8e6",
+      "url": "https://www.univ-setif.dz/",
+      "status": 200,
+      "bytes": 124890
+    },
+    {
+      "sha256": "e0a599cf7aee84dff3454220c24cce53f049916c31f159ca542ec6c35e54954c",
+      "url": "https://planscampus.univ-setif.dz/",
+      "status": 200,
+      "bytes": 16969
+    },
+    {
+      "sha256": "a4f71058fb369814ab490e5e3acf42ff57d1c0656efe2af13e876e1f37298eb4",
+      "url": "https://eco.univ-setif.dz/",
+      "status": 200,
+      "bytes": 79731
+    },
+    {
+      "sha256": "4939461f0b464e179c5253a79638088e8d97937587b945343f7c0e93ab867135",
+      "url": "https://www.mesrs.dz/plateformes-mesrs-ar/",
+      "status": 200,
+      "bytes": 490632
+    },
+    {
+      "sha256": "3584741060e4eb6c670e15060b265c7fda3a972dec42b50eaa505a0760925203",
+      "url": "https://www.mtess.gov.dz/ar/",
+      "status": 200,
+      "bytes": 257156
+    },
+    {
+      "sha256": "5b03f03a4170ec6ab51d416825b1b7c5325bc88fc01f39f70e55bb8ea4d58036",
+      "url": "https://cde.dz/ar/",
+      "status": 200,
+      "bytes": 48438
+    },
+    {
+      "sha256": "e79f02f075a0cf443fb55790bda1d055fdb04330d56cf94fed6c7ea86613fe20",
+      "url": "https://www.arpce.dz/ar/prot-policy",
+      "status": 200,
+      "bytes": 62977
+    },
+    {
+      "sha256": "2865f39615d7cb5b4c534682d2c3192a488bf94ff68d1ee3ee9ff4be26adc4a2",
+      "url": "https://www.crbt.dz/",
+      "status": 200,
+      "bytes": 181825
+    },
+    {
+      "sha256": "43399c89e2abb938f4c275fc146d428a237f2ca5d9c64a1ab9d74022786dc42e",
+      "url": "https://fdsp.univ-setif2.dz/",
+      "status": 200,
+      "bytes": 51468
+    },
+    {
+      "sha256": "b0f22e1929a598d0a1e02a106bd39e20015cb12298b210e7c4597bf3c7c25690",
+      "url": "https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188",
+      "status": 200,
+      "bytes": 32167
+    },
+    {
+      "sha256": "490c98e776d39613a00bafee2fa128d9f1c1a8f985f7e025f8d09da23fd36c96",
+      "url": "https://ensti-annaba.dz/",
+      "status": 200,
+      "bytes": 232497
+    },
+    {
+      "sha256": "31e623f62d7fcf58aa49ee4027debb8b18cc195aab209d00338dddbb2b26149f",
+      "url": "https://www.umc.edu.dz/index.php/ar/",
+      "status": 200,
+      "bytes": 116824
+    },
+    {
+      "sha256": "cc1eaa905c5467e1480e5559b1ab08689c69bd8adb5b095028834aa589a308a4",
+      "url": "https://fmism.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 52372
+    },
+    {
+      "sha256": "a3cc1fba1beaeaa04b366b56d429dead141b5c4a04718f0c1b5175b38b3f839d",
+      "url": "https://lms.univ-guelma.dz/fr/node/280",
+      "status": 200,
+      "bytes": 174313
+    },
+    {
+      "sha256": "9ebf3037376fa635c3e64626fc25d1e8cc60ea69b95a698eef5675913c29af65",
+      "url": "https://fshs.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 98674
+    },
+    {
+      "sha256": "4b8460a240a1a909aec82435cec96cbd70796ac28388f6549c7c46d68bcde7e2",
+      "url": "https://fsecg.univ-guelma.dz/ar",
+      "status": 200,
+      "bytes": 126429
+    },
+    {
+      "sha256": "513ff9f14f5c7510eeac96c733c5869c1f72205d03af981c58cfdbee4697d60c",
+      "url": "https://www.dgrsdt.dz/en",
+      "status": 200,
+      "bytes": 179092
+    },
+    {
+      "sha256": "7cadec936a39f3d005fef40a7bd63e22088b6c19b6858e26f7b7a476783bb590",
+      "url": "https://www.ensh.dz/",
+      "status": 200,
+      "bytes": 292230
+    },
+    {
+      "sha256": "44b15b4c5a51186c591c357ab1c98272e21d0c319380bacaefe21f5ffa87ab0c",
+      "url": "https://sitefr.univ-batna.dz/",
+      "status": 200,
+      "bytes": 333294
+    },
+    {
+      "sha256": "d3524cc246316417c288dd81c3c2e05f6560cec6e75fb1e543e66b820d0d4850",
+      "url": "https://ent.univ-setif.dz/users/sign_in",
+      "status": 200,
+      "bytes": 13858
+    },
+    {
+      "sha256": "deb2228ab216eb6f05cdfb96c512ffbae5b674070cb7b28573101313ede98656",
+      "url": "https://www.univ-biskra.dz/index.php/ar",
+      "status": 200,
+      "bytes": 117808
+    },
+    {
+      "sha256": "27107b2da9fcc177e125e1cb8621314c219449267715706863b04d4ebe386f62",
+      "url": "https://ead.univ-batna.dz/",
+      "status": 200,
+      "bytes": 121556
+    },
+    {
+      "sha256": "150639b7b9078b730217bf00cd0305d4b2199584f6de6efc6102cde72b652b7a",
+      "url": "https://ccomptes.dz/ar/7150-2/",
+      "status": 200,
+      "bytes": 80884
+    },
+    {
+      "sha256": "7898704fcd2c1c5c78863117a9a50e5745a89e37b252daf5bac5657e025716cc",
+      "url": "https://www.univ-blida.dz/",
+      "status": 200,
+      "bytes": 613872
+    },
+    {
+      "sha256": "102d093b2a281764a9e5ba93bc66569838908969ea54c45db453aed102ee2a6a",
+      "url": "https://www.univ-skikda.dz/index.php/ar/",
+      "status": 200,
+      "bytes": 1431963
+    },
+    {
+      "sha256": "51fb1835f0cfb7fa5fe4595d4b755e9725b4d36e4ab5941dc217673c738b33f0",
+      "url": "https://ancien-ar.univ-setif.dz/portals/formation",
+      "status": 200,
+      "bytes": 44643
+    },
+    {
+      "sha256": "1ee4a60f6b693b3e86c466f3ab372c244da535f1954eb9854730c7095ab3a829",
+      "url": "https://vspgrsh.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 88701
+    },
+    {
+      "sha256": "9f9f8a9bd4de077bb709963fdb387aefed0e1bebdbf407c97adf74eb4e02ca4f",
+      "url": "https://www.univ-batna.dz/",
+      "status": 200,
+      "bytes": 356442
+    },
+    {
+      "sha256": "5904ac29ecb116afa204ed5f2f359f21e43663d9ccfe6f61d42a0f3de3adb089",
+      "url": "https://www.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 74025
+    },
+    {
+      "sha256": "d21aa77699b7428478ede001e473f2c0fbb43e9056f7cb64ff0343f60fa3a19b",
+      "url": "https://www.mjustice.gov.dz/ar/",
+      "status": 200,
+      "bytes": 307113
+    },
+    {
+      "sha256": "8869aef373af19e43cf63d3f9eeb741ce1def37ef713c46944339fd043e5d5c7",
+      "url": "https://www.mesrs.dz/en/home/",
+      "status": 200,
+      "bytes": 1434125
+    },
+    {
+      "sha256": "c0a5a9482ca4dcc7dcbddb627d630f179cf7db714c37cacce5c036cc1e139759",
+      "url": "https://www.univ-setif2.dz/",
+      "status": 200,
+      "bytes": 88215
+    },
+    {
+      "sha256": "fe8c30be51715a65e6a01448ad70a16c0d71819851c411504183f9cb58ef26bc",
+      "url": "https://let.univ-mila.dz/",
+      "status": 200,
+      "bytes": 289668
+    },
+    {
+      "sha256": "4b5ce6964b8d2707d2d418fa5a9e3ab1c00a6149ecdf9a157dcd8b994a15b2b2",
+      "url": "https://univ-constantine2.dz/",
+      "status": 200,
+      "bytes": 87875
+    },
+    {
+      "sha256": "4fe6a1c55d92863768f7f3e083516e5840a7b8b52ed69362d1cb59ff46aae1e9",
+      "url": "https://fartcul.univ-constantine3.dz/",
+      "status": 200,
+      "bytes": 440321
+    },
+    {
+      "sha256": "7cfa16a3386e8c12538369c6f782cc4e14e21ab856f2dae814dd6cb41af09c6f",
+      "url": "https://www.univ-mila.dz/",
+      "status": 200,
+      "bytes": 279594
+    },
+    {
+      "sha256": "6298a3d3ff52052747d2c6645d43b60195b9a43487ff183691256863d57aef74",
+      "url": "https://biblio.univ-annaba.dz/",
+      "status": 200,
+      "bytes": 91439
+    },
+    {
+      "sha256": "07b625237418a9ab829b3c478911c1e99c60fa1e71bb2745f1a9f9dc59b040d0",
+      "url": "https://fr.univ-setif.dz/",
+      "status": 200,
+      "bytes": 123729
+    },
+    {
+      "sha256": "fb13a5bff600846a12b697f30bb750e0a08f672787bd2b42fc23a38e7a5a5e0e",
+      "url": "https://sm.univ-batna.dz/?p=794",
+      "status": 200,
+      "bytes": 68877
+    },
+    {
+      "sha256": "cdf028516add88517a7d5ed78734d6d7186c6776709c2d178c3c3bb62dcbd090",
+      "url": "https://wp.ensbiotech.edu.dz/fr/",
+      "status": 200,
+      "bytes": 295002
+    },
+    {
+      "sha256": "d5a8ee6570dc9c0f9171a58f08fae9776b0756552818d54696f9e95f8852bbcd",
+      "url": "https://esas-eloued.dz/",
+      "status": 200,
+      "bytes": 131813
+    },
+    {
+      "sha256": "fecf96b19488ddd5df1de09b5e729eca4c6b8c5e6896161a2238ce65e5b4a52e",
+      "url": "https://estin.dz/",
+      "status": 200,
+      "bytes": 484637
+    },
+    {
+      "sha256": "1cae38bfdf93b4e1f6d3ae55737e794b2473ce268279d3e2e91cc15270b74fed",
+      "url": "https://facsc.univ-annaba.dz/",
+      "status": 200,
+      "bytes": 172748
+    },
+    {
+      "sha256": "1787dd665ac8a6096b78c8663dc9f4dc591cda79976b5b6d78e8078294d693c9",
+      "url": "https://www.univ-ouargla.dz/",
+      "status": 200,
+      "bytes": 416731
+    },
+    {
+      "sha256": "16cbc05c5fecc50f788871e9b3b2d801df5b0b90eb9855a7fa7710f26afecba8",
+      "url": "https://bibliotheque.univ-batna.dz/",
+      "status": 200,
+      "bytes": 1147234
+    },
+    {
+      "sha256": "624bf9d91106f15a20e097a031e4d32b7ad64444f460081b6f567d0ad81258b3",
+      "url": "https://univ-biskra.dz/SDG.html",
+      "status": 200,
+      "bytes": 44005
+    },
+    {
+      "sha256": "cb9c336d18045b7690d026c39548840d840325821a0410fe08cf511bdf58bf4e",
+      "url": "https://aece.dz/fr/",
+      "status": 200,
+      "bytes": 25838
+    },
+    {
+      "sha256": "7cd13594882fdd53a392fcfce068dd33c167bee96c3a81227f13e7d0736c7480",
+      "url": "https://dz.cnr.dz/",
+      "status": 200,
+      "bytes": 371081
+    },
+    {
+      "sha256": "be6f2cfc695b35904a7970a4f589a9fde94ce0c0a3c5f413743e4d90ea1f8c0b",
+      "url": "https://services.interieur.gov.dz/en/",
+      "status": 200,
+      "bytes": 171392
+    },
+    {
+      "sha256": "0de1bcfda20a3d50904b422352f39047659bbaadbc9ba4a8df8cae707f520483",
+      "url": "https://bibliotheque.univ-skikda.dz/index.php/ar/",
+      "status": 200,
+      "bytes": 36210
+    },
+    {
+      "sha256": "cfa72429a31e956f1bba720e54cdb2ba06bcee13cbf93f55ef0e05001416d7c7",
+      "url": "https://ft.univ-setif.dz/",
+      "status": 200,
+      "bytes": 78017
+    },
+    {
+      "sha256": "aaf4e405b66430f4e444eb92100f3aada866b8610e59428a248119d1e8f88ec1",
+      "url": "https://www.ensa.dz/",
+      "status": 200,
+      "bytes": 91867
+    },
+    {
+      "sha256": "b765a5b727d456da567c44367037bb3f6a2dfed35294876147183f6453f0789f",
+      "url": "https://bc.univ-setif2.dz/",
+      "status": 200,
+      "bytes": 41120
+    },
+    {
+      "sha256": "71d5072c8be010ce83dcbbd6b2e063264f6285d9269abc887126a1ebe88ecd31",
+      "url": "https://conseildetat.dz/fr/liens",
+      "status": 200,
+      "bytes": 36625
+    },
+    {
+      "sha256": "3b2fd7d0d3117914124718e3d12eca19828076ba2653b267188fa63e7b986ea4",
+      "url": "https://www.ens-lagh.dz/cde",
+      "status": 200,
+      "bytes": 345448
+    },
+    {
+      "sha256": "a22ed72f7bdb326636af6d3f119198c501d14c7f44ce3327a6517e57e6bec4ad",
+      "url": "https://www.hns-re2sd.dz/ar/",
+      "status": 200,
+      "bytes": 522260
+    },
+    {
+      "sha256": "28c5c0b075b45198814495ad7a9b941dc8e27f31f05716e98a58034d5d284f40",
+      "url": "https://www.algerietelecom.dz/fr/particuliers/rechargement-de-secours-prod48",
+      "status": 200,
+      "bytes": 34630
+    },
+    {
+      "sha256": "e165b2ad0f5853d4eb4d96c0186cc651963c9b3d26917b32c0268c03c9ea201a",
+      "url": "https://www.algerietelecom.dz/fr/",
+      "status": 200,
+      "bytes": 63768
+    },
+    {
+      "sha256": "c41b5410581098a93bae0bcd5971becac0af2e9984898cee0ad352fd70f3c3f8",
+      "url": "https://foad.umc.edu.dz/",
+      "status": 200,
+      "bytes": 178362
+    },
+    {
+      "sha256": "75e06ba337c67c42ed2a9ff4f10c871f87926df8d26bbe95a64e7f836d98d94f",
+      "url": "https://fll.univ-setif2.dz/",
+      "status": 200,
+      "bytes": 41995
+    },
+    {
+      "sha256": "a52bad14d88284170b9f72a07c4db4478b39ed4f069556dd83a024d70f7159fb",
+      "url": "https://fsnvstu.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 337910
+    },
+    {
+      "sha256": "fcec2d6c75c06c8afb871017726af656ff8d035adfc63dbbbc8145b1116a35c4",
+      "url": "https://www.univ-usto.dz/en/",
+      "status": 200,
+      "bytes": 275368
+    },
+    {
+      "sha256": "e7c62de17b67deb04cdefb5e3020286c0617296faafc583d1bca767a29425485",
+      "url": "https://fshs.univ-setif2.dz/",
+      "status": 200,
+      "bytes": 50433
+    },
+    {
+      "sha256": "89ecef13990904afac3b09dd2e737b366ba8b24ecb67fb7ff1f6881b565774e4",
+      "url": "https://www.mesrs.dz/recherche-scientifique-ar/",
+      "status": 200,
+      "bytes": 270007
+    },
+    {
+      "sha256": "078fa744f9b6d8b9fbe368f33cd22632a87fd58ca4a2c8c602cfdf27feecf605",
+      "url": "https://enssp.dz/ar",
+      "status": 200,
+      "bytes": 86468
+    },
+    {
+      "sha256": "99747f1a01bd380a71053784142080f162711ddd4ca4657fa8f92ede2fb26286",
+      "url": "https://lagh-univ.dz/",
+      "status": 200,
+      "bytes": 115829
+    },
+    {
+      "sha256": "6c0c0b5a968a30c2889c7f9127acf5a5e2626acc0a22f7a9aafcca9d1db16e6d",
+      "url": "https://fll.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 126251
+    },
+    {
+      "sha256": "c13523f93ed1fb42616b6321a5ce9d583423681f42adb46d9b2991edfa6c518b",
+      "url": "https://www.mjustice.gov.dz/en/",
+      "status": 200,
+      "bytes": 237963
+    },
+    {
+      "sha256": "8a156b41126b9a561dec0e5d28ae9d7c82935c2d4516582ea103e3fdd569345c",
+      "url": "https://www.ens-lagh.dz/",
+      "status": 200,
+      "bytes": 688480
+    },
+    {
+      "sha256": "243ad49bdc3043b4e1db8463e71217b9d319e71eb972defbfba9a2d46adcb3f5",
+      "url": "https://essb-oran.edu.dz/index.php/fr/",
+      "status": 200,
+      "bytes": 109230
+    },
+    {
+      "sha256": "badfa42f522d1a9b88af05daee288ba1276d9acfc38fc00d0b2d76f267af27df",
+      "url": "https://dsp.univ-batna.dz/",
+      "status": 200,
+      "bytes": 173565
+    },
+    {
+      "sha256": "2f4414167d7220fe8e0097e9f7524c64ca46ff97dc79c2af3eb2636fcbe0eb46",
+      "url": "https://psy.univ-constantine2.dz/",
+      "status": 200,
+      "bytes": 912322
+    },
+    {
+      "sha256": "a260c6e2d0a01fc768e80e447753cfa5918c4cd231d7f4a2a1021450e52e8a52",
+      "url": "https://www.cacobatph.dz/",
+      "status": 200,
+      "bytes": 957823
+    },
+    {
+      "sha256": "97c3bb64f87ce17ed586f164f2d80b0f4317bacad9cfedf8c9c3020ab7eb1983",
+      "url": "https://www.algerietelecom.dz/ta",
+      "status": 200,
+      "bytes": 20294
+    },
+    {
+      "sha256": "3378ef86fe33516bca9ac8e77cfac4f3da1ac316718952c424bafd3e02b53df0",
+      "url": "https://cte.univ-setif.dz/",
+      "status": 200,
+      "bytes": 52584
+    },
+    {
+      "sha256": "447c722071d70f0c1e991bff7f74898a3d738aca6a290b54e366145ea4f8e577",
+      "url": "https://univ-batna2.dz/ead-ar/",
+      "status": 200,
+      "bytes": 228444
+    },
+    {
+      "sha256": "afaa0f982dcc6108a5f015fbc3ec95204e382b90ecd2287e3e5250429c9b6ca7",
+      "url": "https://istm.univ-setif.dz/",
+      "status": 200,
+      "bytes": 75328
+    },
+    {
+      "sha256": "95025ec0bfe83470124095fe88edd310878c2f735d7710311322d2d6a4f466f8",
+      "url": "https://www.mesrs.dz/reseau-universitaire-ar/",
+      "status": 200,
+      "bytes": 380630
+    },
+    {
+      "sha256": "41427be917964e0c868cc972952c9adfdab2314ca341c6371c7bc69c37ea5818",
+      "url": "https://enp-constantine.dz/",
+      "status": 200,
+      "bytes": 267208
+    },
+    {
+      "sha256": "75b48b9c04c3ee8e8790804e9eb4de5ea200111be7acb205704152df36565a50",
+      "url": "https://pharmacie.univ-batna2.dz/",
+      "status": 200,
+      "bytes": 47126
+    },
+    {
+      "sha256": "16675022ad4a6075f35ebd91ac321b38baa32709f8331b3185bf82f4da859a3c",
+      "url": "https://services.interieur.gov.dz/ar/",
+      "status": 200,
+      "bytes": 186703
+    },
+    {
+      "sha256": "4702b9b6dd5d400d1a75b6b1a97f89f67defd192f415de0918876f80a67b5433",
+      "url": "https://fsi.univ-batna.dz/",
+      "status": 200,
+      "bytes": 172880
+    },
+    {
+      "sha256": "b7364ee53504f55a7c1a2cfea4b8320eb5fdc771ddd8283c7fae40c79fa7bdda",
+      "url": "https://med-fac.univ-batna2.dz/",
+      "status": 200,
+      "bytes": 40787
+    },
+    {
+      "sha256": "19bc760074acc2ab66a216f6069bad49f1c2e5d2bb04994512cfdfd857ef38ba",
+      "url": "https://facll.univ-annaba.dz/",
+      "status": 200,
+      "bytes": 175563
+    },
+    {
+      "sha256": "4d9930a5815e200d83539bd0f8bb5c61680e7e5a6a190f1fa95baf8ab0f579b9",
+      "url": "https://siteng.univ-batna.dz/",
+      "status": 200,
+      "bytes": 335989
+    },
+    {
+      "sha256": "6b20c9fdc20c2297f2fd1ce3ea8124c97bc414c4670afbcff1923088b46ece45",
+      "url": "https://relex.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 47322
+    },
+    {
+      "sha256": "f385689fa42b1a0f698888417dc3867eedfaf5e7b139f6774dca04cdbd9ef27a",
+      "url": "https://fll.univ-setif2.dz/index.php?start=3",
+      "status": 200,
+      "bytes": 43435
+    },
+    {
+      "sha256": "aa5ffcd5df0c3a514140ac9aced89750ca0ce01533a76fbe47ada8368c861e6b",
+      "url": "https://www.pasteur.dz/fr/",
+      "status": 200,
+      "bytes": 44992
+    },
+    {
+      "sha256": "339f42b16d05b91a0e836592b1a2afa490dfc8999d826ba9af37823232368382",
+      "url": "https://fstech.univ-guelma.dz/ar",
+      "status": 200,
+      "bytes": 53804
+    },
+    {
+      "sha256": "665afc9ebdb98114d13db3eefd74caee4d1f85118b5536948a4da1ff704b07b6",
+      "url": "https://fsciences.univ-setif.dz/",
+      "status": 200,
+      "bytes": 56640
+    },
+    {
+      "sha256": "de5ab91f7389754a8d588dd21a1989a516f2b76b1d73928b22b5f5c402cb06e9",
+      "url": "https://univ-batna2.dz/labo-ar/",
+      "status": 200,
+      "bytes": 302590
+    },
+    {
+      "sha256": "23d1e277b6559d918a8074c90f36274146e39759cd4b7de7a28a68b43639c254",
+      "url": "https://fdsp.univ-guelma.dz/",
+      "status": 200,
+      "bytes": 52184
+    },
+    {
+      "sha256": "770c4bcd4a3d561a3d62accf5e31537c37be9761efdce30fa156032cf5405eab",
+      "url": "https://lla.univ-batna.dz/",
+      "status": 200,
+      "bytes": 290033
+    },
+    {
+      "sha256": "faf7e0ad18a151f44b8bd31be013461b3f50e4f7856e44e0d811e1c16a1a14e8",
+      "url": "https://www.algerietelecom.dz/fr/contact",
+      "status": 200,
+      "bytes": 46064
+    },
+    {
+      "sha256": "f26d03c35246b85cc787238d62b97176e3ed8d7531d5150747695e7d755b9e20",
+      "url": "https://elearning.univ-setif.dz/",
+      "status": 200,
+      "bytes": 175313
+    },
+    {
+      "sha256": "8db4577768bbbe58235c20f2dac37f24afa82b346afb33384cc37634a4ee9a10",
+      "url": "https://www.mtess.gov.dz/fr/",
+      "status": 200,
+      "bytes": 241634
+    },
+    {
+      "sha256": "8ab2a41bf382861cb6dac0d79b2fe1f053eba7a3d8a0bdfba2b3aeac90dcfb3c",
+      "url": "https://biblio.univ-bejaia.dz/",
+      "status": 200,
+      "bytes": 127738
+    },
+    {
+      "sha256": "14e6dcf61ef706e33ef86d6fde24121114d7b9cf96f69b3fb21c78010dc079ad",
+      "url": "https://www.univ-ouargla.dz/en/alumni-2/",
+      "status": 200,
+      "bytes": 194683
+    },
+    {
+      "sha256": "daf86a9e3e25f756127ff8817e0852739bf176b09ae22589c0613794ad09708f",
+      "url": "https://www.univ-guelma.dz/E-Plateformes",
+      "status": 200,
+      "bytes": 57790
+    },
+    {
+      "sha256": "ad97c84f22382f7e9a6a885c53f1622fae3d98515908abd0e676850a988f41a5",
+      "url": "https://biblio.univ-setif.dz/",
+      "status": 200,
+      "bytes": 73324
+    },
+    {
+      "sha256": "f0120c3709bf5a92197c4e215047cb653988d285133eff16aa7beb84c4a32a28",
+      "url": "https://vrpg.univ-batna.dz/",
+      "status": 200,
+      "bytes": 150000
+    }
+  ]
+}

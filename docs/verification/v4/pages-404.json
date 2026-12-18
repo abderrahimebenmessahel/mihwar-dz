@@ -1,0 +1,17 @@
+[
+  {
+    "route": "/missing-page/",
+    "status": 404,
+    "lang": "ar"
+  },
+  {
+    "route": "/fr/missing-page/",
+    "status": 404,
+    "lang": "fr"
+  },
+  {
+    "route": "/fr/nested/missing-page/",
+    "status": 404,
+    "lang": "fr"
+  }
+]
