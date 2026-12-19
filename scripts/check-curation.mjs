@@ -5,6 +5,8 @@ import {allowed,readTiers} from '../src/lib/allowlist.mjs';
 import {receiptKey,KNOWN_STORES,storeUrl,seedHosts} from './lib/seed-catalogue.mjs';
 import {firstExactTitle} from './lib/store-resolution.mjs';
 import {validate} from './validate-content.mjs';
+import {orderedChannels} from '../src/lib/product-order.mjs';
+import {checkPublishedListings} from './check-product-order.mjs';
 
 const load=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 export const disqualifiedUrl=raw=>{const url=new URL(raw);return /univ-|biblio|library/i.test(url.hostname)||/\/(?:activit[eé]|actualit[eé])|\.pdf(?:$|\/)/i.test(decodeURIComponent(url.pathname));};
@@ -20,12 +22,13 @@ export function checkCuration(apps=load('content/apps.json')){
   validate(apps);
   for(const app of apps){
     const seed=seedById.get(app.id),resolved=resolution.resolved[app.id];
+    if(app.editorialRank!==seeds.findIndex(row=>row.id===app.id))fail(`E6 editorial rank differs from seed row: ${app.id}`);
     if(!resolved)fail(`missing resolution: ${app.id}`);
     if(app.entryUrl!==resolved.entryUrl)fail(`entry URL changed: ${app.id}`);
-    const expectedChannels=resolved.channels.map(channel=>channel.kind==='ussd'?{kind:'ussd',code:channel.code}:{kind:channel.kind,url:channel.url});
+    const expectedChannels=resolved.channels.map(channel=>channel.kind==='ussd'?{kind:'ussd',code:channel.code,primary:false}:{kind:channel.kind,url:channel.url,primary:false});
     // Only a non-app-only row with no resolvable channel retains its exact seed page.
-    if(!expectedChannels.length&&!seed.url.startsWith('play:'))expectedChannels.push({kind:'web',url:seed.url});
-    if(JSON.stringify(app.channels.map(({primary,...channel})=>channel))!==JSON.stringify(expectedChannels))fail(`channels differ from recorded seed resolution: ${app.id}`);
+    if(!expectedChannels.length&&!seed.url.startsWith('play:'))expectedChannels.push({kind:'web',url:seed.url,primary:false});
+    if(JSON.stringify(app.channels)!==JSON.stringify(orderedChannels(expectedChannels)))fail(`channels differ from recorded seed resolution or mobile-first order: ${app.id}`);
     for(const channel of resolved.channels){
       if(channel.kind==='web'&&channel.url!==seed.url)fail(`seed web URL rewritten: ${app.id}`);
       if(['android','ios'].includes(channel.kind)){
@@ -44,4 +47,4 @@ export function checkCuration(apps=load('content/apps.json')){
   }
   return {published:apps.length,appOnlyFailures:failedAppOnly.size,android:apps.flatMap(app=>app.channels).filter(channel=>channel.kind==='android').length,ios:apps.flatMap(app=>app.channels).filter(channel=>channel.kind==='ios').length};
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){const result=checkCuration();console.log(`Gate E PASS: ${result.published} seed records; ${result.appOnlyFailures} app-only failures; ${result.android} Android, ${result.ios} iOS channels.`);}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){const result=checkCuration();if(process.argv.includes('--site'))checkPublishedListings();console.log(`Gate E PASS: ${result.published} seed records; ${result.appOnlyFailures} app-only failures; ${result.android} Android, ${result.ios} iOS channels.`);}

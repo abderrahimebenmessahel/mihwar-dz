@@ -13,6 +13,7 @@ export interface App {
   id: string;
   nameAr: string;
   nameFr: string;
+  editorialRank: number;
   taglineAr: string;
   taglineFr: string;
   descriptionAr: string;

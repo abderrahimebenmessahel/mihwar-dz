@@ -1,8 +1,12 @@
 import type {App,Channel,Lang} from '../types/mihwar';
 import {ExternalLinkIcon,DownloadIcon} from './Icons';
 import {formatPlatform} from '../data/i18n';
+import {useDesignContent} from './DesignContent';
+import {orderedChannels} from '../lib/product-order.mjs';
 export function ChannelGlyphs({app,lang}:{app:App;lang:Lang}){
-  return <span data-channel-glyphs className="inline-flex items-center gap-1.5">{[...new Set(app.channels.map(c=>c.kind))].map(kind=><span key={kind} title={formatPlatform(kind,lang)} className="inline-flex items-center"><span className="sr-only">{formatPlatform(kind,lang)}</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7">{kind==='web'?<><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></>:kind==='android'?<><path d="m7 3 2 3m8-3-2 3M5 11a7 7 0 0 1 14 0v8H5zM8 19v3m8-3v3M2 12v6m20-6v6"/><path d="M9 9h.1M15 9h.1"/></>:kind==='ios'?<><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></>:<><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8m-8 4h4"/></>}</svg></span>)}</span>;
+  const {fixture}=useDesignContent();
+  const channels=fixture?app.channels:orderedChannels(app.channels);
+  return <span data-channel-glyphs className="inline-flex items-center gap-1.5">{[...new Set(channels.map(c=>c.kind))].map(kind=><span key={kind} title={formatPlatform(kind,lang)} className="inline-flex items-center"><span className="sr-only">{formatPlatform(kind,lang)}</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7">{kind==='web'?<><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></>:kind==='android'?<><path d="m7 3 2 3m8-3-2 3M5 11a7 7 0 0 1 14 0v8H5zM8 19v3m8-3v3M2 12v6m20-6v6"/><path d="M9 9h.1M15 9h.1"/></>:kind==='ios'?<><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></>:<><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8m-8 4h4"/></>}</svg></span>)}</span>;
 }
 export function ChannelButton({channel,lang,compact=false}:{channel:Channel;lang:Lang;compact?:boolean}){
   const label=channel.kind==='android'?(lang==='fr'?'Télécharger sur Google Play':'تحميل من Google Play'):channel.kind==='ios'?(lang==='fr'?'Télécharger sur App Store':'تحميل من App Store'):channel.kind==='web'?(lang==='fr'?'Ouvrir le site':'فتح الموقع'):lang==='fr'?'Code USSD':'رمز USSD';

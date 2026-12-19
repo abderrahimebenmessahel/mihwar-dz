@@ -5,7 +5,9 @@ import {chromium} from '@playwright/test';
 import {files} from './check-allowlist.mjs';
 import {validate} from './validate-content.mjs';
 import {preview} from './browser-server.mjs';
+import {checkPublishedListings} from './check-product-order.mjs';
 const errors=[],apps=validate(JSON.parse(fs.readFileSync('content/apps.json','utf8'))),origin=new URL(process.env.SITE_URL||'https://mihwar-dz.pages.dev').origin;
+checkPublishedListings(apps);
 const redirects=fs.existsSync('dist/_redirects')?fs.readFileSync('dist/_redirects','utf8').split(/\r?\n/).map(l=>l.split(/\s+/)[0]):[];
 const exists=url=>{const pathname=decodeURIComponent(new URL(url,origin).pathname),p=path.join('dist',pathname);return redirects.includes(pathname)||fs.existsSync(p)&&fs.statSync(p).isFile()||fs.existsSync(path.join(p,'index.html'));};
 for(const file of files('dist').filter(f=>f.endsWith('.html'))){

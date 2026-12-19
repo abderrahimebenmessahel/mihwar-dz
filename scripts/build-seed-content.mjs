@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import {seeds,receiptKey,seedCoverage} from './lib/seed-catalogue.mjs';
+import {orderedChannels} from '../src/lib/product-order.mjs';
 
 const [header,...editorialLines]=fs.readFileSync('data/seed-editorial.tsv','utf8').trim().split(/\r?\n/);
 const columns=header.split('\t');
@@ -13,21 +14,22 @@ const dateFor=urls=>urls.map(url=>receiptFor(url)?.fetchedAt).filter(Boolean).so
 const unique=values=>[...new Set(values.filter(Boolean))];
 const icon=id=>{const saved=icons[id];return {src:`/icons/${id}-64.webp`,credit:saved?.credit??'Mihwar DZ — monogram',sourceUrl:saved?.sourceUrl??null};};
 const published=[],failures=[];
-for(const seed of rows){
+for(const [editorialRank,seed] of rows.entries()){
   const resolved=byId.get(seed.id);if(!resolved)throw Error(`Missing resolution ${seed.id}`);
   const appOnly=seed.url.startsWith('play:');
   if(appOnly&&resolved.failures.length){failures.push({id:seed.id,failures:resolved.failures});continue;}
-  const channels=resolved.channels.map(channel=>channel.kind==='ussd'?{kind:'ussd',code:channel.code,primary:false}:{kind:channel.kind,url:channel.url,primary:false});
+  let channels=resolved.channels.map(channel=>channel.kind==='ussd'?{kind:'ussd',code:channel.code,primary:false}:{kind:channel.kind,url:channel.url,primary:false});
   const entryUrl=resolved.entryUrl??channels.find(channel=>channel.kind!=='ussd')?.url;
   if(!entryUrl)throw Error(`No entry URL ${seed.id}`);
   if(!channels.length&&/^https:\/\//.test(entryUrl))channels.push({kind:'web',url:entryUrl,primary:false});
-  const first=channels.find(channel=>channel.url===entryUrl)||channels[0];first.primary=true;
+  channels=orderedChannels(channels);
+  const first=channels[0];
   const sourceUrls=unique([...( /^https:\/\//.test(seed.url)?[seed.url]:[]),entryUrl,...channels.map(channel=>channel.url)]);
   const copy=editorial.get(seed.id);if(!copy)throw Error(`Missing bilingual editorial ${seed.id}`);
   const checked=dateFor(sourceUrls);if(!checked)throw Error(`No observed date ${seed.id}`);
   const titleAr=seed.nameAr,titleFr=seed.nameFr;
   published.push({
-    id:seed.id,nameAr:titleAr,nameFr:titleFr,
+    id:seed.id,nameAr:titleAr,nameFr:titleFr,editorialRank,
     taglineAr:copy.topicAr,taglineFr:copy.topicFr,
     descriptionAr:`${copy.actionAr}. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.`,
     descriptionFr:`${copy.actionFr}. Consultez le canal officiel pour les détails présentés par l’éditeur.`,

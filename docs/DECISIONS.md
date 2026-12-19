@@ -455,3 +455,25 @@ had primary iOS. Measure a real secondary sample against the unchanged frozen se
 style instead; do not add a fictional primary channel. A unit regression covers that
 catalogue shape. Release fingerprints also cover local assets and CI configuration,
 and verification reports reject receipts from different source inputs.
+
+## 2026-12-19 — ADR 047: Amendment 9 mobile-first presentation order
+
+Production listings use one comparator: products with an Android or iOS channel come
+first, followed by ascending `editorialRank` from the immutable 72-row seed, then the
+Arabic product name. A missing rank is 9999. Wilaya pages retain their established
+local-before-national outer grouping and apply this comparator inside each group.
+Catalogue pages, home’s existing five-product membership, search results, category and
+filter results, and pagination all use the same key. Frozen fixture routes bypass it to
+preserve the immutable visual baselines.
+
+Resolved channels are copied in Android, iOS, web, USSD order and the first channel is
+the only primary action. The generated search metadata carries rank, channel kinds and
+coverage so the hydrated client uses the same comparator as static routes. The Oran
+example naming SeorMob before Yassir cannot be satisfied with the unchanged seed scopes:
+the formal local order is Heetch, inDrive, SeorMob, then national products. No product
+specific exception or invented coverage was added.
+
+The 22 original monogram products were retried through same-host web manifests and
+same-host `og:image` values. No accepted image was recovered, so the 50 fetched and 22
+monogram counts remain unchanged. Retry attempts and rejected sources are recorded in
+`data/icon-amendment9-report.json`; remote assets remain excluded from production.

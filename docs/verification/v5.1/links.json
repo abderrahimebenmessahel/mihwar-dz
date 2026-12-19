@@ -1,0 +1,2091 @@
+{
+  "checkedAt": "2026-12-19T23:09:02.431Z",
+  "weekly": false,
+  "results": [
+    {
+      "url": "https://anem.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://ade.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://ade.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://ade.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://airalgerie.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://airalgerie.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://airalgerie.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://badr.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://arpce.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 503,
+      "hops": [
+        {
+          "url": "https://arpce.dz",
+          "http": 503
+        }
+      ],
+      "final": "https://arpce.dz",
+      "status": "unknown"
+    },
+    {
+      "url": "https://bawabatic.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://algerietelecom.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://algerietelecom.dz",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://apps.apple.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com",
+          "http": 301
+        },
+        {
+          "url": "https://apps.apple.com/us/iphone/today",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/us/iphone/today",
+      "status": "redirect"
+    },
+    {
+      "url": "https://bna.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://bac.onec.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://bac.onec.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://bac.onec.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://batolis.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://batolis.com",
+          "http": 200
+        }
+      ],
+      "final": "https://batolis.com",
+      "status": "live"
+    },
+    {
+      "url": "https://awlyaa.education.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://awlyaa.education.dz",
+          "http": 302
+        },
+        {
+          "url": "https://awlyaa.education.dz/login",
+          "http": 200
+        }
+      ],
+      "final": "https://awlyaa.education.dz/login",
+      "status": "redirect"
+    },
+    {
+      "url": "https://cnac.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://cpa.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://bea.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://bea.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://bea.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://aadl.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://aadl.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://aadl.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://cerist.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://cerist.dz",
+          "http": 302
+        },
+        {
+          "url": "https://cerist.dz/en/",
+          "http": 200
+        }
+      ],
+      "final": "https://cerist.dz/en/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://cnr.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://edcarte.poste.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://edcarte.poste.dz",
+          "http": 302
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://elhanaa.cnas.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://elhanaa.cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://elhanaa.cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://djezzy.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://djezzy.dz",
+          "http": 301
+        },
+        {
+          "url": "https://www.djezzy.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.djezzy.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://cnas.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://emploitic.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://emploitic.com",
+          "http": 200
+        }
+      ],
+      "final": "https://emploitic.com",
+      "status": "live"
+    },
+    {
+      "url": "https://dzds.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://dzds.dz",
+          "http": 302
+        },
+        {
+          "url": "https://dzds.dz/ar-dz",
+          "http": 200
+        }
+      ],
+      "final": "https://dzds.dz/ar-dz",
+      "status": "redirect"
+    },
+    {
+      "url": "https://eservices.casnos.com.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://epayement.elit.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://epayement.elit.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://epayement.elit.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://indrive.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://indrive.com",
+          "http": 307
+        },
+        {
+          "url": "https://indrive.com/en-dz",
+          "http": 200
+        }
+      ],
+      "final": "https://indrive.com/en-dz",
+      "status": "redirect"
+    },
+    {
+      "url": "https://interieur.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://heetch.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://heetch.com",
+          "http": 301
+        },
+        {
+          "url": "https://www.heetch.com/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.heetch.com/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://jibayatic.mf.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://itunes.apple.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://itunes.apple.com",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://education.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://education.gov.dz",
+          "http": 301
+        },
+        {
+          "url": "https://www.education.gov.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.education.gov.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://guiddini.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://guiddini.com",
+          "http": 200
+        }
+      ],
+      "final": "https://guiddini.com",
+      "status": "live"
+    },
+    {
+      "url": "https://mesrs.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://joradp.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://joradp.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://joradp.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://linstashop.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://linstashop.com",
+          "http": 200
+        }
+      ],
+      "final": "https://linstashop.com",
+      "status": "live"
+    },
+    {
+      "url": "https://mfdgi.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://mfdgi.gov.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://mfdgi.gov.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://nic.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://nifenligne.mf.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://inscriptic.onefd.edu.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://onefd.edu.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://fnpos.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://fnpos.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://fnpos.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://ons.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://ooredoo.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://ooredoo.dz",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://paiement.algerietelecom.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://paiement.algerietelecom.dz",
+          "http": 302
+        },
+        {
+          "url": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+          "http": 200
+        }
+      ],
+      "final": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+      "status": "redirect"
+    },
+    {
+      "url": "https://moussahamatic.mfdgi.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://plateforme.mhuv.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://poste.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://progres.mesrs.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://ouedkniss.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://ouedkniss.com",
+          "http": 301
+        },
+        {
+          "url": "https://www.ouedkniss.com/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.ouedkniss.com/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com",
+          "http": 302
+        },
+        {
+          "url": "https://play.google.com/store",
+          "http": 302
+        },
+        {
+          "url": "https://play.google.com/store/games?device=windows",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/games?device=windows",
+      "status": "redirect"
+    },
+    {
+      "url": "https://circulaire.mesrs.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://mtess.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://mtess.gov.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.mtess.gov.dz/ar/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.mtess.gov.dz/ar/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://services.interieur.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://sakani.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://sakani.dz",
+          "http": 307
+        },
+        {
+          "url": "https://sakani.dz/general-situation",
+          "http": 307
+        },
+        {
+          "url": "https://sakani.dz/login",
+          "http": 200
+        }
+      ],
+      "final": "https://sakani.dz/login",
+      "status": "redirect"
+    },
+    {
+      "url": "https://sonelgaz.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://services.wilaya-sidibelabbes.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://services.wilaya-sidibelabbes.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://services.wilaya-sidibelabbes.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://teledeclaration.cnas.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://teledeclaration.cnas.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://teledeclaration.cnas.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://sntf.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://sntf.dz",
+          "http": 301
+        },
+        {
+          "url": "https://www.sntf.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.sntf.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://wassitonline.anem.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://yassir.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://yassir.com",
+          "http": 200
+        }
+      ],
+      "final": "https://yassir.com",
+      "status": "live"
+    },
+    {
+      "url": "https://yalidine.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://yalidine.com",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://sante.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://sante.gov.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://sante.gov.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://zawwali.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://zawwali.com",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
+      "status": "live"
+    },
+    {
+      "url": "https://openstreetmap.org",
+      "tier": "attribution",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://openstreetmap.org",
+          "http": 301
+        },
+        {
+          "url": "https://www.openstreetmap.org/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.openstreetmap.org/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.interieur.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://opendatacommons.org",
+      "tier": "attribution",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://opendatacommons.org",
+          "http": 200
+        }
+      ],
+      "final": "https://opendatacommons.org",
+      "status": "live"
+    },
+    {
+      "url": "https://www.ons.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.joradp.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.joradp.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.joradp.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.nic.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://sidjilcom.cnrc.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://sidjilcom.cnrc.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://sidjilcom.cnrc.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+      "status": "live"
+    },
+    {
+      "url": "https://www.cerist.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.cerist.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.cerist.dz/en/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.cerist.dz/en/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.poste.dz/services/professional/baridimobweb",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna",
+      "status": "live"
+    },
+    {
+      "url": "https://www.poste.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.customer",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.customer",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.customer",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/id1481839638",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/id1481839638",
+          "http": 301
+        },
+        {
+          "url": "https://apps.apple.com/dz/app/baridimob/id1481839638",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/baridimob/id1481839638",
+      "status": "redirect"
+    },
+    {
+      "url": "https://bdl.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://bdl.dz",
+          "http": 301
+        },
+        {
+          "url": "https://www.bdl.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.bdl.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbdl",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbdl",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.aebs.p2bbdl",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/id1543884517",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/id1543884517",
+          "http": 301
+        },
+        {
+          "url": "https://apps.apple.com/dz/app/wimpay-bna/id1543884517",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/wimpay-bna/id1543884517",
+      "status": "redirect"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.ofss.mybadr",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.ofss.mybadr",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.ofss.mybadr",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://www.badr.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.cpa.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.bea.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.bea.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.bea.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.emploitic.jobs",
+      "status": "live"
+    },
+    {
+      "url": "https://www.anem.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://mobilis.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://mobilis.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://mobilis.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://www.aadl.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.aadl.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.aadl.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
+      "status": "live"
+    },
+    {
+      "url": "https://www.emploitic.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.emploitic.com",
+          "http": 301
+        },
+        {
+          "url": "https://emploitic.com/",
+          "http": 200
+        }
+      ],
+      "final": "https://emploitic.com/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
+      "status": "live"
+    },
+    {
+      "url": "https://www.cnac.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+      "status": "live"
+    },
+    {
+      "url": "https://www.bna.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.bna.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.bna.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.cnr.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.cnas.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.cnas.dz",
+          "http": 301
+        },
+        {
+          "url": "https://cnas.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://cnas.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
+      "status": "live"
+    },
+    {
+      "url": "https://www.mtess.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.mtess.gov.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.mtess.gov.dz/ar/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.mtess.gov.dz/ar/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.mesrs.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.mesrs.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.mesrs.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.onefd.edu.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TypeError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee",
+      "status": "live"
+    },
+    {
+      "url": "https://www.education.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.education.gov.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.education.gov.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.fnpos.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.fnpos.dz",
+          "http": 301
+        },
+        {
+          "url": "https://fnpos.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://fnpos.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah",
+      "status": "live"
+    },
+    {
+      "url": "https://www.sntf.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.sntf.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.sntf.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://www.sante.gov.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.sante.gov.dz",
+          "http": 301
+        },
+        {
+          "url": "https://sante.gov.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://sante.gov.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider",
+      "status": "live"
+    },
+    {
+      "url": "https://onec.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TimeoutError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.at.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.at.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.at.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://www.airalgerie.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.airalgerie.dz",
+          "http": 301
+        },
+        {
+          "url": "https://airalgerie.dz/",
+          "http": 200
+        }
+      ],
+      "final": "https://airalgerie.dz/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare",
+      "status": "live"
+    },
+    {
+      "url": "https://www.ade.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.ade.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.ade.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.algerietelecom.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.algerietelecom.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.algerietelecom.dz/fr/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.algerietelecom.dz/fr/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.djezzy.internet",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android",
+      "status": "live"
+    },
+    {
+      "url": "https://www.djezzy.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.djezzy.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.djezzy.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.sonelgaz.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.sonelgaz.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.sonelgaz.dz/fr",
+          "http": 200
+        }
+      ],
+      "final": "https://www.sonelgaz.dz/fr",
+      "status": "redirect"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.djm.seor",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.djm.seor",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.djm.seor",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.temtemone",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.temtemone",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.temtemone",
+      "status": "live"
+    },
+    {
+      "url": "https://www.ouedkniss.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.ouedkniss.com",
+          "http": 200
+        }
+      ],
+      "final": "https://www.ouedkniss.com",
+      "status": "live"
+    },
+    {
+      "url": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4",
+          "http": 200
+        }
+      ],
+      "final": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4",
+      "status": "live"
+    },
+    {
+      "url": "https://www.ooredoo.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.ooredoo.dz",
+          "http": 302
+        },
+        {
+          "url": "https://www.ooredoo.dz/fr/",
+          "http": 200
+        }
+      ],
+      "final": "https://www.ooredoo.dz/fr/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.batolis.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.batolis.com",
+          "http": 200
+        }
+      ],
+      "final": "https://www.batolis.com",
+      "status": "live"
+    },
+    {
+      "url": "https://www.bdl.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.bdl.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.bdl.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://www.zawwali.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [
+        {
+          "url": "https://www.zawwali.com",
+          "http": 301
+        }
+      ],
+      "reason": "Redirect outside tier",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.guiddini.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.guiddini.com",
+          "http": 301
+        },
+        {
+          "url": "https://guiddini.com/",
+          "http": 200
+        }
+      ],
+      "final": "https://guiddini.com/",
+      "status": "redirect"
+    },
+    {
+      "url": "https://www.arpce.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.arpce.dz",
+          "http": 200
+        }
+      ],
+      "final": "https://www.arpce.dz",
+      "status": "live"
+    },
+    {
+      "url": "https://temtem.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TimeoutError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.yalidine.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.yalidine.com",
+          "http": 200
+        }
+      ],
+      "final": "https://www.yalidine.com",
+      "status": "live"
+    },
+    {
+      "url": "https://www.linstashop.com",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://www.linstashop.com",
+          "http": 200
+        }
+      ],
+      "final": "https://www.linstashop.com",
+      "status": "live"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.heetch",
+      "tier": "service",
+      "allowHttp": false,
+      "http": 200,
+      "hops": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.heetch",
+          "http": 200
+        }
+      ],
+      "final": "https://play.google.com/store/apps/details?id=com.heetch",
+      "status": "live"
+    },
+    {
+      "url": "https://www.onec.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TimeoutError",
+      "status": "unknown"
+    },
+    {
+      "url": "https://www.temtem.dz",
+      "tier": "service",
+      "allowHttp": false,
+      "http": null,
+      "hops": [],
+      "reason": "TimeoutError",
+      "status": "unknown"
+    }
+  ]
+}
