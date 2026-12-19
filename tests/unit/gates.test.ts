@@ -5,11 +5,12 @@ import {classifyCheck,checkUrl} from '../../scripts/check-links.mjs';
 import {validate} from '../../scripts/validate-content.mjs';
 import {APPS} from '../../src/data/apps';
 import {channelSamples} from '../../scripts/visual-contract.mjs';
+import type {Channel} from '../../src/types/mihwar';
 describe('publication boundaries',()=>{
   it('keeps secondary-only iOS channels in the production style contract',()=>{
     const sample=channelSamples(APPS,'ios');
     expect(sample.primary).toBeUndefined();
-    expect(sample.secondary?.channels.some(channel=>channel.kind==='ios'&&!channel.primary)).toBe(true);
+    expect(sample.secondary?.channels.some((channel:Channel)=>channel.kind==='ios'&&!channel.primary)).toBe(true);
     expect(channelSamples(APPS,'android').primary).toBeDefined();
   });
   it('rejects host tricks and unlisted subdomains',()=>{
