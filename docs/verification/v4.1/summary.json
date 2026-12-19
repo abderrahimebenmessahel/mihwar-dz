@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "version": "4.1.0",
+  "releaseEligible": true,
+  "checks": {
+    "build": true,
+    "typecheck": true,
+    "unit": true,
+    "e2e": true,
+    "pages-404": true,
+    "links": true,
+    "browser": true,
+    "visual": true,
+    "contract": true,
+    "contract-production": true,
+    "lighthouse": true,
+    "gate-a": true,
+    "gate-b-c": true,
+    "baseline-integrity": true,
+    "lighthouse-scores": true,
+    "browser-budgets": true,
+    "site-audit": true,
+    "hosted-ci": true,
+    "gate-e": true,
+    "routes": true,
+    "search-index-size": true
+  },
+  "tests": {
+    "unit": 34,
+    "e2e": 13
+  },
+  "geometryMaxDeltaPx": 0,
+  "products": 43,
+  "demoted": 737,
+  "routeCounts": {
+    "wilaya": 138,
+    "product": 86,
+    "pagination": 280
+  },
+  "index": {
+    "files": 61,
+    "rawBytes": 49171,
+    "gzipBytes": 18932
+  },
+  "icons": {
+    "fetched": 29,
+    "monogram": 14,
+    "percentage": 67.44
+  },
+  "perScreen": [
+    {
+      "screen": "home",
+      "desktop": 0.0274,
+      "tablet": 0.041,
+      "mobile": 0
+    },
+    {
+      "screen": "wilaya",
+      "desktop": 0.0113,
+      "tablet": 0.0184,
+      "mobile": 0.0368
+    },
+    {
+      "screen": "all-apps",
+      "desktop": 0.0195,
+      "tablet": 0.0356,
+      "mobile": 0.0395
+    },
+    {
+      "screen": "app-sheet",
+      "desktop": 0.0274,
+      "tablet": 0.041,
+      "mobile": 0
+    },
+    {
+      "screen": "empty-state",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "404",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    }
+  ],
+  "hostedCI": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50436202853"
+}

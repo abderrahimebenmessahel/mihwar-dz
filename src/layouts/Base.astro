@@ -4,8 +4,8 @@ import '../styles/fonts.css';
 import '../styles/accessibility.css';
 import '../styles/performance.css';
 import frenchBody from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
-interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; category?: string; items?: {name:string;url:string}[]; fixture?: boolean; }
-const {lang,title,description,path,category='directory',items,fixture=false}=Astro.props;
+interface Props { lang: 'ar'|'fr'; title: string; description: string; path: string; category?: string; items?: {name:string;url:string}[]; fixture?: boolean; previous?:string; next?:string; }
+const {lang,title,description,path,category='directory',items,fixture=false,previous,next}=Astro.props;
 const canonical=new URL(path,Astro.site);
 const plain=path.replace(/^\/fr(?=\/|$)/,'')||'/';
 const mapCode=plain.match(/^\/wilaya\/(\d+)/)?.[1];
@@ -26,6 +26,8 @@ const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwa
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href={lang==='fr'?'/manifest-fr.webmanifest':'/manifest.webmanifest'} />
     <link rel="canonical" href={canonical} />
+    {previous&&<link rel="prev" href={new URL(previous,Astro.site)} />}
+    {next&&<link rel="next" href={new URL(next,Astro.site)} />}
     <link rel="alternate" hreflang="ar" href={new URL(plain,Astro.site)} />
     <link rel="alternate" hreflang="fr" href={new URL('/fr'+plain,Astro.site)} />
     <meta property="og:title" content={title} />
@@ -49,11 +51,6 @@ const structured=[{'@context':'https://schema.org','@type':'WebSite',name:'Mihwa
     }).catch(()=>{});
   },{once:true});
   document.querySelector('main')?.setAttribute('id','main');
-  document.addEventListener('click',event=>{
-    const anchor=(event.target as HTMLElement).closest<HTMLAnchorElement>('[data-load-more]');
-    if(!anchor||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-    event.preventDefault();void import('../lib/catalogue-client').then(m=>m.loadMore(anchor));
-  });
   document.addEventListener('keydown',event=>{
     const anchor=(event.target as HTMLElement).closest<HTMLAnchorElement>('[data-results] a[data-app]');
     if(!anchor||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(event.key))return;

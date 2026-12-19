@@ -1,6 +1,6 @@
 # Product data model
 
-One YAML file under `content/apps/` represents one product. Its stable ASCII `id` is not reused. The same record contains Arabic and French content.
+`content/apps.json` contains the published product records. Each stable ASCII `id` represents one product; Arabic and French text fields belong to that same record. The Amendment 7 candidate snapshot, opened-entry receipts, editorial decisions and complete audit are retained under `data/curation-*.json`.
 
 Required fields:
 
@@ -9,9 +9,11 @@ Required fields:
 - `platforms`: any confirmed values from `web`, `android`, `ios`, and `ussd`.
 - `cost`: `free`, `freemium`, or `paid`, supported by a source; never infer a price from a working link.
 - `arabicSupport`: `full`, `partial`, or `none`, based on the product interface or an official source.
-- `links`: CTA URLs with a `kind` such as `web`, `android`, or `ios`; each must use the service allowlist tier.
-- `sources`: URLs actually opened to support factual claims, with a tier and short claim description.
+- `channels`: verified destinations with a `kind` such as `web`, `android`, or `ios`, and exactly one primary channel; rendered CTA URLs must use the service allowlist tier.
+- `sources`: source URLs actually opened; `evidenceUrl` and `evidenceSha256` identify the referring directory page and its retained receipt.
 - `lastChecked`: ISO date when the source was fetched.
-- `i18n.ar` and `i18n.fr`, each with `name`, `tagline`, `description`, `who`, and `howToStart`.
+- `nameAr`/`nameFr`, `taglineAr`/`taglineFr`, `descriptionAr`/`descriptionFr`, `whoAr`/`whoFr`, and `howToStartAr`/`howToStartFr` provide both languages.
+- `editorialStatus: reviewed` requires an opened entry URL and a written product confirmation. Gate E reclassifies the published records and rejects any disqualified entry.
+- `costVerified`, `arabicSupportVerified` and `coverageVerified` distinguish observed facts from unknown values. A product-identity review does not verify those separate claims.
 
 The build validates IDs, enums, translations, URLs, wilaya references, date shape, and all source/CTA host tiers with Zod and custom checks. Editorial copy stays neutral and concise. There are no fee, delay, legal-validity, evidence-level, provider, prerequisite or journey fields.

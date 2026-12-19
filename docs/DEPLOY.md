@@ -13,6 +13,6 @@ The default `mihwar-dz.pages.dev` origin in configuration is a proposed project 
 
 Offline works after the service worker has installed. A first-ever visit without a network connection cannot load a site that the browser has never downloaded.
 
-On 2026-12-18, `wrangler whoami` reported unauthenticated. No deployment was attempted and no preview URL is claimed. GitHub authentication is available for the gated source release.
+On 2026-12-19, `wrangler whoami` reported unauthenticated. No deployment was attempted and no preview URL is claimed. GitHub authentication is available for the gated source release.
 
-With JavaScript disabled the catalogue remains readable in static pages of at most 48 products; GET queries do not filter those pages. Filtering activates after idle hydration; product, wilaya and pagination links work before hydration.
+With JavaScript disabled the catalogue remains readable in static pages of at most 24 products; GET queries do not filter those pages. Filtering activates after idle hydration; product, wilaya and pagination links work before hydration.

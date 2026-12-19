@@ -7,8 +7,8 @@ import { useDesignContent } from './DesignContent';
 import { WILAYAS, WILAYA_BY_CODE } from '../data/wilayas';
 import { sortWilayaApps, isAppAvailableInWilaya } from '../utils/directory';
 import type { App, Lang } from '../types/mihwar';
-interface Props { lang: Lang; route: string; selectedWilaya?: number | null; apps: App[]; total?:number; page?:number; next?:string; header?: ReactNode; footer?: ReactNode; map?: ReactNode; search?: ReactNode; filtersUI?: ReactNode; children?: ReactNode; }
-export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.length,page=1,next,header,footer,map,search,filtersUI,children}:Props) {
+interface Props { lang: Lang; route: string; selectedWilaya?: number | null; apps: App[]; total?:number; page?:number; pageBase?:string; pageCount?:number; previous?:string; next?:string; header?: ReactNode; footer?: ReactNode; map?: ReactNode; search?: ReactNode; filtersUI?: ReactNode; children?: ReactNode; }
+export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.length,page=1,pageBase,pageCount=1,previous,next,header,footer,map,search,filtersUI,children}:Props) {
   const {strings:STRINGS,categories:CATEGORIES,fixture}=useDesignContent();
   const prefix = lang === 'fr' ? '/fr' : '';
   const dir = lang === 'fr' ? 'ltr' : 'rtl';
@@ -218,7 +218,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
                     </div>
 
                     {wilayaApps.length > 0 ? (
-                      <div data-results className="space-y-3">
+                      <div data-results data-total={total} className="space-y-3">
                         {wilayaApps.map((app, i) => (
                           <AppCard
                             key={app.id}
@@ -226,7 +226,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
                             variant="row"
                             onOpen={setActiveApp}
                             lang={lang}
-                            index={(page-1)*48+i}
+                            index={(page-1)*24+i}
                           />
                         ))}
                       </div>
@@ -260,7 +260,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
 
         {route === 'search' && (
           <div className="space-y-6">
-            {!fixture&&<noscript><p className="text-[length:var(--text-sm)] text-[var(--text-secondary)]">{lang==='fr'?'Tous les résultats, par pages de 48. La recherche nécessite JavaScript.':'النتائج الكاملة، 48 في كل صفحة. يتطلب البحث تشغيل JavaScript.'}</p></noscript>}
+            {!fixture&&<noscript><p className="text-[length:var(--text-sm)] text-[var(--text-secondary)]">{lang==='fr'?'Le catalogue est paginé par groupes de 24. La recherche interactive nécessite JavaScript.':'الدليل مقسّم إلى صفحات تضم 24 منتجاً. يتطلب البحث التفاعلي تشغيل JavaScript.'}</p></noscript>}
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="space-y-1">
                 <h1 className="text-[length:var(--text-h1)] font-bold text-[var(--text-primary)]">
@@ -305,7 +305,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
             </div>
 
             {searchResults.length > 0 ? (
-              <div data-results className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              <div data-results data-total={total} className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                 {searchResults.map((app, i) => (
                   <AppCard
                     key={app.id}
@@ -313,7 +313,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
                     variant="row"
                     onOpen={setActiveApp}
                     lang={lang}
-                    index={(page-1)*48+i}
+                    index={(page-1)*24+i}
                   />
                 ))}
               </div>
@@ -334,7 +334,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
             )}
           </div>
         )}
-        {(route === 'search'||route === 'wilaya') && <><div data-empty hidden><EmptyState kind="no-results" lang={lang} onAction={navigateHome}/></div><p data-search-error hidden role="status">{lang==='fr'?'Recherche indisponible. Consultez les pages du catalogue.':'البحث غير متاح. تصفّح صفحات الدليل.'}</p><a data-load-more hidden={!next} data-chunk={`/catalogue/${lang}/${selectedWilaya===null?'':`wilaya/${String(selectedWilaya).padStart(2,'0')}/`}pages/${page+1}.json`} href={next??`${prefix}/apps/`} className="my-6 min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] text-[var(--text-primary)] inline-flex items-center justify-center">{lang==='fr'?'Afficher plus':'عرض المزيد'}</a></>}
+        {(route === 'search'||route === 'wilaya') && <><div data-empty hidden><EmptyState kind="no-results" lang={lang} onAction={navigateHome}/></div><p data-search-error hidden role="status">{lang==='fr'?'Recherche indisponible. Consultez les pages du catalogue.':'البحث غير متاح. تصفّح صفحات الدليل.'}</p>{pageBase&&pageCount>1&&<Pagination lang={lang} base={pageBase} page={page} pages={pageCount} previous={previous} next={next}/>}</>}
         {children}
       </main>
 
@@ -343,4 +343,20 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
 
     </div>
   );
+}
+
+function Pagination({lang,base,page,pages,previous,next}:{lang:Lang;base:string;page:number;pages:number;previous?:string;next?:string}){
+  const start=Math.max(1,Math.min(page-2,pages-4)),end=Math.min(pages,start+4);
+  const href=(number:number)=>`${base}/page/${number}/`;
+  const linkClass='min-w-12 min-h-12 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.04] text-[length:var(--text-xs)] text-[var(--text-secondary)] hover:text-white hover:bg-white/[0.10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent-bright)]';
+  const currentClass='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-transparent bg-[image:var(--gradient-cta)] text-[length:var(--text-xs)] font-semibold text-white shadow-[var(--glow-button)]';
+  return <nav aria-label={lang==='fr'?'Pagination':'ترقيم الصفحات'} className="mt-12 mb-6 flex flex-wrap items-center justify-center gap-2" data-pagination>
+    <a className={linkClass} href={href(1)} aria-label={lang==='fr'?'Première page':'الصفحة الأولى'}>{lang==='fr'?'Première':'الأولى'}</a>
+    {previous&&<a className={linkClass} href={previous} rel="prev" aria-label={lang==='fr'?'Page précédente':'الصفحة السابقة'}>{lang==='fr'?'Précédente':'السابقة'}</a>}
+    {start>1&&<><a className={linkClass} href={href(1)}>1</a>{start>2&&<span aria-hidden="true" className="px-1 text-[var(--text-muted)]">…</span>}</>}
+    {Array.from({length:end-start+1},(_,index)=>start+index).map(number=>number===page?<span key={number} className={currentClass} aria-current="page">{number}</span>:<a key={number} className={linkClass} href={href(number)}>{number}</a>)}
+    {end<pages&&<>{end<pages-1&&<span aria-hidden="true" className="px-1 text-[var(--text-muted)]">…</span>}<a className={linkClass} href={href(pages)}>{pages}</a></>}
+    {next&&<a className={linkClass} href={next} rel="next" aria-label={lang==='fr'?'Page suivante':'الصفحة التالية'}>{lang==='fr'?'Suivante':'التالية'}</a>}
+    <a className={linkClass} href={href(pages)} aria-label={lang==='fr'?'Dernière page':'الصفحة الأخيرة'}>{lang==='fr'?'Dernière':'الأخيرة'}</a>
+  </nav>;
 }

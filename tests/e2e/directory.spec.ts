@@ -10,6 +10,7 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
     const search=page.locator('#mihwar-global-search');
     await search.locator('xpath=ancestor::astro-island').evaluate(async el=>{if(!el.hasAttribute('ssr'))return;await new Promise(resolve=>el.addEventListener('astro:hydrate',resolve,{once:true}));});
     await search.fill(sample.nameFr);
+    await expect.poll(()=>new URL(page.url()).searchParams.get('q')).toBe(sample.nameFr);
      await expect(page.locator('[data-results] article:visible').first()).toBeVisible();
     await search.press('ArrowDown');
     const link=page.locator('[data-results] a[data-app]').first();await expect(link).toBeFocused();
@@ -17,6 +18,7 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
     await expect(page.getByRole('dialog')).toBeVisible();
     const first=page.getByRole('dialog').locator('a').first();await expect(first).toBeFocused();
     await first.press('Shift+Tab');await expect(page.getByRole('dialog').locator('a').last()).toBeFocused();
+    await link.evaluate(element=>element.replaceWith(element.cloneNode(true)));
     await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).toHaveCount(0);await expect(link).toBeFocused();
     await link.click();await expect(page.getByRole('dialog')).toBeVisible();
     await page.goBack();await expect(page.getByRole('dialog')).toHaveCount(0);
@@ -37,16 +39,16 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
     const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();
     await page.goto(`http://127.0.0.1:4325${prefix}/`);await page.locator('[data-wilaya-list] summary').click();
     await expect(page.locator('[data-wilaya-list] a')).toHaveCount(69);await page.locator('[data-wilaya-list] a[href$="/31/"]').click();
-    await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
+     await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,24));
     const firstResult=page.locator('[data-results] a[data-app]').first(),firstId=await firstResult.getAttribute('data-app'),firstApp=apps.find(app=>app.id===firstId);
     expect(firstApp).toBeTruthy();
     await firstResult.click();await expect(page).toHaveURL(new RegExp(`/app/${firstId}/`));
     await expect(page.locator('a[data-link-tier="service"]')).toHaveAttribute('href',firstApp!.channels.find(channel=>channel.primary)!.url);
     await page.goto(`http://127.0.0.1:4325${prefix}/apps/?q=CNAS`);
-    await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
+     await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,24));
     const notice=page.locator('noscript p');
     await expect(notice).toBeVisible();
-    await expect(notice).toContainText('48');
+     await expect(notice).toContainText('24');
     await context.close();
   });
 }
