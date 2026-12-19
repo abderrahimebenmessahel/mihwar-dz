@@ -1,6 +1,6 @@
-# Verification — 2026-12-19 (Amendment 7, v4.1.0)
+# Verification — 2026-12-19 (Amendment 8, v5.0.0)
 
-Release status: **PASS**. This report contains current branch measurements. Earlier release results remain in docs/history and docs/verification/v4.
+Release status: **PASS**. Current measurements only; earlier releases are archived.
 
 | Check | Result |
 |---|---|
@@ -15,6 +15,7 @@ Release status: **PASS**. This report contains current branch measurements. Earl
 | contract | PASS |
 | contract-production | PASS |
 | lighthouse | PASS |
+| source-inputs | PASS |
 | gate-a | PASS |
 | gate-b-c | PASS |
 | baseline-integrity | PASS |
@@ -26,55 +27,53 @@ Release status: **PASS**. This report contains current branch measurements. Earl
 | routes | PASS |
 | search-index-size | PASS |
 
-Test results: 34 unit tests; 13 browser tests. Four named audit regressions: rejects-university-activities-page, rejects-legislation-subpage, rejects-client-at-home-section and rejects-ccomptes-news-heading. Production browser tests cover lazy shards, Arabic queries in French, one-edit matching, AND terms, query clearing, keyboard focus and no-JavaScript pagination.
+Catalogue: 72 of 72 seed rows published; 0 app-only omissions. Channels: 26 Android, 17 iOS, 65 web, 1 USSD. Four unresolved non-app-only channels remain recorded; their products stay published. See [BACKLOG.md](BACKLOG.md).
 
-Catalogue: 43 kept; 737 demoted from 780 candidates. Every decision and rule is in [CURATION.md](CURATION.md). Gate E reclassifies published entries from opened-page receipts, checks directory evidence and requires the written review. Review of identity does not verify authenticated features, owner, cost, Arabic support or local coverage.
+Tests: 47 unit; 16 browser. All 11 Amendment 8 query examples run against the published catalogue in Arabic and French. Gate E has mutation tests for extra/missing records, seed identity, URL changes and old disqualification patterns.
 
-Routes: 138 base wilaya pages, 86 product pages, 280 numbered pages; both languages. Catalogue and wilaya pages contain at most 24 cards; each numbered page is self-canonical. Pagination works without JavaScript. Static GET queries require JavaScript for filtering.
+Routes: 138 base wilaya pages, 144 product pages and 420 numbered pages across both languages. Page size is 24; plain links and pagination work without JavaScript. Query filtering requires JavaScript on the static deployment.
 
-Icons: 29 fetched, 14 monograms (67.44%). The 70% target is missed. Failed attempts were mostly HTTP 404 (39), then under-32px images (5), one entry timeout and one image above the decode pixel cap. [ICONS.md](ICONS.md) records every remaining host and attempt status. ICO decoding is tested; 16px defaults stay rejected. Frozen visual-fixture icon metadata and assets are preserved separately from production data.
+Icons: 50 fetched; 22 monograms (69.44%). The 85% expectation is not met; it is not one of E1–E5. Every failure is in [ICONS.md](ICONS.md). No remote assets are requested by visitors.
 
-Search: 60 lazy posting shards plus a shared vocabulary/manifest; 49171 bytes raw and 18932 bytes gzip across all files. No posting shard is precached. Exact, prefix, one-edit fuzzy and substring discovery use the same normalization as the tests. Multi-token queries intersect results. BaridiMob and Poste are absent from the candidate snapshot; their specified examples are isolated unit fixtures, not published products.
+Search: 62 lazy shards; 55326 bytes raw / 21520 bytes gzip total. Postings are fetched on demand.
 
-## Visual gates
+## Gates A/B/C
 
 | Screen | Desktop % | Tablet % | Mobile % |
 |---|---:|---:|---:|
 | home | 0.0274 | 0.0410 | 0.0000 |
 | wilaya | 0.0113 | 0.0184 | 0.0368 |
 | all-apps | 0.0195 | 0.0356 | 0.0395 |
-| app-sheet | 0.0274 | 0.0410 | 0.0000 |
+| app-sheet | 0.0328 | 0.0473 | 0.0186 |
 | empty-state | 0.0000 | 0.0000 | 0.0000 |
 | 404 | 0.0000 | 0.0000 | 0.0000 |
 
-Gate B/C mismatches: 0 fixture; 0 production. Maximum fixture geometry deviation: 0px. The 36 frozen fixture screenshots measure shared components against unchanged baseline-v2, with limits 1% desktop, 1.75% tablet, 2.5% mobile. Gate C allows 2px; the production contract compares styles while fixture geometry is checked against the freeze. Changing catalogue content is not a comparison to the former seed records.
+36 frozen screenshots; baseline-v2 is unchanged. Limits: 1% desktop, 1.75% tablet, 2.5% mobile. Style mismatches: 0 fixture, 0 production. Maximum fixture geometry deviation: 0px (2px limit). These compare identical fixture content and production styles, not old copy against new copy.
 
 ## Lighthouse mobile
 
 | Route | Performance | Accessibility | Best practices | SEO | LCP ms |
 |---|---:|---:|---:|---:|---:|
-| / | 99 | 100 | 100 | 100 | 1935 |
-| /apps/page/2/ | 100 | 100 | 100 | 100 | 1882 |
-| /wilaya/31/ | 100 | 100 | 100 | 100 | 1881 |
-| /app/alumni-univ-setif-dz/ | 99 | 100 | 100 | 100 | 1881 |
-| /fr/ | 99 | 100 | 100 | 100 | 1879 |
-| /fr/apps/page/2/ | 100 | 100 | 100 | 100 | 1507 |
-| /fr/wilaya/31/ | 99 | 100 | 100 | 100 | 1882 |
-| /fr/app/alumni-univ-setif-dz/ | 100 | 100 | 100 | 100 | 1505 |
+| / | 99 | 100 | 100 | 100 | 2101 |
+| /apps/page/2/ | 100 | 100 | 96 | 100 | 1881 |
+| /wilaya/31/ | 99 | 100 | 96 | 100 | 1965 |
+| /app/baridimob/ | 99 | 100 | 100 | 100 | 1955 |
+| /fr/ | 99 | 100 | 100 | 100 | 1803 |
+| /fr/apps/page/2/ | 100 | 100 | 96 | 100 | 1584 |
+| /fr/wilaya/31/ | 99 | 100 | 100 | 100 | 1881 |
+| /fr/app/baridimob/ | 100 | 100 | 100 | 100 | 1655 |
 
-Primary thresholds: 90/100/95/95. Local and hosted runs use Chromium with --disable-gpu, as in ADR 043; these measurements do not establish physical mobile GPU behavior. Configurations and resource lists are retained in verification/v4.1/lighthouse.json.
+Unchanged primary thresholds: 90/100/95/95. The harsh simulated-3G profile is also retained in lighthouse.json. Chromium uses --disable-gpu consistently with the frozen gate configuration; this does not measure physical mobile GPU behavior.
 
-ar: 102.30 KiB total JavaScript gzip; 36.78 KiB before LCP. Budgets include inline scripts: 150/60 KiB.
-fr: 102.30 KiB total JavaScript gzip; 36.78 KiB before LCP. Budgets include inline scripts: 150/60 KiB.
+ar: 101.95 KiB total gzip JS; 36.43 KiB before LCP (150/60 KiB budgets, inline scripts included).
+fr: 101.95 KiB total gzip JS; 36.43 KiB before LCP (150/60 KiB budgets, inline scripts included).
 
-PWA: 32 precached assets, 556526 bytes. Product icons and search postings cache on demand. The browser tests cover installed offline catalogue, a visited wilaya/product and an unvisited-page fallback. A first-ever visit without a network connection is unsupported.
+PWA: 32 precached assets, 559762 bytes. Both languages pass installed offline catalogue, visited wilaya/product and unvisited-page fallback tests. A first-ever visit without a network connection cannot install a service worker and is unsupported.
 
-Keyboard walkthrough: the 69-wilaya text list and map arrows, search result navigation, sheet focus trap, Escape close and focus restoration, browser-back restoration, and plain-link pagination are covered in Chromium.
+Keyboard: map arrows and the 69-wilaya text list, result navigation, sheet focus trap/Escape/focus restoration, back navigation, and numbered pagination are covered by Chromium tests.
 
-## Release and remaining limits
+Hosted CI: https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50538534617; source 86628fb40a019460b63e69c8fc0da9deefb43a81. Both quality and visual jobs must pass. Only documentation may differ from that source.
 
-Hosted CI: https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50436202853, source 72e8ea9268795a434190550aa90658a6e9c148ec. The report checks both quality and visual jobs and that only documentation/report generation differs from that source.
+Unverified: authenticated product behavior, prices, Arabic interface completeness and the owner-supplied geographic coverage were not independently tested. Failed DNS/TLS/HTTP observations stay unknown, not broken. Editorial summaries use the seed identity plus opened official pages, not crawler promotion.
 
-No Cloudflare deployment or live-site verification is claimed: Wrangler reported unauthenticated on 2026-12-19. See [DEPLOY.md](DEPLOY.md) for Pages setup steps.
-
-Citizen risks: an opened public page can later become unavailable; geographic coverage is unverified; public entry pages do not establish authenticated features, cost or interface language.
+No Cloudflare deployment or live-site test is implied by these local and GitHub checks. Citizen risks: unavailable official endpoints; seed coverage may not match current operations; a public listing does not establish authenticated functionality.

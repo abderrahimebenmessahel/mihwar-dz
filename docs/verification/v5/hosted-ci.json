@@ -1,0 +1,297 @@
+{
+  "conclusion": "success",
+  "createdAt": "2026-12-19T20:54:27Z",
+  "databaseId": 50538534617,
+  "headSha": "86628fb40a019460b63e69c8fc0da9deefb43a81",
+  "jobs": [
+    {
+      "completedAt": "2026-12-19T21:04:54Z",
+      "conclusion": "success",
+      "databaseId": 155940889293,
+      "name": "visual",
+      "startedAt": "2026-12-19T20:54:39Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-19T20:54:41Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-19T20:54:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:54:50Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-12-19T20:54:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:55:01Z",
+          "conclusion": "success",
+          "name": "Run pnpm/action-setup@v4",
+          "number": 3,
+          "startedAt": "2026-12-19T20:54:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:55:19Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v4",
+          "number": 4,
+          "startedAt": "2026-12-19T20:55:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:55:32Z",
+          "conclusion": "success",
+          "name": "Run pnpm install --frozen-lockfile",
+          "number": 5,
+          "startedAt": "2026-12-19T20:55:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:59:05Z",
+          "conclusion": "success",
+          "name": "Run pnpm exec playwright install --with-deps chromium",
+          "number": 6,
+          "startedAt": "2026-12-19T20:55:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:00:20Z",
+          "conclusion": "success",
+          "name": "Run pnpm build",
+          "number": 7,
+          "startedAt": "2026-12-19T20:59:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:01:46Z",
+          "conclusion": "success",
+          "name": "Run pnpm visual:diff --no-build",
+          "number": 8,
+          "startedAt": "2026-12-19T21:00:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:02:47Z",
+          "conclusion": "success",
+          "name": "Run pnpm visual:contract",
+          "number": 9,
+          "startedAt": "2026-12-19T21:01:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:47Z",
+          "conclusion": "success",
+          "name": "Run pnpm visual:contract --production",
+          "number": 10,
+          "startedAt": "2026-12-19T21:02:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:48Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 11,
+          "startedAt": "2026-12-19T21:04:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:50Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 12,
+          "startedAt": "2026-12-19T21:04:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:50Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v4",
+          "number": 22,
+          "startedAt": "2026-12-19T21:04:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:50Z",
+          "conclusion": "success",
+          "name": "Post Run pnpm/action-setup@v4",
+          "number": 23,
+          "startedAt": "2026-12-19T21:04:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:53Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 24,
+          "startedAt": "2026-12-19T21:04:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T21:04:53Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 25,
+          "startedAt": "2026-12-19T21:04:53Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50538534617/job/155940889293"
+    },
+    {
+      "completedAt": "2026-12-19T20:58:41Z",
+      "conclusion": "success",
+      "databaseId": 155940889591,
+      "name": "quality",
+      "startedAt": "2026-12-19T20:54:44Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-19T20:54:46Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-19T20:54:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:54:50Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-12-19T20:54:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:54:58Z",
+          "conclusion": "success",
+          "name": "Run pnpm/action-setup@v4",
+          "number": 3,
+          "startedAt": "2026-12-19T20:54:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:55:03Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v4",
+          "number": 4,
+          "startedAt": "2026-12-19T20:54:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:55:05Z",
+          "conclusion": "success",
+          "name": "Run pnpm install --frozen-lockfile",
+          "number": 5,
+          "startedAt": "2026-12-19T20:55:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:55:25Z",
+          "conclusion": "success",
+          "name": "Run pnpm exec playwright install --with-deps chromium",
+          "number": 6,
+          "startedAt": "2026-12-19T20:55:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:57:00Z",
+          "conclusion": "success",
+          "name": "Run pnpm check",
+          "number": 7,
+          "startedAt": "2026-12-19T20:55:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:57:00Z",
+          "conclusion": "success",
+          "name": "Run pnpm check:curation",
+          "number": 8,
+          "startedAt": "2026-12-19T20:57:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:57:02Z",
+          "conclusion": "success",
+          "name": "Run node scripts/check-pages-404.mjs",
+          "number": 9,
+          "startedAt": "2026-12-19T20:57:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:57:12Z",
+          "conclusion": "success",
+          "name": "Run node scripts/measure-browser.mjs",
+          "number": 10,
+          "startedAt": "2026-12-19T20:57:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:36Z",
+          "conclusion": "success",
+          "name": "Run pnpm lighthouse --default-only --slug=baridimob",
+          "number": 11,
+          "startedAt": "2026-12-19T20:57:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:37Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 12,
+          "startedAt": "2026-12-19T20:58:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:38Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 13,
+          "startedAt": "2026-12-19T20:58:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:38Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v4",
+          "number": 24,
+          "startedAt": "2026-12-19T20:58:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:39Z",
+          "conclusion": "success",
+          "name": "Post Run pnpm/action-setup@v4",
+          "number": 25,
+          "startedAt": "2026-12-19T20:58:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 26,
+          "startedAt": "2026-12-19T20:58:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-19T20:58:39Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 27,
+          "startedAt": "2026-12-19T20:58:39Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50538534617/job/155940889591"
+    }
+  ],
+  "status": "completed",
+  "updatedAt": "2026-12-19T21:04:54Z",
+  "url": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50538534617"
+}

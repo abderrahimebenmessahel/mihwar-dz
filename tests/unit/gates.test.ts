@@ -4,7 +4,15 @@ import {violations} from '../../scripts/check-allowlist.mjs';
 import {classifyCheck,checkUrl} from '../../scripts/check-links.mjs';
 import {validate} from '../../scripts/validate-content.mjs';
 import {APPS} from '../../src/data/apps';
+import {channelSamples} from '../../scripts/visual-contract.mjs';
+import type {Channel} from '../../src/types/mihwar';
 describe('publication boundaries',()=>{
+  it('keeps secondary-only iOS channels in the production style contract',()=>{
+    const sample=channelSamples(APPS,'ios');
+    expect(sample.primary).toBeUndefined();
+    expect(sample.secondary?.channels.some((channel:Channel)=>channel.kind==='ios'&&!channel.primary)).toBe(true);
+    expect(channelSamples(APPS,'android').primary).toBeDefined();
+  });
   it('rejects host tricks and unlisted subdomains',()=>{
     for(const url of ['https://cnas.dz.evil.test','https://evil.test@cnas.dz','https://account.cnas.dz','http://cnas.dz'])expect(allowed(url,'service')).toBe(false);
     expect(allowed('https://www.cnas.dz/','service')).toBe(true);
@@ -17,9 +25,9 @@ describe('publication boundaries',()=>{
     expect(violations('<a data-link-tier="evidence" href="https://aps.dz">Source</a>',tiers,origin)).toHaveLength(1);
     expect(violations('<footer data-link-context="attribution"><a data-link-tier="attribution" href="https://openstreetmap.org/copyright">OSM</a></footer>',tiers,origin)).toEqual([]);
   });
-  it('requires recorded discovery and successful GET evidence',()=>{
-    expect(APPS.length).toBeGreaterThan(0);
-    expect(APPS.every(app=>app.platformKey&&app.evidenceUrl&&app.evidenceSha256&&app.whoAr&&app.whoFr&&app.howToStartAr&&app.howToStartFr)).toBe(true);
+  it('requires seed identity, opened-page receipts and bilingual editorial',()=>{
+    expect(APPS.length).toBe(72);
+    expect(APPS.every(app=>app.editorialBasis==='seed-owner'&&app.whoAr&&app.whoFr&&app.howToStartAr&&app.howToStartFr)).toBe(true);
     expect(APPS.every(app=>app.channels.filter(channel=>channel.primary).length===1)).toBe(true);
     expect(()=>validate(APPS)).not.toThrow();expect(()=>validate([{...APPS[0],channels:[{kind:'web',primary:true,url:'https://cnas.dz/invented'}]}])).toThrow();
     expect(()=>validate([{...APPS[0],lastChecked:'2099-01-01'}])).toThrow();

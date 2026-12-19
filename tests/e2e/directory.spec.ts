@@ -42,8 +42,9 @@ for(const [lang,prefix] of [['ar',''],['fr','/fr']]) {
      await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,24));
     const firstResult=page.locator('[data-results] a[data-app]').first(),firstId=await firstResult.getAttribute('data-app'),firstApp=apps.find(app=>app.id===firstId);
     expect(firstApp).toBeTruthy();
-    await firstResult.click();await expect(page).toHaveURL(new RegExp(`/app/${firstId}/`));
-    await expect(page.locator('a[data-link-tier="service"]')).toHaveAttribute('href',firstApp!.channels.find(channel=>channel.primary)!.url);
+     await firstResult.click();await expect(page).toHaveURL(new RegExp(`/app/${firstId}/`));
+     const firstChannel=firstApp!.channels.find(channel=>channel.primary);expect(firstChannel?.kind).not.toBe('ussd');
+      await expect(page.locator(`a[data-link-tier="service"][data-channel="${firstChannel!.kind}"]`)).toHaveAttribute('href',(firstChannel as {url:string}).url);
     await page.goto(`http://127.0.0.1:4325${prefix}/apps/?q=CNAS`);
      await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,24));
     const notice=page.locator('noscript p');

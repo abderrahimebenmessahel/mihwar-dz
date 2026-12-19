@@ -1,7 +1,6 @@
 import { useDesignContent } from './DesignContent';
 import {
   formatArabicSupport,
-  formatOwner,
 } from '../data/i18n';
 import type { App, Lang } from '../types/mihwar';
 import { ArrowDirectionalIcon } from './Icons';
@@ -22,7 +21,7 @@ export function AppCard({
   lang = 'ar',
   index = 0,
 }: AppCardProps) {
-  const {categories:CATEGORIES,formatCost,fixture}=useDesignContent();
+  const {categories:CATEGORIES,formatCost,formatOwner,fixture}=useDesignContent();
   const productHref=fixture?`?app=${app.id}`:`${lang==='fr'?'/fr':''}/app/${app.id}/`;
   const name = lang === 'fr' ? app.nameFr : app.nameAr;
   const splitParts = app.nameAr.split('—');

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {parse as parseYaml} from 'yaml';
-import {tokenizeSearch} from '../src/lib/search-core.mjs';
+import {tokenizeSearch,productSearchFields} from '../src/lib/search-core.mjs';
 
 const apps=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
 const wilayas=parseYaml(fs.readFileSync('data/wilayas.yaml','utf8'));
@@ -30,16 +30,7 @@ for(const wilaya of wilayas){
 for(const app of apps){
   const docIndex=documentIndex.get(app.id);
   const category=categories[app.category]??{ar:app.category,fr:app.category};
-  const fields={
-    name:[app.nameAr,app.nameFr],
-    tagline:[app.taglineAr,app.taglineFr],
-    category:[app.category,category.ar,category.fr],
-    description:[app.descriptionAr,app.descriptionFr],
-  };
-  const baridi=/baridi|baridimob/i.test(`${app.id} ${app.nameFr} ${app.nameAr}`)||/baridi/i.test(app.channels?.[0]?.url??'');
-  const cnas=/\bcnas\b/i.test(`${app.id} ${app.nameFr} ${app.nameAr}`)||/cnas/i.test(app.channels?.[0]?.url??'');
-  if(baridi)fields.name.push('بريد','بريدي','barid');
-  if(cnas)fields.name.push('سيانس');
+  const fields=productSearchFields(app,category);
   for(const [field,values] of Object.entries(fields))for(const token of new Set(values.flatMap(tokenizeSearch))){
     addPosting(token,docIndex,field);indexedTokens.add(token);
   }

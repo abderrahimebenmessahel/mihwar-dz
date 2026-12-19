@@ -1,0 +1,3427 @@
+{
+  "checkedAt": "2026-12-19T19:30:53.536Z",
+  "seedRows": 72,
+  "appOnlyFailures": [],
+  "nonAppFailures": [
+    {
+      "kind": "android",
+      "term": "Idjraati",
+      "expectedTitle": "Idjraati",
+      "queryUrl": "https://play.google.com/store/search?q=Idjraati&c=apps&hl=fr&gl=dz",
+      "reason": "exact-title-not-found",
+      "id": "idjraati",
+      "appOnly": false
+    },
+    {
+      "kind": "android",
+      "term": "Agence nationale de l'emploi",
+      "expectedTitle": "Agence nationale de l'emploi",
+      "queryUrl": "https://play.google.com/store/search?q=Agence%20nationale%20de%20l'emploi&c=apps&hl=fr&gl=dz",
+      "reason": "exact-title-not-found",
+      "id": "anem",
+      "appOnly": false
+    },
+    {
+      "kind": "ios",
+      "term": "El Hanaa",
+      "expectedTitle": "El Hanaa",
+      "queryUrl": "https://itunes.apple.com/search?term=El%20Hanaa&country=dz&entity=software&limit=5",
+      "reason": "exact-title-not-found",
+      "id": "elhanaa",
+      "appOnly": false
+    },
+    {
+      "kind": "ios",
+      "term": "CASNOS",
+      "expectedTitle": "CASNOS",
+      "queryUrl": "https://itunes.apple.com/search?term=CASNOS&country=dz&entity=software&limit=5",
+      "reason": "exact-title-not-found",
+      "id": "casnos",
+      "appOnly": false
+    }
+  ],
+  "resolved": {
+    "dzds": {
+      "id": "dzds",
+      "signature": "{\"seed\":{\"id\":\"dzds\",\"nameAr\":\"بوابة الجزائر للخدمات الرقمية\",\"nameFr\":\"Dzair Digital Services\",\"url\":\"https://dzds.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://dzds.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://dzds.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
+          "identifier": "com.linewell.citizen.aljly",
+          "source": "known-identifier"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "bawabatic": {
+      "id": "bawabatic",
+      "signature": "{\"seed\":{\"id\":\"bawabatic\",\"nameAr\":\"بوابتك — دليل الخدمات العمومية\",\"nameFr\":\"Bawabeti — portail des services publics\",\"url\":\"https://bawabatic.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://bawabatic.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://bawabatic.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "interieur-services": {
+      "id": "interieur-services",
+      "signature": "{\"seed\":{\"id\":\"interieur-services\",\"nameAr\":\"خدمات وزارة الداخلية\",\"nameFr\":\"Services du ministère de l'Intérieur\",\"url\":\"https://services.interieur.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://services.interieur.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://services.interieur.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "idjraati": {
+      "id": "idjraati",
+      "signature": "{\"seed\":{\"id\":\"idjraati\",\"nameAr\":\"إجراءاتي\",\"nameFr\":\"Idjraati\",\"url\":\"https://www.interieur.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"android\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://www.interieur.gov.dz",
+      "channels": [],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Idjraati",
+          "expectedTitle": "Idjraati",
+          "queryUrl": "https://play.google.com/store/search?q=Idjraati&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "حرفتي - Harfti",
+              "url": "https://play.google.com/store/apps/details?id=com.harfti.dz"
+            },
+            {
+              "title": "FormulaireDz",
+              "url": "https://play.google.com/store/apps/details?id=com.appdesign.formulairedz"
+            },
+            {
+              "title": "IDIA",
+              "url": "https://play.google.com/store/apps/details?id=com.solutarisllc.Idia2"
+            },
+            {
+              "title": "MAHATATI",
+              "url": "https://play.google.com/store/apps/details?id=com.sogral.mobile"
+            },
+            {
+              "title": "MY IDOOM",
+              "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+            },
+            {
+              "title": "Air Algérie",
+              "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah"
+            },
+            {
+              "title": "AdalaTic",
+              "url": "https://play.google.com/store/apps/details?id=dz.mjustice.e_service"
+            },
+            {
+              "title": "E-TAWJIHI - Orientation Maroc",
+              "url": "https://play.google.com/store/apps/details?id=com.educalogy.etawjihi"
+            },
+            {
+              "title": "Mahkamaty: Suivi Dossiers",
+              "url": "https://play.google.com/store/apps/details?id=com.mahkamaty.mahkamaty_tracker"
+            },
+            {
+              "title": "DZaïr Digital Services",
+              "url": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly"
+            },
+            {
+              "title": "ECCP - Algérie Poste",
+              "url": "https://play.google.com/store/apps/details?id=dz.poste.eccp"
+            },
+            {
+              "title": "EsSiraj (Siraj): Islam, Coran",
+              "url": "https://play.google.com/store/apps/details?id=com.essiraj.quran"
+            },
+            {
+              "title": "iRahati",
+              "url": "https://play.google.com/store/apps/details?id=com.irahaservices.irahati"
+            },
+            {
+              "title": "eRetraite",
+              "url": "https://play.google.com/store/apps/details?id=com.mes.eretraite"
+            },
+            {
+              "title": "Certilia",
+              "url": "https://play.google.com/store/apps/details?id=com.certilia.mobile"
+            },
+            {
+              "title": "Wraqi",
+              "url": "https://play.google.com/store/apps/details?id=net.algo.wraqi"
+            },
+            {
+              "title": "IDTrust",
+              "url": "https://play.google.com/store/apps/details?id=org.thg.idtrust"
+            },
+            {
+              "title": "الهوية الرقمية",
+              "url": "https://play.google.com/store/apps/details?id=gov.mcit.Egypass"
+            },
+            {
+              "title": "IATI - Travel insurance",
+              "url": "https://play.google.com/store/apps/details?id=com.iatiseguros.iati"
+            },
+            {
+              "title": "My Device ID by Airbridge",
+              "url": "https://play.google.com/store/apps/details?id=co.ab180.mydeviceid"
+            },
+            {
+              "title": "Ija",
+              "url": "https://play.google.com/store/apps/details?id=com.ija.android"
+            },
+            {
+              "title": "Kharja",
+              "url": "https://play.google.com/store/apps/details?id=com.kharja.kharja"
+            },
+            {
+              "title": "L'AFFAIRE",
+              "url": "https://play.google.com/store/apps/details?id=com.laffaire.laffaire"
+            },
+            {
+              "title": "Dari – Immobilier Algérie",
+              "url": "https://play.google.com/store/apps/details?id=app.dari.immo"
+            },
+            {
+              "title": "IDA",
+              "url": "https://play.google.com/store/apps/details?id=com.technoraft.ida"
+            },
+            {
+              "title": "عطري هشام شاهين-etry",
+              "url": "https://play.google.com/store/apps/details?id=com.nawah.customer.nawah_customer"
+            },
+            {
+              "title": "Ithra",
+              "url": "https://play.google.com/store/apps/details?id=com.aramco.ithraapp"
+            },
+            {
+              "title": "TFAG — Covoiturage",
+              "url": "https://play.google.com/store/apps/details?id=mr.tfagapp.tfag"
+            },
+            {
+              "title": "Algiers Airport",
+              "url": "https://play.google.com/store/apps/details?id=com.belkacem.HouariBoumedieneAirport"
+            }
+          ],
+          "match": null
+        }
+      ],
+      "failures": [
+        {
+          "kind": "android",
+          "term": "Idjraati",
+          "expectedTitle": "Idjraati",
+          "queryUrl": "https://play.google.com/store/search?q=Idjraati&c=apps&hl=fr&gl=dz",
+          "reason": "exact-title-not-found"
+        }
+      ]
+    },
+    "joradp": {
+      "id": "joradp",
+      "signature": "{\"seed\":{\"id\":\"joradp\",\"nameAr\":\"الجريدة الرسمية\",\"nameFr\":\"Journal officiel\",\"url\":\"https://www.joradp.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://www.joradp.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.joradp.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "ons": {
+      "id": "ons",
+      "signature": "{\"seed\":{\"id\":\"ons\",\"nameAr\":\"الديوان الوطني للإحصائيات\",\"nameFr\":\"Office national des statistiques\",\"url\":\"https://www.ons.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://www.ons.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.ons.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "cerist": {
+      "id": "cerist",
+      "signature": "{\"seed\":{\"id\":\"cerist\",\"nameAr\":\"مركز البحث العلمي والتقني\",\"nameFr\":\"CERIST\",\"url\":\"https://www.cerist.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://www.cerist.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.cerist.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "nicdz": {
+      "id": "nicdz",
+      "signature": "{\"seed\":{\"id\":\"nicdz\",\"nameAr\":\"تسجيل نطاقات .dz\",\"nameFr\":\"NIC.DZ\",\"url\":\"https://www.nic.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://www.nic.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.nic.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "sba-services": {
+      "id": "sba-services",
+      "signature": "{\"seed\":{\"id\":\"sba-services\",\"nameAr\":\"بوابة الخدمات الإلكترونية — سيدي بلعباس\",\"nameFr\":\"Services électroniques — Sidi Bel Abbès\",\"url\":\"https://services.wilaya-sidibelabbes.dz\",\"owner\":\"gov\",\"scope\":\"22\",\"platforms\":[\"web\"],\"category\":\"documents\"},\"plan\":{}}",
+      "entryUrl": "https://services.wilaya-sidibelabbes.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://services.wilaya-sidibelabbes.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "jibayatic": {
+      "id": "jibayatic",
+      "signature": "{\"seed\":{\"id\":\"jibayatic\",\"nameAr\":\"جبايتيك — التصريح والدفع الضريبي\",\"nameFr\":\"Jibaya'tic — déclaration et paiement en ligne\",\"url\":\"https://jibayatic.mf.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://jibayatic.mf.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://jibayatic.mf.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "nifenligne": {
+      "id": "nifenligne",
+      "signature": "{\"seed\":{\"id\":\"nifenligne\",\"nameAr\":\"التعريف الجبائي الإلكتروني\",\"nameFr\":\"NIF en ligne\",\"url\":\"https://nifenligne.mf.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://nifenligne.mf.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://nifenligne.mf.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "moussahamatic": {
+      "id": "moussahamatic",
+      "signature": "{\"seed\":{\"id\":\"moussahamatic\",\"nameAr\":\"مساهمتيك\",\"nameFr\":\"Moussahama'tic\",\"url\":\"https://moussahamatic.mfdgi.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://moussahamatic.mfdgi.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://moussahamatic.mfdgi.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "dgi": {
+      "id": "dgi",
+      "signature": "{\"seed\":{\"id\":\"dgi\",\"nameAr\":\"المديرية العامة للضرائب\",\"nameFr\":\"Direction générale des impôts\",\"url\":\"https://mfdgi.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://mfdgi.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://mfdgi.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "baridimob": {
+      "id": "baridimob",
+      "signature": "{\"seed\":{\"id\":\"baridimob\",\"nameAr\":\"بريدي موب / بريدي ويب\",\"nameFr\":\"BaridiMob / BaridiWeb\",\"url\":\"https://www.poste.dz/services/professional/baridimobweb\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://www.poste.dz/services/professional/baridimobweb",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.poste.dz/services/professional/baridimobweb",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+          "identifier": "ru.bpc.mobilebank.bpc",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/id1481839638",
+          "identifier": "id1481839638",
+          "source": "known-identifier"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "edahabia": {
+      "id": "edahabia",
+      "signature": "{\"seed\":{\"id\":\"edahabia\",\"nameAr\":\"بطاقة الذهبية\",\"nameFr\":\"Carte Edahabia\",\"url\":\"https://edcarte.poste.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://edcarte.poste.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://edcarte.poste.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "algerie-poste": {
+      "id": "algerie-poste",
+      "signature": "{\"seed\":{\"id\":\"algerie-poste\",\"nameAr\":\"بريد الجزائر\",\"nameFr\":\"Algérie Poste\",\"url\":\"https://www.poste.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://www.poste.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.poste.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "wimpay": {
+      "id": "wimpay",
+      "signature": "{\"seed\":{\"id\":\"wimpay\",\"nameAr\":\"وين باي\",\"nameFr\":\"WIMPAY BNA\",\"url\":\"https://www.bna.dz/fr/particulier-wimpay-bna/\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"android\",\"ios\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://www.bna.dz/fr/particulier-wimpay-bna/",
+      "channels": [
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.customer",
+          "identifier": "com.beyn.bna.wimpay.customer",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/id1543884517",
+          "identifier": "id1543884517",
+          "source": "known-identifier"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "bdl": {
+      "id": "bdl",
+      "signature": "{\"seed\":{\"id\":\"bdl\",\"nameAr\":\"بنك التنمية المحلية\",\"nameFr\":\"Banque de Développement Local\",\"url\":\"https://www.bdl.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"money\"},\"plan\":{\"ios\":{\"title\":\"DIGIT BDL\",\"basis\":\"Amendment 8 verified product title; official BDL page links to id1489442916\"}}}",
+      "entryUrl": "https://www.bdl.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.bdl.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbdl",
+          "identifier": "com.aebs.p2bbdl",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4",
+          "title": "DIGIT BDL",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=DIGIT%20BDL&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "DIGIT BDL",
+          "expectedTitle": "DIGIT BDL",
+          "queryUrl": "https://itunes.apple.com/search?term=DIGIT%20BDL&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "DIGIT BDL",
+              "url": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4"
+            },
+            {
+              "title": "WIMPAY BDL",
+              "url": "https://apps.apple.com/dz/app/wimpay-bdl/id6741159726?uo=4"
+            },
+            {
+              "title": "WIMPAY BDL caissier",
+              "url": "https://apps.apple.com/dz/app/wimpay-bdl-caissier/id6741802415?uo=4"
+            },
+            {
+              "title": "Resonance of the Ocean",
+              "url": "https://apps.apple.com/dz/app/resonance-of-the-ocean/id6444022834?uo=4"
+            },
+            {
+              "title": "Spin The Wheel Spinner Picker",
+              "url": "https://apps.apple.com/dz/app/spin-the-wheel-spinner-picker/id1510779211?uo=4"
+            }
+          ],
+          "match": {
+            "title": "DIGIT BDL",
+            "url": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "cpa": {
+      "id": "cpa",
+      "signature": "{\"seed\":{\"id\":\"cpa\",\"nameAr\":\"القرض الشعبي الجزائري\",\"nameFr\":\"Crédit Populaire d'Algérie\",\"url\":\"https://www.cpa.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"money\"},\"plan\":{}}",
+      "entryUrl": "https://www.cpa.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.cpa.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "sidjilcom": {
+      "id": "sidjilcom",
+      "signature": "{\"seed\":{\"id\":\"sidjilcom\",\"nameAr\":\"السجل التجاري الإلكتروني\",\"nameFr\":\"Sidjilcom — CNRC\",\"url\":\"https://sidjilcom.cnrc.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"work\"},\"plan\":{}}",
+      "entryUrl": "https://sidjilcom.cnrc.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://sidjilcom.cnrc.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "anem": {
+      "id": "anem",
+      "signature": "{\"seed\":{\"id\":\"anem\",\"nameAr\":\"الوكالة الوطنية للتشغيل\",\"nameFr\":\"Agence nationale de l'emploi\",\"url\":\"https://www.anem.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\"],\"category\":\"work\"},\"plan\":{}}",
+      "entryUrl": "https://www.anem.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.anem.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Agence nationale de l'emploi",
+          "expectedTitle": "Agence nationale de l'emploi",
+          "queryUrl": "https://play.google.com/store/search?q=Agence%20nationale%20de%20l'emploi&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "SFN Emploi - Offres Algérie",
+              "url": "https://play.google.com/store/apps/details?id=com.sfnemploiappli"
+            },
+            {
+              "title": "Emploitic",
+              "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs"
+            },
+            {
+              "title": "Offres d'emploi - Travail",
+              "url": "https://play.google.com/store/apps/details?id=com.careerjet.android"
+            },
+            {
+              "title": "LinkedIn: Emplois & Connexions",
+              "url": "https://play.google.com/store/apps/details?id=com.linkedin.android"
+            },
+            {
+              "title": "Canva: Montage Vidéo et Photo",
+              "url": "https://play.google.com/store/apps/details?id=com.canva.editor"
+            },
+            {
+              "title": "Toca Boca World",
+              "url": "https://play.google.com/store/apps/details?id=com.tocaboca.tocalifeworld"
+            },
+            {
+              "title": "Reddit : forum & réseau social",
+              "url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage"
+            },
+            {
+              "title": "Mon Espace France Travail",
+              "url": "https://play.google.com/store/apps/details?id=com.poleemploi.poleemploietmoi"
+            },
+            {
+              "title": "Parcours Emploi France Travail",
+              "url": "https://play.google.com/store/apps/details?id=com.poleemploi.pemobile"
+            },
+            {
+              "title": "Yoga | Down Dog",
+              "url": "https://play.google.com/store/apps/details?id=com.downdogapp"
+            },
+            {
+              "title": "L'AFFAIRE",
+              "url": "https://play.google.com/store/apps/details?id=com.laffaire.laffaire"
+            },
+            {
+              "title": "Freelancer: Hire & Find Jobs",
+              "url": "https://play.google.com/store/apps/details?id=com.freelancer.android.messenger"
+            },
+            {
+              "title": "Emploi Public",
+              "url": "https://play.google.com/store/apps/details?id=ma.emploispublic.mobile"
+            },
+            {
+              "title": "Khedamni - خدمني",
+              "url": "https://play.google.com/store/apps/details?id=dz.createch.khedamni"
+            },
+            {
+              "title": "Ma Formation - France Travail",
+              "url": "https://play.google.com/store/apps/details?id=com.poleemploi.formation"
+            },
+            {
+              "title": "Castle Busters",
+              "url": "https://play.google.com/store/apps/details?id=com.epicoro.castleclashers"
+            },
+            {
+              "title": "Agence Emploi Jeunes",
+              "url": "https://play.google.com/store/apps/details?id=ci.agenceemploijeune.myspace"
+            },
+            {
+              "title": "USAJobs - Federal Job Tracker",
+              "url": "https://play.google.com/store/apps/details?id=com.restart.usajobs"
+            },
+            {
+              "title": "OceanCrew - Maritime Jobs",
+              "url": "https://play.google.com/store/apps/details?id=com.oceancrew.org"
+            },
+            {
+              "title": "MY IDOOM",
+              "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+            },
+            {
+              "title": "LinkedIn Sales Navigator",
+              "url": "https://play.google.com/store/apps/details?id=com.linkedin.android.salesnavigator"
+            },
+            {
+              "title": "Apec : offres d’emploi cadres",
+              "url": "https://play.google.com/store/apps/details?id=com.apec.jobboard"
+            },
+            {
+              "title": "Canada Job Centre : Emplois",
+              "url": "https://play.google.com/store/apps/details?id=canada.job.centre"
+            },
+            {
+              "title": "GulfTalent - Job Search App",
+              "url": "https://play.google.com/store/apps/details?id=com.gulftalent.android.mobile"
+            },
+            {
+              "title": "Glassdoor | Emplois & salaires",
+              "url": "https://play.google.com/store/apps/details?id=com.glassdoor.app"
+            },
+            {
+              "title": "Calendrier Des Quarts",
+              "url": "https://play.google.com/store/apps/details?id=com.lrhsoft.shiftercalendar"
+            },
+            {
+              "title": "Jobseeker",
+              "url": "https://play.google.com/store/apps/details?id=com.jobseeker.twa"
+            },
+            {
+              "title": "Air Algérie",
+              "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah"
+            },
+            {
+              "title": "Jobbers: Jobbing and Freelance",
+              "url": "https://play.google.com/store/apps/details?id=com.jobbers.jobbersma"
+            },
+            {
+              "title": "CV Maker - Créateur Resume AI",
+              "url": "https://play.google.com/store/apps/details?id=com.webuildcv.ai.resume.builder.cv.maker"
+            }
+          ],
+          "match": null
+        }
+      ],
+      "failures": [
+        {
+          "kind": "android",
+          "term": "Agence nationale de l'emploi",
+          "expectedTitle": "Agence nationale de l'emploi",
+          "queryUrl": "https://play.google.com/store/search?q=Agence%20nationale%20de%20l'emploi&c=apps&hl=fr&gl=dz",
+          "reason": "exact-title-not-found"
+        }
+      ]
+    },
+    "wassitonline": {
+      "id": "wassitonline",
+      "signature": "{\"seed\":{\"id\":\"wassitonline\",\"nameAr\":\"وسيط أونلاين\",\"nameFr\":\"Wassit Online\",\"url\":\"https://wassitonline.anem.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"work\"},\"plan\":{}}",
+      "entryUrl": "https://wassitonline.anem.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://wassitonline.anem.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "cnac": {
+      "id": "cnac",
+      "signature": "{\"seed\":{\"id\":\"cnac\",\"nameAr\":\"الصندوق الوطني للتأمين على البطالة\",\"nameFr\":\"CNAC\",\"url\":\"https://www.cnac.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"work\"},\"plan\":{}}",
+      "entryUrl": "https://www.cnac.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.cnac.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "emploitic": {
+      "id": "emploitic",
+      "signature": "{\"seed\":{\"id\":\"emploitic\",\"nameAr\":\"إمبلويتيك\",\"nameFr\":\"Emploitic\",\"url\":\"https://www.emploitic.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"work\"},\"plan\":{}}",
+      "entryUrl": "https://www.emploitic.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.emploitic.com",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs",
+          "title": "Emploitic",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=Emploitic&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4",
+          "title": "Emploitic",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Emploitic&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Emploitic",
+          "expectedTitle": "Emploitic",
+          "queryUrl": "https://play.google.com/store/search?q=Emploitic&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "Emploitic",
+              "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs"
+            },
+            {
+              "title": "Apec : offres d’emploi cadres",
+              "url": "https://play.google.com/store/apps/details?id=com.apec.jobboard"
+            },
+            {
+              "title": "Glassdoor | Emplois & salaires",
+              "url": "https://play.google.com/store/apps/details?id=com.glassdoor.app"
+            },
+            {
+              "title": "LinkedIn: Emplois & Connexions",
+              "url": "https://play.google.com/store/apps/details?id=com.linkedin.android"
+            },
+            {
+              "title": "Parcours Emploi France Travail",
+              "url": "https://play.google.com/store/apps/details?id=com.poleemploi.pemobile"
+            },
+            {
+              "title": "Samsic Emploi",
+              "url": "https://play.google.com/store/apps/details?id=com.samsic.appemploi"
+            },
+            {
+              "title": "GulfTalent - Job Search App",
+              "url": "https://play.google.com/store/apps/details?id=com.gulftalent.android.mobile"
+            },
+            {
+              "title": "Mon Espace France Travail",
+              "url": "https://play.google.com/store/apps/details?id=com.poleemploi.poleemploietmoi"
+            },
+            {
+              "title": "Jobseeker",
+              "url": "https://play.google.com/store/apps/details?id=com.jobseeker.twa"
+            },
+            {
+              "title": "JOB TODAY - Offres d’emploi",
+              "url": "https://play.google.com/store/apps/details?id=com.jobtoday.app"
+            },
+            {
+              "title": "Emploi Partner",
+              "url": "https://play.google.com/store/apps/details?id=com.emploipartner.ad"
+            },
+            {
+              "title": "my actual - Offres d’Emploi",
+              "url": "https://play.google.com/store/apps/details?id=eu.groupeactual.app"
+            },
+            {
+              "title": "TeleJob: AI Job Finder",
+              "url": "https://play.google.com/store/apps/details?id=com.a5ct.telejob"
+            },
+            {
+              "title": "Symplicity Jobs and Careers",
+              "url": "https://play.google.com/store/apps/details?id=com.symplicity.csmandroid.es"
+            },
+            {
+              "title": "Staffme : intérim & freelance",
+              "url": "https://play.google.com/store/apps/details?id=com.houseofhr.staffme"
+            },
+            {
+              "title": "Freelancer: Hire & Find Jobs",
+              "url": "https://play.google.com/store/apps/details?id=com.freelancer.android.messenger"
+            },
+            {
+              "title": "Recherche Emploi IA & CV",
+              "url": "https://play.google.com/store/apps/details?id=app.essa.professional.resume.builder.createcv.makercv"
+            },
+            {
+              "title": "myPROMAN - Intérim",
+              "url": "https://play.google.com/store/apps/details?id=fr.taskl.myproman.interim"
+            },
+            {
+              "title": "Jobilys - Emplois/Stages",
+              "url": "https://play.google.com/store/apps/details?id=com.devax.jobilys"
+            },
+            {
+              "title": "LinkedIn Recruiter",
+              "url": "https://play.google.com/store/apps/details?id=com.linkedin.recruiter"
+            }
+          ],
+          "match": {
+            "title": "Emploitic",
+            "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "Emploitic",
+          "expectedTitle": "Emploitic",
+          "queryUrl": "https://itunes.apple.com/search?term=Emploitic&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Emploitic",
+              "url": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4"
+            },
+            {
+              "title": "LinkedIn: Job Search & Career",
+              "url": "https://apps.apple.com/dz/app/linkedin-job-search-career/id288429040?uo=4"
+            },
+            {
+              "title": "Careerjet Job Search",
+              "url": "https://apps.apple.com/dz/app/careerjet-job-search/id1570245630?uo=4"
+            },
+            {
+              "title": "Ouedkniss",
+              "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Emploitic",
+            "url": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "aadl": {
+      "id": "aadl",
+      "signature": "{\"seed\":{\"id\":\"aadl\",\"nameAr\":\"عدل — السكن الترقوي المدعم\",\"nameFr\":\"AADL\",\"url\":\"https://www.aadl.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"housing\"},\"plan\":{}}",
+      "entryUrl": "https://www.aadl.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.aadl.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "sakani": {
+      "id": "sakani",
+      "signature": "{\"seed\":{\"id\":\"sakani\",\"nameAr\":\"سكني\",\"nameFr\":\"Sakani\",\"url\":\"https://sakani.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\"],\"category\":\"housing\"},\"plan\":{}}",
+      "entryUrl": "https://sakani.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://sakani.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
+          "title": "Sakani",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=Sakani&c=apps&hl=fr&gl=dz"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Sakani",
+          "expectedTitle": "Sakani",
+          "queryUrl": "https://play.google.com/store/search?q=Sakani&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "Sakani",
+              "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani"
+            },
+            {
+              "title": "EL HANAA",
+              "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa"
+            },
+            {
+              "title": "Spacetoon Go Anime and Cartoon",
+              "url": "https://play.google.com/store/apps/details?id=com.spacetoon.vod"
+            },
+            {
+              "title": "Dashlane Password Manager",
+              "url": "https://play.google.com/store/apps/details?id=com.dashlane"
+            },
+            {
+              "title": "Worms Zone .io Jeux de Serpent",
+              "url": "https://play.google.com/store/apps/details?id=com.wildspike.wormszone"
+            },
+            {
+              "title": "MY IDOOM",
+              "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+            },
+            {
+              "title": "Lightroom: تعديل الصور والفيد",
+              "url": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile"
+            },
+            {
+              "title": "سكني جو - Sakani jo",
+              "url": "https://play.google.com/store/apps/details?id=com.sakaniJo.sakaniJo"
+            },
+            {
+              "title": "Swiga - سويقة",
+              "url": "https://play.google.com/store/apps/details?id=com.swiga.swiga"
+            },
+            {
+              "title": "Tiny Scanner : PDF Scanner App",
+              "url": "https://play.google.com/store/apps/details?id=com.appxy.tinyscanner"
+            },
+            {
+              "title": "ECCP - Algérie Poste",
+              "url": "https://play.google.com/store/apps/details?id=dz.poste.eccp"
+            },
+            {
+              "title": "Stickman Shinobi: Ninja Fight",
+              "url": "https://play.google.com/store/apps/details?id=com.mana.stickman.warrios.shinobi.fight"
+            },
+            {
+              "title": "MAHATATI",
+              "url": "https://play.google.com/store/apps/details?id=com.sogral.mobile"
+            },
+            {
+              "title": "Sakın Söyleme – Yasaklı kelime",
+              "url": "https://play.google.com/store/apps/details?id=com.tabu.game.tabu_flutter"
+            },
+            {
+              "title": "Banxy",
+              "url": "https://play.google.com/store/apps/details?id=dz.natixis.prod"
+            },
+            {
+              "title": "The Letter - Horror Novel Game",
+              "url": "https://play.google.com/store/apps/details?id=com.yym.theletter"
+            },
+            {
+              "title": "Skello : l'app des équipes",
+              "url": "https://play.google.com/store/apps/details?id=app.skello.skello"
+            },
+            {
+              "title": "Skolengo",
+              "url": "https://play.google.com/store/apps/details?id=com.kosmos.skolengo"
+            },
+            {
+              "title": "Flouci",
+              "url": "https://play.google.com/store/apps/details?id=com.kaoun.flouci"
+            },
+            {
+              "title": "Knife Hit",
+              "url": "https://play.google.com/store/apps/details?id=com.ketchapp.knifehit"
+            }
+          ],
+          "match": {
+            "title": "Sakani",
+            "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "mhuv": {
+      "id": "mhuv",
+      "signature": "{\"seed\":{\"id\":\"mhuv\",\"nameAr\":\"بوابة وزارة السكن\",\"nameFr\":\"Portail du ministère de l'Habitat\",\"url\":\"https://plateforme.mhuv.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"housing\"},\"plan\":{}}",
+      "entryUrl": "https://plateforme.mhuv.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://plateforme.mhuv.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "fnpos": {
+      "id": "fnpos",
+      "signature": "{\"seed\":{\"id\":\"fnpos\",\"nameAr\":\"الصندوق الوطني للدعم الاجتماعي\",\"nameFr\":\"FNPOS\",\"url\":\"https://www.fnpos.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"housing\"},\"plan\":{}}",
+      "entryUrl": "https://www.fnpos.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.fnpos.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "cnas": {
+      "id": "cnas",
+      "signature": "{\"seed\":{\"id\":\"cnas\",\"nameAr\":\"الصندوق الوطني للتأمينات الاجتماعية\",\"nameFr\":\"CNAS\",\"url\":\"https://www.cnas.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"health\"},\"plan\":{}}",
+      "entryUrl": "https://www.cnas.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.cnas.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "elhanaa": {
+      "id": "elhanaa",
+      "signature": "{\"seed\":{\"id\":\"elhanaa\",\"nameAr\":\"فضاء الهناء\",\"nameFr\":\"El Hanaa\",\"url\":\"https://elhanaa.cnas.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"health\"},\"plan\":{}}",
+      "entryUrl": "https://elhanaa.cnas.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://elhanaa.cnas.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
+          "identifier": "dz.cnas.mobile_elhanaa",
+          "source": "known-identifier"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "El Hanaa",
+          "expectedTitle": "El Hanaa",
+          "queryUrl": "https://itunes.apple.com/search?term=El%20Hanaa&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Ma CNSS",
+              "url": "https://apps.apple.com/dz/app/ma-cnss/id871720589?uo=4"
+            },
+            {
+              "title": "DZaïr Digital Services",
+              "url": "https://apps.apple.com/dz/app/dza%C3%AFr-digital-services/id6758670963?uo=4"
+            },
+            {
+              "title": "Instagram",
+              "url": "https://apps.apple.com/dz/app/instagram/id389801252?uo=4"
+            },
+            {
+              "title": "Chifa Mobile",
+              "url": "https://apps.apple.com/dz/app/chifa-mobile/id6768375148?uo=4"
+            },
+            {
+              "title": "Messenger",
+              "url": "https://apps.apple.com/dz/app/messenger/id454638411?uo=4"
+            }
+          ],
+          "match": null
+        }
+      ],
+      "failures": [
+        {
+          "kind": "ios",
+          "term": "El Hanaa",
+          "expectedTitle": "El Hanaa",
+          "queryUrl": "https://itunes.apple.com/search?term=El%20Hanaa&country=dz&entity=software&limit=5",
+          "reason": "exact-title-not-found"
+        }
+      ]
+    },
+    "cnas-teledeclaration": {
+      "id": "cnas-teledeclaration",
+      "signature": "{\"seed\":{\"id\":\"cnas-teledeclaration\",\"nameAr\":\"التصريح عن بعد — CNAS\",\"nameFr\":\"Télédéclaration CNAS\",\"url\":\"https://teledeclaration.cnas.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"health\"},\"plan\":{}}",
+      "entryUrl": "https://teledeclaration.cnas.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://teledeclaration.cnas.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "badr": {
+      "id": "badr",
+      "signature": "{\"seed\":{\"id\":\"badr\",\"nameAr\":\"بنك الفلاحة والتنمية الريفية\",\"nameFr\":\"BADR Banque\",\"url\":\"https://www.badr.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"money\"},\"plan\":{\"ios\":{\"title\":\"My.BADR\",\"basis\":\"Opened BADR Banque DZ iTunes result\"}}}",
+      "entryUrl": "https://www.badr.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.badr.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.ofss.mybadr",
+          "identifier": "com.ofss.mybadr",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4",
+          "title": "My.BADR",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=My.BADR&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "My.BADR",
+          "expectedTitle": "My.BADR",
+          "queryUrl": "https://itunes.apple.com/search?term=My.BADR&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "My.BADR",
+              "url": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4"
+            },
+            {
+              "title": "Uber: Rides, eats, and more",
+              "url": "https://apps.apple.com/dz/app/uber-rides-eats-and-more/id368677368?uo=4"
+            },
+            {
+              "title": "Quran Audio – Majeed",
+              "url": "https://apps.apple.com/dz/app/quran-audio-majeed/id1471708417?uo=4"
+            },
+            {
+              "title": "Revolut — Mobile Finance",
+              "url": "https://apps.apple.com/dz/app/revolut-mobile-finance/id932493382?uo=4"
+            },
+            {
+              "title": "Wise - Global Money",
+              "url": "https://apps.apple.com/dz/app/wise-global-money/id612261027?uo=4"
+            }
+          ],
+          "match": {
+            "title": "My.BADR",
+            "url": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "cnr": {
+      "id": "cnr",
+      "signature": "{\"seed\":{\"id\":\"cnr\",\"nameAr\":\"الصندوق الوطني للتقاعد\",\"nameFr\":\"Caisse nationale des retraites\",\"url\":\"https://www.cnr.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\"],\"category\":\"health\"},\"plan\":{}}",
+      "entryUrl": "https://www.cnr.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.cnr.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+          "identifier": "dz.cnr.cnr",
+          "source": "known-identifier"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "mtess": {
+      "id": "mtess",
+      "signature": "{\"seed\":{\"id\":\"mtess\",\"nameAr\":\"وزارة العمل والتشغيل والضمان الاجتماعي\",\"nameFr\":\"Ministère du Travail, de l'Emploi et de la Sécurité sociale\",\"url\":\"https://www.mtess.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"health\"},\"plan\":{}}",
+      "entryUrl": "https://www.mtess.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.mtess.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "sante": {
+      "id": "sante",
+      "signature": "{\"seed\":{\"id\":\"sante\",\"nameAr\":\"وزارة الصحة\",\"nameFr\":\"Ministère de la Santé\",\"url\":\"https://www.sante.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"health\"},\"plan\":{}}",
+      "entryUrl": "https://www.sante.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.sante.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "mesrs": {
+      "id": "mesrs",
+      "signature": "{\"seed\":{\"id\":\"mesrs\",\"nameAr\":\"وزارة التعليم العالي والبحث العلمي\",\"nameFr\":\"Ministère de l'Enseignement supérieur\",\"url\":\"https://www.mesrs.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://www.mesrs.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.mesrs.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "progres": {
+      "id": "progres",
+      "signature": "{\"seed\":{\"id\":\"progres\",\"nameAr\":\"بروغرس — التوجيه والتسجيل\",\"nameFr\":\"Progres — orientation et inscription\",\"url\":\"https://progres.mesrs.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://progres.mesrs.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://progres.mesrs.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "circulaire": {
+      "id": "circulaire",
+      "signature": "{\"seed\":{\"id\":\"circulaire\",\"nameAr\":\"المنشور الرقمي للتوجيه\",\"nameFr\":\"Circulaire numérique d'orientation\",\"url\":\"https://circulaire.mesrs.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://circulaire.mesrs.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://circulaire.mesrs.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "casnos": {
+      "id": "casnos",
+      "signature": "{\"seed\":{\"id\":\"casnos\",\"nameAr\":\"الصندوق الوطني للتأمينات الاجتماعية لغير الأجراء\",\"nameFr\":\"CASNOS\",\"url\":\"https://eservices.casnos.com.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"health\"},\"plan\":{\"android\":{\"title\":\"Himayati Mobile\",\"basis\":\"Opened CASNOS search result\"}}}",
+      "entryUrl": "https://eservices.casnos.com.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://eservices.casnos.com.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
+          "title": "Himayati Mobile",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=Himayati%20Mobile&c=apps&hl=fr&gl=dz"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Himayati Mobile",
+          "expectedTitle": "Himayati Mobile",
+          "queryUrl": "https://play.google.com/store/search?q=Himayati%20Mobile&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "Himayati Mobile",
+              "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile"
+            },
+            {
+              "title": "MobileHMI",
+              "url": "https://play.google.com/store/apps/details?id=com.iconics.AndroidAppHub"
+            },
+            {
+              "title": "Mobily App",
+              "url": "https://play.google.com/store/apps/details?id=com.mobily.activity"
+            },
+            {
+              "title": "Bankily",
+              "url": "https://play.google.com/store/apps/details?id=mr.bpm.digitalbanking.consumer"
+            },
+            {
+              "title": "Banque Populaire",
+              "url": "https://play.google.com/store/apps/details?id=fr.banquepopulaire.cyberplus"
+            },
+            {
+              "title": "HiPaint - Dessin & Art drawing",
+              "url": "https://play.google.com/store/apps/details?id=com.aige.hipaint"
+            },
+            {
+              "title": "IFTTT - Automatisation",
+              "url": "https://play.google.com/store/apps/details?id=com.ifttt.ifttt"
+            },
+            {
+              "title": "NCB Mobile",
+              "url": "https://play.google.com/store/apps/details?id=com.jncb.mobile"
+            },
+            {
+              "title": "EL HANAA",
+              "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa"
+            },
+            {
+              "title": "Mon compte retraite",
+              "url": "https://play.google.com/store/apps/details?id=fr.agircarrco.smartretraite"
+            },
+            {
+              "title": "MAHATATI",
+              "url": "https://play.google.com/store/apps/details?id=com.sogral.mobile"
+            },
+            {
+              "title": "الهوية الرقمية",
+              "url": "https://play.google.com/store/apps/details?id=gov.mcit.Egypass"
+            },
+            {
+              "title": "My Ooredoo Algeria",
+              "url": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android"
+            },
+            {
+              "title": "Réglages rapides et contrôle",
+              "url": "https://play.google.com/store/apps/details?id=com.tombayley.miui"
+            },
+            {
+              "title": "Mobilly",
+              "url": "https://play.google.com/store/apps/details?id=lv.mobilly.android"
+            },
+            {
+              "title": "Ministry of Public Health",
+              "url": "https://play.google.com/store/apps/details?id=com.apps2you.MOPH"
+            },
+            {
+              "title": "Rabbit Mobility",
+              "url": "https://play.google.com/store/apps/details?id=com.Rabbit.rabbitApp"
+            },
+            {
+              "title": "ايليت موبايل برو",
+              "url": "https://play.google.com/store/apps/details?id=com.elitesoftsys.emobilepro"
+            },
+            {
+              "title": "Mzady - مزادي",
+              "url": "https://play.google.com/store/apps/details?id=com.mzady.mzady"
+            },
+            {
+              "title": "Mobilitéit",
+              "url": "https://play.google.com/store/apps/details?id=de.hafas.android.cdt"
+            }
+          ],
+          "match": {
+            "title": "Himayati Mobile",
+            "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "CASNOS",
+          "expectedTitle": "CASNOS",
+          "queryUrl": "https://itunes.apple.com/search?term=CASNOS&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Instagram",
+              "url": "https://apps.apple.com/dz/app/instagram/id389801252?uo=4"
+            },
+            {
+              "title": "YouTube",
+              "url": "https://apps.apple.com/dz/app/youtube/id544007664?uo=4"
+            },
+            {
+              "title": "WhatsApp",
+              "url": "https://apps.apple.com/dz/app/whatsapp/id310633997?uo=4"
+            },
+            {
+              "title": "Snapchat: Chat with friends",
+              "url": "https://apps.apple.com/dz/app/snapchat-chat-with-friends/id447188370?uo=4"
+            },
+            {
+              "title": "Gmail - Email by Google",
+              "url": "https://apps.apple.com/dz/app/gmail-email-by-google/id422689480?uo=4"
+            }
+          ],
+          "match": null
+        }
+      ],
+      "failures": [
+        {
+          "kind": "ios",
+          "term": "CASNOS",
+          "expectedTitle": "CASNOS",
+          "queryUrl": "https://itunes.apple.com/search?term=CASNOS&country=dz&entity=software&limit=5",
+          "reason": "exact-title-not-found"
+        }
+      ]
+    },
+    "bac-onec": {
+      "id": "bac-onec",
+      "signature": "{\"seed\":{\"id\":\"bac-onec\",\"nameAr\":\"البكالوريا — النتائج والتسجيل\",\"nameFr\":\"Baccalauréat — ONEC\",\"url\":\"https://bac.onec.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://bac.onec.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://bac.onec.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "onec": {
+      "id": "onec",
+      "signature": "{\"seed\":{\"id\":\"onec\",\"nameAr\":\"الديوان الوطني للامتحانات والمسابقات\",\"nameFr\":\"Office national des examens et concours\",\"url\":\"https://www.onec.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://www.onec.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.onec.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "onefd": {
+      "id": "onefd",
+      "signature": "{\"seed\":{\"id\":\"onefd\",\"nameAr\":\"الديوان الوطني للتعليم والتكوين عن بعد\",\"nameFr\":\"ONEFD\",\"url\":\"https://www.onefd.edu.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://www.onefd.edu.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.onefd.edu.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "onefd-inscription": {
+      "id": "onefd-inscription",
+      "signature": "{\"seed\":{\"id\":\"onefd-inscription\",\"nameAr\":\"تسجيلات التعليم عن بعد\",\"nameFr\":\"Inscription ONEFD en ligne\",\"url\":\"https://inscriptic.onefd.edu.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://inscriptic.onefd.edu.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://inscriptic.onefd.edu.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "education": {
+      "id": "education",
+      "signature": "{\"seed\":{\"id\":\"education\",\"nameAr\":\"وزارة التربية الوطنية\",\"nameFr\":\"Ministère de l'Éducation nationale\",\"url\":\"https://www.education.gov.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"education\"},\"plan\":{}}",
+      "entryUrl": "https://www.education.gov.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.education.gov.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "bna": {
+      "id": "bna",
+      "signature": "{\"seed\":{\"id\":\"bna\",\"nameAr\":\"البنك الوطني الجزائري\",\"nameFr\":\"Banque Nationale d'Algérie\",\"url\":\"https://www.bna.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"money\"},\"plan\":{\"android\":{\"title\":\"BNAtic - BNA\",\"basis\":\"Opened Banque Nationale d'Algérie search result\"},\"ios\":{\"title\":\"BNAtic - BNA\",\"basis\":\"Opened DZ iTunes result\"}}}",
+      "entryUrl": "https://www.bna.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.bna.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna",
+          "title": "BNAtic - BNA",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=BNAtic%20-%20BNA&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4",
+          "title": "BNAtic - BNA",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=BNAtic%20-%20BNA&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "BNAtic - BNA",
+          "expectedTitle": "BNAtic - BNA",
+          "queryUrl": "https://play.google.com/store/search?q=BNAtic%20-%20BNA&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "BNAtic - BNA",
+              "url": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna"
+            },
+            {
+              "title": "WIMPAY BNA",
+              "url": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.customer"
+            },
+            {
+              "title": "WIMPAY DZ BNA",
+              "url": "https://play.google.com/store/apps/details?id=com.wimpaybna.customer"
+            },
+            {
+              "title": "BNA H24",
+              "url": "https://play.google.com/store/apps/details?id=com.bna.client.mybna"
+            },
+            {
+              "title": "WIMPAY BNA PRO",
+              "url": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.pro"
+            },
+            {
+              "title": "BNA+",
+              "url": "https://play.google.com/store/apps/details?id=ar.com.bna.digital"
+            },
+            {
+              "title": "N26 — La banque qu'on adore",
+              "url": "https://play.google.com/store/apps/details?id=de.number26.android"
+            },
+            {
+              "title": "WIMPAY BNA caissier",
+              "url": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.cashier"
+            },
+            {
+              "title": "NBE Mobile",
+              "url": "https://play.google.com/store/apps/details?id=com.ofss.obdx.and.nbe.com.eg"
+            },
+            {
+              "title": "bunq",
+              "url": "https://play.google.com/store/apps/details?id=com.bunq.android"
+            }
+          ],
+          "match": {
+            "title": "BNAtic - BNA",
+            "url": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "BNAtic - BNA",
+          "expectedTitle": "BNAtic - BNA",
+          "queryUrl": "https://itunes.apple.com/search?term=BNAtic%20-%20BNA&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "BNAtic - BNA",
+              "url": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4"
+            }
+          ],
+          "match": {
+            "title": "BNAtic - BNA",
+            "url": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "awlyaa": {
+      "id": "awlyaa",
+      "signature": "{\"seed\":{\"id\":\"awlyaa\",\"nameAr\":\"فضاء الأولياء\",\"nameFr\":\"Espace parents — Awlyaa\",\"url\":\"https://awlyaa.education.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\"],\"category\":\"education\"},\"plan\":{\"android\":{\"title\":\"awlyaa\",\"basis\":\"Opened Awlyaa search result\"}}}",
+      "entryUrl": "https://awlyaa.education.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://awlyaa.education.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
+          "title": "awlyaa",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=awlyaa&c=apps&hl=fr&gl=dz"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "awlyaa",
+          "expectedTitle": "awlyaa",
+          "queryUrl": "https://play.google.com/store/search?q=awlyaa&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "awlyaa",
+              "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa"
+            },
+            {
+              "title": "Moodle",
+              "url": "https://play.google.com/store/apps/details?id=com.moodle.moodlemobile"
+            },
+            {
+              "title": "EWA : Apprendre les langues",
+              "url": "https://play.google.com/store/apps/details?id=com.ewa.ewaapp"
+            },
+            {
+              "title": "EL HANAA",
+              "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa"
+            },
+            {
+              "title": "edX : cours en ligne MOOCs",
+              "url": "https://play.google.com/store/apps/details?id=org.edx.mobile"
+            },
+            {
+              "title": "Alison : Apprendre en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.alison.mobile.flutter"
+            },
+            {
+              "title": "Stellarium - Carte du ciel",
+              "url": "https://play.google.com/store/apps/details?id=com.noctuasoftware.stellarium_free"
+            },
+            {
+              "title": "Nova: Space Armada",
+              "url": "https://play.google.com/store/apps/details?id=com.stone3.ig"
+            },
+            {
+              "title": "Infinite Galaxy",
+              "url": "https://play.google.com/store/apps/details?id=com.camelgames.ig"
+            },
+            {
+              "title": "ECCP - Algérie Poste",
+              "url": "https://play.google.com/store/apps/details?id=dz.poste.eccp"
+            },
+            {
+              "title": "NASA",
+              "url": "https://play.google.com/store/apps/details?id=gov.nasa"
+            },
+            {
+              "title": "Star Trek™ Fleet Command",
+              "url": "https://play.google.com/store/apps/details?id=com.scopely.startrek"
+            },
+            {
+              "title": "Galaxy Legend",
+              "url": "https://play.google.com/store/apps/details?id=com.tap4fun.galaxyempire2_android"
+            },
+            {
+              "title": "Foundation: Galactic Frontier",
+              "url": "https://play.google.com/store/apps/details?id=com.games.foundation"
+            },
+            {
+              "title": "Idle Space Company",
+              "url": "https://play.google.com/store/apps/details?id=com.blingblinggames.idlespacecompany"
+            },
+            {
+              "title": "Stellar Wind: Stratégie Idle",
+              "url": "https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle"
+            },
+            {
+              "title": "Darkstar - IDLE RPG",
+              "url": "https://play.google.com/store/apps/details?id=com.funstay.android.global.idlerpgv1"
+            },
+            {
+              "title": "Spaceflight Simulator",
+              "url": "https://play.google.com/store/apps/details?id=com.StefMorojna.SpaceflightSimulator"
+            },
+            {
+              "title": "SchoolMouv - Cours & révisions",
+              "url": "https://play.google.com/store/apps/details?id=com.schoolmouv"
+            },
+            {
+              "title": "My Little Universe",
+              "url": "https://play.google.com/store/apps/details?id=com.savetheworld.game"
+            }
+          ],
+          "match": {
+            "title": "awlyaa",
+            "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "sntf": {
+      "id": "sntf",
+      "signature": "{\"seed\":{\"id\":\"sntf\",\"nameAr\":\"الشركة الوطنية للنقل بالسكك الحديدية\",\"nameFr\":\"SNTF\",\"url\":\"https://www.sntf.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"transport\"},\"plan\":{}}",
+      "entryUrl": "https://www.sntf.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.sntf.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "airalgerie": {
+      "id": "airalgerie",
+      "signature": "{\"seed\":{\"id\":\"airalgerie\",\"nameAr\":\"الخطوط الجوية الجزائرية\",\"nameFr\":\"Air Algérie\",\"url\":\"https://www.airalgerie.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"transport\"},\"plan\":{}}",
+      "entryUrl": "https://www.airalgerie.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.airalgerie.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah",
+          "title": "Air Algérie",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=Air%20Alg%C3%A9rie&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4",
+          "title": "Air Algérie",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Air%20Alg%C3%A9rie&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Air Algérie",
+          "expectedTitle": "Air Algérie",
+          "queryUrl": "https://play.google.com/store/search?q=Air%20Alg%C3%A9rie&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "Air Algérie",
+              "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah"
+            },
+            {
+              "title": "Flightradar24 Suivi de vol",
+              "url": "https://play.google.com/store/apps/details?id=com.flightradar24free"
+            },
+            {
+              "title": "Skyscanner Vols Hôtels",
+              "url": "https://play.google.com/store/apps/details?id=net.skyscanner.android.main"
+            },
+            {
+              "title": "Volz",
+              "url": "https://play.google.com/store/apps/details?id=app.volz"
+            },
+            {
+              "title": "Turkish Airlines Flight Ticket",
+              "url": "https://play.google.com/store/apps/details?id=com.turkishairlines.mobile"
+            },
+            {
+              "title": "ixigo: Flight & Hotel Booking",
+              "url": "https://play.google.com/store/apps/details?id=com.ixigo"
+            },
+            {
+              "title": "Agoda – Réservation d’hôtels",
+              "url": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer"
+            },
+            {
+              "title": "Vueling - Vols pas chers",
+              "url": "https://play.google.com/store/apps/details?id=com.mo2o.vueling"
+            },
+            {
+              "title": "Ryanair",
+              "url": "https://play.google.com/store/apps/details?id=com.ryanair.cheapflights"
+            },
+            {
+              "title": "Booking.com: Hôtels et voyage",
+              "url": "https://play.google.com/store/apps/details?id=com.booking"
+            },
+            {
+              "title": "Transavia",
+              "url": "https://play.google.com/store/apps/details?id=com.mttnow.droid.transavia"
+            },
+            {
+              "title": "Airbnb",
+              "url": "https://play.google.com/store/apps/details?id=com.airbnb.android"
+            },
+            {
+              "title": "Tous les billets d’avion",
+              "url": "https://play.google.com/store/apps/details?id=com.allflightbooking.app"
+            },
+            {
+              "title": "Air France - Réserver un vol",
+              "url": "https://play.google.com/store/apps/details?id=com.airfrance.android.dinamoprd"
+            },
+            {
+              "title": "Pegasus: Vols Pas Chers",
+              "url": "https://play.google.com/store/apps/details?id=com.pozitron.pegasus"
+            },
+            {
+              "title": "Lufthansa",
+              "url": "https://play.google.com/store/apps/details?id=com.lufthansa.android.lufthansa"
+            },
+            {
+              "title": "Wizz Air – Réservez des Vols",
+              "url": "https://play.google.com/store/apps/details?id=com.wizzair.WizzAirApp"
+            },
+            {
+              "title": "Qatar Airways",
+              "url": "https://play.google.com/store/apps/details?id=com.m.qr"
+            },
+            {
+              "title": "Emirates",
+              "url": "https://play.google.com/store/apps/details?id=com.emirates.ek.android"
+            },
+            {
+              "title": "Air Canada + Aéroplan",
+              "url": "https://play.google.com/store/apps/details?id=com.aircanada"
+            }
+          ],
+          "match": {
+            "title": "Air Algérie",
+            "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "Air Algérie",
+          "expectedTitle": "Air Algérie",
+          "queryUrl": "https://itunes.apple.com/search?term=Air%20Alg%C3%A9rie&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Air Algérie",
+              "url": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4"
+            },
+            {
+              "title": "Volz",
+              "url": "https://apps.apple.com/dz/app/volz/id6566185022?uo=4"
+            },
+            {
+              "title": "Booking.com Travel Deals",
+              "url": "https://apps.apple.com/dz/app/booking-com-travel-deals/id367003839?uo=4"
+            },
+            {
+              "title": "BaridiMob",
+              "url": "https://apps.apple.com/dz/app/baridimob/id1481839638?uo=4"
+            },
+            {
+              "title": "Flightradar24 | Flight Tracker",
+              "url": "https://apps.apple.com/dz/app/flightradar24-flight-tracker/id382233851?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Air Algérie",
+            "url": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "yassir": {
+      "id": "yassir",
+      "signature": "{\"seed\":{\"id\":\"yassir\",\"nameAr\":\"يسير\",\"nameFr\":\"Yassir\",\"url\":\"https://yassir.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"transport\"},\"plan\":{}}",
+      "entryUrl": "https://yassir.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://yassir.com",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider",
+          "identifier": "com.yatechnologies.yassir_rider",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4",
+          "title": "Yassir",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Yassir&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "Yassir",
+          "expectedTitle": "Yassir",
+          "queryUrl": "https://itunes.apple.com/search?term=Yassir&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Yassir",
+              "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4"
+            },
+            {
+              "title": "inDrive: rides at your price",
+              "url": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4"
+            },
+            {
+              "title": "Yassir driver : Partner app",
+              "url": "https://apps.apple.com/dz/app/yassir-driver-partner-app/id1240841967?uo=4"
+            },
+            {
+              "title": "Heetch - Ride-Hailing App 24/7",
+              "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4"
+            },
+            {
+              "title": "Yassir Courier Partner",
+              "url": "https://apps.apple.com/dz/app/yassir-courier-partner/id1470937505?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Yassir",
+            "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "bea": {
+      "id": "bea",
+      "signature": "{\"seed\":{\"id\":\"bea\",\"nameAr\":\"البنك الخارجي الجزائري\",\"nameFr\":\"Banque Extérieure d'Algérie\",\"url\":\"https://www.bea.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"money\"},\"plan\":{\"android\":{\"title\":\"BEA MOBILE\",\"basis\":\"Opened Banque Extérieure d'Algérie search result\"},\"ios\":{\"title\":\"BEA Mobile\",\"basis\":\"Opened DZ iTunes result\"}}}",
+      "entryUrl": "https://www.bea.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.bea.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea",
+          "title": "BEA MOBILE",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=BEA%20MOBILE&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4",
+          "title": "BEA Mobile",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=BEA%20Mobile&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "BEA MOBILE",
+          "expectedTitle": "BEA MOBILE",
+          "queryUrl": "https://play.google.com/store/search?q=BEA%20MOBILE&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "BEA MOBILE",
+              "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea"
+            },
+            {
+              "title": "BEA Mobile 東亞手機銀行",
+              "url": "https://play.google.com/store/apps/details?id=com.mtel.androidbea"
+            },
+            {
+              "title": "MyBEAI",
+              "url": "https://play.google.com/store/apps/details?id=com.bea.international.bank"
+            },
+            {
+              "title": "WIMPAY BEA",
+              "url": "https://play.google.com/store/apps/details?id=com.beyn.bea.wimpay.customer"
+            },
+            {
+              "title": "ECCP - Algérie Poste",
+              "url": "https://play.google.com/store/apps/details?id=dz.poste.eccp"
+            },
+            {
+              "title": "BB: Banco, Conta, Pix, Cartão",
+              "url": "https://play.google.com/store/apps/details?id=br.com.bb.android"
+            },
+            {
+              "title": "Boom Beach",
+              "url": "https://play.google.com/store/apps/details?id=com.supercell.boombeach"
+            },
+            {
+              "title": "BEA",
+              "url": "https://play.google.com/store/apps/details?id=com.ioki.mvgbea"
+            },
+            {
+              "title": "Wise",
+              "url": "https://play.google.com/store/apps/details?id=com.transferwise.android"
+            },
+            {
+              "title": "BRImo",
+              "url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo"
+            }
+          ],
+          "match": {
+            "title": "BEA MOBILE",
+            "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "BEA Mobile",
+          "expectedTitle": "BEA Mobile",
+          "queryUrl": "https://itunes.apple.com/search?term=BEA%20Mobile&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "BEA Mobile",
+              "url": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4"
+            },
+            {
+              "title": "WIMPAY BEA",
+              "url": "https://apps.apple.com/dz/app/wimpay-bea/id6741165492?uo=4"
+            },
+            {
+              "title": "WIMPAY BEA caissier",
+              "url": "https://apps.apple.com/dz/app/wimpay-bea-caissier/id6741803000?uo=4"
+            },
+            {
+              "title": "BEA Mobile 東亞手機銀行",
+              "url": "https://apps.apple.com/dz/app/bea-mobile-%E6%9D%B1%E4%BA%9E%E6%89%8B%E6%A9%9F%E9%8A%80%E8%A1%8C/id381215704?uo=4"
+            },
+            {
+              "title": "Snapchat: Chat with friends",
+              "url": "https://apps.apple.com/dz/app/snapchat-chat-with-friends/id447188370?uo=4"
+            }
+          ],
+          "match": {
+            "title": "BEA Mobile",
+            "url": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "heetch": {
+      "id": "heetch",
+      "signature": "{\"seed\":{\"id\":\"heetch\",\"nameAr\":\"هيتش\",\"nameFr\":\"Heetch\",\"url\":\"https://www.heetch.com\",\"owner\":\"private\",\"scope\":\"16,09,42,35,31,23,25,19,34,13,21,18,02,17,05,22,46,27,48,29,15,06,26\",\"platforms\":[\"android\",\"ios\"],\"category\":\"transport\"},\"plan\":{\"ios\":{\"title\":\"Heetch - Ride-Hailing App 24/7\",\"basis\":\"Opened DZ Heetch iTunes result\"}}}",
+      "entryUrl": "https://www.heetch.com",
+      "channels": [
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.heetch",
+          "identifier": "com.heetch",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4",
+          "title": "Heetch - Ride-Hailing App 24/7",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Heetch%20-%20Ride-Hailing%20App%2024%2F7&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "Heetch - Ride-Hailing App 24/7",
+          "expectedTitle": "Heetch - Ride-Hailing App 24/7",
+          "queryUrl": "https://itunes.apple.com/search?term=Heetch%20-%20Ride-Hailing%20App%2024%2F7&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Heetch - Ride-Hailing App 24/7",
+              "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Heetch - Ride-Hailing App 24/7",
+            "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "moyenne": {
+      "id": "moyenne",
+      "signature": "{\"seed\":{\"id\":\"moyenne\",\"nameAr\":\"حاسب المعدل (الثانوي والمتوسط)\",\"nameFr\":\"Calculateur de moyenne (lycée et CEM)\",\"url\":\"play:حاسب المعدل Lycée\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"android\"],\"category\":\"education\"},\"plan\":{\"android\":{\"term\":\"حاسب المعدل Lycée\",\"title\":\"حاسب المعدل Lycée\",\"basis\":\"Amendment 8 play term; exact title in opened Play search\"}}}",
+      "entryUrl": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee",
+      "channels": [
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee",
+          "title": "حاسب المعدل Lycée",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=%D8%AD%D8%A7%D8%B3%D8%A8%20%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%84%20Lyc%C3%A9e&c=apps&hl=fr&gl=dz"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "حاسب المعدل Lycée",
+          "expectedTitle": "حاسب المعدل Lycée",
+          "queryUrl": "https://play.google.com/store/search?q=%D8%AD%D8%A7%D8%B3%D8%A8%20%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%84%20Lyc%C3%A9e&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "حاسب المعدل Lycée",
+              "url": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee"
+            },
+            {
+              "title": "حاسب المعدل CEM",
+              "url": "https://play.google.com/store/apps/details?id=milous.wassim.hassibelmou3adal"
+            },
+            {
+              "title": "SchoolMouv - Cours & révisions",
+              "url": "https://play.google.com/store/apps/details?id=com.schoolmouv"
+            },
+            {
+              "title": "Maths - Jeux et exercices",
+              "url": "https://play.google.com/store/apps/details?id=com.companyname.MaturaMatematyka"
+            },
+            {
+              "title": "Agenda Scolaire",
+              "url": "https://play.google.com/store/apps/details?id=daldev.android.gradehelper"
+            },
+            {
+              "title": "Kartable - Cours & Révisions",
+              "url": "https://play.google.com/store/apps/details?id=com.kartable.android"
+            },
+            {
+              "title": "Orthographe - Sans Fautes",
+              "url": "https://play.google.com/store/apps/details?id=com.lorelingo.fsf"
+            },
+            {
+              "title": "Cours Lycée CI : Terminale D",
+              "url": "https://play.google.com/store/apps/details?id=edu.ci.terminale.d"
+            },
+            {
+              "title": "Calculatrice de Fraction Plus",
+              "url": "https://play.google.com/store/apps/details?id=com.digitalchemy.calculator.freefraction"
+            },
+            {
+              "title": "Calculatrice Du Prof",
+              "url": "https://play.google.com/store/apps/details?id=com.takiacademy.calculator"
+            }
+          ],
+          "match": {
+            "title": "حاسب المعدل Lycée",
+            "url": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "at-paiement": {
+      "id": "at-paiement",
+      "signature": "{\"seed\":{\"id\":\"at-paiement\",\"nameAr\":\"دفع فواتير اتصالات الجزائر\",\"nameFr\":\"Paiement en ligne Algérie Télécom\",\"url\":\"https://paiement.algerietelecom.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"utilities\"},\"plan\":{}}",
+      "entryUrl": "https://paiement.algerietelecom.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://paiement.algerietelecom.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "sonelgaz": {
+      "id": "sonelgaz",
+      "signature": "{\"seed\":{\"id\":\"sonelgaz\",\"nameAr\":\"سونلغاز\",\"nameFr\":\"Sonelgaz\",\"url\":\"https://www.sonelgaz.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"utilities\"},\"plan\":{}}",
+      "entryUrl": "https://www.sonelgaz.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.sonelgaz.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "elit": {
+      "id": "elit",
+      "signature": "{\"seed\":{\"id\":\"elit\",\"nameAr\":\"دفع فواتير الكهرباء والغاز\",\"nameFr\":\"e-Paiement ELIT\",\"url\":\"https://epayement.elit.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"utilities\"},\"plan\":{}}",
+      "entryUrl": "https://epayement.elit.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://epayement.elit.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "ade": {
+      "id": "ade",
+      "signature": "{\"seed\":{\"id\":\"ade\",\"nameAr\":\"الجزائرية للمياه\",\"nameFr\":\"Algérienne des Eaux\",\"url\":\"https://www.ade.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"utilities\"},\"plan\":{}}",
+      "entryUrl": "https://www.ade.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.ade.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "faria": {
+      "id": "faria",
+      "signature": "{\"seed\":{\"id\":\"faria\",\"nameAr\":\"فضاء الأساتذة والأولياء\",\"nameFr\":\"Faria — espace enseignants et parents\",\"url\":\"play:فضاء الاساتذة و الاولياء\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"android\"],\"category\":\"education\"},\"plan\":{\"android\":{\"term\":\"فضاء الاساتذة و الاولياء\",\"title\":\"فضاء الاساتذة و الاولياء\",\"basis\":\"Amendment 8 play term; exact title returned by the opened Awlyaa search\"}}}",
+      "entryUrl": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz",
+      "channels": [
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz",
+          "title": "فضاء الاساتذة و الاولياء",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=%D9%81%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A%D8%A7%D8%A1&c=apps&hl=fr&gl=dz"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "فضاء الاساتذة و الاولياء",
+          "expectedTitle": "فضاء الاساتذة و الاولياء",
+          "queryUrl": "https://play.google.com/store/search?q=%D9%81%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A%D8%A7%D8%A1&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "فضاء الاساتذة و الاولياء",
+              "url": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz"
+            },
+            {
+              "title": "فضاء الاستاذ والاولياء",
+              "url": "https://play.google.com/store/apps/details?id=ostad.waliy"
+            },
+            {
+              "title": "فضاء الأولياء أستاذ :دليل دخول",
+              "url": "https://play.google.com/store/apps/details?id=dz.education.space"
+            },
+            {
+              "title": "awlyaa",
+              "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa"
+            },
+            {
+              "title": "edX : cours en ligne MOOCs",
+              "url": "https://play.google.com/store/apps/details?id=org.edx.mobile"
+            },
+            {
+              "title": "Educate Enseignement en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.educate.theteachingapp"
+            },
+            {
+              "title": "Elmouyasser Education",
+              "url": "https://play.google.com/store/apps/details?id=com.elmouyasser.education"
+            },
+            {
+              "title": "منصة أستاذ",
+              "url": "https://play.google.com/store/apps/details?id=ly.ostad.tutor_lms_app"
+            },
+            {
+              "title": "Shamsieh Education",
+              "url": "https://play.google.com/store/apps/details?id=com.shamsieh.shamsieh"
+            },
+            {
+              "title": "Earth School:jeux pour enfants",
+              "url": "https://play.google.com/store/apps/details?id=com.imayi.earthschoolfree"
+            },
+            {
+              "title": "NASA",
+              "url": "https://play.google.com/store/apps/details?id=gov.nasa"
+            },
+            {
+              "title": "Alison : Apprendre en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.alison.mobile.flutter"
+            },
+            {
+              "title": "Studocu : Notes & Révision",
+              "url": "https://play.google.com/store/apps/details?id=com.studocu.app"
+            },
+            {
+              "title": "SchoolMouv - Cours & révisions",
+              "url": "https://play.google.com/store/apps/details?id=com.schoolmouv"
+            },
+            {
+              "title": "SPACE (Astronomy)",
+              "url": "https://play.google.com/store/apps/details?id=org.prohelika.space"
+            },
+            {
+              "title": "Universe Star Finder 3D",
+              "url": "https://play.google.com/store/apps/details?id=com.youvendo.international_space_registry"
+            },
+            {
+              "title": "ResearchGate",
+              "url": "https://play.google.com/store/apps/details?id=net.researchgate.shellapp"
+            },
+            {
+              "title": "منصة الأضواء التعليمية",
+              "url": "https://play.google.com/store/apps/details?id=com.nahdetmisr.adwaa"
+            },
+            {
+              "title": "Teach Space: Tuteurs & élèves",
+              "url": "https://play.google.com/store/apps/details?id=app.teachspace"
+            },
+            {
+              "title": "Système solaire pour enfants",
+              "url": "https://play.google.com/store/apps/details?id=com.kokotots.solarkokotots"
+            },
+            {
+              "title": "Earth Cubs: Play, Watch, Learn",
+              "url": "https://play.google.com/store/apps/details?id=com.earthcubs.app"
+            },
+            {
+              "title": "Unicaf Scholarships",
+              "url": "https://play.google.com/store/apps/details?id=com.app.unicaf"
+            },
+            {
+              "title": "Funexpected Math",
+              "url": "https://play.google.com/store/apps/details?id=ltd.funexpected.math"
+            },
+            {
+              "title": "Solvely - IA Photo Math Solver",
+              "url": "https://play.google.com/store/apps/details?id=com.solvely.photo.math.solver.calculator.ai"
+            },
+            {
+              "title": "EL HANAA",
+              "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa"
+            },
+            {
+              "title": "Boddle: Math & Reading Game",
+              "url": "https://play.google.com/store/apps/details?id=com.boddle.learning"
+            },
+            {
+              "title": "منصة التعليم عن بعد TelmidTice",
+              "url": "https://play.google.com/store/apps/details?id=com.men.telmidtice"
+            },
+            {
+              "title": "Anatomie - Atlas 3D",
+              "url": "https://play.google.com/store/apps/details?id=com.catfishanimationstudio.MuscularSystemLite"
+            },
+            {
+              "title": "Jeux pour les petits- Kiddopia",
+              "url": "https://play.google.com/store/apps/details?id=com.paperboatapps.google.kiddopia"
+            },
+            {
+              "title": "VOKA 3D Anatomie et Pathologie",
+              "url": "https://play.google.com/store/apps/details?id=com.innowise.pathology3d"
+            }
+          ],
+          "match": {
+            "title": "فضاء الاساتذة و الاولياء",
+            "url": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "djezzy": {
+      "id": "djezzy",
+      "signature": "{\"seed\":{\"id\":\"djezzy\",\"nameAr\":\"جازي\",\"nameFr\":\"Djezzy\",\"url\":\"https://www.djezzy.dz\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"utilities\"},\"plan\":{}}",
+      "entryUrl": "https://www.djezzy.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.djezzy.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet",
+          "title": "Djezzy",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=Djezzy&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4",
+          "title": "Djezzy",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Djezzy&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Djezzy",
+          "expectedTitle": "Djezzy",
+          "queryUrl": "https://play.google.com/store/search?q=Djezzy&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "Djezzy",
+              "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet"
+            },
+            {
+              "title": "Djezzy People App",
+              "url": "https://play.google.com/store/apps/details?id=com.djezzy.academy"
+            },
+            {
+              "title": "Djezzy COS Employee",
+              "url": "https://play.google.com/store/apps/details?id=djezzy.marketplace.cos.employee"
+            },
+            {
+              "title": "Djezzy COS Partner",
+              "url": "https://play.google.com/store/apps/details?id=djezzy.marketplace.cos.partner"
+            },
+            {
+              "title": "MY IDOOM",
+              "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+            },
+            {
+              "title": "Thmanyah",
+              "url": "https://play.google.com/store/apps/details?id=com.thmanyah.shasha"
+            },
+            {
+              "title": "جيب - محفظة إلكترونية",
+              "url": "https://play.google.com/store/apps/details?id=com.ahd.jaib"
+            },
+            {
+              "title": "Bravo Sudan Electronic Wallet",
+              "url": "https://play.google.com/store/apps/details?id=istinara.bravocash"
+            },
+            {
+              "title": "MBC شاهد",
+              "url": "https://play.google.com/store/apps/details?id=net.mbc.shahid"
+            },
+            {
+              "title": "Mobily App",
+              "url": "https://play.google.com/store/apps/details?id=com.mobily.activity"
+            },
+            {
+              "title": "stc tv",
+              "url": "https://play.google.com/store/apps/details?id=net.gadm.tv"
+            },
+            {
+              "title": "Orange Max it • Money Shop TV",
+              "url": "https://play.google.com/store/apps/details?id=com.orange.myorange.ocm"
+            },
+            {
+              "title": "Attijari Mobile",
+              "url": "https://play.google.com/store/apps/details?id=com.attijariwafabank.main"
+            },
+            {
+              "title": "RedotPay : Carte crypto & Pay",
+              "url": "https://play.google.com/store/apps/details?id=com.redotpay"
+            },
+            {
+              "title": "Наш дом",
+              "url": "https://play.google.com/store/apps/details?id=sputnik.axmor.com"
+            },
+            {
+              "title": "Orange Max it – Mali",
+              "url": "https://play.google.com/store/apps/details?id=com.oml.dsi.orangemobile"
+            },
+            {
+              "title": "Link Messenger",
+              "url": "https://play.google.com/store/apps/details?id=org.linkmessenger.me"
+            },
+            {
+              "title": "Jawwy",
+              "url": "https://play.google.com/store/apps/details?id=com.jawwyevo_main.app"
+            },
+            {
+              "title": "FlexiRoam : eSIM et données",
+              "url": "https://play.google.com/store/apps/details?id=com.flexiroamx"
+            },
+            {
+              "title": "FLIP - Chronomètre / Minuteur",
+              "url": "https://play.google.com/store/apps/details?id=kr.co.rinasoft.yktime"
+            },
+            {
+              "title": "Nokia WiFi",
+              "url": "https://play.google.com/store/apps/details?id=com.nokia.wifi"
+            },
+            {
+              "title": "Fizbot",
+              "url": "https://play.google.com/store/apps/details?id=com.makswin.fizbot"
+            },
+            {
+              "title": "توكلنا",
+              "url": "https://play.google.com/store/apps/details?id=sa.gov.nic.twkhayat"
+            },
+            {
+              "title": "Publer: Social Media Tools",
+              "url": "https://play.google.com/store/apps/details?id=io.publer"
+            }
+          ],
+          "match": {
+            "title": "Djezzy",
+            "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "Djezzy",
+          "expectedTitle": "Djezzy",
+          "queryUrl": "https://itunes.apple.com/search?term=Djezzy&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Djezzy",
+              "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4"
+            },
+            {
+              "title": "Djezzy People App",
+              "url": "https://apps.apple.com/dz/app/djezzy-people-app/id6472641468?uo=4"
+            },
+            {
+              "title": "BaridiMob",
+              "url": "https://apps.apple.com/dz/app/baridimob/id1481839638?uo=4"
+            },
+            {
+              "title": "Yassir",
+              "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4"
+            },
+            {
+              "title": "Chargily - شارجيلي",
+              "url": "https://apps.apple.com/dz/app/chargily-%D8%B4%D8%A7%D8%B1%D8%AC%D9%8A%D9%84%D9%8A/id6444597019?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Djezzy",
+            "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "algerietelecom": {
+      "id": "algerietelecom",
+      "signature": "{\"seed\":{\"id\":\"algerietelecom\",\"nameAr\":\"اتصالات الجزائر\",\"nameFr\":\"Algérie Télécom\",\"url\":\"https://www.algerietelecom.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"utilities\"},\"plan\":{\"android\":{\"title\":\"MY IDOOM\",\"basis\":\"Opened Algérie Télécom Play search result\"},\"ios\":{\"title\":\"MY IDOOM\",\"basis\":\"Opened Algérie Télécom DZ iTunes result\"}}}",
+      "entryUrl": "https://www.algerietelecom.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.algerietelecom.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.at.dz",
+          "title": "MY IDOOM",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=MY%20IDOOM&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4",
+          "title": "MY IDOOM",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=MY%20IDOOM&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "MY IDOOM",
+          "expectedTitle": "MY IDOOM",
+          "queryUrl": "https://play.google.com/store/search?q=MY%20IDOOM&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "MY IDOOM",
+              "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+            },
+            {
+              "title": "E-paiement",
+              "url": "https://play.google.com/store/apps/details?id=dz.algerietelecom.rd.e_paiement"
+            },
+            {
+              "title": "Djezzy",
+              "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet"
+            },
+            {
+              "title": "My inwi",
+              "url": "https://play.google.com/store/apps/details?id=ma.inwi.selfcaremobile"
+            },
+            {
+              "title": "My Ooredoo Algeria",
+              "url": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android"
+            },
+            {
+              "title": "Holafly eSIM Internet illimité",
+              "url": "https://play.google.com/store/apps/details?id=com.holafly.holafly"
+            },
+            {
+              "title": "My Robi - Offers, Usage, More",
+              "url": "https://play.google.com/store/apps/details?id=net.omobio.robisc"
+            },
+            {
+              "title": "Airalo : eSIM de voyage",
+              "url": "https://play.google.com/store/apps/details?id=com.mobillium.airalo"
+            },
+            {
+              "title": "myIM3: Data Plan & Buy Package",
+              "url": "https://play.google.com/store/apps/details?id=com.pure.indosat.care"
+            },
+            {
+              "title": "EL HANAA",
+              "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa"
+            },
+            {
+              "title": "Rakuten Viber Messenger",
+              "url": "https://play.google.com/store/apps/details?id=com.viber.voip"
+            },
+            {
+              "title": "GlobeOne: Get More from Globe",
+              "url": "https://play.google.com/store/apps/details?id=ph.com.globe.globeonesuperapp"
+            },
+            {
+              "title": "BaridiMob",
+              "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc"
+            },
+            {
+              "title": "Fing - Outils réseau",
+              "url": "https://play.google.com/store/apps/details?id=com.overlook.android.fing"
+            },
+            {
+              "title": "Eskimo: eSIM Travel Internet",
+              "url": "https://play.google.com/store/apps/details?id=travel.eskimo.esim"
+            },
+            {
+              "title": "ECCP - Algérie Poste",
+              "url": "https://play.google.com/store/apps/details?id=dz.poste.eccp"
+            },
+            {
+              "title": "Mimo: Apprends le code/codage",
+              "url": "https://play.google.com/store/apps/details?id=com.getmimo"
+            },
+            {
+              "title": "Libon: Appels et Transferts",
+              "url": "https://play.google.com/store/apps/details?id=lifeisbetteron.com"
+            },
+            {
+              "title": "Minha Claro",
+              "url": "https://play.google.com/store/apps/details?id=com.nvt.cs"
+            },
+            {
+              "title": "تمام لوحة المفاتيح - الجزائر",
+              "url": "https://play.google.com/store/apps/details?id=com.ziipin.softkeyboard.dz"
+            },
+            {
+              "title": "idealista",
+              "url": "https://play.google.com/store/apps/details?id=com.idealista.android"
+            },
+            {
+              "title": "Yahoo Mail : votre boîte email",
+              "url": "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.mail"
+            },
+            {
+              "title": "Numero: eSIM Voyage & Numeros",
+              "url": "https://play.google.com/store/apps/details?id=com.esim.numero"
+            },
+            {
+              "title": "Epassi Nordics",
+              "url": "https://play.google.com/store/apps/details?id=fi.eventbrokers.sporttipassimobile"
+            },
+            {
+              "title": "Nokia WiFi",
+              "url": "https://play.google.com/store/apps/details?id=com.nokia.wifi"
+            },
+            {
+              "title": "JYouPro - Fitness Tracker",
+              "url": "https://play.google.com/store/apps/details?id=com.jaga.ibraceletplus.aigoband"
+            },
+            {
+              "title": "myHenner",
+              "url": "https://play.google.com/store/apps/details?id=com.henner"
+            },
+            {
+              "title": "FlexiRoam : eSIM et données",
+              "url": "https://play.google.com/store/apps/details?id=com.flexiroamx"
+            },
+            {
+              "title": "Up Luxembourg",
+              "url": "https://play.google.com/store/apps/details?id=lux.up.app"
+            },
+            {
+              "title": "Intra",
+              "url": "https://play.google.com/store/apps/details?id=app.intra"
+            },
+            {
+              "title": "webook.com – Sorties & loisirs",
+              "url": "https://play.google.com/store/apps/details?id=com.webook.android"
+            },
+            {
+              "title": "Attijari Mobile",
+              "url": "https://play.google.com/store/apps/details?id=com.attijariwafabank.main"
+            },
+            {
+              "title": "Clockster",
+              "url": "https://play.google.com/store/apps/details?id=com.clockster.manager"
+            },
+            {
+              "title": "Ride with GPS: Bike Navigation",
+              "url": "https://play.google.com/store/apps/details?id=com.ridewithgps.mobile"
+            },
+            {
+              "title": "SnapDiet",
+              "url": "https://play.google.com/store/apps/details?id=com.snapdiet"
+            },
+            {
+              "title": "RedotPay : Carte crypto & Pay",
+              "url": "https://play.google.com/store/apps/details?id=com.redotpay"
+            },
+            {
+              "title": "Miles & More",
+              "url": "https://play.google.com/store/apps/details?id=com.plannet.milesandmoreapp"
+            },
+            {
+              "title": "My Honor",
+              "url": "https://play.google.com/store/apps/details?id=com.hihonor.phoneservice"
+            },
+            {
+              "title": "CasaYoga TV",
+              "url": "https://play.google.com/store/apps/details?id=tv.casayoga.app"
+            },
+            {
+              "title": "TrueCoach",
+              "url": "https://play.google.com/store/apps/details?id=co.truecoach.client"
+            },
+            {
+              "title": "MAPS.ME: Offline maps GPS Nav",
+              "url": "https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro"
+            },
+            {
+              "title": "Наш дом",
+              "url": "https://play.google.com/store/apps/details?id=sputnik.axmor.com"
+            },
+            {
+              "title": "Immatriculation Scanner",
+              "url": "https://play.google.com/store/apps/details?id=com.prod.immatriculationscanner"
+            }
+          ],
+          "match": {
+            "title": "MY IDOOM",
+            "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "MY IDOOM",
+          "expectedTitle": "MY IDOOM",
+          "queryUrl": "https://itunes.apple.com/search?term=MY%20IDOOM&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "MY IDOOM",
+              "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4"
+            },
+            {
+              "title": "My Ooredoo Algeria",
+              "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4"
+            },
+            {
+              "title": "BaridiMob",
+              "url": "https://apps.apple.com/dz/app/baridimob/id1481839638?uo=4"
+            },
+            {
+              "title": "Chargily - شارجيلي",
+              "url": "https://apps.apple.com/dz/app/chargily-%D8%B4%D8%A7%D8%B1%D8%AC%D9%8A%D9%84%D9%8A/id6444597019?uo=4"
+            },
+            {
+              "title": "Djezzy",
+              "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4"
+            }
+          ],
+          "match": {
+            "title": "MY IDOOM",
+            "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "seormob": {
+      "id": "seormob",
+      "signature": "{\"seed\":{\"id\":\"seormob\",\"nameAr\":\"ماء وهران — SeorMob\",\"nameFr\":\"SeorMob — eau d'Oran\",\"url\":\"https://play.google.com/store/apps/details?id=com.djm.seor\",\"owner\":\"public\",\"scope\":\"31\",\"platforms\":[\"android\"],\"category\":\"utilities\"},\"plan\":{}}",
+      "entryUrl": "https://play.google.com/store/apps/details?id=com.djm.seor",
+      "channels": [
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.djm.seor",
+          "identifier": "com.djm.seor",
+          "source": "known-identifier"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "ouedkniss": {
+      "id": "ouedkniss",
+      "signature": "{\"seed\":{\"id\":\"ouedkniss\",\"nameAr\":\"وضكنيس\",\"nameFr\":\"Ouedkniss\",\"url\":\"https://www.ouedkniss.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.ouedkniss.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.ouedkniss.com",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss",
+          "title": "Ouedkniss",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=Ouedkniss&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4",
+          "title": "Ouedkniss",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Ouedkniss&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "Ouedkniss",
+          "expectedTitle": "Ouedkniss",
+          "queryUrl": "https://play.google.com/store/search?q=Ouedkniss&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "Ouedkniss",
+              "url": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss"
+            },
+            {
+              "title": "Etsy : achats en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.etsy.android"
+            },
+            {
+              "title": "AliExpress : shopping en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd"
+            },
+            {
+              "title": "eBay : Achat et vente en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.ebay.mobile"
+            },
+            {
+              "title": "Alibaba.com - Marché B2B",
+              "url": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon"
+            },
+            {
+              "title": "السوق المفتوح - OpenSooq",
+              "url": "https://play.google.com/store/apps/details?id=com.opensooq.OpenSooq"
+            },
+            {
+              "title": "Djezzy",
+              "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet"
+            },
+            {
+              "title": "Swiga - سويقة",
+              "url": "https://play.google.com/store/apps/details?id=com.swiga.swiga"
+            },
+            {
+              "title": "أذان الجزائـر الرّسـمي",
+              "url": "https://play.google.com/store/apps/details?id=com.issolah.marwalarm"
+            },
+            {
+              "title": "Mzady - مزادي",
+              "url": "https://play.google.com/store/apps/details?id=com.mzady.mzady"
+            },
+            {
+              "title": "noon Online Shopping & Grocery",
+              "url": "https://play.google.com/store/apps/details?id=com.noon.buyerapp"
+            },
+            {
+              "title": "EL HANAA",
+              "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa"
+            },
+            {
+              "title": "Yassir - Services à la demande",
+              "url": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider"
+            },
+            {
+              "title": "idealista",
+              "url": "https://play.google.com/store/apps/details?id=com.idealista.android"
+            },
+            {
+              "title": "MY IDOOM",
+              "url": "https://play.google.com/store/apps/details?id=com.at.dz"
+            },
+            {
+              "title": "ECCP - Algérie Poste",
+              "url": "https://play.google.com/store/apps/details?id=dz.poste.eccp"
+            },
+            {
+              "title": "AutoScout24: Achat de voiture",
+              "url": "https://play.google.com/store/apps/details?id=com.autoscout24"
+            },
+            {
+              "title": "Decathlon Shopping Algérie",
+              "url": "https://play.google.com/store/apps/details?id=com.decathlon.app"
+            },
+            {
+              "title": "YOOX",
+              "url": "https://play.google.com/store/apps/details?id=com.yoox"
+            },
+            {
+              "title": "UDS App",
+              "url": "https://play.google.com/store/apps/details?id=com.setinbox.game"
+            }
+          ],
+          "match": {
+            "title": "Ouedkniss",
+            "url": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "Ouedkniss",
+          "expectedTitle": "Ouedkniss",
+          "queryUrl": "https://itunes.apple.com/search?term=Ouedkniss&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Ouedkniss",
+              "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4"
+            },
+            {
+              "title": "Swiga - سويقة",
+              "url": "https://apps.apple.com/dz/app/swiga-%D8%B3%D9%88%D9%8A%D9%82%D8%A9/id6450626159?uo=4"
+            },
+            {
+              "title": "Naftal Khadamat",
+              "url": "https://apps.apple.com/dz/app/naftal-khadamat/id6476059039?uo=4"
+            },
+            {
+              "title": "BaridiMob",
+              "url": "https://apps.apple.com/dz/app/baridimob/id1481839638?uo=4"
+            },
+            {
+              "title": "السوق المفتوح - OpenSooq",
+              "url": "https://apps.apple.com/dz/app/%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD-opensooq/id654456967?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Ouedkniss",
+            "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "temtem": {
+      "id": "temtem",
+      "signature": "{\"seed\":{\"id\":\"temtem\",\"nameAr\":\"تم تم\",\"nameFr\":\"temtem\",\"url\":\"https://www.temtem.dz\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.temtem.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.temtem.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.temtemone",
+          "identifier": "com.temtemone",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4",
+          "title": "temtem",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=temtem&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "temtem",
+          "expectedTitle": "temtem",
+          "queryUrl": "https://itunes.apple.com/search?term=temtem&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "temtem",
+              "url": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4"
+            },
+            {
+              "title": "Temu: Shop Like a Billionaire",
+              "url": "https://apps.apple.com/dz/app/temu-shop-like-a-billionaire/id1641486558?uo=4"
+            },
+            {
+              "title": "ten ten - your friends, on tap",
+              "url": "https://apps.apple.com/dz/app/ten-ten-your-friends-on-tap/id1481768339?uo=4"
+            },
+            {
+              "title": "Yassir",
+              "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4"
+            }
+          ],
+          "match": {
+            "title": "temtem",
+            "url": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "guiddini": {
+      "id": "guiddini",
+      "signature": "{\"seed\":{\"id\":\"guiddini\",\"nameAr\":\"غيديني\",\"nameFr\":\"Guiddini\",\"url\":\"https://www.guiddini.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.guiddini.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.guiddini.com",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "batolis": {
+      "id": "batolis",
+      "signature": "{\"seed\":{\"id\":\"batolis\",\"nameAr\":\"باتوليس\",\"nameFr\":\"Batolis\",\"url\":\"https://www.batolis.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.batolis.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.batolis.com",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "zawwali": {
+      "id": "zawwali",
+      "signature": "{\"seed\":{\"id\":\"zawwali\",\"nameAr\":\"زوالي\",\"nameFr\":\"Zawwali\",\"url\":\"https://www.zawwali.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.zawwali.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.zawwali.com",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "linstashop": {
+      "id": "linstashop",
+      "signature": "{\"seed\":{\"id\":\"linstashop\",\"nameAr\":\"لينستاشوب\",\"nameFr\":\"Linstashop\",\"url\":\"https://www.linstashop.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.linstashop.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.linstashop.com",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "yalidine": {
+      "id": "yalidine",
+      "signature": "{\"seed\":{\"id\":\"yalidine\",\"nameAr\":\"ياليدين\",\"nameFr\":\"Yalidine\",\"url\":\"https://www.yalidine.com\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"market\"},\"plan\":{}}",
+      "entryUrl": "https://www.yalidine.com",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.yalidine.com",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "arpce": {
+      "id": "arpce",
+      "signature": "{\"seed\":{\"id\":\"arpce\",\"nameAr\":\"سلطة الضبط للبريد والاتصالات\",\"nameFr\":\"ARPCE\",\"url\":\"https://www.arpce.dz\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"web\"],\"category\":\"safety\"},\"plan\":{}}",
+      "entryUrl": "https://www.arpce.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.arpce.dz",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "arkami": {
+      "id": "arkami",
+      "signature": "{\"seed\":{\"id\":\"arkami\",\"nameAr\":\"أركاني — فحص الشرائح باسمك\",\"nameFr\":\"Arkami — verifier ses cartes SIM\",\"url\":\"https://www.arpce.dz/fr/pub/p8y4i2\",\"owner\":\"gov\",\"scope\":\"nat\",\"platforms\":[\"ussd\"],\"category\":\"safety\"},\"plan\":{}}",
+      "entryUrl": "https://www.arpce.dz/fr/pub/p8y4i2",
+      "channels": [
+        {
+          "kind": "ussd",
+          "code": "*254#",
+          "source": "seed"
+        }
+      ],
+      "searches": [],
+      "failures": []
+    },
+    "indrive": {
+      "id": "indrive",
+      "signature": "{\"seed\":{\"id\":\"indrive\",\"nameAr\":\"إن درايف\",\"nameFr\":\"inDrive\",\"url\":\"https://indrive.com\",\"owner\":\"private\",\"scope\":\"16,09,31,25,23,35,42,15,27\",\"platforms\":[\"android\",\"ios\"],\"category\":\"transport\"},\"plan\":{\"android\":{\"title\":\"inDrive - Au-delà du taxi\",\"basis\":\"Opened inDrive Play search result\"},\"ios\":{\"title\":\"inDrive: rides at your price\",\"basis\":\"Opened DZ inDrive iTunes result\"}}}",
+      "entryUrl": "https://indrive.com",
+      "channels": [
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver",
+          "title": "inDrive - Au-delà du taxi",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=inDrive%20-%20Au-del%C3%A0%20du%20taxi&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4",
+          "title": "inDrive: rides at your price",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=inDrive%3A%20rides%20at%20your%20price&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "inDrive - Au-delà du taxi",
+          "expectedTitle": "inDrive - Au-delà du taxi",
+          "queryUrl": "https://play.google.com/store/search?q=inDrive%20-%20Au-del%C3%A0%20du%20taxi&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "inDrive - Au-delà du taxi",
+              "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver"
+            },
+            {
+              "title": "Uber Driver - Appli chauffeurs",
+              "url": "https://play.google.com/store/apps/details?id=com.ubercab.driver"
+            },
+            {
+              "title": "Yango",
+              "url": "https://play.google.com/store/apps/details?id=com.yandex.yango"
+            },
+            {
+              "title": "Uber - VTC, repas et plus",
+              "url": "https://play.google.com/store/apps/details?id=com.ubercab"
+            },
+            {
+              "title": "Heetch - Commandez un VTC 24/7",
+              "url": "https://play.google.com/store/apps/details?id=com.heetch"
+            },
+            {
+              "title": "DiDi Rider: Affordable rides",
+              "url": "https://play.google.com/store/apps/details?id=com.didiglobal.passenger"
+            },
+            {
+              "title": "Bolt Driver",
+              "url": "https://play.google.com/store/apps/details?id=ee.mtakso.driver"
+            },
+            {
+              "title": "maxim — commande de véhicules",
+              "url": "https://play.google.com/store/apps/details?id=com.taxsee.taxsee"
+            },
+            {
+              "title": "Grab - Taxi & Food Delivery",
+              "url": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger"
+            },
+            {
+              "title": "Bolt : Demandez un Trajet 24/7",
+              "url": "https://play.google.com/store/apps/details?id=ee.mtakso.client"
+            },
+            {
+              "title": "Google Maps",
+              "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps"
+            },
+            {
+              "title": "Booking.com: Hôtels et voyage",
+              "url": "https://play.google.com/store/apps/details?id=com.booking"
+            },
+            {
+              "title": "Taxsee Driver",
+              "url": "https://play.google.com/store/apps/details?id=com.taxsee.driver"
+            },
+            {
+              "title": "Cabify",
+              "url": "https://play.google.com/store/apps/details?id=com.cabify.rider"
+            },
+            {
+              "title": "Careem: Taxi, Food & Delivery",
+              "url": "https://play.google.com/store/apps/details?id=com.careem.acma"
+            },
+            {
+              "title": "Lalamove - Fast & Affordable",
+              "url": "https://play.google.com/store/apps/details?id=hk.easyvan.app.client"
+            },
+            {
+              "title": "Yandex Go: Taxi Food Delivery",
+              "url": "https://play.google.com/store/apps/details?id=ru.yandex.taxi"
+            },
+            {
+              "title": "Cabify Driver: app conductores",
+              "url": "https://play.google.com/store/apps/details?id=com.cabify.driver"
+            },
+            {
+              "title": "Navigation Waze et trafic",
+              "url": "https://play.google.com/store/apps/details?id=com.waze"
+            },
+            {
+              "title": "Rapido: Bike-Taxi, Auto & Cabs",
+              "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger"
+            }
+          ],
+          "match": {
+            "title": "inDrive - Au-delà du taxi",
+            "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "inDrive: rides at your price",
+          "expectedTitle": "inDrive: rides at your price",
+          "queryUrl": "https://itunes.apple.com/search?term=inDrive%3A%20rides%20at%20your%20price&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "inDrive: rides at your price",
+              "url": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4"
+            },
+            {
+              "title": "Heetch - Ride-Hailing App 24/7",
+              "url": "https://apps.apple.com/dz/app/heetch-ride-hailing-app-24-7/id693137280?uo=4"
+            },
+            {
+              "title": "Uber: Rides, eats, and more",
+              "url": "https://apps.apple.com/dz/app/uber-rides-eats-and-more/id368677368?uo=4"
+            },
+            {
+              "title": "Instagram",
+              "url": "https://apps.apple.com/dz/app/instagram/id389801252?uo=4"
+            },
+            {
+              "title": "WhatsApp",
+              "url": "https://apps.apple.com/dz/app/whatsapp/id310633997?uo=4"
+            }
+          ],
+          "match": {
+            "title": "inDrive: rides at your price",
+            "url": "https://apps.apple.com/dz/app/indrive-rides-at-your-price/id780125801?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "ooredoo": {
+      "id": "ooredoo",
+      "signature": "{\"seed\":{\"id\":\"ooredoo\",\"nameAr\":\"أوريدو\",\"nameFr\":\"Ooredoo Algérie\",\"url\":\"https://www.ooredoo.dz\",\"owner\":\"private\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"utilities\"},\"plan\":{\"ios\":{\"title\":\"My Ooredoo Algeria\",\"basis\":\"Official Ooredoo page links to id1644340373; opened DZ iTunes title\"}}}",
+      "entryUrl": "https://www.ooredoo.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://www.ooredoo.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android",
+          "identifier": "com.algeria.selfcare.app.android",
+          "source": "known-identifier"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4",
+          "title": "My Ooredoo Algeria",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=My%20Ooredoo%20Algeria&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "ios",
+          "term": "My Ooredoo Algeria",
+          "expectedTitle": "My Ooredoo Algeria",
+          "queryUrl": "https://itunes.apple.com/search?term=My%20Ooredoo%20Algeria&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "My Ooredoo Algeria",
+              "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4"
+            },
+            {
+              "title": "Ooredoo - حسابي",
+              "url": "https://apps.apple.com/dz/app/ooredoo-%D8%AD%D8%B3%D8%A7%D8%A8%D9%8A/id1181327024?uo=4"
+            },
+            {
+              "title": "Instagram",
+              "url": "https://apps.apple.com/dz/app/instagram/id389801252?uo=4"
+            },
+            {
+              "title": "My Ooredoo Tunisie",
+              "url": "https://apps.apple.com/dz/app/my-ooredoo-tunisie/id660201301?uo=4"
+            },
+            {
+              "title": "Mobilis Care",
+              "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4"
+            }
+          ],
+          "match": {
+            "title": "My Ooredoo Algeria",
+            "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    },
+    "mobilis": {
+      "id": "mobilis",
+      "signature": "{\"seed\":{\"id\":\"mobilis\",\"nameAr\":\"موبيليس\",\"nameFr\":\"Mobilis\",\"url\":\"https://mobilis.dz\",\"owner\":\"public\",\"scope\":\"nat\",\"platforms\":[\"web\",\"android\",\"ios\"],\"category\":\"utilities\"},\"plan\":{\"android\":{\"title\":\"MobilisCare\",\"basis\":\"Amendment 8 introduction and official Mobilis page links to dz.mobilis.mcare\"},\"ios\":{\"title\":\"Mobilis Care\",\"basis\":\"Official Mobilis page links to id6800749556; opened DZ iTunes title\"}}}",
+      "entryUrl": "https://mobilis.dz",
+      "channels": [
+        {
+          "kind": "web",
+          "url": "https://mobilis.dz",
+          "source": "seed"
+        },
+        {
+          "kind": "android",
+          "url": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare",
+          "title": "MobilisCare",
+          "source": "google-search",
+          "queryUrl": "https://play.google.com/store/search?q=MobilisCare&c=apps&hl=fr&gl=dz"
+        },
+        {
+          "kind": "ios",
+          "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4",
+          "title": "Mobilis Care",
+          "source": "itunes-search",
+          "queryUrl": "https://itunes.apple.com/search?term=Mobilis%20Care&country=dz&entity=software&limit=5"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "android",
+          "term": "MobilisCare",
+          "expectedTitle": "MobilisCare",
+          "queryUrl": "https://play.google.com/store/search?q=MobilisCare&c=apps&hl=fr&gl=dz",
+          "results": [
+            {
+              "title": "MobilisCare",
+              "url": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare"
+            },
+            {
+              "title": "Gmail",
+              "url": "https://play.google.com/store/apps/details?id=com.google.android.gm"
+            },
+            {
+              "title": "Téléphone de Google",
+              "url": "https://play.google.com/store/apps/details?id=com.google.android.dialer"
+            },
+            {
+              "title": "inDrive - Au-delà du taxi",
+              "url": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver"
+            },
+            {
+              "title": "Microsoft Teams",
+              "url": "https://play.google.com/store/apps/details?id=com.microsoft.teams"
+            },
+            {
+              "title": "Zoom Workplace",
+              "url": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings"
+            },
+            {
+              "title": "Finch: Self-Care Pet",
+              "url": "https://play.google.com/store/apps/details?id=com.finch.finch"
+            },
+            {
+              "title": "AliExpress : shopping en ligne",
+              "url": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd"
+            },
+            {
+              "title": "MAPS.ME: Offline maps GPS Nav",
+              "url": "https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro"
+            },
+            {
+              "title": "Aqua Mail: messagerie et email",
+              "url": "https://play.google.com/store/apps/details?id=org.kman.AquaMail"
+            },
+            {
+              "title": "Moodle",
+              "url": "https://play.google.com/store/apps/details?id=com.moodle.moodlemobile"
+            },
+            {
+              "title": "Fuelio : carburant et coûts",
+              "url": "https://play.google.com/store/apps/details?id=com.kajda.fuelio"
+            },
+            {
+              "title": "Contacts",
+              "url": "https://play.google.com/store/apps/details?id=com.google.android.contacts"
+            },
+            {
+              "title": "BlaBlaCar : Bus, Train, Covoit",
+              "url": "https://play.google.com/store/apps/details?id=com.comuto"
+            },
+            {
+              "title": "Careem: Taxi, Food & Delivery",
+              "url": "https://play.google.com/store/apps/details?id=com.careem.acma"
+            },
+            {
+              "title": "Flipkart Online Shopping App",
+              "url": "https://play.google.com/store/apps/details?id=com.flipkart.android"
+            },
+            {
+              "title": "Claude by Anthropic",
+              "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude"
+            },
+            {
+              "title": "MobiOffice: Word, Sheets, PDF",
+              "url": "https://play.google.com/store/apps/details?id=com.mobisystems.office"
+            },
+            {
+              "title": "Samsung Browser",
+              "url": "https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser"
+            },
+            {
+              "title": "Acrobat Reader : Modifier PDF",
+              "url": "https://play.google.com/store/apps/details?id=com.adobe.reader"
+            }
+          ],
+          "match": {
+            "title": "MobilisCare",
+            "url": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare"
+          }
+        },
+        {
+          "kind": "ios",
+          "term": "Mobilis Care",
+          "expectedTitle": "Mobilis Care",
+          "queryUrl": "https://itunes.apple.com/search?term=Mobilis%20Care&country=dz&entity=software&limit=5",
+          "results": [
+            {
+              "title": "Mobilis Care",
+              "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4"
+            },
+            {
+              "title": "Snapchat: Chat with friends",
+              "url": "https://apps.apple.com/dz/app/snapchat-chat-with-friends/id447188370?uo=4"
+            },
+            {
+              "title": "BaridiMob",
+              "url": "https://apps.apple.com/dz/app/baridimob/id1481839638?uo=4"
+            },
+            {
+              "title": "Mobilis Agency",
+              "url": "https://apps.apple.com/dz/app/mobilis-agency/id6478385017?uo=4"
+            },
+            {
+              "title": "Djezzy",
+              "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4"
+            }
+          ],
+          "match": {
+            "title": "Mobilis Care",
+            "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4"
+          }
+        }
+      ],
+      "failures": []
+    }
+  }
+}

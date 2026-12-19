@@ -1,0 +1,15 @@
+{
+  "faria": {"android":{"term":"فضاء الاساتذة و الاولياء","title":"فضاء الاساتذة و الاولياء","basis":"Amendment 8 play term; exact title returned by the opened Awlyaa search"}},
+  "moyenne": {"android":{"term":"حاسب المعدل Lycée","title":"حاسب المعدل Lycée","basis":"Amendment 8 play term; exact title in opened Play search"}},
+  "bna": {"android":{"title":"BNAtic - BNA","basis":"Opened Banque Nationale d'Algérie search result"},"ios":{"title":"BNAtic - BNA","basis":"Opened DZ iTunes result"}},
+  "bea": {"android":{"title":"BEA MOBILE","basis":"Opened Banque Extérieure d'Algérie search result"},"ios":{"title":"BEA Mobile","basis":"Opened DZ iTunes result"}},
+  "bdl": {"ios":{"title":"DIGIT BDL","basis":"Amendment 8 verified product title; official BDL page links to id1489442916"}},
+  "badr": {"ios":{"title":"My.BADR","basis":"Opened BADR Banque DZ iTunes result"}},
+  "casnos": {"android":{"title":"Himayati Mobile","basis":"Opened CASNOS search result"}},
+  "awlyaa": {"android":{"title":"awlyaa","basis":"Opened Awlyaa search result"}},
+  "heetch": {"ios":{"title":"Heetch - Ride-Hailing App 24/7","basis":"Opened DZ Heetch iTunes result"}},
+  "indrive": {"android":{"title":"inDrive - Au-delà du taxi","basis":"Opened inDrive Play search result"},"ios":{"title":"inDrive: rides at your price","basis":"Opened DZ inDrive iTunes result"}},
+  "algerietelecom": {"android":{"title":"MY IDOOM","basis":"Opened Algérie Télécom Play search result"},"ios":{"title":"MY IDOOM","basis":"Opened Algérie Télécom DZ iTunes result"}},
+  "mobilis": {"android":{"title":"MobilisCare","basis":"Amendment 8 introduction and official Mobilis page links to dz.mobilis.mcare"},"ios":{"title":"Mobilis Care","basis":"Official Mobilis page links to id6800749556; opened DZ iTunes title"}},
+  "ooredoo": {"ios":{"title":"My Ooredoo Algeria","basis":"Official Ooredoo page links to id1644340373; opened DZ iTunes title"}}
+}

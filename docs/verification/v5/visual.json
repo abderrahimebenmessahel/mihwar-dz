@@ -1,0 +1,338 @@
+[
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "1440x900",
+    "diffPercent": 0.0274,
+    "expectedHeight": 1687,
+    "actualHeight": 1687,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "1440x900",
+    "diffPercent": 0.0109,
+    "expectedHeight": 4235,
+    "actualHeight": 4235,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "1440x900",
+    "diffPercent": 0.0189,
+    "expectedHeight": 2448,
+    "actualHeight": 2448,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "1440x900",
+    "diffPercent": 0.0304,
+    "expectedHeight": 1687,
+    "actualHeight": 1687,
+    "limit": 1,
+    "baselineProduct": "baridimob",
+    "actualProduct": "baridimob"
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "1440x900",
+    "diffPercent": 0,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "1440x900",
+    "diffPercent": 0,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "768x1024",
+    "diffPercent": 0.041,
+    "expectedHeight": 2116,
+    "actualHeight": 2116,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "768x1024",
+    "diffPercent": 0.018,
+    "expectedHeight": 4830,
+    "actualHeight": 4830,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "768x1024",
+    "diffPercent": 0.0356,
+    "expectedHeight": 2433,
+    "actualHeight": 2433,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "768x1024",
+    "diffPercent": 0.0454,
+    "expectedHeight": 2116,
+    "actualHeight": 2116,
+    "limit": 1.75,
+    "baselineProduct": "baridimob",
+    "actualProduct": "baridimob"
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "768x1024",
+    "diffPercent": 0,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "768x1024",
+    "diffPercent": 0,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "ar",
+    "screen": "home",
+    "viewport": "390x844",
+    "diffPercent": 0,
+    "expectedHeight": 1854,
+    "actualHeight": 1854,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "wilaya",
+    "viewport": "390x844",
+    "diffPercent": 0.0368,
+    "expectedHeight": 4652,
+    "actualHeight": 4652,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "all-apps",
+    "viewport": "390x844",
+    "diffPercent": 0.0395,
+    "expectedHeight": 4335,
+    "actualHeight": 4335,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "app-sheet",
+    "viewport": "390x844",
+    "diffPercent": 0.01,
+    "expectedHeight": 1854,
+    "actualHeight": 1854,
+    "limit": 2.5,
+    "baselineProduct": "baridimob",
+    "actualProduct": "baridimob"
+  },
+  {
+    "lang": "ar",
+    "screen": "empty-state",
+    "viewport": "390x844",
+    "diffPercent": 0,
+    "expectedHeight": 930,
+    "actualHeight": 930,
+    "limit": 2.5
+  },
+  {
+    "lang": "ar",
+    "screen": "404",
+    "viewport": "390x844",
+    "diffPercent": 0,
+    "expectedHeight": 844,
+    "actualHeight": 844,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "1440x900",
+    "diffPercent": 0.0271,
+    "expectedHeight": 1711,
+    "actualHeight": 1711,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "1440x900",
+    "diffPercent": 0.0113,
+    "expectedHeight": 4111,
+    "actualHeight": 4111,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "1440x900",
+    "diffPercent": 0.0195,
+    "expectedHeight": 2379,
+    "actualHeight": 2379,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "1440x900",
+    "diffPercent": 0.0328,
+    "expectedHeight": 1711,
+    "actualHeight": 1711,
+    "limit": 1,
+    "baselineProduct": "baridimob",
+    "actualProduct": "baridimob"
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "1440x900",
+    "diffPercent": 0,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "1440x900",
+    "diffPercent": 0,
+    "expectedHeight": 900,
+    "actualHeight": 900,
+    "limit": 1
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "768x1024",
+    "diffPercent": 0.039,
+    "expectedHeight": 2229,
+    "actualHeight": 2229,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "768x1024",
+    "diffPercent": 0.0184,
+    "expectedHeight": 4730,
+    "actualHeight": 4730,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "768x1024",
+    "diffPercent": 0.0323,
+    "expectedHeight": 2692,
+    "actualHeight": 2692,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "768x1024",
+    "diffPercent": 0.0473,
+    "expectedHeight": 2229,
+    "actualHeight": 2229,
+    "limit": 1.75,
+    "baselineProduct": "baridimob",
+    "actualProduct": "baridimob"
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "768x1024",
+    "diffPercent": 0,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "768x1024",
+    "diffPercent": 0,
+    "expectedHeight": 1024,
+    "actualHeight": 1024,
+    "limit": 1.75
+  },
+  {
+    "lang": "fr",
+    "screen": "home",
+    "viewport": "390x844",
+    "diffPercent": 0,
+    "expectedHeight": 1939,
+    "actualHeight": 1939,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "wilaya",
+    "viewport": "390x844",
+    "diffPercent": 0.035,
+    "expectedHeight": 4887,
+    "actualHeight": 4887,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "all-apps",
+    "viewport": "390x844",
+    "diffPercent": 0.0375,
+    "expectedHeight": 4561,
+    "actualHeight": 4561,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "app-sheet",
+    "viewport": "390x844",
+    "diffPercent": 0.0186,
+    "expectedHeight": 1939,
+    "actualHeight": 1939,
+    "limit": 2.5,
+    "baselineProduct": "baridimob",
+    "actualProduct": "baridimob"
+  },
+  {
+    "lang": "fr",
+    "screen": "empty-state",
+    "viewport": "390x844",
+    "diffPercent": 0,
+    "expectedHeight": 1014,
+    "actualHeight": 1014,
+    "limit": 2.5
+  },
+  {
+    "lang": "fr",
+    "screen": "404",
+    "viewport": "390x844",
+    "diffPercent": 0,
+    "expectedHeight": 844,
+    "actualHeight": 844,
+    "limit": 2.5
+  }
+]

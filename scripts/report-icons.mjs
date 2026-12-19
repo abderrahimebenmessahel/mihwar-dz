@@ -5,16 +5,16 @@ const icons=JSON.parse(fs.readFileSync('data/icons.json','utf8'));
 const fetched=apps.filter(app=>icons[app.id]?.kind==='fetched').length;
 const failed=apps.filter(app=>icons[app.id]?.kind!=='fetched');
 const hosts=new Map();
-for(const app of failed){const host=hostOf(app.channels.find(channel=>channel.primary).url);hosts.set(host,(hosts.get(host)??0)+1);}
+ for(const app of failed){const channel=app.channels.find(channel=>channel.primary),url=channel.url??app.entryUrl,host=url?hostOf(url):'no-entry-url';hosts.set(host,(hosts.get(host)??0)+1);}
 const failedHosts=[...hosts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([host,count])=>({
-  host,products:count,failures:failed.filter(app=>hostOf(app.channels.find(channel=>channel.primary).url)===host).map(app=>({
-    id:app.id,entryUrl:app.channels.find(channel=>channel.primary).url,attempts:(icons[app.id].attempts??[]).map(({url,status,error})=>({url,status,error})),
+    host,products:count,failures:failed.filter(app=>{const channel=app.channels.find(channel=>channel.primary);return (channel.url??app.entryUrl)?hostOf(channel.url??app.entryUrl)===host:host==='no-entry-url';}).map(app=>({
+      id:app.id,entryUrl:app.channels.find(channel=>channel.primary).url??app.entryUrl,attempts:(icons[app.id].attempts??[]).map(({url,status,error})=>({url,status,error})),
   })),
 }));
 const report={published:apps.length,fetched,monogram:failed.length,percentage:Math.round(fetched/apps.length*10000)/100,topFailedHosts:failedHosts.slice(0,10),failedHosts};
 fs.writeFileSync('data/icon-fetch-report.json',JSON.stringify(report,null,2)+'\n');
-const lines=['# Product icon retrieval','',`${fetched} source icons; ${failed.length} monograms; ${report.percentage}% of ${apps.length} published products. The 70% target is not met.`,
-  '','Every entry URL was requested before inspecting icon, apple-touch-icon and OpenGraph links, followed by the three favicon paths. Store listings use OpenGraph first. ICO frames are decoded before Sharp validates dimensions; each accepted image is converted to committed 64/128 WebP files. Images are never fetched from external hosts by visitors.',
+const lines=['# Product icon retrieval','',`${fetched} source icons; ${failed.length} monograms; ${report.percentage}% of ${apps.length} published products. The 85% expectation is ${report.percentage>=85?'met':'not met'}.`,
+  '','Priority: resolved store listing og:image, site apple-touch-icon, site icon, favicon paths, then monogram. Generic store favicons and website social preview banners are not product icons. Opened authoring receipts are reused when their HTML bytes remain available. ICO frames are decoded before Sharp validates dimensions; each accepted image is converted to committed 64/128 WebP files. Visitors never fetch external images.',
   '','Sub-32px defaults, non-image responses, images over 2 MB, and monochrome placeholders under 1 KB are rejected. The 16-million-pixel decode limit avoids allocating unbounded image buffers. Status 200 can therefore still mean an unusable icon. A missing HTTP status means no response arrived.',
   '','## Hosts with no accepted icon','',
   'The first ten rows are the requested top-ten report; the remaining rows explain every other monogram. All failure attempts and HTTP status codes are retained in data/icons.json and data/icon-fetch-report.json.',

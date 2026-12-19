@@ -15,7 +15,7 @@ test('catalogue pages are numbered plain links with a self-canonical page and no
   await expect(second).toHaveAttribute('href','/fr/apps/page/2/');
   await second.click();
   await expect(page).toHaveURL(/\/fr\/apps\/page\/2\/$/);
-  await expect(page.locator('[data-results] article')).toHaveCount(19);
+   await expect(page.locator('[data-results] article')).toHaveCount(24);
   await expect(page.locator('[data-pagination] [aria-current="page"]')).toHaveText('2');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href',/\/fr\/apps\/page\/2\/$/);
   await expect(page.locator('link[rel="prev"]')).toHaveAttribute('href',/\/fr\/apps\/page\/1\/$/);
@@ -28,7 +28,7 @@ test('search returns ranked matching records and supports arrow-key result navig
   await hydrate(page);
   const input=page.locator('#mihwar-global-search');
   await input.fill('cnas');
-  const cnas=page.locator('[data-results] article [data-app="cnas-conventionnement"]');
+   const cnas=page.locator('[data-results] article [data-app="cnas"]');
   await expect(cnas.first()).toBeVisible({timeout:10000});
   await input.press('ArrowDown');
   await expect(cnas.first()).toBeFocused();
@@ -41,15 +41,15 @@ test('production search uses lazy shards, Arabic in French, fuzzy deletions and 
   await page.goto('/fr/apps/page/2/');await hydrate(page);
   expect(shards).toHaveLength(0);
   const input=page.locator('#mihwar-global-search'),cards=page.locator('[data-results] article');
-  for(const query of ['cnas','سيانس','cnaxs','cnas conventionnement']){
+   for(const query of ['cnas','سيانس','cnaxs','cnas sociale']){
     await input.fill(query);
     await expect.poll(()=>new URL(page.url()).searchParams.get('q')).toBe(query);
-    await expect(page.locator('[data-results] [data-app="cnas-conventionnement"]').first()).toBeVisible();
+     await expect(page.locator('[data-results] [data-app="cnas"]').first()).toBeVisible();
     await expect(page.locator('[data-results]')).not.toHaveAttribute('aria-busy','true');
   }
   expect(shards.length).toBeGreaterThan(0);
   const matched=await page.locator('[data-results] [data-app]').evaluateAll(elements=>elements.map(element=>element.getAttribute('data-app')));
-  expect(matched).toContain('cnas-conventionnement');
+   expect(matched).toContain('cnas');
   await input.fill('oran');await expect.poll(()=>new URL(page.url()).searchParams.get('q')).toBe('oran');await expect(cards).toHaveCount(24);
   await expect(page.locator('[data-search-pagination]')).toBeVisible();
   const latin=await page.locator('[data-results] [data-app]').evaluateAll(elements=>elements.map(element=>element.getAttribute('data-app')));
@@ -58,7 +58,7 @@ test('production search uses lazy shards, Arabic in French, fuzzy deletions and 
   const arabic=await page.locator('[data-results] [data-app]').evaluateAll(elements=>elements.map(element=>element.getAttribute('data-app')));
   expect(arabic).toEqual(latin);
   await input.fill('missing-984751');await expect(page.locator('[data-empty]')).toBeVisible();
-  await input.fill('');await expect(cards).toHaveCount(19);
+   await input.fill('');await expect(cards).toHaveCount(24);
   await expect(page).toHaveURL(/\/fr\/apps\/page\/2\/$/);
   await expect(page.locator('[data-pagination]')).toBeVisible();
 });
@@ -70,7 +70,7 @@ test('numbered pagination remains usable without JavaScript in both languages',a
     await page.goto(`http://127.0.0.1:4325${prefix}/apps/page/1/`);
     await page.locator('[data-pagination]').getByRole('link',{name:'2',exact:true}).click();
     await expect(page).toHaveURL(new RegExp(`${prefix}/apps/page/2/$`));
-    await expect(page.locator('[data-results] article')).toHaveCount(19);
+     await expect(page.locator('[data-results] article')).toHaveCount(24);
     await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(0);
   }}finally{await context.close();}
 });
