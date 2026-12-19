@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "version": "5.1.0",
-  "releaseEligible": false,
+  "releaseEligible": true,
   "checks": {
     "build": true,
     "typecheck": true,
@@ -14,14 +14,14 @@
     "contract": true,
     "contract-production": true,
     "lighthouse": true,
-    "source-inputs": false,
+    "source-inputs": true,
     "gate-a": true,
     "gate-b-c": true,
     "baseline-integrity": true,
     "lighthouse-scores": true,
     "browser-budgets": true,
     "site-audit": true,
-    "hosted-ci": false,
+    "hosted-ci": true,
     "gate-e": true,
     "listing-order": true,
     "routes": true,
@@ -134,5 +134,5 @@
       "mobile": 0
     }
   ],
-  "hostedCI": null
+  "hostedCI": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50553669939"
 }

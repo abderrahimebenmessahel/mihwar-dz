@@ -1,6 +1,6 @@
 # Verification — 2026-12-19 (Amendment 9, v5.1.0)
 
-Release status: **HOLD**. Current measurements only; earlier releases are archived.
+Release status: **PASS**. Current measurements only; earlier releases are archived.
 
 | Check | Result |
 |---|---|
@@ -15,14 +15,14 @@ Release status: **HOLD**. Current measurements only; earlier releases are archiv
 | contract | PASS |
 | contract-production | PASS |
 | lighthouse | PASS |
-| source-inputs | FAIL or missing |
+| source-inputs | PASS |
 | gate-a | PASS |
 | gate-b-c | PASS |
 | baseline-integrity | PASS |
 | lighthouse-scores | PASS |
 | browser-budgets | PASS |
 | site-audit | PASS |
-| hosted-ci | FAIL or missing |
+| hosted-ci | PASS |
 | gate-e | PASS |
 | listing-order | PASS |
 | routes | PASS |
@@ -59,14 +59,14 @@ Search: 62 lazy shards; 59360 bytes raw / 21894 bytes gzip total. Postings are f
 
 | Route | Performance | Accessibility | Best practices | SEO | LCP ms |
 |---|---:|---:|---:|---:|---:|
-| / | 99 | 100 | 100 | 100 | 2010 |
-| /apps/page/2/ | 100 | 100 | 96 | 100 | 1809 |
-| /wilaya/31/ | 99 | 100 | 96 | 100 | 2113 |
-| /app/baridimob/ | 99 | 100 | 100 | 100 | 1955 |
-| /fr/ | 99 | 100 | 100 | 100 | 1888 |
-| /fr/apps/page/2/ | 100 | 100 | 96 | 100 | 1732 |
-| /fr/wilaya/31/ | 99 | 100 | 96 | 100 | 2042 |
-| /fr/app/baridimob/ | 100 | 100 | 100 | 100 | 1654 |
+| / | 98 | 100 | 100 | 100 | 2252 |
+| /apps/page/2/ | 100 | 100 | 96 | 100 | 1807 |
+| /wilaya/31/ | 99 | 100 | 96 | 100 | 2031 |
+| /app/baridimob/ | 99 | 100 | 100 | 100 | 1805 |
+| /fr/ | 100 | 100 | 100 | 100 | 1730 |
+| /fr/apps/page/2/ | 100 | 100 | 96 | 100 | 1583 |
+| /fr/wilaya/31/ | 99 | 100 | 96 | 100 | 2040 |
+| /fr/app/baridimob/ | 100 | 100 | 100 | 100 | 1655 |
 
 Unchanged primary thresholds: 90/100/95/95. The harsh simulated-3G profile is also retained in lighthouse.json. Chromium uses --disable-gpu consistently with the frozen gate configuration; this does not measure physical mobile GPU behavior.
 
@@ -77,7 +77,7 @@ PWA: 32 precached assets, 564534 bytes. Both languages pass installed offline ca
 
 Keyboard: map arrows and the 69-wilaya text list, result navigation, sheet focus trap/Escape/focus restoration, back navigation, and numbered pagination are covered by Chromium tests.
 
-Hosted CI is not recorded; no merge or tag is authorized.
+Hosted CI: https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50553669939; source 61efe558d23cdd71d7e74ebf95bbb32e7d2a7b71. Both quality and visual jobs must pass. Only documentation may differ from that source.
 
 Unverified: authenticated product behavior, prices, Arabic interface completeness and the owner-supplied geographic coverage were not independently tested. Failed DNS/TLS/HTTP observations stay unknown, not broken. Editorial summaries use the seed identity plus opened official pages, not crawler promotion.
 
