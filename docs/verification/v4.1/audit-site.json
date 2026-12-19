@@ -1,0 +1,14 @@
+{
+  "products": 43,
+  "routes": [
+    "/",
+    "/fr/",
+    "/apps/",
+    "/fr/apps/",
+    "/wilaya/31/",
+    "/fr/wilaya/31/",
+    "/app/alumni-univ-setif-dz/",
+    "/fr/app/alumni-univ-setif-dz/"
+  ],
+  "errors": []
+}

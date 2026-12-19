@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "version": "4.1.0",
+  "releaseEligible": false,
+  "checks": {
+    "build": true,
+    "typecheck": false,
+    "unit": false,
+    "e2e": false,
+    "pages-404": false,
+    "links": false,
+    "browser": false,
+    "visual": false,
+    "contract": false,
+    "contract-production": false,
+    "lighthouse": false,
+    "gate-a": false,
+    "gate-b-c": false,
+    "baseline-integrity": true,
+    "lighthouse-scores": false,
+    "browser-budgets": false,
+    "site-audit": true,
+    "hosted-ci": false,
+    "gate-e": true,
+    "routes": true,
+    "search-index-size": true
+  },
+  "products": 43,
+  "demoted": 737,
+  "routeCounts": {
+    "wilaya": 138,
+    "product": 86,
+    "pagination": 280
+  },
+  "index": {
+    "files": 61,
+    "rawBytes": 49171,
+    "gzipBytes": 18932
+  },
+  "icons": {
+    "fetched": 29,
+    "monogram": 14,
+    "percentage": 67.44
+  },
+  "perScreen": [
+    {
+      "screen": "home",
+      "desktop": null,
+      "tablet": null,
+      "mobile": null
+    },
+    {
+      "screen": "wilaya",
+      "desktop": null,
+      "tablet": null,
+      "mobile": null
+    },
+    {
+      "screen": "all-apps",
+      "desktop": null,
+      "tablet": null,
+      "mobile": null
+    },
+    {
+      "screen": "app-sheet",
+      "desktop": null,
+      "tablet": null,
+      "mobile": null
+    },
+    {
+      "screen": "empty-state",
+      "desktop": null,
+      "tablet": null,
+      "mobile": null
+    },
+    {
+      "screen": "404",
+      "desktop": null,
+      "tablet": null,
+      "mobile": null
+    }
+  ],
+  "hostedCI": null
+}

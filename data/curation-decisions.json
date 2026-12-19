@@ -1,0 +1,137 @@
+{
+  "manualDemotions": {
+    "apps3-univ-guelma-dz": {
+      "rule": "editorial-review:single-procedure",
+      "reason": "The opened page is an academic-leave request page, a single procedure rather than a catalogue product."
+    },
+    "at-payment-487ef551": {
+      "rule": "editorial-review:duplicate-product",
+      "reason": "The opened payment page duplicates the separately published Algérie Télécom payment product."
+    },
+    "cawjijel-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the general Chamber of Agriculture website, not a distinct digital product."
+    },
+    "cert-nonrecours-mjustice-dz": {
+      "rule": "editorial-review:certificate-service",
+      "reason": "The opened page is an online request for a certificate, outside this product directory's scope."
+    },
+    "commerce-gov-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the ministry's general news and information website, not a distinct digital product."
+    },
+    "ens-lagh-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is a school's general website; the password field does not establish a separate product."
+    },
+    "e-casier-mjustice-dz": {
+      "rule": "editorial-review:certificate-service",
+      "reason": "The opened page is a request flow for a criminal-record certificate, a single procedure rather than a product directory entry."
+    },
+    "fla-univ-dbkm-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is a faculty website; a heading about one application campaign does not make the site a distinct product."
+    },
+    "interieur-gov-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the ministry's general website, not a separate service platform."
+    },
+    "m-moudjahidine-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the ministry's general website, not a separate service platform."
+    },
+    "mail-atrssv-dz": {
+      "rule": "editorial-review:institution-email",
+      "reason": "The opened page is an institutional email sign-in, not a public-facing Algerian digital product."
+    },
+    "mail-dgrsdt-dz": {
+      "rule": "editorial-review:institution-email",
+      "reason": "The opened page is an institutional email sign-in, not a public-facing Algerian digital product."
+    },
+    "mail-mesrs-dz": {
+      "rule": "editorial-review:institution-email",
+      "reason": "The opened page is an institutional email sign-in, not a public-facing Algerian digital product."
+    },
+    "mail-univ-annaba-dz": {
+      "rule": "editorial-review:institution-email",
+      "reason": "The opened page is an institutional email sign-in, not a public-facing Algerian digital product."
+    },
+    "mhuv-gov-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the ministry's general news and information website, not a distinct digital product."
+    },
+    "msport-gov-dz": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the ministry's general website; references to a physical mapping platform are not a digital product listing."
+    },
+    "my-idoom-5283ba4d": {
+      "rule": "editorial-review:duplicate-product",
+      "reason": "This Google Play listing is the same MY IDOOM app already represented by its Apple App Store listing."
+    },
+    "pedatic-umc-edu-dz": {
+      "rule": "editorial-review:third-party-referral",
+      "reason": "The opened committee information page links to generic Moodle store listings rather than a distinct product of its own."
+    },
+    "play-google-com-store-apps-details-id-com-moodle-moodlemobile": {
+      "rule": "editorial-review:non-algerian-product",
+      "reason": "The opened listing is the general Moodle application, not an Algerian digital product."
+    },
+    "progres": {
+      "rule": "editorial-review:institution-homepage",
+      "reason": "The opened page is the ministry's general news website; a link to an unrelated MyBus app does not make it a product."
+    },
+    "ptemf-enp-constantine-dz": {
+      "rule": "editorial-review:non-digital-platform",
+      "reason": "The opened page describes a physical materials and manufacturing technology facility, not a digital product."
+    },
+    "services-umc-edu-dz": {
+      "rule": "editorial-review:placeholder-host",
+      "reason": "The opened page is a default virtual-host welcome message and identifies no service."
+    }
+  },
+  "confirmations": {
+    "alumni-univ-setif-dz": "The opened Arabic page describes a dedicated alumni network for graduates of Sétif 1 University.",
+    "angem-dz": "The opened ANGEM page describes its mobile loan-repayment application and links directly to its Google Play listing.",
+    "my-idoom": "The opened Apple App Store listing identifies MY IDOOM as Algérie Télécom's customer application.",
+    "bib-univ-constantine3-dz": "The opened Koha page is the online catalogue for Constantine 3 University's library.",
+    "biblio-ensbiotech-edu-dz": "The opened PMB sign-in is the digital catalogue for the National School of Biotechnology library.",
+    "biblio-estin-dz": "The opened page identifies the online catalogue of ESTIN's central library.",
+    "bibliouniv-cerist-dz": "The opened BiblioUniv page identifies a national portal for Algerian university libraries.",
+    "cbc-univ-setif2-dz": "The opened PMB sign-in is the online catalogue for Sétif 2 University's central library.",
+    "depot-enssp-dz": "The opened ENSSP deposit portal provides a dedicated online entry point for thesis submissions.",
+    "documentation-univ-biskra-dz": "The opened PMB sign-in is the digital documentation catalogue for Biskra University.",
+    "droit-mjustice-gov-dz": "The opened Ministry of Justice page identifies the Algerian law portal.",
+    "dspace-ensa-dz": "The opened page identifies ENSA's institutional digital repository for research and teaching materials.",
+    "dspace-essb-oran-edu-dz": "The opened page identifies ESSB Oran's institutional DSpace repository.",
+    "dspace-lagh-univ-dz": "The opened page identifies Laghouat University's repository of research, theses and course materials.",
+    "dspace-univ-batna2-dz": "The opened page identifies Batna 2 University's digital repository.",
+    "dspace-univ-usto-dz": "The opened page identifies USTO-MB's institutional DSpace repository.",
+    "dz-cnr-dz": "The opened CNR portal exposes dedicated digital retirement services and links to CNR mobile applications.",
+    "e-learning-lagh-univ-dz": "The opened page identifies Laghouat University's distance-learning platform.",
+    "e-learning-univ-constantine2-dz": "The opened page identifies Constantine 2 University's e-learning platform; it was in maintenance when checked.",
+    "e-nyaba-mjustice-dz": "The opened Ministry of Justice page identifies the electronic prosecution platform.",
+    "e-student-umc-edu-dz": "The opened page identifies Constantine 1 University's eStudent account and learning-access platform.",
+    "e-university-lagh-univ-dz": "The opened page identifies Laghouat University's Open edX learning platform.",
+    "ead-dsp-univ-batna-dz": "The opened Moodle sign-in is Batna University's distance-learning platform.",
+    "elearning-ensti-annaba-dz": "The opened page identifies ENSTI Annaba's distance-learning platform.",
+    "elearning-univ-bejaia-dz": "The opened Moodle page provides Béjaïa University's online learning spaces and course resources.",
+    "moodle-ensh-dz": "The opened Moodle page provides the Higher National School of Hydraulics' e-learning service.",
+    "padoc-univ-ouargla-dz": "The opened page identifies Ouargla University's platform for supporting doctoral candidates.",
+    "esvc-arpce-dz": "The opened ARPCE page is a dedicated online service form for submitting a request to the regulator.",
+    "at-payment": "The opened Algérie Télécom page provides its online bill-payment and account-recharge service.",
+    "pedagogie-univ-blida-dz": "The opened page identifies Blida 1 University's dedicated pedagogy portal.",
+    "play-google-com-store-apps-details-hl-fr-id-dz-cnr-mobi-cis": "The opened Google Play listing identifies the CNR CIS mobile application.",
+    "jawdati": "The opened Google Play listing identifies Jawdati, an application published by Algeria's telecommunications regulator.",
+    "play-google-com-store-apps-details-id-dz-cnr-cnr": "The opened Google Play listing identifies the RetraiteDZ mobile application.",
+    "cnas-conventionnement": "The opened CNAS page identifies its national conventioning portal for healthcare professionals.",
+    "prfu": "The opened page identifies the MESRS platform for managing university research-training projects.",
+    "safqatic-dz": "The opened page identifies Safqatic, a public-tender portal for the postal and telecommunications sector.",
+    "sanedcom-dz": "The opened page identifies Sanedcom, a digital contact and support platform for social-care stakeholders.",
+    "service-solidarite-gov-dz": "The opened page identifies the National Solidarity Ministry's digital listening and support platform.",
+    "solidarite-nazaha-dz": "The opened page identifies Nazaha as a dedicated digital corruption-reporting platform.",
+    "tasrihatcom": "The opened CACOBATPH page identifies Tasrihatcom, its employer and employee online-service portal.",
+    "tawdif-solidarite-dz": "The opened page identifies the National Solidarity Ministry's online recruitment portal.",
+    "tawdif-esas-eloued-dz": "The opened page identifies the El Oued teacher-training school's digital recruitment platform.",
+    "wassitonline-anem-dz": "The opened ANEM page identifies Wassit Online as a job-search and agency-finder platform."
+  }
+}

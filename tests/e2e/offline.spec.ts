@@ -13,9 +13,9 @@ for(const prefix of ['','/fr'])test(`offline ${prefix||'ar'}`,async({page,contex
   const iconPath=await icon.getAttribute('src');
   await expect.poll(()=>page.evaluate(async url=>!!await caches.match(url!),iconPath)).toBe(true);
   await context.setOffline(true);
-  await page.goto(`${prefix}/wilaya/31/`);await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
+  await page.goto(`${prefix}/wilaya/31/`);await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,24));
   await page.goto(`${prefix}/app/${sample.id}/`);await expect(page.locator('h1')).toContainText(prefix?sample.nameFr:sample.nameAr);
   await expect.poll(()=>page.locator('img[src^="/icons/"]').first().evaluate(image=>(image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   await page.goto(`${prefix}/wilaya/69/`);await expect(page.locator('main')).toContainText(prefix?'hors connexion':'غير متصل');
-  await page.goto(`${prefix}/apps/`);await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,48));
+  await page.goto(`${prefix}/apps/`);await expect(page.locator('[data-results] article')).toHaveCount(Math.min(apps.length,24));
 });

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "build",
+    "command": "pnpm build",
+    "code": 0,
+    "startedAt": "2026-12-19T02:55:43.173Z",
+    "finishedAt": "2026-12-19T02:56:53.891Z",
+    "log": "artifacts/v41-build.log"
+  }
+]

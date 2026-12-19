@@ -34,7 +34,8 @@ export function documentInfo(html,url){
   const links=all.filter(n=>n.tagName==='a'&&attrs(n).href).map(n=>({url:resolve(attrs(n).href),anchor:get(n)})).filter(l=>l.url);
   const icons=all.filter(n=>n.tagName==='link'&&/^(shortcut )?icon$|apple-touch-icon/i.test(attrs(n).rel??'')).map(n=>resolve(attrs(n).href));
   icons.push(...meta.filter(a=>a.property==='og:image').map(a=>resolve(a.content)));
-  return {title,description:compact(description),lang:attrs(all.find(n=>n.tagName==='html')??{}).lang??'',headings:all.filter(n=>/^h[12]$/.test(n.tagName)).map(get).filter(Boolean).slice(0,12),paragraphs:all.filter(n=>n.tagName==='p').map(get).filter(s=>s.length>=50&&!/cookie|javascript|حقوق|droits réservés/i.test(s)).slice(0,12),links,icons:icons.filter(Boolean)};
+  const withinForm=(n)=>{for(let p=n.parentNode;p;p=p.parentNode)if(p.tagName==='form')return true;return false;};
+  return {title,description:compact(description),lang:attrs(all.find(n=>n.tagName==='html')??{}).lang??'',h1:all.filter(n=>n.tagName==='h1').map(get).filter(Boolean),passwordForm:all.some(n=>n.tagName==='input'&&attrs(n).type?.toLowerCase()==='password'&&withinForm(n)),headings:all.filter(n=>/^h[12]$/.test(n.tagName)).map(get).filter(Boolean).slice(0,12),paragraphs:all.filter(n=>n.tagName==='p').map(get).filter(s=>s.length>=50&&!/cookie|javascript|حقوق|droits réservés/i.test(s)).slice(0,12),links,icons:icons.filter(Boolean)};
 }
 export async function request(raw,{accept=(_url)=>Boolean(true),limit=2*1024*1024,timeout=10000,fetcher=fetch}={}){
   const fetchedAt=new Date().toISOString(),redirects=[];let url=raw;

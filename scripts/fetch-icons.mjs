@@ -1,43 +1,84 @@
 import fs from 'node:fs';
 import sharp from 'sharp';
-import ts from 'typescript';
 import {execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
-import {request,documentInfo,normalise} from './lib/discovery.mjs';
+import {parse} from 'parse5';
+import {request,hostOf} from './lib/discovery.mjs';
+import {platformRequest,tolerantFetch} from './lib/platform-fetch.mjs';
+import {prepareIcon} from './lib/icon-image.mjs';
+
 const apps=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
-const fixtureSource=ts.transpileModule(fs.readFileSync('design/fixtures/apps.fixture.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;
-const fixtures=(await import('data:text/javascript;base64,'+Buffer.from(fixtureSource).toString('base64'))).APPS.filter(a=>!apps.some(p=>p.id===a.id)).map(a=>({...a,channels:[]}));
-const require=createRequire(import.meta.url);
+const require=createRequire(import.meta.url),fontfile='artifacts/fonts/jakarta-icons.ttf';
 fs.mkdirSync('artifacts/fonts',{recursive:true});
-const fontfile='artifacts/fonts/jakarta-icons.ttf';
 if(!fs.existsSync(fontfile))execFileSync('python',['-c','from fontTools.ttLib import TTFont; import sys; f=TTFont(sys.argv[1]); f.flavor=None; f.save(sys.argv[2])',require.resolve('@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2'),fontfile]);
-const receipts=fs.existsSync('data/verification.json')?JSON.parse(fs.readFileSync('data/verification.json','utf8')):{};
-const icons=fs.existsSync('data/icons.json')?JSON.parse(fs.readFileSync('data/icons.json','utf8')):{};
+const previousIcons=fs.existsSync('data/icons.json')?JSON.parse(fs.readFileSync('data/icons.json','utf8')):{};
+const publishedIds=new Set(apps.map(app=>app.id));
+const icons=Object.fromEntries(Object.entries(previousIcons).filter(([id])=>publishedIds.has(id)));
 const palette=['#C4B5FD','#E9D5FF','#A78BFA','#F3E8FF'];
-const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-fs.mkdirSync('public/icons',{recursive:true});
+const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const safeUrl=raw=>{
+  try{
+    const url=new URL(raw),host=url.hostname.toLowerCase();
+    if(!['http:','https:'].includes(url.protocol)||url.username||url.password||url.port)return false;
+    if(/^(localhost|.*\.localhost|.*\.local|127\.|10\.|192\.168\.|169\.254\.)/.test(host))return false;
+    const match=host.match(/^172\.(\d+)\./);if(match&&Number(match[1])>=16&&Number(match[1])<=31)return false;
+    if(host==='::1'||host.startsWith('fc')||host.startsWith('fd')||host.startsWith('fe80:'))return false;
+    return true;
+  }catch{return false;}
+};
+function entryImages(html,baseUrl,isStore){
+  const root=parse(html),nodes=[];
+  const visit=node=>{if(node.tagName)nodes.push(node);for(const child of node.childNodes??[])visit(child);};visit(root);
+  const attrs=node=>Object.fromEntries((node.attrs??[]).map(item=>[item.name.toLowerCase(),item.value]));
+  const resolve=raw=>{try{const url=new URL(raw,baseUrl);return safeUrl(url.href)?url.href:null;}catch{return null;}};
+  const links=nodes.filter(node=>node.tagName==='link').map(node=>attrs(node));
+  const iconLinks=links.filter(item=>(item.rel??'').toLowerCase().split(/\s+/).includes('icon')).map(item=>resolve(item.href)).filter(Boolean);
+  const appleLinks=links.filter(item=>(item.rel??'').toLowerCase().split(/\s+/).includes('apple-touch-icon')).map(item=>resolve(item.href)).filter(Boolean);
+  const ogImages=nodes.filter(node=>node.tagName==='meta').map(attrs).filter(item=>item.property?.toLowerCase()==='og:image').map(item=>resolve(item.content)).filter(Boolean);
+  const base=new URL(baseUrl),fallback=['/favicon.ico','/favicon.png','/assets/favicon.ico'].map(path=>new URL(path,base.origin).href);
+  return [...new Set(isStore?[...ogImages,...iconLinks,...appleLinks,...fallback]:[...iconLinks,...appleLinks,...ogImages,...fallback])];
+}
 async function monogram(app){
-  const hash=[...app.id].reduce((v,c)=>(v*31+c.charCodeAt(0))>>>0,0);
-  const initials=app.nameFr.split(/\s+/).filter(s=>/\p{L}/u.test(s)).slice(0,2).map(s=>[...s][0]).join('').toUpperCase();
+  const hash=[...app.id].reduce((value,char)=>(value*31+char.charCodeAt(0))>>>0,0);
+  const initials=app.nameFr.split(/\s+/).filter(part=>/\p{L}/u.test(part)).slice(0,2).map(part=>[...part][0]).join('').toUpperCase();
   const text=await sharp({text:{text:`<span foreground="${palette[hash%palette.length]}">${esc(initials)}</span>`,font:'Plus Jakarta Sans 48',fontfile,width:104,height:76,align:'centre',rgba:true}}).png().toBuffer();
   return sharp({create:{width:128,height:128,channels:4,background:'#140A32'}}).composite([{input:text,gravity:'centre'}]).png().toBuffer();
 }
-for(const app of [...apps,...fixtures]){
-  if(icons[app.id]&&['fetched','monogram'].includes(icons[app.id].kind)&&fs.existsSync('public'+icons[app.id].src)&&fs.existsSync(`public/icons/${app.id}-128.webp`)&&!process.argv.includes('--refresh')){app.icon={src:icons[app.id].src,credit:icons[app.id].credit,sourceUrl:icons[app.id].sourceUrl};continue;}
-  let image,sourceUrl=null,sourcePage=null;const attempts=[];
-  const channels=[...app.channels].sort((a,b)=>(a.kind==='web'?0:1)-(b.kind==='web'?0:1));
-  if(!process.argv.includes('--monograms-only'))for(const ch of channels){
-    let doc=receipts[normalise(ch.url)]?.document;
-    if(!doc){const page=await request(ch.url);if(page.status===200&&page.bytes)doc=documentInfo(page.bytes.toString('utf8'),page.finalUrl);}
-    for(const url of doc?.icons??[]){
-      const r=await request(url,{accept:u=>{try{const x=new URL(u);return ['http:','https:'].includes(x.protocol)&&!x.username&&!x.password&&!x.port&&!/^(localhost|127\.|10\.|192\.168\.|169\.254\.)/.test(x.hostname);}catch{return false;}}});
-      if(r.status!==200||!r.bytes){attempts.push({url,error:r.error??`http-${r.status}`});continue;}
-      try{const meta=await sharp(r.bytes,{limitInputPixels:16_000_000}).metadata();if((meta.width??0)<32||(meta.height??0)<32)throw Error('under-32px');image=r.bytes;sourceUrl=r.finalUrl;sourcePage=ch.url;break;}catch(e){attempts.push({url,error:e.message});}
-    }
-    if(image)break;
-  }
-  if(!image)image=await monogram(app);
-  for(const size of [64,128]){let processor=sharp(image,{limitInputPixels:16_000_000});if(sourceUrl)processor=processor.trim({threshold:10});await processor.resize(size,size,{fit:'contain',background:{r:0,g:0,b:0,alpha:0}}).webp({quality:82}).toFile(`public/icons/${app.id}-${size}.webp`);}
-  const record={src:`/icons/${app.id}-64.webp`,credit:sourceUrl?app.nameFr+' — titulaire de la marque':'Mihwar DZ — monogram',sourceUrl,sourcePage,kind:sourceUrl?'fetched':'monogram',fetchedAt:new Date().toISOString(),attempts};icons[app.id]=record;app.icon={src:record.src,credit:record.credit,sourceUrl};console.log(app.id,record.kind);
+async function fetchImage(url){
+  let result=await request(url,{limit:2*1024*1024,timeout:10000,accept:safeUrl});
+  if(result.error&&/CERT|SSL|TLS|SELF_SIGNED|UNABLE_TO_VERIFY|EXPIRED|HANDSHAKE/i.test(result.error))result=await request(url,{limit:2*1024*1024,timeout:15000,accept:safeUrl,fetcher:tolerantFetch});
+  if(result.status!==200||!result.bytes)throw Object.assign(new Error(result.error??`http-${result.status}`),{status:result.status??null});
+  const bytes=await prepareIcon(result.bytes,{status:result.status,contentType:result.contentType??''});
+  return {bytes,url:result.finalUrl??url,status:result.status};
 }
-fs.writeFileSync('data/icons.json',JSON.stringify(icons,null,2)+'\n');fs.writeFileSync('content/apps.json',JSON.stringify(apps,null,2)+'\n');
+
+fs.mkdirSync('public/icons',{recursive:true});
+let cursor=0;
+await Promise.all(Array.from({length:5},async()=>{
+  while(cursor<apps.length){
+    const app=apps[cursor++],channel=app.channels.find(item=>item.primary),entryUrl=channel.url,attempts=[];
+    let sourcePage=entryUrl,iconImage=null,sourceUrl=null;
+    const store=['play.google.com','apps.apple.com'].includes(hostOf(entryUrl));
+    try{
+      const page=await platformRequest(entryUrl,{timeout:15000,limit:3*1024*1024});
+      if(page.status!==200||!page.bytes||!/^text\/html|application\/xhtml\+xml/i.test(page.contentType??''))throw Object.assign(new Error(page.error??`entry-http-${page.status}`),{status:page.status??null});
+      sourcePage=page.finalUrl??entryUrl;
+      for(const url of entryImages(page.bytes.toString('utf8'),sourcePage,store)){
+        try{const image=await fetchImage(url);iconImage=image.bytes;sourceUrl=image.url;break;}
+        catch(error){attempts.push({url,status:error.status??null,error:error.message});}
+      }
+    }catch(error){attempts.push({url:entryUrl,status:error.status??null,error:`entry-page:${error.message}`});}
+    if(!iconImage)iconImage=await monogram(app);
+    for(const size of [64,128]){
+      let processor=sharp(iconImage,{limitInputPixels:16_000_000});
+      if(sourceUrl)processor=processor.trim({threshold:10});
+      await processor.resize(size,size,{fit:'contain',background:{r:0,g:0,b:0,alpha:0}}).webp({quality:82}).toFile(`public/icons/${app.id}-${size}.webp`);
+    }
+    const record={src:`/icons/${app.id}-64.webp`,credit:sourceUrl?`${app.nameFr} — titulaire de la marque`:'Mihwar DZ — monogram',sourceUrl,sourcePage,kind:sourceUrl?'fetched':'monogram',fetchedAt:new Date().toISOString(),attempts};
+    icons[app.id]=record;app.icon={src:record.src,credit:record.credit,sourceUrl};
+    console.log(`${app.id}\t${record.kind}\t${attempts.length} failed attempts`);
+  }
+}));
+fs.writeFileSync('data/icons.json',JSON.stringify(icons,null,2)+'\n');
+fs.writeFileSync('content/apps.json',JSON.stringify(apps,null,2)+'\n');
+await import('./report-icons.mjs');

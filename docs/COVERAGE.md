@@ -1,824 +1,207 @@
-# Platform discovery coverage
+# Discovery coverage
 
-Observed: 2026-12-18T07:56:48.112Z. Unit: a platform key, never a URL. 780 discovered / 780 published / 780 with evidenceUrl. No numerical publication target.
+Amendment 7 current catalogue: 43 reviewed products from 780 audited candidates; 737 demoted.
+Every candidate decision and opened-entry receipt is in `docs/CURATION.md` and
+`data/curation-audit.json`. No product-count target applies. The national coverage flag is
+an indexing fallback where local availability is unverified.
 
-| sector | platforms discovered | published | with evidenceUrl | unknown link | missing sectors |
-|---|---:|---:|---:|---:|---|
-| documents | 8 | 8 | 8 | 8 | — |
-| utilities | 13 | 13 | 13 | 5 | — |
-| education | 577 | 577 | 577 | 240 | — |
-| social | 26 | 26 | 26 | 14 | — |
-| housing | 0 | 0 | 0 | 0 | No matching platform link captured from https://bawabatic.dz. |
-| health | 3 | 3 | 3 | 1 | — |
-| transport | 0 | 0 | 0 | 0 | No matching platform link captured from https://bawabatic.dz. |
-| business | 1 | 1 | 1 | 0 | — |
-| money | 0 | 0 | 0 | 0 | No matching platform link captured from https://bawabatic.dz. |
-| work | 13 | 13 | 13 | 8 | — |
-| uncategorised | 139 | 139 | 139 | 49 | — |
+## Historical discovery appendix
 
-TLS-tolerant records: 153. HTTP-only records: 112. Directories are harvested and excluded from products. Store listings are channels; explicit listing identities are declared in platform-splits.yaml, not inferred from titles.
+The following discovery run and its later Amendment 6 additions describe earlier catalogues.
+They are not current publication counts; the Amendment 7 curation audit supersedes them.
 
-Crawl: 2000/2000 requests, 300ms between starts, directory → root → service depth; at most five internal pages per host. The legacy crawl is retained only as provenance.
+Observed: 2026-12-18T01:32:23.468Z. 25 products published from 1821 candidate URLs. Target: 250 products. URLs and products are distinct counts.
 
-## Platforms
+|Sector|Discovered URLs|Published products|Unpublished URLs|
+|-|-:|-:|-:|
+|documents|3|1|3|
+|utilities|387|6|385|
+|education|371|9|366|
+|social|21|3|18|
+|housing|0|0|0|
+|health|2|0|2|
+|transport|0|0|0|
+|business|0|1|0|
+|money|2|2|0|
+|work|224|2|223|
+|uncategorised|811|1|794|
 
-| platform | entry URL | evidenceUrl | link | editorial |
-|---|---|---|---|---|
-| activite.univ-batna2.dz | https://activite.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| ads.dz | https://www.ads.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| aece.dz | https://aece.dz/ | https://www.arpce.dz/ar | unknown | auto |
-| africa.crasc.dz | https://africa.crasc.dz/ | https://www.crasc.dz/fr/home | live | auto |
-| agce.dz | https://agce.dz/ | https://www.arpce.dz/ar/topic/ce | unknown | auto |
-| ajer.univ-constantine3.dz | https://ajer.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| ajhs.atrss.dz | https://ajhs.atrss.dz/ | https://www.atrssv.dz/ | live | auto |
-| ajhss.univ-constantine3.dz | https://ajhss.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| ajrt.dz | https://www.ajrt.dz/ | https://www.univ-usto.dz/ | live | auto |
-| algerianpresidentaward.dz | https://algerianpresidentaward.dz/ | https://www.mesrs.dz | live | auto |
-| algerietelecom.dz | https://www.algerietelecom.dz/fr/ | https://client.at.dz/en | live | auto |
-| alumni.univ-annaba.dz | https://alumni.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| alumni.univ-bejaia.dz | https://alumni.univ-bejaia.dz/ | https://www.univ-bejaia.dz/ | unknown | auto |
-| alumni.univ-dbkm.dz | http://alumni.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| alumni.univ-setif.dz | https://alumni.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| ancien-ar.univ-setif.dz | https://ancien-ar.univ-setif.dz/ | https://planscampus.univ-setif.dz/ | live | auto |
-| ancien-eco.univ-setif.dz | https://ancien-eco.univ-setif.dz/ | https://eco.univ-setif.dz/ | live | auto |
-| ancients.mesrs.dz | http://ancients.mesrs.dz/public/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| anem.dz | https://www.anem.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| angem.dz | https://www.angem.dz/ | https://cde.dz/ar/ | live | auto |
-| annuaire.univ-setif.dz | https://annuaire.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| anpdp.dz | https://anpdp.dz/ | https://www.arpce.dz/ar/prot-policy | live | auto |
-| anvredet.org.dz | https://www.anvredet.org.dz/ | https://www.crbt.dz/ | live | auto |
-| apn.dz | https://www.apn.dz/ | https://fdsp.univ-setif2.dz/ | live | auto |
-| apps.apple.com/dz/app/myidoom/id1660522792 | https://apps.apple.com/dz/app/myidoom/id1660522792 | https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188 | unknown | auto |
-| apps.mesrs.dz | http://apps.mesrs.dz/FR/ | https://ensti-annaba.dz/ | unknown | auto |
-| apps.umc.edu.dz | https://apps.umc.edu.dz/authentification/m_dashboard | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| apps.univ-guelma.dz | https://apps.univ-guelma.dz/ceil/ | https://fmism.univ-guelma.dz/ | unknown | auto |
-| apps.webofknowledge.com.www.sndl1.arn.dz | http://apps.webofknowledge.com.www.sndl1.arn.dz/full_record.do?product=UA&search_mode=GeneralSearch&qid=3&SID=N2Fh85M1PJ1OlfdidmI&page=1&doc=4 | https://lms.univ-guelma.dz/fr/node/280 | unknown | auto |
-| apps2.univ-guelma.dz | https://apps2.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| apps3.univ-guelma.dz | https://apps3.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| aps.dz | https://www.aps.dz/ | https://www.dgrsdt.dz/en | live | auto |
-| aps.univ-batna2.dz | https://aps.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| aq.ensh.dz | https://aq.ensh.dz/ | https://www.ensh.dz/ | unknown | auto |
-| ar.univ-batna.dz | https://ar.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| arabe.univ-setif.dz | https://arabe.univ-setif.dz/ | https://ent.univ-setif.dz/users/sign_in | unknown | auto |
-| arb.crasc.dz | https://arb.crasc.dz/ | https://www.crasc.dz/fr/home | unknown | auto |
-| archi.univ-batna.dz | http://archi.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| archivage.univ-biskra.dz | https://archivage.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| archive-ead-2026.univ-batna.dz | https://archive-ead-2026.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| archive-ead.univ-batna.dz | https://archive-ead.univ-batna.dz/2024/ | https://ead.univ-batna.dz/ | live | auto |
-| archive.univ-batna.dz | https://archive.univ-batna.dz/ | https://ead.univ-batna.dz/ | unknown | auto |
-| archives-can.dz | https://archives-can.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| archives.umc.edu.dz | http://archives.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | unknown | auto |
-| archives.univ-biskra.dz | https://archives.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| arn.dz | http://www.arn.dz/ | https://www.univ-blida.dz/ | unknown | auto |
-| asjp.cerist.dz | https://asjp.cerist.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | live | auto |
-| ask.mesrs.dz | https://ask.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| assurancequalite.univ-skikda.dz | https://assurancequalite.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| atrbsa.dz | http://atrbsa.dz/ATRBSA/index.php/en/ | https://ancien-ar.univ-setif.dz/portals/formation | unknown | auto |
-| atrsnv.dz | http://www.atrsnv.dz/ | https://vspgrsh.univ-guelma.dz/ | unknown | auto |
-| atrss.dz | https://atrss.dz/ | https://www.crbt.dz/ | unknown | auto |
-| atrssh.dz | https://www.atrssh.dz/ | https://www.univ-batna.dz/ | unknown | auto |
-| atrst.dz | https://atrst.dz/ | https://www.univ-guelma.dz/ | live | auto |
-| auth.mesrs.dz | https://auth.mesrs.dz/ | https://ensti-annaba.dz/ | unknown | auto |
-| authentification.mjustice.dz | http://authentification.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| bac.mesrs.dz | https://bac.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | live | auto |
-| bac2023.mesrs.dz | http://bac2023.mesrs.dz/ | https://www.mesrs.dz/en/home/ | unknown | auto |
-| bc.univ-setif2.dz | https://bc.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| bib.centre-univ-mila.dz | https://bib.centre-univ-mila.dz/ | https://let.univ-mila.dz/ | unknown | auto |
-| bib.univ-constantine2.dz | https://bib.univ-constantine2.dz/ | https://univ-constantine2.dz/ | live | auto |
-| bib.univ-constantine3.dz | https://www.bib.univ-constantine3.dz/ | https://fartcul.univ-constantine3.dz/ | unknown | auto |
-| bib.univ-mila.dz | https://bib.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| biblio-eco.univ-annaba.dz | http://biblio-eco.univ-annaba.dz/feg/ | https://biblio.univ-annaba.dz/ | unknown | auto |
-| biblio-eco.univ-setif.dz | https://biblio-eco.univ-setif.dz/opac_css/ | https://fr.univ-setif.dz/ | unknown | auto |
-| biblio-iast.univ-setif.dz | https://biblio-iast.univ-setif.dz/opac_css/ | https://fr.univ-setif.dz/ | unknown | auto |
-| biblio-sciences.univ-batna.dz | http://biblio-sciences.univ-batna.dz/ | https://sm.univ-batna.dz/?p=794 | unknown | auto |
-| biblio.ensbiotech.edu.dz | https://biblio.ensbiotech.edu.dz/ | https://wp.ensbiotech.edu.dz/fr/ | live | auto |
-| biblio.esas-eloued.dz | https://biblio.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| biblio.estin.dz | https://biblio.estin.dz/ | https://estin.dz/ | live | auto |
-| biblio.univ-annaba.dz | https://biblio.univ-annaba.dz/ | https://facsc.univ-annaba.dz/ | live | auto |
-| biblio.univ-constantine2.dz | https://biblio.univ-constantine2.dz/ | https://univ-constantine2.dz/ | unknown | auto |
-| biblio.univ-ouargla.dz | https://biblio.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | unknown | auto |
-| biblio.univ-setif.dz | https://biblio.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| bibliotheque.univ-annaba.dz | https://bibliotheque.univ-annaba.dz/fr/ | https://biblio.univ-annaba.dz/ | live | auto |
-| bibliouniv.cerist.dz | https://www.bibliouniv.cerist.dz/ | https://bibliotheque.univ-batna.dz/ | live | auto |
-| bibres.univ-annaba.dz | https://bibres.univ-annaba.dz/fr/ | https://www.univ-annaba.dz/ | live | auto |
-| bio.univ-batna2.dz | https://bio.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| bleu.univ-biskra.dz | https://bleu.univ-biskra.dz/ | https://univ-biskra.dz/SDG.html | live | auto |
-| bleu.univ-setif.dz | https://bleu.univ-setif.dz/ | https://www.univ-setif.dz/ | unknown | auto |
-| bshu.univ-constantine3.dz | http://bshu.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| bu.umc.edu.dz | https://bu.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| business-seed.mesrs.dz | https://business-seed.mesrs.dz/ | https://esas-eloued.dz/ | live | auto |
-| ca.pki.ance.dz | https://ca.pki.ance.dz/repository/ | https://aece.dz/fr/ | live | auto |
-| caarama.dz | https://www.caarama.dz/ | https://www.crbt.dz/ | live | auto |
-| cacobatph.dz | https://www.cacobatph.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| cahiers.crasc.dz | https://cahiers.crasc.dz/ | https://www.crasc.dz/fr/home | unknown | auto |
-| calccp.cnr.dz | https://calccp.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| capacitepc.interieur.gov.dz | https://capacitepc.interieur.gov.dz/ | https://services.interieur.gov.dz/en/ | unknown | auto |
-| capu.univ-constantine3.dz | https://capu.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| caq.univ-biskra.dz | https://caq.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| caq.univ-setif.dz | https://caq.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| casnos.com.dz | https://casnos.com.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| catalogbib.univ-skikda.dz | http://catalogbib.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogbibfdsp.univ-skikda.dz | http://catalogbibfdsp.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogbibfll.univ-skikda.dz | http://catalogbibfll.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogbibfs.univ-skikda.dz | http://catalogbibfs.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogbibfsecsg.univ-skikda.dz | http://catalogbibfsecsg.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogbibfsssh.univ-skikda.dz | http://catalogbibfsssh.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogbibftech.univ-skikda.dz | http://catalogbibftech.univ-skikda.dz/ | https://bibliotheque.univ-skikda.dz/index.php/ar/ | live | auto |
-| catalogue-biblio.univ-setif.dz | http://catalogue-biblio.univ-setif.dz/opac-iomp/ | https://fr.univ-setif.dz/ | unknown | auto |
-| catalogue-tech.univ-setif.dz | https://catalogue-tech.univ-setif.dz/opac_css/index.php?database=pmbtech2 | https://ft.univ-setif.dz/ | unknown | auto |
-| catalogue.ensa.dz | http://catalogue.ensa.dz/ | https://www.ensa.dz/ | live | auto |
-| cati.univ-biskra.dz | https://cati.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| cavub.univ-batna.dz | https://cavub.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| cawjijel.dz | https://www.cawjijel.dz/ | https://www.crbt.dz/ | live | auto |
-| cbc.univ-setif2.dz | https://cbc.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| cbfm.univ-setif.dz | http://cbfm.univ-setif.dz/opac/ | https://ft.univ-setif.dz/ | unknown | auto |
-| ccdz.cerist.dz | https://www.ccdz.cerist.dz/ | https://bc.univ-setif2.dz/ | live | auto |
-| ccomptes.dz | https://www.ccomptes.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| ccrsic1.univ-guelma.dz | http://ccrsic1.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| cdc.univ-biskra.dz | https://cdc.univ-biskra.dz/ | https://univ-biskra.dz/SDG.html | live | auto |
-| cde.dz | https://cde.dz/ | https://www.ens-lagh.dz/cde | live | auto |
-| cder.dz | https://www.cder.dz/ | https://www.univ-blida.dz/ | unknown | auto |
-| ceil.univ-annaba.dz | https://ceil.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| ceil.univ-batna.dz | https://ceil.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| ceil.univ-batna2.dz | http://ceil.univ-batna2.dz/ | https://univ-batna2.dz/ | unknown | auto |
-| ceil.univ-biskra.dz | https://ceil.univ-biskra.dz/fr/index.php | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| ceil.univ-dbkm.dz | http://ceil.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| ceil.univ-guelma.dz | https://ceil.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| ceil.univ-mila.dz | https://ceil.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| ceil.univ-setif.dz | https://ceil.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| celqos.univ-batna.dz | http://celqos.univ-batna.dz/index.php | https://sitefr.univ-batna.dz/ | unknown | auto |
-| centre-univ-mila.dz | http://www.centre-univ-mila.dz/ | https://www.univ-mila.dz/ | unknown | auto |
-| centre.umc.edu.dz | https://centre.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | unknown | auto |
-| cerefe.gov.dz | https://www.cerefe.gov.dz/ | https://www.hns-re2sd.dz/ar/ | live | auto |
-| cerist.dz | https://www.cerist.dz/en/ | https://esas-eloued.dz/ | live | auto |
-| cert-nonrecours.mjustice.dz | https://cert-nonrecours.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| ceu.mesrs.dz | https://ceu.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| cew.univ-constantine3.dz | https://cew.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| cfdsp.univ-setif2.dz | https://cfdsp.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| cfll.univ-setif2.dz | https://cfll.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| cfshs.univ-setif2.dz | https://cfshs.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| cis.cnr.dz | https://cis.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| client.algerietelecom.dz | https://client.algerietelecom.dz/ | https://www.algerietelecom.dz/fr/particuliers/rechargement-de-secours-prod48 | unknown | auto |
-| client.at.dz | https://client.at.dz/ | https://www.algerietelecom.dz/fr/ | live | auto |
-| clinique-rotaby.dz | https://www.clinique-rotaby.dz/ | https://www.crbt.dz/ | live | auto |
-| cms.univ-biskra.dz | https://cms.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| cnac.dz | https://www.cnac.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| cnas.dz | https://cnas.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| cnead.univ-bejaia.dz | https://cnead.univ-bejaia.dz/video/9 | https://foad.umc.edu.dz/ | unknown | auto |
-| cnead.univ-setif.dz | https://cnead.univ-setif.dz/ | https://foad.umc.edu.dz/ | unknown | auto |
-| cnepru-mesrs.dz | http://www.cnepru-mesrs.dz/ | https://fll.univ-setif2.dz/ | unknown | auto |
-| cnese.dz | https://www.cnese.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| cniaag.dz | https://www.cniaag.dz/ | https://www.crbt.dz/ | live | auto |
-| cnr.dz | http://cnr.dz/ar/calcul-de-retraite/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| cnrdpa.dz | https://www.cnrdpa.dz/ | https://www.crbt.dz/ | live | auto |
-| cnrst.dz | https://www.cnrst.dz/ | https://fsnvstu.univ-guelma.dz/ | live | auto |
-| commerce.gov.dz | https://www.commerce.gov.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| conference.univ-usto.dz | https://conference.univ-usto.dz/ | https://www.univ-usto.dz/en/ | unknown | auto |
-| conseil-constitutionnel.dz | http://www.conseil-constitutionnel.dz/ | https://fdsp.univ-setif2.dz/ | unknown | auto |
-| conseildetat.dz | https://conseildetat.dz/ | https://fdsp.univ-setif2.dz/ | unknown | auto |
-| consult.univ-dbkm.dz | http://consult.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| cour-constitutionnelle.dz | https://cour-constitutionnelle.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| coursdesaffaires.mjustice.dz | https://coursdesaffaires.mjustice.dz/affaire/index.php | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| coursupreme.dz | https://coursupreme.dz/ | https://fdsp.univ-setif2.dz/ | live | auto |
-| crafe.mesrs.dz | https://crafe.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | live | auto |
-| crapc.dz | https://crapc.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| crasc.dz | https://www.crasc.dz/fr/home | https://fshs.univ-setif2.dz/ | live | auto |
-| crbt.dz | https://www.crbt.dz/ | https://www.univ-bejaia.dz/ | live | auto |
-| cread.edu.dz | http://www.cread.edu.dz/ | https://fshs.univ-setif2.dz/ | unknown | auto |
-| crsict.univ-annaba.dz | https://crsict.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| crstra.dz | https://www.crstra.dz/ar/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| crti.dz | https://www.crti.dz/ | https://esas-eloued.dz/ | live | auto |
-| cs.univ-batna2.dz | https://cs.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| csc.dz | http://www.csc.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| csricted.univ-setif.dz | https://csricted.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| ct-hs.univ-batna2.dz | https://ct-hs.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| cte.univ-setif2.dz | https://cte.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| dafatir.crasc.dz | https://dafatir.crasc.dz/ | https://www.crasc.dz/fr/home | unknown | auto |
-| dalilab.dgrsdt.dz | https://dalilab.dgrsdt.dz/ | https://www.mesrs.dz/recherche-scientifique-ar/ | live | auto |
-| dalile-infra.dgrsdt.dz | https://dalile-infra.dgrsdt.dz/infrastructures-de-recherche/ | https://www.mesrs.dz/recherche-scientifique-ar/ | unknown | auto |
-| ddoc.univ-guelma.dz | https://ddoc.univ-guelma.dz/ | https://vspgrsh.univ-guelma.dz/ | unknown | auto |
-| demande12s.interieur.gov.dz | https://demande12s.interieur.gov.dz/ | https://services.interieur.gov.dz/en/ | unknown | auto |
-| deparcheologie.univ-guelma.dz | https://deparcheologie.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| dephistoire1.univ-guelma.dz | https://dephistoire1.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| depot.enssp.dz | https://depot.enssp.dz/ | https://enssp.dz/ar | live | auto |
-| depphilosophie.univ-guelma.dz | https://depphilosophie.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| deppsychologie.univ-guelma.dz | https://deppsychologie.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| depsic1.univ-guelma.dz | https://depsic1.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| depsociologie1.univ-guelma.dz | https://depsociologie1.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| detectia.abysoft.dz | https://detectia.abysoft.dz/ | https://estin.dz/ | live | auto |
-| dev.univ-biskra.dz | http://dev.univ-biskra.dz/ | https://univ-biskra.dz/SDG.html | unknown | auto |
-| df.univ-guelma.dz | https://df.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| dgfp.gov.dz | https://www.dgfp.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| dgrsdt.dz | https://www.dgrsdt.dz/en | https://www.mesrs.dz/recherche-scientifique-ar/ | live | auto |
-| digiweek.univ-setif.dz | https://digiweek.univ-setif.dz/ | https://foad.umc.edu.dz/ | unknown | auto |
-| dl.crbt.dz | http://dl.crbt.dz/ | https://www.crbt.dz/ | unknown | auto |
-| doc.univ-mila.dz | https://doc.univ-mila.dz/ | https://www.univ-mila.dz/ | unknown | auto |
-| doctorants.univ-guelma.dz | https://doctorants.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| documentation.univ-biskra.dz | https://documentation.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| doleances.lagh-univ.dz | https://doleances.lagh-univ.dz/ | https://lagh-univ.dz/ | unknown | auto |
-| doleances.univ-setif.dz | https://doleances.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| doubatnab.dz | http://doubatnab.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| doubatnac.univ-batna.dz | https://doubatnac.univ-batna.dz/index.php?lang=ar | https://www.univ-batna.dz/ | unknown | auto |
-| douguelma.dz | http://www.douguelma.dz/ | https://fll.univ-guelma.dz/ | unknown | auto |
-| douguelma.onou.dz | http://www.douguelma.onou.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| dpu.univ-guelma.dz | https://dpu.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| dpubma.univ-annaba.dz | https://dpubma.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| droit.mjustice.dz | https://droit.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| droit.mjustice.gov.dz | https://droit.mjustice.gov.dz/ | https://www.mjustice.gov.dz/en/ | live | auto |
-| droit.univ-batna.dz | http://droit.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| dspace.ens-lagh.dz | http://dspace.ens-lagh.dz/ | https://www.ens-lagh.dz/ | unknown | auto |
-| dspace.ensa.dz | http://dspace.ensa.dz/ | https://www.ensa.dz/ | live | auto |
-| dspace.enssp.dz | https://dspace.enssp.dz/ | https://enssp.dz/ar | live | auto |
-| dspace.essb-oran.edu.dz | https://dspace.essb-oran.edu.dz/ | https://essb-oran.edu.dz/index.php/fr/ | live | auto |
-| dspace.lagh-univ.dz | https://dspace.lagh-univ.dz/ | https://lagh-univ.dz/ | live | auto |
-| dspace.univ-annaba.dz | https://dspace.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| dspace.univ-batna.dz | https://dspace.univ-batna.dz/ | https://dsp.univ-batna.dz/ | live | auto |
-| dspace.univ-batna2.dz | https://dspace.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| dspace.univ-constantine2.dz | https://dspace.univ-constantine2.dz/ | https://psy.univ-constantine2.dz/ | unknown | auto |
-| dspace.univ-constantine3.dz | https://dspace.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| dspace.univ-guelma.dz | https://dspace.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| dspace.univ-km.dz | http://dspace.univ-km.dz/xmlui/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| dspace.univ-ouargla.dz | https://dspace.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| dspace.univ-setif2.dz | https://dspace.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| dspace.univ-usto.dz | https://dspace.univ-usto.dz/ | https://www.univ-usto.dz/ | live | auto |
-| dual-mesrs.dz | https://dual-mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| dual.univ-skikda.dz | http://dual.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| dz-traffic.estin.dz | https://dz-traffic.estin.dz/ | https://estin.dz/ | live | auto |
-| dz.cnr.dz | https://dz.cnr.dz/ | https://www.cacobatph.dz/ | unknown | auto |
-| e-casier.mjustice.dz | https://e-casier.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| e-learning.lagh-univ.dz | https://e-learning.lagh-univ.dz/ | https://lagh-univ.dz/ | live | auto |
-| e-learning.univ-constantine2.dz | https://e-learning.univ-constantine2.dz/ | https://univ-constantine2.dz/ | live | auto |
-| e-nyaba.mjustice.dz | https://e-nyaba.mjustice.dz/choix.php | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| e-student.umc.edu.dz | https://e-student.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| e-university.lagh-univ.dz | https://e-university.lagh-univ.dz/ | https://lagh-univ.dz/ | live | auto |
-| ead-ceil.univ-batna.dz | https://ead-ceil.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| ead-dsp.univ-batna.dz | https://ead-dsp.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-fsi.univ-batna.dz | https://ead-fsi.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-humaines.univ-batna.dz | https://ead-humaines.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-iaub.univ-batna.dz | https://ead-iaub.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-lla.univ-batna.dz | https://ead-lla.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-segc.univ-batna.dz | https://ead-segc.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-shs.univ-batna.dz | https://ead-shs.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-sm.univ-batna.dz | https://ead-sm.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead-svsa.univ-batna.dz | https://ead-svsa.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| ead.univ-constantine3.dz | https://ead.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| ead1.univ-batna.dz | https://ead1.univ-batna.dz/course/index.php?categoryid=1032 | https://ead.univ-batna.dz/ | unknown | auto |
-| eadceil.univ-batna.dz | https://eadceil.univ-batna.dz/ | https://ead.univ-batna.dz/ | unknown | auto |
-| ec.algerietelecom.dz | https://ec.algerietelecom.dz/ | https://www.algerietelecom.dz/ta | unknown | auto |
-| ecologie.univ-batna2.dz | https://ecologie.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| economie.univ-batna.dz | https://economie.univ-batna.dz/ | https://www.univ-batna.dz/ | unknown | auto |
-| economy-courses.univ-setif.dz | https://economy-courses.univ-setif.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| edt.univ-mila.dz | https://edt.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| education.gov.dz | https://www.education.gov.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| edx.esas-eloued.dz | https://edx.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| edx.univ-setif.dz | http://edx.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| edx.univ-setif2.dz | https://edx.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| ejugement.mjustice.dz | https://ejugement.mjustice.dz/login | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| el-hs.univ-batna2.dz | https://el-hs.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-lle.univ-batna2.dz | https://el-lle.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-medecine.univ-batna2.dz | https://el-medecine.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-mi.univ-batna2.dz | https://el-mi.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-mouradia.dz | https://www.el-mouradia.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| el-pg.univ-batna2.dz | https://el-pg.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-snv.univ-batna2.dz | https://el-snv.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-st.univ-batna2.dz | https://el-st.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-staps.univ-batna2.dz | https://el-staps.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| el-stu.univ-batna2.dz | https://el-stu.univ-batna2.dz/ | https://univ-batna2.dz/ead-ar/ | live | auto |
-| elbahth.dz | https://www.elbahth.dz/ | https://www.mesrs.dz/recherche-scientifique-ar/ | live | auto |
-| elearn.ens-lagh.dz | https://elearn.ens-lagh.dz/ | https://www.ens-lagh.dz/ | unknown | auto |
-| elearn.estin.dz | https://elearn.estin.dz/ | https://estin.dz/ | live | auto |
-| elearn.univ-setif.dz | https://elearn.univ-setif.dz/ | https://istm.univ-setif.dz/ | live | auto |
-| elearning-facll.univ-annaba.dz | https://elearning-facll.univ-annaba.dz/ | https://www.univ-annaba.dz/ | live | auto |
-| elearning.centre-univ-mila.dz | https://elearning.centre-univ-mila.dz/ | https://let.univ-mila.dz/ | unknown | auto |
-| elearning.ens-lagh.dz | https://elearning.ens-lagh.dz/ | https://www.ens-lagh.dz/ | live | auto |
-| elearning.enssp.dz | https://elearning.enssp.dz/ | https://enssp.dz/ar | live | auto |
-| elearning.ensti-annaba.dz | https://elearning.ensti-annaba.dz/ | https://ensti-annaba.dz/ | live | auto |
-| elearning.esas-eloued.dz | https://elearning.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| elearning.essb-oran.edu.dz | https://elearning.essb-oran.edu.dz/ | https://essb-oran.edu.dz/index.php/fr/ | live | auto |
-| elearning.hns-re2sd.dz | https://elearning.hns-re2sd.dz/ | https://www.hns-re2sd.dz/ar/ | live | auto |
-| elearning.mjustice.dz | https://elearning.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | live | auto |
-| elearning.univ-annaba.dz | https://elearning.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| elearning.univ-bejaia.dz | https://elearning.univ-bejaia.dz/ | https://www.univ-bejaia.dz/ | live | auto |
-| elearning.univ-biskra.dz | https://elearning.univ-biskra.dz/moodle/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| elearning.univ-constantine2.dz | https://elearning.univ-constantine2.dz/ | https://psy.univ-constantine2.dz/ | live | auto |
-| elearning.univ-guelma.dz | https://elearning.univ-guelma.dz/ | https://www.univ-guelma.dz/ | live | auto |
-| elearning.univ-mila.dz | https://elearning.univ-mila.dz/a2027/ | https://www.univ-mila.dz/ | live | auto |
-| elearning.univ-ouargla.dz | https://elearning.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| elearning.univ-usto.dz | https://elearning.univ-usto.dz/ | https://www.univ-usto.dz/ | live | auto |
-| elhanaa.cnas.dz | https://elhanaa.cnas.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| elm.univ-batna2.dz | https://elm.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| elmadjlis-hci.dz | https://www.elmadjlis-hci.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| elmouradia.dz | http://www.elmouradia.dz/ | https://fdsp.univ-setif2.dz/ | unknown | auto |
-| eln.univ-batna2.dz | https://eln.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| elt.univ-batna2.dz | https://elt.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| emailaccounts.univ-annaba.dz | https://emailaccounts.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| en.univ-batna2.dz | https://en.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| en.univ-blida.dz | https://en.univ-blida.dz/ | https://www.univ-blida.dz/ | live | auto |
-| en.univ-setif2.dz | https://en.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| energy.gov.dz | https://www.energy.gov.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| enquete.cnr.dz | https://enquete.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| ens-kouba.dz | https://www.ens-kouba.dz/arabic/index.php | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| ens-lagh.dz | https://www.ens-lagh.dz/ | https://lagh-univ.dz/ | live | auto |
-| ens-mostaganem.dz | https://www.ens-mostaganem.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| ens-oran.dz | http://www.ens-oran.dz/index.php/fr/ | https://www.mesrs.dz/reseau-universitaire-ar/ | unknown | auto |
-| ens.univ-dbkm.dz | http://ens.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| ensbiotech.edu.dz | https://ensbiotech.edu.dz/ | https://www.crbt.dz/ | unknown | auto |
-| ensg.univ-guelma.dz | https://ensg.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| ensh.dz | https://www.ensh.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| enssp.dz | https://enssp.dz/ | https://fdsp.univ-setif2.dz/ | live | auto |
-| ensti-annaba.dz | https://ensti-annaba.dz/ | https://www.univ-annaba.dz/ | live | auto |
-| ent.enp-constantine.dz | https://ent.enp-constantine.dz/ | https://enp-constantine.dz/ | live | auto |
-| ent.ensa.dz | https://ent.ensa.dz/ | https://www.ensa.dz/ | live | auto |
-| ent.univ-constantine3.dz | https://ent.univ-constantine3.dz/web/login | https://univ-constantine3.dz/ | live | auto |
-| ent.univ-guelma.dz | https://ent.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| ent.univ-setif.dz | https://ent.univ-setif.dz/users/sign_in | https://www.univ-setif.dz/ | live | auto |
-| entp.edu.dz | http://www.entp.edu.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | unknown | auto |
-| entv.dz | https://www.entv.dz/ar/news/%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D8%A5%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D9%88%D9%8A-%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A9 | https://www.dgrsdt.dz/en | live | auto |
-| env.univ-batna2.dz | https://env.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| epay.arpce.dz | https://epay.arpce.dz/ | https://www.arpce.dz/ar | live | auto |
-| eprints.univ-batna2.dz | http://eprints.univ-batna2.dz/ | https://pharmacie.univ-batna2.dz/ | unknown | auto |
-| erasmusplus.dz | https://erasmusplus.dz/ | https://enssp.dz/ar | live | auto |
-| es.univ-batna2.dz | https://es.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| esa-mosta.dz | https://www.esa-mosta.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| esas-adrar.edu.dz | https://esas-adrar.edu.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| ese-oran.dz | https://ese-oran.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| esgee-oran.dz | https://esgee-oran.dz/new/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| esm.dz | https://www.esm.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| espacenumerique.univ-skikda.dz | https://espacenumerique.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| essb-oran.edu.dz | https://essb-oran.edu.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| esss.dz | http://www.esss.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| esvc.arpce.dz | https://esvc.arpce.dz/ | https://www.arpce.dz/ar | live | auto |
-| etatcivil.interieur.gov.dz | https://etatcivil.interieur.gov.dz/ActeDeces/ | https://services.interieur.gov.dz/ar/ | unknown | auto |
-| ethics.univ-biskra.dz | https://ethics.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| events.univ-setif.dz | https://events.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| extser.univ-biskra.dz | https://extser.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| f-s-h-s.univ-batna.dz | http://f-s-h-s.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| fabriques-urbaines.univ-constantine3.dz | http://fabriques-urbaines.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| fac-lettre.univ-batna.dz | http://fac-lettre.univ-batna.dz/index.php | https://sitefr.univ-batna.dz/ | unknown | auto |
-| fac-sciences-islamiques-ar.univ-batna.dz | http://fac-sciences-islamiques-ar.univ-batna.dz/ | https://fsi.univ-batna.dz/ | unknown | auto |
-| fac.umc.edu.dz | https://fac.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| facdr.univ-annaba.dz | https://facdr.univ-annaba.dz/ | https://www.univ-annaba.dz/ | live | auto |
-| facmed-univ-oran.dz | http://www.facmed-univ-oran.dz/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| facmed.univ-alger.dz | http://facmed.univ-alger.dz/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| facmed.univ-constantine3.dz | https://facmed.univ-constantine3.dz/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| facntic.univ-constantine2.dz | https://facntic.univ-constantine2.dz/ | https://univ-constantine2.dz/ | live | auto |
-| facsc.univ-annaba.dz | https://facsc.univ-annaba.dz/ | https://facll.univ-annaba.dz/ | live | auto |
-| facsceg.univ-annaba.dz | https://facsceg.univ-annaba.dz/ | https://facll.univ-annaba.dz/ | live | auto |
-| facschs.univ-annaba.dz | https://facschs.univ-annaba.dz/ | https://biblio.univ-annaba.dz/ | live | auto |
-| facscm.univ-annaba.dz | https://facscm.univ-annaba.dz/ | https://facll.univ-annaba.dz/ | live | auto |
-| facsct.univ-annaba.dz | https://facsct.univ-annaba.dz/ | https://facll.univ-annaba.dz/ | live | auto |
-| factec.univ-annaba.dz | https://factec.univ-annaba.dz/ | https://facll.univ-annaba.dz/ | live | auto |
-| facultes.univ-batna.dz | https://facultes.univ-batna.dz/fsmat/ | https://siteng.univ-batna.dz/ | unknown | auto |
-| fadaat.univ-guelma.dz | https://fadaat.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fau.univ-constantine3.dz | https://fau.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| fdsp.univ-biskra.dz | https://fdsp.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fdsp.univ-dbkm.dz | http://fdsp.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| fdsp.univ-guelma.dz | https://fdsp.univ-guelma.dz/ | https://relex.univ-guelma.dz/ | unknown | auto |
-| fdsp.univ-ouargla.dz | https://fdsp.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fdsp.univ-setif2.dz | https://fdsp.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| fdsp.univ-skikda.dz | https://fdsp.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| fel.cnr.dz | https://fel.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| fgp.univ-constantine3.dz | https://fgp.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| fherstu.univ-ouargla.dz | https://fherstu.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| file.arpce.dz | http://file.arpce.dz/progress | https://www.arpce.dz/ar | unknown | auto |
-| finfocom.univ-constantine3.dz | https://finfocom.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| fla.univ-dbkm.dz | http://fla.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| fle.univ-dbkm.dz | http://fle.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| flel.univ-skikda.dz | https://flel.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| fll.univ-biskra.dz | https://fll.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fll.univ-guelma.dz | https://fll.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fll.univ-ouargla.dz | https://fll.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fll.univ-setif2.dz | https://fll.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| fm.univ-biskra.dz | https://fm.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fm.univ-ouargla.dz | https://fm.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fmed.ummto.dz | http://fmed.ummto.dz/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| fmed.univ-bechar.dz | https://fmed.univ-bechar.dz/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| fmed.univ-tlemcen.dz | https://fmed.univ-tlemcen.dz/accueil | https://med-fac.univ-batna2.dz/ | live | auto |
-| fmedecine.univ-setif.dz | https://fmedecine.univ-setif.dz/ | https://pharmacie.univ-batna2.dz/ | live | auto |
-| fmism.univ-guelma.dz | https://fmism.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fmsm.univ-ouargla.dz | https://fmsm.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fnpos.dz | https://fnpos.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| fntic.univ-ouargla.dz | https://fntic.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| foad.umc.edu.dz | https://foad.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| form.univ-setif2.dz | https://form.univ-setif2.dz/ | https://fll.univ-setif2.dz/index.php?start=3 | live | auto |
-| formation.univ-biskra.dz | http://formation.univ-biskra.dz/index.php/fr/textes-reglementaires | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| formation.univ-guelma.dz | https://formation.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fp.cde.dz | https://fp.cde.dz/ | https://cde.dz/ar/ | live | auto |
-| fr.univ-batna2.dz | https://fr.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| fsa.univ-ouargla.dz | https://fsa.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fsecg.univ-guelma.dz | https://fsecg.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fsecg.univ-skikda.dz | https://fsecg.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| fsecsg.univ-biskra.dz | https://fsecsg.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fsecsg.univ-dbkm.dz | http://fsecsg.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| fsescsg.univ-ouargla.dz | https://fsescsg.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fsesnv.univ-biskra.dz | https://fsesnv.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fshs.univ-biskra.dz | https://fshs.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fshs.univ-guelma.dz | https://fshs.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fshs.univ-ouargla.dz | https://fshs.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fshs.univ-setif2.dz | https://fshs.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| fsmi.univ-dbkm.dz | http://fsmi.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| fsnv.univ-ouargla.dz | https://fsnv.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| fsnvst.univ-dbkm.dz | http://fsnvst.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| fsnvstu.univ-guelma.dz | https://fsnvstu.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| fsp.univ-constantine3.dz | https://fsp.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| fssh.univ-dbkm.dz | http://fssh.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| fsssh.univ-skikda.dz | https://fsssh.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| fst.univ-biskra.dz | https://fst.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| fstech.univ-guelma.dz | https://fstech.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| ftech.univ-skikda.dz | https://ftech.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| gat.univ-batna2.dz | https://gat.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| gc.univ-batna2.dz | https://gc.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| geo.univ-batna2.dz | https://geo.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| gi.univ-batna2.dz | https://gi.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| gloriousalgeria.dz | http://www.gloriousalgeria.dz/ | https://www.cacobatph.dz/ | unknown | auto |
-| gm.univ-batna2.dz | https://gm.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| google.dz | https://www.google.dz/maps/place/%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9+%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+%D9%85%D8%AD%D9%85%D8%AF+%D9%84%D9%85%D9%8A%D9%86+%D8%AF%D8%A8%D8%A7%D8%BA%D9%8A%D9%86%E2%80%AD/@36.215337,5.4484034,17z/data=!4m5!3m4!1s0x12f3143aa8496819:0x5dfe2ddfcb0d7b1f!8m2!3d36.2153327!4d5.4462147?hl=ar | https://fll.univ-setif2.dz/ | live | auto |
-| gp.univ-batna2.dz | https://gp.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| grpg.univ-batna.dz | https://grpg.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | live | auto |
-| hakiba.univ-batna.dz | https://hakiba.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| herbier-ensagdb.ensa.dz | https://herbier-ensagdb.ensa.dz/ | https://www.ensa.dz/ | unknown | auto |
-| himayati.dz | https://www.himayati.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| hiwar.univ-usto.dz | https://hiwar.univ-usto.dz/ | https://www.univ-usto.dz/ | unknown | auto |
-| hns-re2sd.dz | https://www.hns-re2sd.dz/ar/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| hnsf.dz | http://hnsf.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | unknown | auto |
-| hpc.univ-batna2.dz | https://hpc.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| hpc.univ-biskra.dz | https://hpc.univ-biskra.dz/index.php | https://univ-biskra.dz/SDG.html | unknown | auto |
-| hpc.univ-usto.dz | http://hpc.univ-usto.dz/ | https://www.univ-usto.dz/ | unknown | auto |
-| hs.lagh-univ.dz | https://hs.lagh-univ.dz/ | https://lagh-univ.dz/ | live | auto |
-| hs.univ-batna2.dz | https://hs.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| hyd.univ-batna2.dz | https://hyd.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| iast-courses.univ-setif.dz | https://iast-courses.univ-setif.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| iaub.univ-batna.dz | https://iaub.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| ibtikar.dgrsdt.dz | http://ibtikar.dgrsdt.dz/?_gl=1*r4rf1*_ga*MTY1NjA4NDczNi4xNjg2NDg4NTMz*_ga_C7YG277HRB*MTY4NjQ4ODUzMy4xLjEuMTY4NjQ5MTI0OC41OS4wLjA. | https://www.mesrs.dz/recherche-scientifique-ar/ | unknown | auto |
-| idoom-market.com.dz | https://idoom-market.com.dz/ | https://www.algerietelecom.dz/fr/ | live | auto |
-| igtu.univ-constantine3.dz | https://igtu.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| incubateur.univ-biskra.dz | https://incubateur.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| incubateur.univ-setif.dz | https://incubateur.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| incubator.esas-eloued.dz | https://incubator.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| incubator.univ-constantine2.dz | https://incubator.univ-constantine2.dz/ | https://univ-constantine2.dz/ | unknown | auto |
-| industrie.gov.dz | https://www.industrie.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| info.univ-annaba.dz | https://info.univ-annaba.dz/ | https://www.univ-annaba.dz/ | live | auto |
-| inprp.dz | https://inprp.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| inpv.edu.dz | http://www.inpv.edu.dz/ | https://www.ensa.dz/ | unknown | auto |
-| insaniyat.crasc.dz | https://insaniyat.crasc.dz/ | https://www.crasc.dz/fr/home | live | auto |
-| insp.dz | https://www.insp.dz/ | https://www.pasteur.dz/fr/ | live | auto |
-| inst-va.univ-batna.dz | http://inst-va.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| int.dz | https://www.int.dz/fr | https://www.mtess.gov.dz/ar/ | live | auto |
-| interface.ensa.dz | https://interface.ensa.dz/ | https://www.ensa.dz/ | unknown | auto |
-| interieur.gov.dz | https://www.interieur.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| intranet.ensa.dz | http://intranet.ensa.dz/ | https://www.ensa.dz/ | unknown | auto |
-| iomp-courses.univ-setif.dz | https://iomp-courses.univ-setif.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| iomp.univ-setif.dz | https://iomp.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| iqraa.opu.dz | http://www.iqraa.opu.dz/iqraa | https://bc.univ-setif2.dz/ | unknown | auto |
-| ista.univ-skikda.dz | https://ista.univ-skikda.dz/icaeip2026/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| istaps.univ-biskra.dz | https://istaps.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| istaps.univ-dbkm.dz | http://istaps.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| istaps.univ-ouargla.dz | https://istaps.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| istibana.univ-usto.dz | https://istibana.univ-usto.dz/ | https://www.univ-usto.dz/ | live | auto |
-| istu.univ-batna2.dz | https://istu.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| it.univ-ouargla.dz | https://it.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| itafv.dz | http://www.itafv.dz/ | https://www.crbt.dz/ | unknown | auto |
-| itelecom.univ-guelma.dz | https://itelecom.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| itelv.dz | https://www.itelv.dz/ | https://www.crbt.dz/ | live | auto |
-| itgc.dz | https://www.itgc.dz/ | https://www.crbt.dz/ | live | auto |
-| jiamcs.univ-mila.dz | https://jiamcs.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| joradp.dz | https://www.joradp.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| journals.lagh-univ.dz | https://journals.lagh-univ.dz/ | https://lagh-univ.dz/ | live | auto |
-| journals.univ-batna.dz | https://journals.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| journals.univ-biskra.dz | https://journals.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| journals.univ-ouargla.dz | https://journals.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| khadamati.mtess.gov.dz | https://khadamati.mtess.gov.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| labcav.univ-guelma.dz | https://labcav.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| labo-center.univ-batna.dz | https://labo-center.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| labo.univ-batna.dz | https://labo.univ-batna.dz/lp/ | https://dsp.univ-batna.dz/ | live | auto |
-| labo.univ-ouargla.dz | https://labo.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| laboratoires.univ-setif.dz | https://laboratoires.univ-setif.dz/ | https://fsciences.univ-setif.dz/ | live | auto |
-| labos.univ-batna2.dz | http://labos.univ-batna2.dz/lamie | https://univ-batna2.dz/labo-ar/ | unknown | auto |
-| ladbg.univ-guelma.dz | https://ladbg.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| lagh-univ.dz | https://lagh-univ.dz/ | https://med-fac.univ-batna2.dz/ | live | auto |
-| laig.univ-guelma.dz | https://laig.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| laigm.univ-guelma.dz | https://laigm.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| ldnea.univ-guelma.dz | https://ldnea.univ-guelma.dz/ar | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| legislation.mtess.gov.dz | https://legislation.mtess.gov.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| leje.univ-guelma.dz | https://leje.univ-guelma.dz/ | https://fdsp.univ-guelma.dz/ | unknown | auto |
-| let.centre-univ-mila.dz | http://let.centre-univ-mila.dz/ | https://let.univ-mila.dz/ | unknown | auto |
-| let.univ-mila.dz | https://let.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| lgch.univ-guelma.dz | https://lgch.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| lgeg.univ-guelma.dz | https://lgeg.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| lhrem.univ-guelma.dz | https://lhrem.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| library.ensh.dz | https://library.ensh.dz/ | https://www.ensh.dz/ | unknown | auto |
-| library.hns-re2sd.dz | http://library.hns-re2sd.dz/ | https://www.hns-re2sd.dz/ar/ | live | auto |
-| lle.univ-batna2.dz | https://lle.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| lmanm.univ-guelma.dz | https://lmanm.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| lms.univ-guelma.dz | https://lms.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| lspn.univ-guelma.dz | https://lspn.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| lt.univ-guelma.dz | https://lt.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| m-culture.gov.dz | https://www.m-culture.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| m-moudjahidine.dz | https://m-moudjahidine.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| macnibe.interieur.gov.dz | https://macnibe.interieur.gov.dz/ | https://services.interieur.gov.dz/en/ | unknown | auto |
-| madjliss.univ-batna.dz | https://madjliss.univ-batna.dz/ | https://lla.univ-batna.dz/ | live | auto |
-| madr.gov.dz | https://madr.gov.dz/ | https://www.ensa.dz/ | live | auto |
-| madrp.cde.dz | https://madrp.cde.dz/ | https://cde.dz/ar/ | live | auto |
-| mail.arpce.dz | https://mail.arpce.dz/ | https://www.arpce.dz/ar | live | auto |
-| mail.atrssv.dz | https://mail.atrssv.dz/ | https://www.atrssv.dz/ | live | auto |
-| mail.dgrsdt.dz | https://mail.dgrsdt.dz/ | https://www.dgrsdt.dz/en | live | auto |
-| mail.mesrs.dz | https://mail.mesrs.dz/ | https://www.mesrs.dz | live | auto |
-| mail.univ-annaba.dz | https://mail.univ-annaba.dz/ | https://www.univ-annaba.dz/ | live | auto |
-| mail.univ-guelma.dz | https://mail.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| mail.univ-setif.dz | https://mail.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| maison-entrepreneuriat.univ-setif.dz | https://maison-entrepreneuriat.univ-setif.dz/ | https://www.univ-setif.dz/ | unknown | auto |
-| majliselouma.dz | https://www.majliselouma.dz/ara | https://fdsp.univ-setif2.dz/ | unknown | auto |
-| maktabati.univ-usto.dz | https://maktabati.univ-usto.dz/ | https://www.univ-usto.dz/ | live | auto |
-| mankoul.cnr.dz | https://mankoul.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| marw.gov.dz | https://marw.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| master20.univ-guelma.dz | https://master20.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| math.univ-batna2.dz | https://math.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| mdcn.univ-dbkm.dz | http://mdcn.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| mdn.dz | https://www.mdn.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| me.gov.dz | https://www.me.gov.dz/ | https://www.hns-re2sd.dz/ar/ | unknown | auto |
-| me.univ-biskra.dz | https://me.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| med-fac.univ-batna2.dz | https://med-fac.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| med-hela.univ-biskra.dz | https://med-hela.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| medecine-courses.univ-setif.dz | https://medecine-courses.univ-setif.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| medecine.univ-batna2.dz | https://medecine.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| mesrs.cde.dz | https://mesrs.cde.dz/ | https://cde.dz/ar/ | live | auto |
-| mesrs.dz | https://www.mesrs.dz/ | https://www.ensh.dz/ | live | auto |
-| messagerie.mjustice.dz | https://messagerie.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | live | auto |
-| mf.gov.dz | https://www.mf.gov.dz/index.php/ar/ | https://conseildetat.dz/fr/liens | unknown | auto |
-| mfa.gov.dz | https://www.mfa.gov.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| mfep.gov.dz | https://www.mfep.gov.dz/ | https://cde.dz/ar/ | unknown | auto |
-| mfp.gov.dz | https://mfp.gov.dz/ | https://conseildetat.dz/fr/liens | unknown | auto |
-| mh.gov.dz | https://www.mh.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| mhuv.gov.dz | https://www.mhuv.gov.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| mi.univ-batna2.dz | https://mi.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| microbio.univ-batna2.dz | https://microbio.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| ministerecommunication.gov.dz | https://www.ministerecommunication.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| mjeunesse.gov.dz | https://mjeunesse.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| mjs.gov.dz | https://www.mjs.gov.dz/index.php/ar/ | https://conseildetat.dz/fr/liens | unknown | auto |
-| mjustice.dz | http://www.mjustice.dz/ | https://fdsp.univ-setif2.dz/ | unknown | auto |
-| mkesm.gov.dz | https://mkesm.gov.dz/ | https://cde.dz/ar/ | live | auto |
-| mooc.univ-batna.dz | https://mooc.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| moodle-ft.univ-setif.dz | https://moodle-ft.univ-setif.dz/ | https://ft.univ-setif.dz/ | unknown | auto |
-| moodle.ensbiotech.edu.dz | https://moodle.ensbiotech.edu.dz/ | https://wp.ensbiotech.edu.dz/fr/ | live | auto |
-| moodle.ensh.dz | https://moodle.ensh.dz/ | https://www.ensh.dz/ | live | auto |
-| moodle.univ-dbkm.dz | http://moodle.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | live | auto |
-| moodle.univ-skikda.dz | https://moodle.univ-skikda.dz/ | https://www.univ-skikda.dz/index.php/ar/ | live | auto |
-| morassalat.univ-guelma.dz | http://morassalat.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| mourafaka.dz | https://www.mourafaka.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| mpt.gov.dz | https://www.mpt.gov.dz/ | https://www.algerietelecom.dz/fr/contact | unknown | auto |
-| mre.gov.dz | https://www.mre.gov.dz/ | https://www.ensh.dz/ | unknown | auto |
-| mrp.gov.dz | https://www.mrp.gov.dz/ | https://fdsp.univ-setif2.dz/ | live | auto |
-| msgaide.univ-batna.dz | https://msgaide.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| msport.gov.dz | https://msport.gov.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| mt.gov.dz | https://www.mt.gov.dz/?page_id=54&lang=ar | https://ccomptes.dz/ar/7150-2/ | unknown | auto |
-| mta.gov.dz | https://www.mta.gov.dz/ | https://cde.dz/ar/ | live | auto |
-| mtess.gov.dz | https://www.mtess.gov.dz/ar/ | https://www.cacobatph.dz/ | live | auto |
-| mtpib.dz | https://www.mtpib.dz/ | https://ccomptes.dz/ar/7150-2/ | live | auto |
-| mtpt.gov.dz | http://www.mtpt.gov.dz/ | https://conseildetat.dz/fr/liens | unknown | auto |
-| mybus.onou.dz | https://mybus.onou.dz/MyBus/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| name.anem.dz | https://name.anem.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| nesda.dz | https://www.nesda.dz/ | https://cde.dz/ar/ | live | auto |
-| news.univ-guelma.dz | https://news.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| note.centre-univ-mila.dz | https://note.centre-univ-mila.dz/ | https://let.univ-mila.dz/ | unknown | auto |
-| num.univ-biskra.dz | https://num.univ-biskra.dz/bcrd/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| nv.univ-mascara.dz | https://nv.univ-mascara.dz/ | https://www.crbt.dz/ | unknown | auto |
-| oce.cnead-mesrs.dz | https://oce.cnead-mesrs.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| old.univ-sba.dz | https://old.univ-sba.dz/fmed/index.php/fr/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| onaaph.dz | https://onaaph.dz/ar/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| onlcdt.mjustice.dz | https://onlcdt.mjustice.dz/ | https://conseildetat.dz/fr/liens | unknown | auto |
-| onou.dz | http://onou.dz/old_web_site/ar1/index.html | https://www.mesrs.dz | unknown | auto |
-| onou.mesrs.dz | https://onou.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| oprebatph.org.dz | https://oprebatph.org.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| opu.dz | https://opu.dz/ | https://www.mesrs.dz | unknown | auto |
-| organigramme.univ-setif.dz | https://organigramme.univ-setif.dz/ | https://eco.univ-setif.dz/ | live | auto |
-| ort.univ-guelma.dz | https://ort.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| os.univ-batna.dz | https://os.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| osocial.univ-annaba.dz | https://osocial.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| osu.univ-batna2.dz | https://osu.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| ousraty.dz | https://www.ousraty.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| ouvrages.crasc.dz | https://ouvrages.crasc.dz/ | https://www.crasc.dz/fr/home | unknown | auto |
-| padoc.univ-bejaia.dz | https://padoc.univ-bejaia.dz/ | https://foad.umc.edu.dz/ | live | auto |
-| padoc.univ-dbkm.dz | http://padoc.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| padoc.univ-oran2.dz | https://padoc.univ-oran2.dz/ | https://foad.umc.edu.dz/ | live | auto |
-| padoc.univ-ouargla.dz | https://padoc.univ-ouargla.dz/ | https://foad.umc.edu.dz/ | live | auto |
-| paiement.algerietelecom.dz | https://paiement.algerietelecom.dz/ | https://www.algerietelecom.dz/fr/ | live | auto |
-| paiement.at.dz | https://paiement.at.dz/ | https://www.algerietelecom.dz/fr/ | live | auto |
-| passeport.interieur.gov.dz | https://passeport.interieur.gov.dz/ | https://services.interieur.gov.dz/en/ | unknown | auto |
-| passerelle.univ-guelma.dz | https://passerelle.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| pasteur.dz | https://pasteur.dz/fr/ | https://www.atrssv.dz/ | live | auto |
-| pedagogie.univ-blida.dz | https://pedagogie.univ-blida.dz/ | https://www.univ-blida.dz/ | unknown | auto |
-| pedagogy.univ-setif.dz | https://pedagogy.univ-setif.dz/ | https://eco.univ-setif.dz/ | live | auto |
-| pedatic.umc.edu.dz | https://pedatic.umc.edu.dz/ | https://foad.umc.edu.dz/ | unknown | auto |
-| pelerinage.interieur.gov.dz | https://pelerinage.interieur.gov.dz/Ar/Accueil/Accueil | https://services.interieur.gov.dz/en/ | unknown | auto |
-| perso.ensti-annaba.dz | http://perso.ensti-annaba.dz/fr/ | https://ensti-annaba.dz/ | unknown | auto |
-| perso.univ-annaba.dz | https://perso.univ-annaba.dz/ | https://www.univ-annaba.dz/ | unknown | auto |
-| pg.univ-batna2.dz | https://pg.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| pg.univ-biskra.dz | https://pg.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| pghrs.univ-dbkm.dz | http://pghrs.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| pgst.univ-guelma.dz | https://pgst.univ-guelma.dz/ | https://fstech.univ-guelma.dz/ | unknown | auto |
-| pharmacie.univ-batna2.dz | https://pharmacie.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| photos.univ-guelma.dz | http://photos.univ-guelma.dz/ | https://fdsp.univ-guelma.dz/ | unknown | auto |
-| plateformes.univ-mila.dz | https://plateformes.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| play.google.com/store/apps/details?hl=fr&id=dz.cnr.mobi_cis | https://play.google.com/store/apps/details?id=dz.cnr.mobi_cis&hl=fr | https://dz.cnr.dz/ | live | auto |
-| play.google.com/store/apps/details?id=com.at.dz | https://play.google.com/store/apps/details?id=com.at.dz | https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188 | live | auto |
-| play.google.com/store/apps/details?id=com.mesrs.mybus.mybusapp | https://play.google.com/store/apps/details?id=com.mesrs.mybus.mybusapp | https://www.mesrs.dz | unknown | auto |
-| play.google.com/store/apps/details?id=com.moodle.moodlemobile | https://play.google.com/store/apps/details?id=com.moodle.moodlemobile | https://elearning.univ-setif.dz/ | live | auto |
-| play.google.com/store/apps/details?id=dz.arpce.jawdati | https://play.google.com/store/apps/details?id=dz.arpce.jawdati | https://www.arpce.dz/ar | live | auto |
-| play.google.com/store/apps/details?id=dz.cnr.cnr | https://play.google.com/store/apps/details?id=dz.cnr.cnr | https://dz.cnr.dz/ | live | auto |
-| pmb.essb-oran.edu.dz | https://pmb.essb-oran.edu.dz/ | https://essb-oran.edu.dz/index.php/fr/ | live | auto |
-| pmb.univ-batna.dz | https://pmb.univ-batna.dz/ | https://fsi.univ-batna.dz/ | live | auto |
-| pmb.univ-guelma.dz | http://pmb.univ-guelma.dz/opac_css/ | https://www.univ-guelma.dz/ | unknown | auto |
-| pnc.cnas.dz | https://pnc.cnas.dz/ | https://www.mtess.gov.dz/fr/ | live | auto |
-| pnr.crasc.dz | https://pnr.crasc.dz/ | https://www.crasc.dz/fr/home | unknown | auto |
-| pnr.dgrsdt.dz | https://pnr.dgrsdt.dz/ | https://www.mesrs.dz/recherche-scientifique-ar/ | live | auto |
-| pnr.nasr.dz | http://pnr.nasr.dz/pnr/ | https://www.univ-annaba.dz/ | unknown | auto |
-| pnst.cerist.dz | https://www.pnst.cerist.dz/ | https://www.mesrs.dz | live | auto |
-| polepro.univ-guelma.dz | https://polepro.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| portail.mjustice.dz | https://portail.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| portes-ouvertes.univ-guelma.dz | http://portes-ouvertes.univ-guelma.dz/parcours/le.html | https://fll.univ-guelma.dz/ | unknown | auto |
-| premier-ministre.gov.dz | https://premier-ministre.gov.dz/ | https://www.cacobatph.dz/ | unknown | auto |
-| prestations.interieur.gov.dz | https://prestations.interieur.gov.dz/guichet/ | https://services.interieur.gov.dz/ar/ | unknown | auto |
-| prfu-mesrs.dz | https://www.prfu-mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | live | auto |
-| pro-intellectuel.univ-constantine3.dz | https://pro-intellectuel.univ-constantine3.dz/ | https://univ-constantine3.dz/ | live | auto |
-| product.atrss.dz | https://product.atrss.dz/ | https://www.atrssv.dz/ | live | auto |
-| profil.univ-usto.dz | https://profil.univ-usto.dz/ | https://www.univ-usto.dz/ | live | auto |
-| progres.mesrs.dz | https://progres.mesrs.dz/ | https://www.mesrs.dz | live | auto |
-| psp.univ-biskra.dz | https://psp.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| ptemf.enp-constantine.dz | https://ptemf.enp-constantine.dz/ | https://enp-constantine.dz/ | live | auto |
-| pubmed.mesrs.dz | http://pubmed.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| quittance.mesrs.dz | https://quittance.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| ra.aece.dz | https://ra.aece.dz/ | https://aece.dz/fr/ | unknown | auto |
-| rbdz.cerist.dz | https://www.rbdz.cerist.dz/ | https://bc.univ-setif2.dz/ | live | auto |
-| rd.univ-batna.dz | https://rd.univ-batna.dz/ | https://bibliotheque.univ-batna.dz/ | unknown | auto |
-| rdrh.univ-setif2.dz | https://rdrh.univ-setif2.dz/ | https://www.univ-setif2.dz/ | live | auto |
-| recherche.univ-bejaia.dz | http://recherche.univ-bejaia.dz/opac/search.php | https://biblio.univ-bejaia.dz/ | live | auto |
-| relex.univ-batna2.dz | https://relex.univ-batna2.dz/ | https://univ-batna2.dz/ | unknown | auto |
-| relex.univ-biskra.dz | https://relex.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| relex.univ-dbkm.dz | http://relex.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| relex.univ-guelma.dz | https://relex.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| relex.univ-ouargla.dz | https://relex.univ-ouargla.dz/ | https://www.univ-ouargla.dz/en/alumni-2/ | live | auto |
-| repository.univ-setif.dz | https://repository.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| reserve-salle.univ-guelma.dz | https://reserve-salle.univ-guelma.dz/ | https://www.univ-guelma.dz/E-Plateformes | unknown | auto |
-| retraite.cnr.dz | https://retraite.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| reval.cnr.dz | https://reval.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| revue.umc.edu.dz | https://revue.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| revues.univ-setif2.dz | https://revues.univ-setif2.dz/index.php/jlss | https://www.univ-setif2.dz/ | live | auto |
-| rs.umc.edu.dz | https://rs.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| safqatic.dz | https://www.safqatic.dz/ | https://www.algerietelecom.dz/fr/ | live | auto |
-| saidalgroup.dz | https://www.saidalgroup.dz/ | https://pharmacie.univ-batna2.dz/ | live | auto |
-| sanedcom.dz | https://www.sanedcom.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| sante.dz | http://www.sante.dz/insp/insp-accueil.htm | https://www.atrssv.dz/ | unknown | auto |
-| sante.gov.dz | https://sante.gov.dz/ | https://med-fac.univ-batna2.dz/ | live | auto |
-| sc-hs.univ-batna2.dz | https://sc-hs.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| sc-mi.univ-batna2.dz | https://sc-mi.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| sc-snv.univ-batna2.dz | https://sc-snv.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| sc-sport.univ-batna2.dz | https://sc-sport.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| sc-st.univ-batna2.dz | https://sc-st.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| sciences-courses.univ-setif.dz | https://sciences-courses.univ-setif.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| sdacs.univ-biskra.dz | https://sdacs.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| sdascs.univ-batna.dz | https://sdascs.univ-batna.dz/index.php/club-scientifiques-culturelles/ | https://www.univ-batna.dz/ | unknown | auto |
-| sdascs.univ-guelma.dz | https://sdascs.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| segc.univ-constantine2.dz | https://segc.univ-constantine2.dz/ | https://univ-constantine2.dz/ | unknown | auto |
-| service-solidarite.gov.dz | https://service-solidarite.gov.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| services.mesrs.dz | https://services.mesrs.dz/DCEU/mod/assign/view.php?id=343 | https://www.mesrs.dz | live | auto |
-| services.umc.edu.dz | https://services.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | live | auto |
-| services.univ-guelma.dz | http://services.univ-guelma.dz/radio/ | https://www.univ-guelma.dz/ | unknown | auto |
-| sg.univ-guelma.dz | https://sg.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| sgpi.mesrs.dz | https://sgpi.mesrs.dz/ | https://www.mesrs.dz/plateformes-mesrs-ar/ | unknown | auto |
-| shs.univ-batna.dz | https://shs.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| shs.univ-constantine2.dz | https://shs.univ-constantine2.dz/ | https://univ-constantine2.dz/ | live | auto |
-| shsns.univ-batna.dz | https://shsns.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| si.univ-batna2.dz | https://si.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| sidjilcom.cnrc.dz | https://sidjilcom.cnrc.dz/ | https://conseildetat.dz/fr/liens | live | auto |
-| site.ensa.dz | https://site.ensa.dz/ar/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84/ | https://www.ensa.dz/ | unknown | auto |
-| site.fartcul.univ-constantine3.dz | https://site.fartcul.univ-constantine3.dz/ | https://fartcul.univ-constantine3.dz/ | unknown | auto |
-| sitefr.univ-batna.dz | https://sitefr.univ-batna.dz/ | https://bibliotheque.univ-batna.dz/ | live | auto |
-| sites.univ-biskra.dz | https://sites.univ-biskra.dz/ens | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| sm.univ-batna.dz | https://sm.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| sndl.cerist.dz | https://sndl.cerist.dz/ | https://www.mesrs.dz | live | auto |
-| snv-courses.univ-setif.dz | https://snv-courses.univ-setif.dz/ | https://cte.univ-setif.dz/ | live | auto |
-| snv.univ-batna2.dz | https://snv.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| snv.univ-mila.dz | https://snv.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| solidarite-association.dz | https://www.solidarite-association.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| solidarite-nazaha.dz | https://www.solidarite-nazaha.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| sondages.univ-setif.dz | https://sondages.univ-setif.dz/ | https://biblio.univ-setif.dz/ | live | auto |
-| sport.univ-batna2.dz | https://sport.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| srvpft.univ-setif.dz | https://srvpft.univ-setif.dz/ | https://ft.univ-setif.dz/ | live | auto |
-| ssd.univ-batna2.dz | https://ssd.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| st.iqraa.opu.dz | https://st.iqraa.opu.dz/books?page=1&queryType=DEFAULT&keyword=&categories= | https://www.hns-re2sd.dz/ar/ | unknown | auto |
-| st.univ-batna2.dz | https://st.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| st.univ-dbkm.dz | http://st.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| staff.univ-batna.dz | https://staff.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| staff.univ-batna2.dz | https://staff.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| staff.univ-guelma.dz | https://staff.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| staps.univ-constantine2.dz | https://staps.univ-constantine2.dz/ | https://univ-constantine2.dz/ | live | auto |
-| stg.univ-guelma.dz | https://stg.univ-guelma.dz/ | https://fsecg.univ-guelma.dz/ | unknown | auto |
-| store.at.dz | https://store.at.dz/ | https://www.algerietelecom.dz/fr/ | live | auto |
-| studyinalgeria.dz | https://studyinalgeria.dz/ | https://www.mesrs.dz | live | auto |
-| studyinalgeria.mesrs.dz | https://studyinalgeria.mesrs.dz/ | https://www.ensh.dz/ | unknown | auto |
-| suivi.cnr.dz | https://suivi.cnr.dz/ | https://dz.cnr.dz/ | unknown | auto |
-| sustainability.univ-constantine3.dz | https://sustainability.univ-constantine3.dz/prix-excellence/ | https://univ-constantine3.dz/ | live | auto |
-| svsa.univ-batna.dz | https://svsa.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| syngeb.univ-mila.dz | https://syngeb.univ-mila.dz/ | https://www.univ-mila.dz/ | live | auto |
-| tabligh.mtess.gov.dz | https://tabligh.mtess.gov.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| takafoul.mjustice.dz | https://takafoul.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
-| takwine.univ-batna.dz | https://takwine.univ-batna.dz/ | https://ead.univ-batna.dz/ | live | auto |
-| talents.estin.dz | https://talents.estin.dz/ | https://estin.dz/ | live | auto |
-| tamthiliya.mtess.gov.dz | https://tamthiliya.mtess.gov.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| tasrihatcom.dz | https://www.tasrihatcom.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| tawdif-solidarite.dz | https://www.tawdif-solidarite.dz/ | https://www.msnfcf.gov.dz/ | live | auto |
-| tawdif.esas-eloued.dz | https://tawdif.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| tawthiq.univ-batna.dz | https://tawthiq.univ-batna.dz/ath/ | https://www.univ-batna.dz/ | live | auto |
-| tcshumaines.univ-guelma.dz | https://tcshumaines.univ-guelma.dz/ | https://fshs.univ-guelma.dz/ | unknown | auto |
-| teledeclaration.cnas.dz | https://teledeclaration.cnas.dz/ | https://www.mtess.gov.dz/ar/ | live | auto |
-| theses.univ-batna.dz | http://theses.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| thesis.univ-biskra.dz | http://thesis.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| timsa24.esas-eloued.dz | https://timsa24.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| timsa26.esas-eloued.dz | https://timsa26.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| traduction.univ-batna2.dz | https://traduction.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| turath.crasc.dz | https://turath.crasc.dz/ | https://www.crasc.dz/fr/home | live | auto |
-| uag-bpp.org.dz | http://www.uag-bpp.org.dz/ | https://conseildetat.dz/fr/liens | unknown | auto |
-| uconect.umc.edu.dz | https://uconect.umc.edu.dz/ | https://www.umc.edu.dz/index.php/ar/ | unknown | auto |
-| uderza.univ-constantine2.dz | https://uderza.univ-constantine2.dz/ | https://univ-constantine2.dz/ | unknown | auto |
-| udl.opu.dz | https://udl.opu.dz/ | https://www.univ-setif.dz/ | live | auto |
-| umc.edu.dz | https://www.umc.edu.dz/index.php/ar/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| ump.univ-setif.dz | https://ump.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| univ-annaba.dz | https://www.univ-annaba.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-batna.dz | https://www.univ-batna.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-batna2.dz | https://univ-batna2.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-bejaia.dz | https://www.univ-bejaia.dz/ | https://med-fac.univ-batna2.dz/ | unknown | auto |
-| univ-biskra.dz | https://www.univ-biskra.dz/index.php/ar | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-blida.dz | https://www.univ-blida.dz/ | https://med-fac.univ-batna2.dz/ | live | auto |
-| univ-boumerdes.dz | https://www.univ-boumerdes.dz/universit%C3%A9/cruc.html | https://www.univ-blida.dz/ | live | auto |
-| univ-chlef.dz | https://www.univ-chlef.dz/ | https://www.crbt.dz/ | live | auto |
-| univ-constantine2.dz | https://univ-constantine2.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-constantine3.dz | https://univ-constantine3.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-dbkm.dz | https://www.univ-dbkm.dz/ | https://www.crbt.dz/ | unknown | auto |
-| univ-eltarf.dz | https://univ-eltarf.dz/ | https://www.crbt.dz/ | live | auto |
-| univ-emir-constantine.edu.dz | https://www.univ-emir-constantine.edu.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-guelma.dz | https://www.univ-guelma.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | unknown | auto |
-| univ-jijel.dz | https://univ-jijel.dz/ | https://www.crbt.dz/ | unknown | auto |
-| univ-mila.dz | https://www.univ-mila.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-mosta.dz | https://www.univ-mosta.dz/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%ad%d9%85%d9%8a%d8%af-%d8%a8%d9%86-%d8%a8%d8%a7%d8%af%d9%8a%d8%b3-%d9%85%d8%b3%d8%aa%d8%ba%d8%a7%d9%86%d9%85/ | https://med-fac.univ-batna2.dz/ | live | auto |
-| univ-msila.dz | https://www.univ-msila.dz/ar | https://www.mesrs.dz/reseau-universitaire-ar/ | unknown | auto |
-| univ-ouargla.dz | https://www.univ-ouargla.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-setif.dz | https://www.univ-setif.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-setif2.dz | https://www.univ-setif2.dz/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-skikda.dz | https://www.univ-skikda.dz/index.php/ar/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-soukahras.dz | https://univ-soukahras.dz/ar/ | https://www.mesrs.dz/reseau-universitaire-ar/ | live | auto |
-| univ-usto.dz | https://www.univ-usto.dz/buc/ | https://www.atrssv.dz/ | live | auto |
-| universco.ensh.dz | https://universco.ensh.dz/ | https://www.ensh.dz/ | live | auto |
-| v360.univ-batna.dz | https://v360.univ-batna.dz/ | https://fsi.univ-batna.dz/ | live | auto |
-| valoria.estin.dz | https://valoria.estin.dz/ | https://estin.dz/ | live | auto |
-| video.univ-setif.dz | https://video.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| visitevirtuelle.estin.dz | https://visitevirtuelle.estin.dz/ | https://estin.dz/ | unknown | auto |
-| visitevirtuelle.univ-setif.dz | https://visitevirtuelle.univ-setif.dz/ | https://www.univ-setif.dz/ | live | auto |
-| visitvirtuelleufas1.univ-setif.dz | https://visitvirtuelleufas1.univ-setif.dz/ | https://ent.univ-setif.dz/users/sign_in | live | auto |
-| vp.univ-guelma.dz | https://vp.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| vr.cacobatph.dz | https://vr.cacobatph.dz/ | https://www.cacobatph.dz/ | live | auto |
-| vrdpo.univ-guelma.dz | https://vrdpo.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| vrelex.univ-biskra.dz | http://vrelex.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | unknown | auto |
-| vrg.univ-batna2.dz | https://vrg.univ-batna2.dz/ | https://univ-batna2.dz/ | live | auto |
-| vrlex-ar.univ-batna.dz | http://vrlex-ar.univ-batna.dz/ | https://sitefr.univ-batna.dz/ | unknown | auto |
-| vrlex.univ-batna.dz | https://vrlex.univ-batna.dz/?page_id=72 | https://www.univ-batna.dz/ | live | auto |
-| vrp.univ-batna.dz | https://vrp.univ-batna.dz/index.php/fr/ | https://www.univ-batna.dz/ | live | auto |
-| vrpg.univ-batna.dz | https://vrpg.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| vrpgn.univ-batna.dz | https://vrpgn.univ-batna.dz/index.php/categorisation-des-revues-scientifiques/ | https://vrpg.univ-batna.dz/ | unknown | auto |
-| vspgrsh.univ-guelma.dz | https://vspgrsh.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| wassitonline.anem.dz | https://wassitonline.anem.dz/ | https://www.mtess.gov.dz/ar/ | unknown | auto |
-| webmail.enssp.dz | https://webmail.enssp.dz/ | https://enssp.dz/ar | live | auto |
-| webmail.essb-oran.edu.dz | https://webmail.essb-oran.edu.dz/ | https://essb-oran.edu.dz/index.php/fr/ | live | auto |
-| webreview.dz | http://www.webreview.dz/ | https://bc.univ-setif2.dz/ | unknown | auto |
-| webservices.dz | https://webservices.dz/ | https://www.pasteur.dz/fr/ | live | auto |
-| webtv.ensa.dz | https://webtv.ensa.dz/ | https://www.ensa.dz/ | unknown | auto |
-| webtv.esas-eloued.dz | https://webtv.esas-eloued.dz/ | https://esas-eloued.dz/ | live | auto |
-| webtv.univ-annaba.dz | https://webtv.univ-annaba.dz/ | https://www.univ-annaba.dz/ | live | auto |
-| webtv.univ-batna.dz | https://webtv.univ-batna.dz/ | https://www.univ-batna.dz/ | live | auto |
-| webtv.univ-bejaia.dz | https://webtv.univ-bejaia.dz/ | https://www.univ-bejaia.dz/ | unknown | auto |
-| webtv.univ-biskra.dz | https://webtv.univ-biskra.dz/ | https://www.univ-biskra.dz/index.php/ar | live | auto |
-| webtv.univ-blida.dz | https://webtv.univ-blida.dz/elbilad-tv-formation-de-tele-pilotes-de-drones/ | https://www.univ-blida.dz/ | live | auto |
-| webtv.univ-constantine3.dz | https://webtv.univ-constantine3.dz/ | https://univ-constantine3.dz/ | unknown | auto |
-| webtv.univ-dbkm.dz | http://webtv.univ-dbkm.dz/ | https://www.univ-dbkm.dz/ | unknown | auto |
-| webtv.univ-guelma.dz | https://webtv.univ-guelma.dz/ | https://www.univ-guelma.dz/ | unknown | auto |
-| webtv.univ-usto.dz | https://webtv.univ-usto.dz/ | https://www.univ-usto.dz/ | live | auto |
-| ww.univ-ouargla.dz | https://ww.univ-ouargla.dz/ | https://www.univ-ouargla.dz/ | live | auto |
-| www1.univ-guelma.dz | https://www1.univ-guelma.dz/fr/Appel/Resultats | https://www.univ-guelma.dz/ | unknown | auto |
-| ziyarati.mjustice.dz | https://ziyarati.mjustice.dz/ | https://www.mjustice.gov.dz/ar/ | unknown | auto |
+## Blocking reasons
 
-## Appendix — raw crawl, not products
+* bilingual-editorial-pending: 1013
+* duplicate-title: 504
+* insecure-url: 71
+* no-html-title: 63
+* http-404: 37
+* UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE: 28
+* ERR\_SSL\_SSL/TLS\_ALERT\_HANDSHAKE\_FAILURE: 24
+* The operation was aborted due to timeout: 16
+* ENOTFOUND: 14
+* body-too-large: 9
+* http-500: 8
+* http-403: 1
+* insecure-redirect: 1
+* http-503: 1
+* ERR\_HTTP2\_STREAM\_ERROR: 1
 
-| sector | raw distinct URLs |
-|---|---:|
-| documents | 92 |
-| utilities | 445 |
-| education | 17761 |
-| social | 750 |
-| housing | 0 |
-| health | 76 |
-| transport | 4 |
-| business | 259 |
-| money | 2 |
-| work | 245 |
-| uncategorised | 10501 |
+Crawler: 400/400 pages, depth 2; 4918 frontier entries remain. Failed or excluded pages are not evidence of missing services. Discovery is bounded by the ten owner-specified hosts; candidate GETs verify outbound targets without crawling them.
 
-Raw URL counts include navigation, news and organisation pages. They are not platform counts. Descriptive translations are automatic and marked; official names are preserved. Store listings are separate platforms only when an exact path is declared in platform-splits.yaml and a qualifying directory links to that listing. Directory-declared platforms with failed verification or unavailable titles remain unknown. A successful public fetch does not verify authenticated functions, costs, interface language or local availability.
+Successful GETs establish public entry points only. Authenticated features, costs, interface languages and local availability are not established.
+
+## documents: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|https://www.arpce.dz/ar/indic/poste|bilingual-editorial-pending|https://www.arpce.dz/ar|
+|https://www.arpce.dz/fr/indic/poste|bilingual-editorial-pending|https://www.arpce.dz/fr|
+|https://www.arpce.dz/en/indic/poste|bilingual-editorial-pending|https://www.arpce.dz/en|
+
+## utilities: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|https://www.algerietelecom.dz/fr/home|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/particuliers|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/entreprises|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/interconnexions/|duplicate-title|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/|duplicate-title|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/presentation-algerie-telecom-p2|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/mot-de-monsieur-le-directeur-general-par-interim-dalgerie-telecom-p335|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/presentation-du-groupe-telecom-algerie-p107|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/migration-p232|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/formulaire-de-signalisation-pour-les-clients-raccordes-a-la-fibre-optique-sans-mise-en-service-p315|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/trouver-votre-numero-de-fixe-p268|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/demande-na|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/trouver-mon-agence|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/derangements|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/formulaire-testez-votre-debit-p303|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/tester-eligibilite-modem-XGS-PON|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/page/cartes-p300|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/transfert-ligne|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/particuliers/week-end-boost-prod227|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+|https://www.algerietelecom.dz/fr/espace-presse/communiques-de-presse-type1|bilingual-editorial-pending|https://www.algerietelecom.dz/fr/|
+
+## education: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|https://www.mesrs.dz/index.php/agregats-ar-2024-2025-2/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/index.php/plateformes-mesrs-ar/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://mail.mesrs.dz/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/le-ministre-ar/|duplicate-title|https://www.mesrs.dz|
+|https://www.mesrs.dz/secretariat-ar/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/cabinet-ar/|duplicate-title|https://www.mesrs.dz|
+|https://www.mesrs.dz/inspection-generale-ar/|duplicate-title|https://www.mesrs.dz|
+|https://www.mesrs.dz/structures-centrales-ar/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/recherche-scientifique-ar/|duplicate-title|https://www.mesrs.dz|
+|https://www.mesrs.dz/cooperation-interuniversitaire-ar/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/ethique-deontologie/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/textes-juridiques-ar/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/fr/accueil/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/en/home/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/2026/12/%d8%a5%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d8%af%d9%8a%d8%a9-%d9%88-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d9%86-%d9%84%d9%84%d8%ac%d9%86/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/2026/12/%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a5%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d8%b4%d8%b1%d8%a9-%d9%85%d9%86-%d8%a7%d8%ac/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/2026/12/%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a5%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d9%85%d8%b3%d8%a9-%d9%88%d8%a7%d9%84%d8%ae/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/2026/11/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a7%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d8%a9-%d8%aa%d8%aa%d8%b6%d9%85%d9%86-%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d9%87%d9%8a%d8%b2%d8%a7/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/2026/11/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a7%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d8%a9-%d8%aa%d8%aa%d8%b6%d9%85%d9%86-%d8%a7%d9%82%d8%aa%d9%86%d8%a7%d8%a1-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7/|bilingual-editorial-pending|https://www.mesrs.dz|
+|https://www.mesrs.dz/2026/11/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a7%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d8%a9-%d8%aa%d8%aa%d8%b6%d9%85%d9%86-%d8%a7%d9%82%d8%aa%d9%86%d8%a7%d8%a1-%d9%85%d8%ae%d8%aa%d9%84%d9%81-%d8%a7%d9%84/|bilingual-editorial-pending|https://www.mesrs.dz|
+
+## social: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|http://www.cnas.dz/?q=ar/espace-chifa/systme-chifa|insecure-url|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/simuler-votre-cotisation/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/simuler-une-penalite-de-retard/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/simuler-votre-pension-de-retraite/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/simuler-votre-pension-dinvalidite/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/simuler-un-capital-dece/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/simuler-votre-pension-de-reversion/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/documentations/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|http://cnr.dz/ar/calcul-de-retraite/|insecure-url|https://www.mtess.gov.dz/ar/|
+|https://casnos.com.dz/|ENOTFOUND|https://www.mtess.gov.dz/ar/|
+|http://www.cnas.dz/|insecure-url|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%80-cnas-%d9%8a%d8%aa%d8%ad%d8%af%d8%ab-%d8%b9%d9%86-%d8%aa%d9%83%d9%81%d9%84-%d9%87%d9%8a%d8%a6%d8%a7%d8%aa-%d8%a7%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%86%d8%b4%d8%a7%d8%b7%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9%d9%8a%d8%a9/|
+|http://www.cnas.dz/?q=fr/espace-chifa/systme-chifa|insecure-url|https://www.mtess.gov.dz/fr/|
+|http://cnr.dz/calcul-de-retraite/|insecure-url|https://www.mtess.gov.dz/fr/|
+|https://www.mtess.gov.dz/fr/monsieur-mohamed-hattab-et-monsieur-sid-ali-zerrouki-supervisent-la-signature-dune-convention-cadre-entre-la-cnas-et-algerie-poste/|bilingual-editorial-pending|https://www.mtess.gov.dz/fr/|
+|https://www.mtess.gov.dz/fr/la-cnr-invite-les-retraites-nes-en-novembre-a-renouveler-leurs-documents/|bilingual-editorial-pending|https://www.mtess.gov.dz/fr/|
+|https://www.mtess.gov.dz/fr/cnas-conventionnement-avec-28-cliniques-pour-la-prise-en-charge-des-accouchements/|bilingual-editorial-pending|https://www.mtess.gov.dz/fr/|
+|https://www.mtess.gov.dz/fr/nouveau-calendrier-de-virement-des-pensions-et-allocations-des-retraites/|bilingual-editorial-pending|https://www.mtess.gov.dz/fr/|
+
+## housing: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+
+## health: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|https://www.mtess.gov.dz/fr/le-ministre-du-travail-de-lemploi-et-de-la-securite-sociale-monsieur-mohamed-hattab-presente-le-bilan-du-secteur-et-ses-perspectives-devant-la-commission-de-la-sante-de-la-population-des/|bilingual-editorial-pending|https://www.mtess.gov.dz/fr/|
+|https://www.mtess.gov.dz/fr/sante-et-securite-au-travail/|bilingual-editorial-pending|https://www.mtess.gov.dz/fr/|
+
+## transport: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+
+## business: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+
+## money: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+
+## work: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|https://tamthiliya.mtess.gov.dz/|UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d8%a7%d8%aa%d9%8a%d8%a9-%d9%84%d9%84%d8%b3%d9%8a%d8%af-%d8%a7%d9%84%d9%88%d8%b2%d9%8a%d8%b1/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d9%8a/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%87%d9%8a%d9%83%d9%84-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85%d9%8a/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%86%d8%b4%d8%a7%d8%b7%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d9%8a%d8%a9/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%86%d8%b4%d8%a7%d8%b7%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9%d9%8a%d8%a9/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d9%85%d9%87%d8%a7%d9%85-%d9%85%d8%af%d9%8a%d8%b1%d9%8a%d8%a9-%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%85%d9%81%d8%aa%d8%b4%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%84%d8%b9%d9%85%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%af%d9%82/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%aa%d9%8a-%d8%b5%d8%a7%d8%af%d9%82%d8%aa-%d8%b9/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%b9%d9%85%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9-%d9%88-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%b9%d9%84%d9%82%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d8%b4%d8%ba%d9%8a%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%8a%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d9%81%d9%8a-%d9%85%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d8%aa%d8%b4%d8%ba%d9%8a%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%b6%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a/|http-404|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d8%b6%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%ae%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d9%88-%d8%a7%d9%84%d8%a5%d8%aa%d8%b5%d8%a7%d9%84/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%b5%d9%86%d8%af%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b1%d8%a7%d8%ad%d8%a7%d8%aa/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%b3%d9%80%d8%a8%d9%80%d8%b1-%d8%a7%d9%84%d8%a2%d8%b1%d8%a7%d8%a1/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+|https://www.mtess.gov.dz/ar/%d8%a3%d8%b3%d8%a6%d9%84%d8%a9-%d8%b4%d8%a7%d8%a6%d8%b9%d8%a9/|bilingual-editorial-pending|https://www.mtess.gov.dz/ar/|
+
+## uncategorised: first 20 unpublished URLs
+
+|URL|Reason|Discovered on|
+|-|-|-|
+|https://www.arpce.dz/ar|bilingual-editorial-pending|https://www.arpce.dz|
+|https://www.arpce.dz/fr|bilingual-editorial-pending|https://www.arpce.dz|
+|https://www.arpce.dz/en|bilingual-editorial-pending|https://www.arpce.dz|
+|http://cnr.dz/ar/reconstitution-de-carriere/|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://cnr.dz/ar/telechargement/|insecure-url|https://www.mtess.gov.dz/ar/|
+|https://www.cnac.dz/inscription\_promoteur/winensedjel.aspx|UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE|https://www.mtess.gov.dz/ar/|
+|http://www.cnac.dz/inscription\_promoteur/inscription\_p.aspx|insecure-url|https://www.mtess.gov.dz/ar/|
+|https://www.cnac.dz/suivi\_dossier/accueil\_suivi.aspx|UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE|https://www.mtess.gov.dz/ar/|
+|https://www.cnac.dz/p1/acceuil.html|UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE|https://www.mtess.gov.dz/ar/|
+|https://www.cnac.dz/annuaire\_promoteur/default.aspx|UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE|https://www.mtess.gov.dz/ar/|
+|http://cacobatph.dz/fr/index.php/telechargements/formulaires|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://cacobatph.dz/fr/SCP/|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://www.fnpos.dz/?page\_id=96|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://www.int.dz/formation.php|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://www.int.dz/assistance.php|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://www.int.dz/etudes.php|insecure-url|https://www.mtess.gov.dz/ar/|
+|http://www.int.dz/publications.php|insecure-url|https://www.mtess.gov.dz/ar/|
+|https://www.esss.dz/fr/formations1|The operation was aborted due to timeout|https://www.mtess.gov.dz/ar/|
+|https://www.esss.dz/fr/conditions-dacces|The operation was aborted due to timeout|https://www.mtess.gov.dz/ar/|
+|https://www.cnac.dz/|UNABLE\_TO\_VERIFY\_LEAF\_SIGNATURE|https://www.mtess.gov.dz/ar/|

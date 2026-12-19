@@ -15,4 +15,4 @@ Offline works after the service worker has installed. A first-ever visit without
 
 On 2026-12-18, `wrangler whoami` reported unauthenticated. No deployment was attempted and no preview URL is claimed. GitHub authentication is available for the gated source release.
 
-With JavaScript disabled the catalogue remains readable in static pages of at most 48 products; GET queries do not filter those pages. Filtering activates after idle hydration; product, wilaya and pagination links work before hydration.
+With JavaScript disabled the catalogue remains readable in static pages of at most 24 products; GET queries do not filter those pages. Filtering activates after idle hydration; product, wilaya and pagination links work before hydration.

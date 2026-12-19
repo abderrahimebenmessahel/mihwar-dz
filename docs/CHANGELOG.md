@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-19 — v4.1.0 (Amendment 7)
+
+- Re-audit all 780 candidate entry URLs and publish 43 reviewed products; demote 737 with explicit rules and receipts.
+- Replace Pagefind with a normalized, multilingual, lazy-sharded search index.
+- Add 24-card numbered static pagination with page-specific canonical metadata and working plain links.
+- Fetch icons from published product entry pages; store fetched WebP files and a host-by-host failure report.
+- Add Gate E and four audit-based regression tests. Release remains conditional on the full local gates and hosted CI.
+
 ## 2026-12-18 — v3.0.1
 
 - Wait for the map poster's paint notification before loading React DOM.

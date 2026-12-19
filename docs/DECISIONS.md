@@ -1,5 +1,24 @@
 # Append-only decisions
 
+## 2026-12-19 — ADR 044: Amendment 7 relevance gate
+
+Amendment 7 replaces v4.0.0's 780-record catalogue with the 43 candidates that passed
+entry-page qualification and manual review. The other 737 stay demoted with their opened
+page title, receipt, and rule in `docs/CURATION.md`. Relevance takes priority over count.
+No candidate evidence means no product is added.
+
+The 24-record pagination and compact custom search index are the current catalogue behavior.
+The search payload is sharded by initial and lazy fetched; matching covers names, taglines,
+categories, descriptions, and wilaya names. The Amendment 7 BaridiMob and Poste examples
+do not describe products in the reviewed catalogue. Search tests that use those names are
+isolated algorithm fixtures; they are not claims that those products are published.
+
+Icons are collected from each kept candidate's opened entry page. After adding ICO decoding,
+29 source icons were retrieved and 14 products used monograms (67.44%). Each failed image attempt
+and status is retained in `data/icons.json`; the consolidated failure report is tracked in
+`data/icon-fetch-report.json`. Orphaned icon files for demoted products are removed during
+the build. See `docs/ICONS.md` for the recorded causes and limits.
+
 ## 2026-12-18 — ADR 036: Amendment 5 channels and publication
 
 Amendment 5 supersedes Amendment 4's failed-probe publication rule. A rendered product

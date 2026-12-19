@@ -45,7 +45,13 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
       }
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => { window.removeEventListener('keydown', onKeyDown); background.forEach(el=>el.inert=false); document.body.style.overflow=oldOverflow; previous?.focus(); };
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);background.forEach(el=>el.inert=false);document.body.style.overflow=oldOverflow;
+      // Search can replace the original card while the sheet is open.
+      const target=previous?.isConnected&&previous!==document.body?previous:
+        document.querySelector<HTMLElement>(`[data-results] a[data-app="${CSS.escape(app.id)}"]`)??document.querySelector<HTMLElement>('#mihwar-global-search');
+      target?.focus();
+    };
   }, [open, app?.id, onClose, standalone]);
 
   if (!open || !app) {

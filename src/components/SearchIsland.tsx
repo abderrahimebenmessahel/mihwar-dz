@@ -7,8 +7,8 @@ import { filterApps } from '../utils/directory';
 import type { App, FilterGroup, FilterState, Lang } from '../types/mihwar';
 
 const NO_APPS:App[]=[];
-export default function SearchIsland({ lang, apps=NO_APPS, counts={}, home = false, selectedWilaya = null, controlsOnly = false }: {
-  lang: Lang; apps?: App[]; counts?: Record<string,number>; home?: boolean; selectedWilaya?: number | null; controlsOnly?: boolean;
+export default function SearchIsland({ lang, apps=NO_APPS, counts={}, home = false, selectedWilaya = null, controlsOnly = false, useIndexedSearch = false }: {
+  lang: Lang; apps?: App[]; counts?: Record<string,number>; home?: boolean; selectedWilaya?: number | null; controlsOnly?: boolean; useIndexedSearch?: boolean;
 }) {
   const {strings:STRINGS,categories:CATEGORIES}=useDesignContent();
   const t = STRINGS[lang];
@@ -54,6 +54,11 @@ export default function SearchIsland({ lang, apps=NO_APPS, counts={}, home = fal
   useEffect(()=>{
     if(home || !ready || controlsOnly) return;
     const timer = setTimeout(()=>{
+      if(useIndexedSearch){
+        document.querySelectorAll<HTMLInputElement>('#mihwar-header-search').forEach(el=>el.value=query);
+        void import('../lib/catalogue-client').then(m=>m.searchCatalogue({query,filters,lang,selectedWilaya:selectedWilaya??(filters.wilayaOnly?filterWilaya:null)}));
+        return;
+      }
       if(!apps.length){
         if(query||filters.category||filters.freeOnly||filters.arabicOnly||filters.wilayaOnly||document.querySelector('[data-results]')?.hasAttribute('data-filtered'))void import('../lib/catalogue-client').then(m=>m.searchCatalogue({query,filters,lang,selectedWilaya:selectedWilaya??(filters.wilayaOnly?filterWilaya:null)}));
         return;
@@ -71,9 +76,9 @@ export default function SearchIsland({ lang, apps=NO_APPS, counts={}, home = fal
         if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);
       }
       history.replaceState(history.state,'',url);
-    },180);
+    },120);
     return ()=>clearTimeout(timer);
-  },[query,filters,ready,home,apps,selectedWilaya,filterWilaya,controlsOnly,t,lang]);
+  },[query,filters,ready,home,apps,selectedWilaya,filterWilaya,controlsOnly,t,lang,useIndexedSearch]);
   const chips = <FilterChips groups={groups} value={filters} lang={lang} onChange={next=>home?navigate(query,next):updateFilters(next)}/>;
   if(controlsOnly) return chips;
   if(home) return <SearchBar value={query} onChange={setQuery} onSubmit={q=>navigate(q)} lang={lang}/>;

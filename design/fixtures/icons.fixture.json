@@ -1,0 +1,192 @@
+{
+  "baridimob": {
+    "src": "/icons/baridimob-64.webp",
+    "credit": "BaridiMob — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/9hxHLjS9v301vyDOOOs0TMlSXA-38pzBn_Yd8IeUXfVVolSXwcfEPLEY5UwTwzdSRr4GEBXJ1470PLatTBqJ=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:28.465Z",
+    "attempts": [
+      {
+        "url": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  },
+  "eccp": {
+    "src": "/icons/eccp-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.319Z",
+    "attempts": []
+  },
+  "yassir": {
+    "src": "/icons/yassir-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.347Z",
+    "attempts": []
+  },
+  "elhanaa": {
+    "src": "/icons/elhanaa-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.371Z",
+    "attempts": []
+  },
+  "progres": {
+    "src": "/icons/progres-64.webp",
+    "credit": "PROGRES — accès depuis le ministère — titulaire de la marque",
+    "sourceUrl": "https://www.mesrs.dz/wp-content/uploads/2022/07/Embleme-minister.png",
+    "sourcePage": "https://www.mesrs.dz/",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:27.719Z",
+    "attempts": []
+  },
+  "sonelgaz-espace": {
+    "src": "/icons/sonelgaz-espace-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.396Z",
+    "attempts": []
+  },
+  "setram-oran": {
+    "src": "/icons/setram-oran-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.423Z",
+    "attempts": []
+  },
+  "ouedkniss": {
+    "src": "/icons/ouedkniss-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.450Z",
+    "attempts": []
+  },
+  "seaal-miyah": {
+    "src": "/icons/seaal-miyah-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.474Z",
+    "attempts": []
+  },
+  "seor-oran": {
+    "src": "/icons/seor-oran-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.498Z",
+    "attempts": []
+  },
+  "emploitic": {
+    "src": "/icons/emploitic-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.523Z",
+    "attempts": []
+  },
+  "aadl-portal": {
+    "src": "/icons/aadl-portal-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.547Z",
+    "attempts": []
+  },
+  "jibayatic": {
+    "src": "/icons/jibayatic-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.577Z",
+    "attempts": []
+  },
+  "heetch-dz": {
+    "src": "/icons/heetch-dz-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.602Z",
+    "attempts": []
+  },
+  "wimpay": {
+    "src": "/icons/wimpay-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.626Z",
+    "attempts": []
+  },
+  "sntf-rail": {
+    "src": "/icons/sntf-rail-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.651Z",
+    "attempts": []
+  },
+  "air-algerie": {
+    "src": "/icons/air-algerie-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.674Z",
+    "attempts": []
+  },
+  "etat-civil-interieur": {
+    "src": "/icons/etat-civil-interieur-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.696Z",
+    "attempts": []
+  },
+  "djezzy-app": {
+    "src": "/icons/djezzy-app-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": null,
+    "kind": "monogram",
+    "fetchedAt": "2026-12-18T02:54:56.722Z",
+    "attempts": []
+  },
+  "my-idoom": {
+    "src": "/icons/my-idoom-64.webp",
+    "credit": "Application MY IDOOM — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/F6Ym9zgwg-gLsz6lkNenrkyt2e0aHAp65QAvuAIv7IdS4MJ5CSYsz7vJAeprdAD5DbvHdEv4JYwNG3zmk2Pyag=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.at.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-18T02:54:46.838Z",
+    "attempts": [
+      {
+        "url": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+        "error": "Input buffer contains unsupported image format"
+      }
+    ]
+  }
+}
