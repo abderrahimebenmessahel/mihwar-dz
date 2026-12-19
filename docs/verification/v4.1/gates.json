@@ -6,5 +6,189 @@
     "startedAt": "2026-12-19T02:55:43.173Z",
     "finishedAt": "2026-12-19T02:56:53.891Z",
     "log": "artifacts/v41-build.log"
+  },
+  {
+    "name": "unit",
+    "command": "pnpm test",
+    "code": 0,
+    "startedAt": "2026-12-19T02:56:53.914Z",
+    "finishedAt": "2026-12-19T02:56:56.812Z",
+    "log": "artifacts/v41-unit.log"
+  },
+  {
+    "name": "pages-404",
+    "command": "node scripts/check-pages-404.mjs",
+    "code": 0,
+    "startedAt": "2026-12-19T02:56:53.925Z",
+    "finishedAt": "2026-12-19T02:56:57.228Z",
+    "log": "artifacts/v41-pages-404.log"
+  },
+  {
+    "name": "typecheck",
+    "command": "pnpm typecheck",
+    "code": 0,
+    "startedAt": "2026-12-19T02:56:53.903Z",
+    "finishedAt": "2026-12-19T02:57:02.604Z",
+    "log": "artifacts/v41-typecheck.log"
+  },
+  {
+    "name": "e2e",
+    "command": "pnpm test:e2e",
+    "code": 0,
+    "startedAt": "2026-12-19T02:57:02.604Z",
+    "finishedAt": "2026-12-19T02:57:13.819Z",
+    "log": "artifacts/v41-e2e.log"
+  },
+  {
+    "name": "browser",
+    "command": "node scripts/measure-browser.mjs",
+    "code": 0,
+    "startedAt": "2026-12-19T02:57:13.820Z",
+    "finishedAt": "2026-12-19T02:57:24.062Z",
+    "log": "artifacts/v41-browser.log"
+  },
+  {
+    "name": "visual",
+    "command": "pnpm visual:diff --no-build",
+    "code": 0,
+    "startedAt": "2026-12-19T02:57:24.062Z",
+    "finishedAt": "2026-12-19T02:58:42.683Z",
+    "log": "artifacts/v41-visual.log"
+  },
+  {
+    "name": "links",
+    "command": "pnpm check:links",
+    "code": 0,
+    "startedAt": "2026-12-19T02:56:53.893Z",
+    "finishedAt": "2026-12-19T02:59:16.891Z",
+    "log": "artifacts/v41-links.log"
+  },
+  {
+    "name": "contract",
+    "command": "pnpm visual:contract",
+    "code": 0,
+    "startedAt": "2026-12-19T02:58:42.683Z",
+    "finishedAt": "2026-12-19T02:59:41.565Z",
+    "log": "artifacts/v41-contract.log"
+  },
+  {
+    "name": "contract-production",
+    "command": "pnpm visual:contract --production",
+    "code": 1,
+    "startedAt": "2026-12-19T02:59:41.565Z",
+    "finishedAt": "2026-12-19T03:01:14.974Z",
+    "log": "artifacts/v41-contract-production.log"
+  },
+  {
+    "name": "contract-production",
+    "command": "pnpm visual:contract --production",
+    "code": 0,
+    "startedAt": "2026-12-19T03:02:34.266Z",
+    "finishedAt": "2026-12-19T03:04:18.517Z",
+    "log": "artifacts/v41-contract-production.log"
+  },
+  {
+    "name": "lighthouse",
+    "command": "pnpm lighthouse",
+    "code": 1,
+    "startedAt": "2026-12-19T03:04:18.517Z",
+    "finishedAt": "2026-12-19T03:07:38.280Z",
+    "log": "artifacts/v41-lighthouse.log"
+  },
+  {
+    "name": "lighthouse",
+    "command": "pnpm lighthouse",
+    "code": 1,
+    "startedAt": "2026-12-19T03:08:49.205Z",
+    "finishedAt": "2026-12-19T03:11:39.118Z",
+    "log": "artifacts/v41-lighthouse.log"
+  },
+  {
+    "name": "build",
+    "command": "pnpm build",
+    "code": 0,
+    "startedAt": "2026-12-19T03:12:46.416Z",
+    "finishedAt": "2026-12-19T03:13:50.932Z",
+    "log": "artifacts/v41-build.log"
+  },
+  {
+    "name": "e2e",
+    "command": "pnpm test:e2e",
+    "code": 0,
+    "startedAt": "2026-12-19T03:13:50.934Z",
+    "finishedAt": "2026-12-19T03:14:02.369Z",
+    "log": "artifacts/v41-e2e.log"
+  },
+  {
+    "name": "browser",
+    "command": "node scripts/measure-browser.mjs",
+    "code": 0,
+    "startedAt": "2026-12-19T03:14:02.369Z",
+    "finishedAt": "2026-12-19T03:14:12.793Z",
+    "log": "artifacts/v41-browser.log"
+  },
+  {
+    "name": "visual",
+    "command": "pnpm visual:diff --no-build",
+    "code": 0,
+    "startedAt": "2026-12-19T03:14:12.794Z",
+    "finishedAt": "2026-12-19T03:15:31.480Z",
+    "log": "artifacts/v41-visual.log"
+  },
+  {
+    "name": "contract",
+    "command": "pnpm visual:contract",
+    "code": 0,
+    "startedAt": "2026-12-19T03:15:31.480Z",
+    "finishedAt": "2026-12-19T03:16:30.213Z",
+    "log": "artifacts/v41-contract.log"
+  },
+  {
+    "name": "contract-production",
+    "command": "pnpm visual:contract --production",
+    "code": 0,
+    "startedAt": "2026-12-19T03:16:30.213Z",
+    "finishedAt": "2026-12-19T03:18:12.319Z",
+    "log": "artifacts/v41-contract-production.log"
+  },
+  {
+    "name": "lighthouse",
+    "command": "pnpm lighthouse",
+    "code": 0,
+    "startedAt": "2026-12-19T03:18:12.320Z",
+    "finishedAt": "2026-12-19T03:20:54.997Z",
+    "log": "artifacts/v41-lighthouse.log"
+  },
+  {
+    "name": "unit",
+    "command": "pnpm test",
+    "code": 0,
+    "startedAt": "2026-12-19T03:21:50.052Z",
+    "finishedAt": "2026-12-19T03:21:52.542Z",
+    "log": "artifacts/v41-unit.log"
+  },
+  {
+    "name": "pages-404",
+    "command": "node scripts/check-pages-404.mjs",
+    "code": 0,
+    "startedAt": "2026-12-19T03:21:50.062Z",
+    "finishedAt": "2026-12-19T03:21:52.825Z",
+    "log": "artifacts/v41-pages-404.log"
+  },
+  {
+    "name": "typecheck",
+    "command": "pnpm typecheck",
+    "code": 0,
+    "startedAt": "2026-12-19T03:21:50.043Z",
+    "finishedAt": "2026-12-19T03:21:57.931Z",
+    "log": "artifacts/v41-typecheck.log"
+  },
+  {
+    "name": "links",
+    "command": "pnpm check:links",
+    "code": 0,
+    "startedAt": "2026-12-19T03:21:50.032Z",
+    "finishedAt": "2026-12-19T03:24:22.482Z",
+    "log": "artifacts/v41-links.log"
   }
 ]
