@@ -14,7 +14,7 @@
     "contract": true,
     "contract-production": true,
     "lighthouse": true,
-    "source-inputs": true,
+    "source-inputs": false,
     "gate-a": true,
     "gate-b-c": true,
     "baseline-integrity": true,

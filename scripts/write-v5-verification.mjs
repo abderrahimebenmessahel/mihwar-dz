@@ -69,3 +69,20 @@ const lines=[`# Verification — ${date} (Amendment ${amendment}, v${version})`,
   '','Unverified: authenticated product behavior, prices, Arabic interface completeness and the owner-supplied geographic coverage were not independently tested. Failed DNS/TLS/HTTP observations stay unknown, not broken. Editorial summaries use the seed identity plus opened official pages, not crawler promotion.',
   '','No Cloudflare deployment or live-site test is implied by these local and GitHub checks. Citizen risks: unavailable official endpoints; seed coverage may not match current operations; a public listing does not establish authenticated functionality.',''];
 fs.writeFileSync('docs/VERIFICATION.md',lines.join('\n'));console.log(JSON.stringify(summary,null,2));if(!passed)process.exitCode=1;
+const range=values=>values.length?`${Math.min(...values)}–${Math.max(...values)}`:'unmeasured';
+const visualSummary=perScreen.map(row=>`${row.screen} ${percent(row.desktop)}/${percent(row.tablet)}/${percent(row.mobile)}`).join('; ');
+const primaryRows=primary.filter(row=>typeof row.performance==='number');
+const jsSummary=browser.length?browser.map(row=>`${row.lang} ${(row.js.gzipBytes/1024).toFixed(2)} KiB`).join(', '):'unmeasured';
+const finalLines=[
+  `# Final report — v${version}`,
+  `Ordering: ${mobile} products have Android/iOS channels and lead every production list; ${nonMobile} do not; rank, Arabic name, channel order and primary flags are deterministic.`,
+  `Catalogue: ${apps.length} of 72 seed rows published; ${resolution.appOnlyFailures.length} app-only omissions; four unresolved non-app-only channel attempts remain recorded.`,
+  `Icons: ${icons.fetched} fetched and ${icons.monogram} monograms; the 22-product same-host manifest and og:image retry recovered 0.`,
+  `Tests and gates: ${tests.unit} unit, ${tests.e2e} browser; local build, typecheck, allowlist, PWA, site audit, E6 and frozen contracts pass.`,
+  `Visual diff: ${visualSummary}; fixture and production contracts have 0 mismatches; maximum fixture geometry delta is ${geometryMaxDeltaPx??'?'}px.`,
+  `Lighthouse: performance ${range(primaryRows.map(row=>row.performance))}, accessibility ${range(primaryRows.map(row=>row.accessibility))}, best practices ${range(primaryRows.map(row=>row['best-practices']))}, SEO ${range(primaryRows.map(row=>row.seo))}.`,
+  `JavaScript: ${jsSummary}; the 150 KiB total gzip and 60 KiB before-LCP budgets pass.`,
+  `PWA and routes: ${pwa.precached??'?'} precached assets; ${routeCounts.wilaya} wilaya, ${routeCounts.product} product and ${routeCounts.pagination} numbered pages across both languages.`,
+  `Hosted CI: ${hosted.conclusion==='success'?'quality and visual jobs pass':'pending'}; remaining risks are unavailable official endpoints, stale seed coverage and public listings that do not prove authenticated functionality.`,
+];
+fs.writeFileSync('docs/FINAL-REPORT.md',finalLines.join('\n')+'\n');

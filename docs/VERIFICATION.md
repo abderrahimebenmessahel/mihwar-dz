@@ -15,7 +15,7 @@ Release status: **HOLD**. Current measurements only; earlier releases are archiv
 | contract | PASS |
 | contract-production | PASS |
 | lighthouse | PASS |
-| source-inputs | PASS |
+| source-inputs | FAIL or missing |
 | gate-a | PASS |
 | gate-b-c | PASS |
 | baseline-integrity | PASS |
