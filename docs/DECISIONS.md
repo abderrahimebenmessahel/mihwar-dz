@@ -7,6 +7,10 @@ and also checks the merged MY IDOOM secondary channel against the frozen seconda
 button style. The former first-match selection compared its secondary Android button
 with a primary button. Baseline values and gate thresholds remain unchanged.
 
+Lighthouse found the last wilaya card's actions overlapping the newly added pagination
+targets on mobile. Both static and filtered pagination reserve 48px above the controls.
+Existing card styling and immutable screenshots remain unchanged.
+
 Amendment 7 replaces v4.0.0's 780-record catalogue with the 43 candidates that passed
 entry-page qualification and manual review. The other 737 stay demoted with their opened
 page title, receipt, and rule in `docs/CURATION.md`. Relevance takes priority over count.

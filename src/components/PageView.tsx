@@ -350,7 +350,7 @@ function Pagination({lang,base,page,pages,previous,next}:{lang:Lang;base:string;
   const href=(number:number)=>`${base}/page/${number}/`;
   const linkClass='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.04] text-[length:var(--text-xs)] text-[var(--text-secondary)] hover:text-white hover:bg-white/[0.10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent-bright)]';
   const currentClass='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-transparent bg-[image:var(--gradient-cta)] text-[length:var(--text-xs)] font-semibold text-white shadow-[var(--glow-button)]';
-  return <nav aria-label={lang==='fr'?'Pagination':'ترقيم الصفحات'} className="my-6 flex flex-wrap items-center justify-center gap-2" data-pagination>
+  return <nav aria-label={lang==='fr'?'Pagination':'ترقيم الصفحات'} className="mt-12 mb-6 flex flex-wrap items-center justify-center gap-2" data-pagination>
     <a className={linkClass} href={href(1)} aria-label={lang==='fr'?'Première page':'الصفحة الأولى'}>{lang==='fr'?'Première':'الأولى'}</a>
     {previous&&<a className={linkClass} href={previous} rel="prev" aria-label={lang==='fr'?'Page précédente':'الصفحة السابقة'}>{lang==='fr'?'Précédente':'السابقة'}</a>}
     {start>1&&<><a className={linkClass} href={href(1)}>1</a>{start>2&&<span aria-hidden="true" className="px-1 text-[var(--text-muted)]">…</span>}</>}

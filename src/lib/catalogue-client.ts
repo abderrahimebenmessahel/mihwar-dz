@@ -90,7 +90,7 @@ function renderPagination(total:number,page:number,query:URLSearchParams,lang:La
   for(let number=start;number<=end;number++)items.push(number===page?`<span class="${current}" aria-current="page">${number}</span>`:link(number));
   if(end<pages){if(end<pages-1)items.push('<span aria-hidden="true" class="px-1 text-[var(--text-muted)]">…</span>');items.push(link(pages));}
   if(page<pages)items.push(link(page+1,labels.next,labels.next));items.push(link(pages,labels.last,labels.last));
-  const nav=document.createElement('nav');nav.dataset.searchPagination='';nav.setAttribute('aria-label',labels.aria);nav.className='my-6 flex flex-wrap items-center justify-center gap-2';nav.innerHTML=items.join('');
+  const nav=document.createElement('nav');nav.dataset.searchPagination='';nav.setAttribute('aria-label',labels.aria);nav.className='mt-12 mb-6 flex flex-wrap items-center justify-center gap-2';nav.innerHTML=items.join('');
   const root=grid();root?.insertAdjacentElement('afterend',nav);
 }
 async function cardHTML(id:string,lang:Lang){
