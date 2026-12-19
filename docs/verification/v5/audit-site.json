@@ -1,0 +1,14 @@
+{
+  "products": 72,
+  "routes": [
+    "/",
+    "/fr/",
+    "/apps/",
+    "/fr/apps/",
+    "/wilaya/31/",
+    "/fr/wilaya/31/",
+    "/app/dzds/",
+    "/fr/app/dzds/"
+  ],
+  "errors": []
+}
