@@ -449,3 +449,9 @@ local files and provenance. No A/B/C/E threshold is relaxed.
 The v5 verifier records fresh local gates tied to a source-input fingerprint. Hosted
 quality and visual CI must pass the same implementation before merge/tag; no older
 v4 receipt authorizes v5. No deployment is implied by a source release.
+
+The production style contract originally skipped secondary iOS channels when no seed
+had primary iOS. Measure a real secondary sample against the unchanged frozen secondary
+style instead; do not add a fictional primary channel. A unit regression covers that
+catalogue shape. Release fingerprints also cover local assets and CI configuration,
+and verification reports reject receipts from different source inputs.

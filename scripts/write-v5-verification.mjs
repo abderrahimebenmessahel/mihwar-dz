@@ -4,6 +4,7 @@ import {execFileSync} from 'node:child_process';
 import {gzipSync} from 'node:zlib';
 import {files} from './check-allowlist.mjs';
 import {checkCuration} from './check-curation.mjs';
+import {releaseFingerprint} from './lib/release-inputs.mjs';
 
 const read=(file,fallback=null)=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,'')):fallback;
 const version=read('package.json').version;if(version!=='5.0.0')throw Error('This report requires v5.0.0');
@@ -15,6 +16,7 @@ const visual=current('design/diff/report.json',[]),fixture=current('design/diff/
 const lighthouse=current('artifacts/perf/final/report.json',[]),browser=current('artifacts/browser-verification.json',[]),audit=current('artifacts/audit-site.json',{}),pwa=current('artifacts/pwa.json',{});
 const icons=read('data/icon-fetch-report.json'),hosted=read('artifacts/v5-hosted-ci.json',{});
 const checks=Object.fromEntries(['build','typecheck','unit','e2e','pages-404','links','browser','visual','contract','contract-production','lighthouse'].map(name=>[name,gates.findLast(row=>row.name===name)?.code===0]));
+checks['source-inputs']=read('artifacts/v5-gates.json',{}).fingerprint===releaseFingerprint();
 let baselineClean=false,hostedSourceClean=false;
 try{execFileSync('git',['diff','--exit-code','v4.1.0','--','design/baseline','design/baseline-v2'],{stdio:'pipe'});baselineClean=true;}catch{}
 if(hosted.headSha)try{execFileSync('git',['diff','--exit-code',hosted.headSha,'--','.',':(exclude)docs/**'],{stdio:'pipe'});hostedSourceClean=true;}catch{}

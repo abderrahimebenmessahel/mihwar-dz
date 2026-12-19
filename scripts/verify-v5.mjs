@@ -1,13 +1,10 @@
 import fs from 'node:fs';
 import {spawn} from 'node:child_process';
-import {createHash} from 'node:crypto';
-import {files} from './check-allowlist.mjs';
+import {releaseFingerprint} from './lib/release-inputs.mjs';
 
 if(JSON.parse(fs.readFileSync('package.json','utf8')).version!=='5.0.0')throw Error('This verifier requires v5.0.0');
 fs.mkdirSync('artifacts',{recursive:true});
-const inputs=['src','scripts','tests','content','data','design/fixtures'].flatMap(root=>files(root)).concat(['package.json','pnpm-lock.yaml','astro.config.mjs','playwright.config.ts','vitest.config.ts']).filter(file=>fs.existsSync(file)).sort();
-const hash=createHash('sha256');for(const file of inputs){hash.update(file);hash.update(fs.readFileSync(file));}
-const fingerprint=hash.digest('hex'),target='artifacts/v5-gates.json',resume=process.argv.includes('--resume');
+const fingerprint=releaseFingerprint(),target='artifacts/v5-gates.json',resume=process.argv.includes('--resume');
 const previous=resume&&fs.existsSync(target)?JSON.parse(fs.readFileSync(target,'utf8')):null;
 if(previous&&previous.fingerprint!==fingerprint)throw Error('Release inputs changed. Run verify:release without --resume for fresh gates.');
 const report=previous??{version:'5.0.0',fingerprint,results:[]};

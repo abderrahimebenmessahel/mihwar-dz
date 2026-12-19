@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import fsSync from 'node:fs';
 import {chromium} from '@playwright/test';
 import {preview} from './browser-server.mjs';
-import {measure,originalScreen,settle,screens,viewports} from './visual-contract.mjs';
+import {measure,originalScreen,settle,screens,viewports,channelSamples} from './visual-contract.mjs';
 const freeze=process.argv.includes('--freeze-original');
 const production=process.argv.includes('--production');
 const apps=JSON.parse(fsSync.readFileSync('content/apps.json','utf8'));
@@ -18,20 +18,19 @@ try{for(const lang of ['ar','fr'])for(const [width,height] of viewports){const p
     const actual=await measure(page);if(freeze){expected[key]=actual;continue;}
     const expectedStyles={...expected[key].styles};
      if(production&&screen==='app-sheet'){
-       // A merged product can have a primary iOS CTA and secondary Android CTA.
-       // Compare roles against the frozen primary and secondary styles.
-       const primaryStyle=expected[key].styles.channelAndroid;
-       for(const [component,kind] of [['channelWeb','web'],['channelAndroid','android'],['channelIos','ios']]){
-         const sample=apps.find(app=>app.channels.some(channel=>channel.kind===kind&&channel.primary));
-         if(!sample)continue;
-         const channelPage=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
-         await channelPage.goto(`${server.origin}/${lang==='fr'?'fr/':''}?app=${sample.id}`,{waitUntil:'networkidle'});
-         await channelPage.getByRole('dialog').waitFor();await settle(channelPage);
-         actual.styles[component]=await channelPage.locator(`.sheet-panel-enter [data-channel="${kind}"]`).evaluate((el,keys)=>{const c=getComputedStyle(el);return Object.fromEntries(keys.map(p=>[p,c[p]]));},Object.keys(primaryStyle));
-         expectedStyles[component]=primaryStyle;
-         await channelPage.close();
-         const secondary=apps.find(app=>app.channels.some(channel=>channel.kind===kind&&!channel.primary));
-         if(secondary){
+        // Compare actual channel roles against frozen primary/secondary styles.
+        // Some catalogues have only secondary iOS channels; still measure those.
+        const primaryStyle=expected[key].styles.channelAndroid;
+        for(const [component,kind] of [['channelWeb','web'],['channelAndroid','android'],['channelIos','ios']]){
+          const {primary:sample,secondary}=channelSamples(apps,kind);
+          if(!sample&&!secondary)continue;
+          const channelPage=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
+          await channelPage.goto(`${server.origin}/${lang==='fr'?'fr/':''}?app=${(sample??secondary).id}`,{waitUntil:'networkidle'});
+          await channelPage.getByRole('dialog').waitFor();await settle(channelPage);
+          actual.styles[component]=await channelPage.locator(`.sheet-panel-enter [data-channel="${kind}"]`).evaluate((el,keys)=>{const c=getComputedStyle(el);return Object.fromEntries(keys.map(p=>[p,c[p]]));},Object.keys(primaryStyle));
+          expectedStyles[component]=sample?primaryStyle:expected[key].styles.channelWeb;
+          await channelPage.close();
+          if(secondary){
            const secondaryPage=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
            await secondaryPage.goto(`${server.origin}/${lang==='fr'?'fr/':''}?app=${secondary.id}`,{waitUntil:'networkidle'});
            await secondaryPage.getByRole('dialog').waitFor();await settle(secondaryPage);
