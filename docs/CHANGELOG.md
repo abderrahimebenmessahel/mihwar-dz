@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-19 — v5.1.0 (Amendment 9; release gated)
+
+- Add one shared production order: mobile app channels first, then `editorialRank`, then the Arabic name, with unknown ranks at 9999. Apply it to catalogue, wilaya groups, search, home membership, filters, categories and page boundaries while preserving frozen fixture order.
+- Normalize every resolved channel to Android, iOS, web, USSD and make the first available channel the only primary action. Add 55 unit and 26 browser regressions plus Gate E6 across 564 rendered listing routes.
+- Try same-host web manifests and `og:image` sources for the 22 monogram products. No image was recovered; 50 fetched icons and 22 monograms remain, with the attempts recorded.
+- Local build, typecheck, unit, browser, allowlist, visual, contract, Lighthouse, PWA and site audit gates pass. Merge and tag remain conditional on hosted quality and visual CI.
+
 ## 2026-12-19 — v5.0.0 (Amendment 8; release gated)
 
 - Replace the rejected crawler catalogue with the 72 owner-supplied seed products; archive the former records, candidates and publication scripts.

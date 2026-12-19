@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-19",
+  "version": "5.1.0",
+  "releaseEligible": true,
+  "checks": {
+    "build": true,
+    "typecheck": true,
+    "unit": true,
+    "e2e": true,
+    "pages-404": true,
+    "links": true,
+    "browser": true,
+    "visual": true,
+    "contract": true,
+    "contract-production": true,
+    "lighthouse": true,
+    "source-inputs": true,
+    "gate-a": true,
+    "gate-b-c": true,
+    "baseline-integrity": true,
+    "lighthouse-scores": true,
+    "browser-budgets": true,
+    "site-audit": true,
+    "hosted-ci": true,
+    "gate-e": true,
+    "listing-order": true,
+    "routes": true,
+    "search-index-size": true
+  },
+  "tests": {
+    "unit": 55,
+    "e2e": 26
+  },
+  "geometryMaxDeltaPx": 0,
+  "products": 72,
+  "mobile": 26,
+  "nonMobile": 46,
+  "listings": 564,
+  "channels": {
+    "published": 72,
+    "appOnlyFailures": 0,
+    "android": 26,
+    "ios": 17
+  },
+  "appOnlyFailures": [],
+  "nonAppFailures": [
+    {
+      "kind": "android",
+      "term": "Idjraati",
+      "expectedTitle": "Idjraati",
+      "queryUrl": "https://play.google.com/store/search?q=Idjraati&c=apps&hl=fr&gl=dz",
+      "reason": "exact-title-not-found",
+      "id": "idjraati",
+      "appOnly": false
+    },
+    {
+      "kind": "android",
+      "term": "Agence nationale de l'emploi",
+      "expectedTitle": "Agence nationale de l'emploi",
+      "queryUrl": "https://play.google.com/store/search?q=Agence%20nationale%20de%20l'emploi&c=apps&hl=fr&gl=dz",
+      "reason": "exact-title-not-found",
+      "id": "anem",
+      "appOnly": false
+    },
+    {
+      "kind": "ios",
+      "term": "El Hanaa",
+      "expectedTitle": "El Hanaa",
+      "queryUrl": "https://itunes.apple.com/search?term=El%20Hanaa&country=dz&entity=software&limit=5",
+      "reason": "exact-title-not-found",
+      "id": "elhanaa",
+      "appOnly": false
+    },
+    {
+      "kind": "ios",
+      "term": "CASNOS",
+      "expectedTitle": "CASNOS",
+      "queryUrl": "https://itunes.apple.com/search?term=CASNOS&country=dz&entity=software&limit=5",
+      "reason": "exact-title-not-found",
+      "id": "casnos",
+      "appOnly": false
+    }
+  ],
+  "routeCounts": {
+    "wilaya": 138,
+    "product": 144,
+    "pagination": 420
+  },
+  "index": {
+    "files": 63,
+    "rawBytes": 59360,
+    "gzipBytes": 21894
+  },
+  "icons": {
+    "fetched": 50,
+    "monogram": 22,
+    "percentage": 69.44
+  },
+  "perScreen": [
+    {
+      "screen": "home",
+      "desktop": 0.0274,
+      "tablet": 0.041,
+      "mobile": 0
+    },
+    {
+      "screen": "wilaya",
+      "desktop": 0.0113,
+      "tablet": 0.0184,
+      "mobile": 0.0368
+    },
+    {
+      "screen": "all-apps",
+      "desktop": 0.0195,
+      "tablet": 0.0356,
+      "mobile": 0.0395
+    },
+    {
+      "screen": "app-sheet",
+      "desktop": 0.0328,
+      "tablet": 0.0473,
+      "mobile": 0.0186
+    },
+    {
+      "screen": "empty-state",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    },
+    {
+      "screen": "404",
+      "desktop": 0,
+      "tablet": 0,
+      "mobile": 0
+    }
+  ],
+  "hostedCI": "https://github.com/abderrahimebenmessahel/mihwar-dz/actions/runs/50553669939"
+}

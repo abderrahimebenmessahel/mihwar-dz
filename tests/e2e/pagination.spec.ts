@@ -31,7 +31,7 @@ test('search returns ranked matching records and supports arrow-key result navig
    const cnas=page.locator('[data-results] article [data-app="cnas"]');
   await expect(cnas.first()).toBeVisible({timeout:10000});
   await input.press('ArrowDown');
-  await expect(cnas.first()).toBeFocused();
+  await expect(page.locator('[data-results] article > a[data-app]').first()).toBeFocused();
   await expect(page.locator('[data-search-pagination]')).toHaveCount(0);
 });
 

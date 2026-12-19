@@ -8,6 +8,7 @@ import type { App, Lang } from '../types/mihwar';
 import { CloseIcon } from './Icons';
 import {ProductIcon} from './ProductIcon';
 import {ChannelButton} from './Channels';
+import {orderedChannels} from '../lib/product-order.mjs';
 
 export interface AppSheetProps {
   app: App | null;
@@ -74,7 +75,8 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
   const costLabel = app.costVerified===false?(lang==='fr'?'Coût non vérifié':'التكلفة غير متحققة'):formatCost(app.cost, lang);
   const arabicLabel = app.arabicSupportVerified===false?(lang==='fr'?'Arabe non vérifié':'دعم العربية غير متحقق'):formatArabicSupport(app.arabicSupport, lang);
   const ownerLabel = formatOwner(app.owner, lang);
-   const platformsLabel = [...new Set(app.channels.map(channel=>channel.kind))].map((p) => formatPlatform(p, lang)).join(' · ');
+  const channels=fixture?app.channels:orderedChannels(app.channels);
+  const platformsLabel = [...new Set(channels.map(channel=>channel.kind))].map((p) => formatPlatform(p, lang)).join(' · ');
   const coverageLabel =
     app.coverage === 'national'
       ? t.sheetCoverageNational
@@ -193,7 +195,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
 
         {/* Stacked Full-Width Action Buttons */}
         <div className="px-5 sm:px-6 py-4 border-t border-[var(--border-hairline)] bg-white/[0.02] flex flex-col gap-2.5">
-          {app.channels.map(c=><ChannelButton key={c.kind+(c.kind==='ussd'?c.code:c.url)} channel={c} lang={lang}/>)}
+          {channels.map(c=><ChannelButton key={c.kind+(c.kind==='ussd'?c.code:c.url)} channel={c} lang={lang}/>)}
           <p className="text-[11px] text-[var(--text-muted)]">{lang==='fr'?"Les icônes appartiennent à leurs titulaires, usage d'identification":"الأيقونات ملك لأصحابها وتُستعمل للتعريف فقط"} <a data-link-tier="feedback" href="https://github.com/abderrahimebenmessahel/mihwar-dz/issues/new?title=Icon%20removal" className="underline">{lang==='fr'?'Demander un retrait':'طلب إزالة'}</a></p>
         </div>
       </div>

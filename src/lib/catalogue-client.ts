@@ -1,9 +1,10 @@
 import type {FilterState,Lang} from '../types/mihwar';
 import {normalizeSearch,tokenizeSearch,tokenMatchMethod,SEARCH_FIELD_WEIGHT} from './search-core.mjs';
+import {compareProducts,compareWilayaProducts} from './product-order.mjs';
 
 type Posting=number[];
 type Shard={tokens:Record<string,Posting>};
-type Metadata={nameAr:string;nameFr:string;category:string;costFree:boolean;arabicFull:boolean;coverage:'national'|number[];live:boolean};
+type Metadata={nameAr:string;nameFr:string;editorialRank?:number;channels:{kind:string}[];category:string;costFree:boolean;arabicFull:boolean;coverage:'national'|number[];live:boolean};
 type Manifest={documents:string[];vocabulary:string[];shards:Record<string,string>;records:Record<string,Metadata>};
 type MatchMap=Map<string,Map<string,number>>;
 const WEIGHT=SEARCH_FIELD_WEIGHT as Record<string,number>;
@@ -160,9 +161,9 @@ export async function searchCatalogue({query,filters,lang,selectedWilaya}:{query
       if(code&&(selectedWilaya!==null||filters.wilayaOnly)&&product.coverage!=='national'&&!product.coverage.includes(code))return false;
       return true;
     }).sort((a,b)=>{
-      const score=b[1]-a[1];if(score)return score;
-      const left=manifest.records[a[0]],right=manifest.records[b[0]],leftName=lang==='fr'?left.nameFr:left.nameAr,rightName=lang==='fr'?right.nameFr:right.nameAr;
-      return Array.from(normalizeSearch(leftName).replaceAll(' ','')).length-Array.from(normalizeSearch(rightName).replaceAll(' ','')).length||Number(right.live)-Number(left.live)||a[0].localeCompare(b[0]);
+      const left=manifest.records[a[0]],right=manifest.records[b[0]];
+      // Matching is unchanged; Amendment 9 alone defines presentation order.
+      return /\/(?:fr\/)?wilaya\/\d+\//.test(location.pathname)?compareWilayaProducts(left,right,code):compareProducts(left,right);
     });
     if(ticket!==sequence)return;
     const ids=rows.map(row=>row[0]),params=paramsFor(query,filters,code);

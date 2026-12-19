@@ -3,14 +3,15 @@
     "id": "dzds",
     "nameAr": "بوابة الجزائر للخدمات الرقمية",
     "nameFr": "Dzair Digital Services",
+    "editorialRank": 0,
     "taglineAr": "الخدمات العمومية الرقمية",
     "taglineFr": "Services publics numériques",
     "descriptionAr": "تصل إلى بوابة تجمع الخدمات العمومية الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez à un portail de services publics numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن مدخل للخدمات العمومية.",
     "whoFr": "Cette page s’adresse aux personnes qui cherchent un point d’entrée vers les services publics.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "documents",
     "owner": "gov",
     "scope": "nat",
@@ -26,13 +27,13 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://dzds.dz",
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
         "primary": true
       },
       {
-        "kind": "android",
-        "url": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
+        "kind": "web",
+        "url": "https://dzds.dz",
         "primary": false
       }
     ],
@@ -61,6 +62,7 @@
     "id": "bawabatic",
     "nameAr": "بوابتك — دليل الخدمات العمومية",
     "nameFr": "Bawabeti — portail des services publics",
+    "editorialRank": 1,
     "taglineAr": "دليل الخدمات العمومية",
     "taglineFr": "Répertoire des services publics",
     "descriptionAr": "تبحث في دليل الخدمات العمومية وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -112,6 +114,7 @@
     "id": "interieur-services",
     "nameAr": "خدمات وزارة الداخلية",
     "nameFr": "Services du ministère de l'Intérieur",
+    "editorialRank": 2,
     "taglineAr": "خدمات وزارة الداخلية الرقمية",
     "taglineFr": "Services numériques de l’Intérieur",
     "descriptionAr": "تصل إلى بوابة الخدمات الإلكترونية لوزارة الداخلية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -163,6 +166,7 @@
     "id": "idjraati",
     "nameAr": "إجراءاتي",
     "nameFr": "Idjraati",
+    "editorialRank": 3,
     "taglineAr": "التعريف بتطبيق إجراءاتي",
     "taglineFr": "Présentation de l’application Idjraati",
     "descriptionAr": "تتعرف على تطبيق إجراءاتي التابع لوزارة الداخلية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -214,6 +218,7 @@
     "id": "joradp",
     "nameAr": "الجريدة الرسمية",
     "nameFr": "Journal officiel",
+    "editorialRank": 4,
     "taglineAr": "منشورات الجريدة الرسمية",
     "taglineFr": "Publications du Journal officiel",
     "descriptionAr": "تطالع منشورات الجريدة الرسمية الجزائرية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -265,6 +270,7 @@
     "id": "ons",
     "nameAr": "الديوان الوطني للإحصائيات",
     "nameFr": "Office national des statistiques",
+    "editorialRank": 5,
     "taglineAr": "منشورات وإحصاءات",
     "taglineFr": "Publications statistiques",
     "descriptionAr": "تطالع المعلومات والمنشورات الإحصائية للديوان الوطني للإحصائيات. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -316,6 +322,7 @@
     "id": "cerist",
     "nameAr": "مركز البحث العلمي والتقني",
     "nameFr": "CERIST",
+    "editorialRank": 6,
     "taglineAr": "معلومات البحث العلمي والتقني",
     "taglineFr": "Information scientifique et technique",
     "descriptionAr": "تطالع معلومات مركز البحث في الإعلام العلمي والتقني وروابطه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -367,6 +374,7 @@
     "id": "nicdz",
     "nameAr": "تسجيل نطاقات .dz",
     "nameFr": "NIC.DZ",
+    "editorialRank": 7,
     "taglineAr": "معلومات نطاقات .dz",
     "taglineFr": "Information sur les domaines .dz",
     "descriptionAr": "تطالع معلومات نطاقات الإنترنت .dz عبر موقع NIC.DZ. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -418,6 +426,7 @@
     "id": "sba-services",
     "nameAr": "بوابة الخدمات الإلكترونية — سيدي بلعباس",
     "nameFr": "Services électroniques — Sidi Bel Abbès",
+    "editorialRank": 8,
     "taglineAr": "بوابة الخدمات الإلكترونية",
     "taglineFr": "Portail de services électroniques",
     "descriptionAr": "تصل إلى بوابة ولاية سيدي بلعباس للخدمات الإلكترونية وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -471,6 +480,7 @@
     "id": "jibayatic",
     "nameAr": "جبايتيك — التصريح والدفع الضريبي",
     "nameFr": "Jibaya'tic — déclaration et paiement en ligne",
+    "editorialRank": 9,
     "taglineAr": "التصريح والدفع الضريبي عبر الإنترنت",
     "taglineFr": "Déclaration et paiement en ligne",
     "descriptionAr": "تصل إلى بوابة جبايتيك للتصريح والدفع الضريبي عبر الإنترنت. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -522,6 +532,7 @@
     "id": "nifenligne",
     "nameAr": "التعريف الجبائي الإلكتروني",
     "nameFr": "NIF en ligne",
+    "editorialRank": 10,
     "taglineAr": "التعريف الجبائي عبر الإنترنت",
     "taglineFr": "Identification fiscale en ligne",
     "descriptionAr": "تصل إلى موقع التعريف الجبائي الإلكتروني. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -573,6 +584,7 @@
     "id": "moussahamatic",
     "nameAr": "مساهمتيك",
     "nameFr": "Moussahama'tic",
+    "editorialRank": 11,
     "taglineAr": "بوابة مساهمتيك الضريبية",
     "taglineFr": "Portail fiscal Moussahama’tic",
     "descriptionAr": "تصل إلى بوابة مساهمتيك التابعة للإدارة الضريبية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -624,6 +636,7 @@
     "id": "dgi",
     "nameAr": "المديرية العامة للضرائب",
     "nameFr": "Direction générale des impôts",
+    "editorialRank": 12,
     "taglineAr": "معلومات الإدارة الضريبية",
     "taglineFr": "Information de l’administration fiscale",
     "descriptionAr": "تطالع معلومات المديرية العامة للضرائب وروابط خدماتها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -675,14 +688,15 @@
     "id": "baridimob",
     "nameAr": "بريدي موب / بريدي ويب",
     "nameFr": "BaridiMob / BaridiWeb",
+    "editorialRank": 13,
     "taglineAr": "بريدي موب وبريدي ويب",
     "taglineFr": "BaridiMob et BaridiWeb",
     "descriptionAr": "تتعرف على بريدي موب وبريدي ويب وتصل إلى قنواتهما الرسمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous retrouvez BaridiMob et BaridiWeb ainsi que leurs canaux officiels. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن قنوات بريدي موب أو بريدي ويب.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent les canaux de BaridiMob ou de BaridiWeb.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "money",
     "owner": "public",
     "scope": "nat",
@@ -699,18 +713,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.poste.dz/services/professional/baridimobweb",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/id1481839638",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.poste.dz/services/professional/baridimobweb",
         "primary": false
       }
     ],
@@ -740,6 +754,7 @@
     "id": "edahabia",
     "nameAr": "بطاقة الذهبية",
     "nameFr": "Carte Edahabia",
+    "editorialRank": 14,
     "taglineAr": "معلومات بطاقة الذهبية",
     "taglineFr": "Information sur la carte Edahabia",
     "descriptionAr": "تصل إلى بوابة بطاقة الذهبية التابعة لبريد الجزائر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -791,6 +806,7 @@
     "id": "algerie-poste",
     "nameAr": "بريد الجزائر",
     "nameFr": "Algérie Poste",
+    "editorialRank": 15,
     "taglineAr": "معلومات بريد الجزائر",
     "taglineFr": "Information d’Algérie Poste",
     "descriptionAr": "تطالع معلومات بريد الجزائر وروابط خدماته. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -842,14 +858,15 @@
     "id": "bna",
     "nameAr": "البنك الوطني الجزائري",
     "nameFr": "Banque Nationale d'Algérie",
+    "editorialRank": 16,
     "taglineAr": "معلومات البنك وقنواته",
     "taglineFr": "Information et canaux de la banque",
     "descriptionAr": "تطالع معلومات البنك الوطني الجزائري وتصل إلى قنواته الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de la BNA et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع البنك الوطني الجزائري أو تطبيقاته.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou les applications de la BNA.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "money",
     "owner": "public",
     "scope": "nat",
@@ -866,18 +883,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.bna.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/bnatic-bna/id1521474032?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.bna.dz",
         "primary": false
       }
     ],
@@ -907,6 +924,7 @@
     "id": "wimpay",
     "nameAr": "وين باي",
     "nameFr": "WIMPAY BNA",
+    "editorialRank": 17,
     "taglineAr": "تطبيق WIMPAY BNA",
     "taglineFr": "Application WIMPAY BNA",
     "descriptionAr": "تصل إلى تطبيق WIMPAY BNA عبر صفحاته الرسمية في المتاجر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -966,14 +984,15 @@
     "id": "bdl",
     "nameAr": "بنك التنمية المحلية",
     "nameFr": "Banque de Développement Local",
+    "editorialRank": 18,
     "taglineAr": "معلومات بنك التنمية المحلية",
     "taglineFr": "Information de la BDL",
     "descriptionAr": "تطالع معلومات بنك التنمية المحلية وتصل إلى قنواته الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de la BDL et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع بنك التنمية المحلية أو تطبيقاته.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou les applications de la BDL.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "money",
     "owner": "public",
     "scope": "nat",
@@ -990,18 +1009,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.bdl.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbdl",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/digit-bdl/id1489442916?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.bdl.dz",
         "primary": false
       }
     ],
@@ -1031,14 +1050,15 @@
     "id": "bea",
     "nameAr": "البنك الخارجي الجزائري",
     "nameFr": "Banque Extérieure d'Algérie",
+    "editorialRank": 19,
     "taglineAr": "معلومات البنك الخارجي الجزائري",
     "taglineFr": "Information de la BEA",
     "descriptionAr": "تطالع معلومات البنك الخارجي الجزائري وتصل إلى قنواته الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de la BEA et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع البنك الخارجي الجزائري أو تطبيقاته.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou les applications de la BEA.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "money",
     "owner": "public",
     "scope": "nat",
@@ -1055,18 +1075,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.bea.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/bea-mobile/id1551818054?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.bea.dz",
         "primary": false
       }
     ],
@@ -1096,14 +1116,15 @@
     "id": "badr",
     "nameAr": "بنك الفلاحة والتنمية الريفية",
     "nameFr": "BADR Banque",
+    "editorialRank": 20,
     "taglineAr": "معلومات بنك الفلاحة والتنمية الريفية",
     "taglineFr": "Information de BADR Banque",
     "descriptionAr": "تطالع معلومات بنك الفلاحة والتنمية الريفية وتصل إلى قنواته الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de BADR Banque et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع بنك بدر أو تطبيقاته.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou les applications de BADR Banque.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "money",
     "owner": "public",
     "scope": "nat",
@@ -1120,18 +1141,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.badr.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.ofss.mybadr",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/my-badr/id6751541367?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.badr.dz",
         "primary": false
       }
     ],
@@ -1161,6 +1182,7 @@
     "id": "cpa",
     "nameAr": "القرض الشعبي الجزائري",
     "nameFr": "Crédit Populaire d'Algérie",
+    "editorialRank": 21,
     "taglineAr": "معلومات القرض الشعبي الجزائري",
     "taglineFr": "Information du CPA",
     "descriptionAr": "تطالع معلومات القرض الشعبي الجزائري وروابط خدماته. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1212,6 +1234,7 @@
     "id": "sidjilcom",
     "nameAr": "السجل التجاري الإلكتروني",
     "nameFr": "Sidjilcom — CNRC",
+    "editorialRank": 22,
     "taglineAr": "السجل التجاري عبر الإنترنت",
     "taglineFr": "Registre du commerce en ligne",
     "descriptionAr": "تصل إلى بوابة سجيلكم التابعة للمركز الوطني للسجل التجاري. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1263,6 +1286,7 @@
     "id": "anem",
     "nameAr": "الوكالة الوطنية للتشغيل",
     "nameFr": "Agence nationale de l'emploi",
+    "editorialRank": 23,
     "taglineAr": "معلومات الوكالة الوطنية للتشغيل",
     "taglineFr": "Information de l’ANEM",
     "descriptionAr": "تطالع معلومات الوكالة الوطنية للتشغيل وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1315,6 +1339,7 @@
     "id": "wassitonline",
     "nameAr": "وسيط أونلاين",
     "nameFr": "Wassit Online",
+    "editorialRank": 24,
     "taglineAr": "بوابة وسيط أونلاين",
     "taglineFr": "Portail Wassit Online",
     "descriptionAr": "تصل إلى بوابة وسيط أونلاين التابعة للوكالة الوطنية للتشغيل. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1366,6 +1391,7 @@
     "id": "cnac",
     "nameAr": "الصندوق الوطني للتأمين على البطالة",
     "nameFr": "CNAC",
+    "editorialRank": 25,
     "taglineAr": "معلومات الصندوق الوطني للتأمين على البطالة",
     "taglineFr": "Information de la CNAC",
     "descriptionAr": "تطالع معلومات الصندوق الوطني للتأمين على البطالة وروابطه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1417,14 +1443,15 @@
     "id": "emploitic",
     "nameAr": "إمبلويتيك",
     "nameFr": "Emploitic",
+    "editorialRank": 26,
     "taglineAr": "البحث عن عروض العمل",
     "taglineFr": "Recherche d’offres d’emploi",
     "descriptionAr": "تبحث عن عروض العمل عبر موقع إمبلويتيك أو تطبيقه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous recherchez des offres d’emploi sur le site ou l’application Emploitic. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن عروض العمل.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent des offres d’emploi.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "work",
     "owner": "private",
     "scope": "nat",
@@ -1441,18 +1468,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.emploitic.com",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.emploitic.jobs",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/emploitic/id6786366008?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.emploitic.com",
         "primary": false
       }
     ],
@@ -1482,6 +1509,7 @@
     "id": "aadl",
     "nameAr": "عدل — السكن الترقوي المدعم",
     "nameFr": "AADL",
+    "editorialRank": 27,
     "taglineAr": "بوابة عدل",
     "taglineFr": "Portail AADL",
     "descriptionAr": "تصل إلى بوابة عدل ومعلوماتها المتعلقة بالسكن. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1533,14 +1561,15 @@
     "id": "sakani",
     "nameAr": "سكني",
     "nameFr": "Sakani",
+    "editorialRank": 28,
     "taglineAr": "بوابة سكني",
     "taglineFr": "Portail Sakani",
     "descriptionAr": "تصل إلى بوابة سكني وقنواتها الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez au portail Sakani et à ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن بوابة سكني.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le portail Sakani.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "housing",
     "owner": "gov",
     "scope": "nat",
@@ -1556,13 +1585,13 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://sakani.dz",
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
         "primary": true
       },
       {
-        "kind": "android",
-        "url": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
+        "kind": "web",
+        "url": "https://sakani.dz",
         "primary": false
       }
     ],
@@ -1591,6 +1620,7 @@
     "id": "mhuv",
     "nameAr": "بوابة وزارة السكن",
     "nameFr": "Portail du ministère de l'Habitat",
+    "editorialRank": 29,
     "taglineAr": "منصة وزارة السكن",
     "taglineFr": "Plateforme du ministère de l’Habitat",
     "descriptionAr": "تصل إلى منصة وزارة السكن المدرجة في هذا الدليل. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1642,6 +1672,7 @@
     "id": "fnpos",
     "nameAr": "الصندوق الوطني للدعم الاجتماعي",
     "nameFr": "FNPOS",
+    "editorialRank": 30,
     "taglineAr": "معلومات بوابة FNPOS",
     "taglineFr": "Information du portail FNPOS",
     "descriptionAr": "تصل إلى بوابة FNPOS ومعلوماتها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1693,6 +1724,7 @@
     "id": "cnas",
     "nameAr": "الصندوق الوطني للتأمينات الاجتماعية",
     "nameFr": "CNAS",
+    "editorialRank": 31,
     "taglineAr": "معلومات التأمينات الاجتماعية",
     "taglineFr": "Information sur les assurances sociales",
     "descriptionAr": "تطالع معلومات الصندوق الوطني للتأمينات الاجتماعية وروابطه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1744,14 +1776,15 @@
     "id": "elhanaa",
     "nameAr": "فضاء الهناء",
     "nameFr": "El Hanaa",
+    "editorialRank": 32,
     "taglineAr": "فضاء الهناء للمؤمّن لهم",
     "taglineFr": "Espace El Hanaa des assurés",
     "descriptionAr": "تصل إلى فضاء الهناء التابع للصندوق الوطني للتأمينات الاجتماعية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez à l’espace El Hanaa de la CNAS. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن فضاء الهناء.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent l’espace El Hanaa.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "health",
     "owner": "gov",
     "scope": "nat",
@@ -1768,13 +1801,13 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://elhanaa.cnas.dz",
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
         "primary": true
       },
       {
-        "kind": "android",
-        "url": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
+        "kind": "web",
+        "url": "https://elhanaa.cnas.dz",
         "primary": false
       }
     ],
@@ -1803,6 +1836,7 @@
     "id": "cnas-teledeclaration",
     "nameAr": "التصريح عن بعد — CNAS",
     "nameFr": "Télédéclaration CNAS",
+    "editorialRank": 33,
     "taglineAr": "بوابة التصريح عن بعد",
     "taglineFr": "Portail de télédéclaration",
     "descriptionAr": "تصل إلى بوابة التصريح عن بعد التابعة للصندوق الوطني للتأمينات الاجتماعية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -1854,14 +1888,15 @@
     "id": "casnos",
     "nameAr": "الصندوق الوطني للتأمينات الاجتماعية لغير الأجراء",
     "nameFr": "CASNOS",
+    "editorialRank": 34,
     "taglineAr": "الخدمات الإلكترونية لغير الأجراء",
     "taglineFr": "Services électroniques des non-salariés",
     "descriptionAr": "تصل إلى بوابة الخدمات الإلكترونية للصندوق الوطني للضمان الاجتماعي لغير الأجراء. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez au portail des services électroniques de la CASNOS. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن الخدمات الإلكترونية للصندوق.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent les services électroniques de la CASNOS.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "health",
     "owner": "gov",
     "scope": "nat",
@@ -1878,13 +1913,13 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://eservices.casnos.com.dz",
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
         "primary": true
       },
       {
-        "kind": "android",
-        "url": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
+        "kind": "web",
+        "url": "https://eservices.casnos.com.dz",
         "primary": false
       }
     ],
@@ -1913,14 +1948,15 @@
     "id": "cnr",
     "nameAr": "الصندوق الوطني للتقاعد",
     "nameFr": "Caisse nationale des retraites",
+    "editorialRank": 35,
     "taglineAr": "معلومات التقاعد وتطبيق RetraiteDZ",
     "taglineFr": "Information sur la retraite et RetraiteDZ",
     "descriptionAr": "تطالع معلومات الصندوق الوطني للتقاعد وتصل إلى تطبيق RetraiteDZ. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de la CNR et retrouvez l’application RetraiteDZ. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات التقاعد أو تطبيق الصندوق.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur la retraite ou l’application de la CNR.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "health",
     "owner": "gov",
     "scope": "nat",
@@ -1936,13 +1972,13 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.cnr.dz",
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
         "primary": true
       },
       {
-        "kind": "android",
-        "url": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+        "kind": "web",
+        "url": "https://www.cnr.dz",
         "primary": false
       }
     ],
@@ -1971,6 +2007,7 @@
     "id": "mtess",
     "nameAr": "وزارة العمل والتشغيل والضمان الاجتماعي",
     "nameFr": "Ministère du Travail, de l'Emploi et de la Sécurité sociale",
+    "editorialRank": 36,
     "taglineAr": "معلومات العمل والضمان الاجتماعي",
     "taglineFr": "Information sur le travail et la sécurité sociale",
     "descriptionAr": "تطالع معلومات وزارة العمل والتشغيل والضمان الاجتماعي وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2022,6 +2059,7 @@
     "id": "sante",
     "nameAr": "وزارة الصحة",
     "nameFr": "Ministère de la Santé",
+    "editorialRank": 37,
     "taglineAr": "معلومات وزارة الصحة",
     "taglineFr": "Information du ministère de la Santé",
     "descriptionAr": "تطالع معلومات وزارة الصحة وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2073,6 +2111,7 @@
     "id": "mesrs",
     "nameAr": "وزارة التعليم العالي والبحث العلمي",
     "nameFr": "Ministère de l'Enseignement supérieur",
+    "editorialRank": 38,
     "taglineAr": "معلومات التعليم العالي",
     "taglineFr": "Information sur l’enseignement supérieur",
     "descriptionAr": "تطالع معلومات وزارة التعليم العالي والبحث العلمي وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2124,6 +2163,7 @@
     "id": "progres",
     "nameAr": "بروغرس — التوجيه والتسجيل",
     "nameFr": "Progres — orientation et inscription",
+    "editorialRank": 39,
     "taglineAr": "التوجيه والتسجيل الجامعي",
     "taglineFr": "Orientation et inscription universitaires",
     "descriptionAr": "تصل إلى بوابة بروغرس للتوجيه والتسجيل الجامعي. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2175,6 +2215,7 @@
     "id": "circulaire",
     "nameAr": "المنشور الرقمي للتوجيه",
     "nameFr": "Circulaire numérique d'orientation",
+    "editorialRank": 40,
     "taglineAr": "المنشور الرقمي للتوجيه الجامعي",
     "taglineFr": "Circulaire numérique d’orientation",
     "descriptionAr": "تطالع المنشور الرقمي للتوجيه الجامعي. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2226,14 +2267,15 @@
     "id": "awlyaa",
     "nameAr": "فضاء الأولياء",
     "nameFr": "Espace parents — Awlyaa",
+    "editorialRank": 41,
     "taglineAr": "فضاء الأولياء الرقمي",
     "taglineFr": "Espace numérique des parents",
     "descriptionAr": "تصل إلى فضاء الأولياء التابع لقطاع التربية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez à l’Espace parents du secteur de l’éducation. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن فضاء الأولياء.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent l’Espace parents.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "education",
     "owner": "gov",
     "scope": "nat",
@@ -2249,13 +2291,13 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://awlyaa.education.dz",
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
         "primary": true
       },
       {
-        "kind": "android",
-        "url": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
+        "kind": "web",
+        "url": "https://awlyaa.education.dz",
         "primary": false
       }
     ],
@@ -2284,6 +2326,7 @@
     "id": "bac-onec",
     "nameAr": "البكالوريا — النتائج والتسجيل",
     "nameFr": "Baccalauréat — ONEC",
+    "editorialRank": 42,
     "taglineAr": "بوابة البكالوريا",
     "taglineFr": "Portail du baccalauréat",
     "descriptionAr": "تصل إلى بوابة البكالوريا الخاصة بالتسجيل والنتائج. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2335,6 +2378,7 @@
     "id": "onec",
     "nameAr": "الديوان الوطني للامتحانات والمسابقات",
     "nameFr": "Office national des examens et concours",
+    "editorialRank": 43,
     "taglineAr": "معلومات الامتحانات والمسابقات",
     "taglineFr": "Information sur les examens et concours",
     "descriptionAr": "تطالع معلومات الديوان الوطني للامتحانات والمسابقات وروابطه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2386,6 +2430,7 @@
     "id": "onefd",
     "nameAr": "الديوان الوطني للتعليم والتكوين عن بعد",
     "nameFr": "ONEFD",
+    "editorialRank": 44,
     "taglineAr": "معلومات التعليم والتكوين عن بعد",
     "taglineFr": "Information sur l’enseignement à distance",
     "descriptionAr": "تطالع معلومات الديوان الوطني للتعليم والتكوين عن بعد وروابطه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2437,6 +2482,7 @@
     "id": "onefd-inscription",
     "nameAr": "تسجيلات التعليم عن بعد",
     "nameFr": "Inscription ONEFD en ligne",
+    "editorialRank": 45,
     "taglineAr": "بوابة التسجيل في التعليم عن بعد",
     "taglineFr": "Portail d’inscription à distance",
     "descriptionAr": "تصل إلى بوابة تسجيلات التعليم عن بعد التابعة للديوان. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2488,6 +2534,7 @@
     "id": "education",
     "nameAr": "وزارة التربية الوطنية",
     "nameFr": "Ministère de l'Éducation nationale",
+    "editorialRank": 46,
     "taglineAr": "معلومات التربية الوطنية",
     "taglineFr": "Information sur l’éducation nationale",
     "descriptionAr": "تطالع معلومات وزارة التربية الوطنية وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2539,6 +2586,7 @@
     "id": "faria",
     "nameAr": "فضاء الأساتذة والأولياء",
     "nameFr": "Faria — espace enseignants et parents",
+    "editorialRank": 47,
     "taglineAr": "تطبيق فضاء الأساتذة والأولياء",
     "taglineFr": "Application enseignants et parents",
     "descriptionAr": "تصل إلى تطبيق فضاء الأساتذة والأولياء عبر صفحته في المتجر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2590,6 +2638,7 @@
     "id": "moyenne",
     "nameAr": "حاسب المعدل (الثانوي والمتوسط)",
     "nameFr": "Calculateur de moyenne (lycée et CEM)",
+    "editorialRank": 48,
     "taglineAr": "حساب المعدل الدراسي",
     "taglineFr": "Calcul de moyenne scolaire",
     "descriptionAr": "تصل إلى تطبيق لحساب المعدل في التعليم الثانوي والمتوسط. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2641,6 +2690,7 @@
     "id": "sntf",
     "nameAr": "الشركة الوطنية للنقل بالسكك الحديدية",
     "nameFr": "SNTF",
+    "editorialRank": 49,
     "taglineAr": "معلومات النقل بالسكك الحديدية",
     "taglineFr": "Information sur le transport ferroviaire",
     "descriptionAr": "تطالع معلومات الشركة الوطنية للنقل بالسكك الحديدية عبر موقعها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2692,14 +2742,15 @@
     "id": "airalgerie",
     "nameAr": "الخطوط الجوية الجزائرية",
     "nameFr": "Air Algérie",
+    "editorialRank": 50,
     "taglineAr": "معلومات الخطوط الجوية الجزائرية",
     "taglineFr": "Information d’Air Algérie",
     "descriptionAr": "تطالع معلومات الخطوط الجوية الجزائرية وتصل إلى قنواتها الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations d’Air Algérie et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع الخطوط الجوية الجزائرية أو تطبيقها.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application d’Air Algérie.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "transport",
     "owner": "public",
     "scope": "nat",
@@ -2716,18 +2767,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.airalgerie.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/air-alg%C3%A9rie/id1458273665?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.airalgerie.dz",
         "primary": false
       }
     ],
@@ -2757,14 +2808,15 @@
     "id": "yassir",
     "nameAr": "يسير",
     "nameFr": "Yassir",
+    "editorialRank": 51,
     "taglineAr": "قنوات يسير الرقمية",
     "taglineFr": "Canaux numériques de Yassir",
     "descriptionAr": "تصل إلى موقع يسير وصفحات تطبيقه في المتاجر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez au site de Yassir et aux fiches de son application en boutique. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع يسير أو تطبيقه.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application de Yassir.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "transport",
     "owner": "private",
     "scope": "nat",
@@ -2781,18 +2833,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://yassir.com",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/yassir/id1239926325?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://yassir.com",
         "primary": false
       }
     ],
@@ -2822,6 +2874,7 @@
     "id": "heetch",
     "nameAr": "هيتش",
     "nameFr": "Heetch",
+    "editorialRank": 52,
     "taglineAr": "تطبيق هيتش للتنقل",
     "taglineFr": "Application de transport Heetch",
     "descriptionAr": "تصل إلى تطبيق هيتش للتنقل عبر صفحاته في المتاجر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2905,6 +2958,7 @@
     "id": "indrive",
     "nameAr": "إن درايف",
     "nameFr": "inDrive",
+    "editorialRank": 53,
     "taglineAr": "تطبيق إن درايف للتنقل",
     "taglineFr": "Application de transport inDrive",
     "descriptionAr": "تصل إلى تطبيق إن درايف للتنقل عبر صفحاته في المتاجر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -2974,14 +3028,15 @@
     "id": "algerietelecom",
     "nameAr": "اتصالات الجزائر",
     "nameFr": "Algérie Télécom",
+    "editorialRank": 54,
     "taglineAr": "معلومات اتصالات الجزائر",
     "taglineFr": "Information d’Algérie Télécom",
     "descriptionAr": "تطالع معلومات اتصالات الجزائر وتصل إلى قنواتها الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations d’Algérie Télécom et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع اتصالات الجزائر أو تطبيقها.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application d’Algérie Télécom.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "utilities",
     "owner": "public",
     "scope": "nat",
@@ -2998,18 +3053,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.algerietelecom.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.at.dz",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/my-idoom/id1660522792?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.algerietelecom.dz",
         "primary": false
       }
     ],
@@ -3039,6 +3094,7 @@
     "id": "at-paiement",
     "nameAr": "دفع فواتير اتصالات الجزائر",
     "nameFr": "Paiement en ligne Algérie Télécom",
+    "editorialRank": 55,
     "taglineAr": "الدفع عبر بوابة اتصالات الجزائر",
     "taglineFr": "Paiement sur le portail d’Algérie Télécom",
     "descriptionAr": "تصل إلى بوابة الدفع الإلكتروني لاتصالات الجزائر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3090,6 +3146,7 @@
     "id": "sonelgaz",
     "nameAr": "سونلغاز",
     "nameFr": "Sonelgaz",
+    "editorialRank": 56,
     "taglineAr": "معلومات سونلغاز",
     "taglineFr": "Information de Sonelgaz",
     "descriptionAr": "تطالع معلومات سونلغاز وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3141,6 +3198,7 @@
     "id": "elit",
     "nameAr": "دفع فواتير الكهرباء والغاز",
     "nameFr": "e-Paiement ELIT",
+    "editorialRank": 57,
     "taglineAr": "بوابة دفع الكهرباء والغاز",
     "taglineFr": "Portail de paiement électricité et gaz",
     "descriptionAr": "تصل إلى بوابة ELIT للدفع الإلكتروني لفواتير الكهرباء والغاز. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3192,6 +3250,7 @@
     "id": "ade",
     "nameAr": "الجزائرية للمياه",
     "nameFr": "Algérienne des Eaux",
+    "editorialRank": 58,
     "taglineAr": "معلومات الجزائرية للمياه",
     "taglineFr": "Information de l’Algérienne des Eaux",
     "descriptionAr": "تطالع معلومات الجزائرية للمياه وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3243,14 +3302,15 @@
     "id": "mobilis",
     "nameAr": "موبيليس",
     "nameFr": "Mobilis",
+    "editorialRank": 59,
     "taglineAr": "موقع موبيليس وتطبيقاته",
     "taglineFr": "Site et applications de Mobilis",
     "descriptionAr": "تطالع معلومات موبيليس وتصل إلى قنواتها الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de Mobilis et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع موبيليس أو تطبيقه.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application de Mobilis.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "utilities",
     "owner": "public",
     "scope": "nat",
@@ -3267,18 +3327,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://mobilis.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/mobilis-care/id6800749556?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://mobilis.dz",
         "primary": false
       }
     ],
@@ -3308,14 +3368,15 @@
     "id": "djezzy",
     "nameAr": "جازي",
     "nameFr": "Djezzy",
+    "editorialRank": 60,
     "taglineAr": "موقع جازي وتطبيقاته",
     "taglineFr": "Site et applications de Djezzy",
     "descriptionAr": "تطالع معلومات جازي وتصل إلى قنواتها الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations de Djezzy et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع جازي أو تطبيقه.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application de Djezzy.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "utilities",
     "owner": "private",
     "scope": "nat",
@@ -3332,18 +3393,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.djezzy.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.djezzy.internet",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/djezzy/id1262903573?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.djezzy.dz",
         "primary": false
       }
     ],
@@ -3373,14 +3434,15 @@
     "id": "ooredoo",
     "nameAr": "أوريدو",
     "nameFr": "Ooredoo Algérie",
+    "editorialRank": 61,
     "taglineAr": "موقع أوريدو وتطبيقاته",
     "taglineFr": "Site et applications d’Ooredoo",
     "descriptionAr": "تطالع معلومات أوريدو الجزائر وتصل إلى قنواتها الرقمية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous consultez les informations d’Ooredoo Algérie et retrouvez ses canaux numériques. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع أوريدو أو تطبيقه.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application d’Ooredoo.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "utilities",
     "owner": "private",
     "scope": "nat",
@@ -3397,18 +3459,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.ooredoo.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/my-ooredoo-algeria/id1644340373?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.ooredoo.dz",
         "primary": false
       }
     ],
@@ -3438,6 +3500,7 @@
     "id": "seormob",
     "nameAr": "ماء وهران — SeorMob",
     "nameFr": "SeorMob — eau d'Oran",
+    "editorialRank": 62,
     "taglineAr": "تطبيق SeorMob للمياه",
     "taglineFr": "Application SeorMob pour l’eau",
     "descriptionAr": "تصل إلى تطبيق SeorMob عبر صفحته الرسمية في Google Play. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3491,14 +3554,15 @@
     "id": "ouedkniss",
     "nameAr": "وضكنيس",
     "nameFr": "Ouedkniss",
+    "editorialRank": 63,
     "taglineAr": "البحث في الإعلانات",
     "taglineFr": "Recherche d’annonces",
     "descriptionAr": "تبحث في الإعلانات عبر موقع وضكنيس أو تطبيقه. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous recherchez des annonces sur le site ou l’application Ouedkniss. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن إعلانات البيع والشراء.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent des annonces de vente et d’achat.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "market",
     "owner": "private",
     "scope": "nat",
@@ -3515,18 +3579,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.ouedkniss.com",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/ouedkniss/id6755191657?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.ouedkniss.com",
         "primary": false
       }
     ],
@@ -3556,14 +3620,15 @@
     "id": "temtem",
     "nameAr": "تم تم",
     "nameFr": "temtem",
+    "editorialRank": 64,
     "taglineAr": "موقع تم تم وتطبيقاته",
     "taglineFr": "Site et applications de temtem",
     "descriptionAr": "تصل إلى موقع تم تم وصفحات تطبيقه في المتاجر. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
     "descriptionFr": "Vous accédez au site de temtem et aux fiches de son application en boutique. Consultez le canal officiel pour les détails présentés par l’éditeur.",
     "whoAr": "تخاطب هذه الصفحة من يبحث عن موقع تم تم أو تطبيقه.",
     "whoFr": "Cette page s’adresse aux personnes qui recherchent le site ou l’application de temtem.",
-    "howToStartAr": "افتح الموقع الرسمي من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
-    "howToStartFr": "Ouvrez le site officiel par le lien indiqué et suivez les indications de l’éditeur.",
+    "howToStartAr": "افتح صفحة التطبيق في المتجر من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.",
+    "howToStartFr": "Ouvrez la fiche de l’application en boutique par le lien indiqué et suivez les indications de l’éditeur.",
     "category": "market",
     "owner": "private",
     "scope": "nat",
@@ -3580,18 +3645,18 @@
     "arabicSupportVerified": false,
     "channels": [
       {
-        "kind": "web",
-        "url": "https://www.temtem.dz",
-        "primary": true
-      },
-      {
         "kind": "android",
         "url": "https://play.google.com/store/apps/details?id=com.temtemone",
-        "primary": false
+        "primary": true
       },
       {
         "kind": "ios",
         "url": "https://apps.apple.com/dz/app/temtem/id1509690812?uo=4",
+        "primary": false
+      },
+      {
+        "kind": "web",
+        "url": "https://www.temtem.dz",
         "primary": false
       }
     ],
@@ -3621,6 +3686,7 @@
     "id": "guiddini",
     "nameAr": "غيديني",
     "nameFr": "Guiddini",
+    "editorialRank": 65,
     "taglineAr": "موقع غيديني",
     "taglineFr": "Site de Guiddini",
     "descriptionAr": "تصل إلى موقع غيديني للاطلاع على عرضه في مجال التجارة الإلكترونية. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3672,6 +3738,7 @@
     "id": "batolis",
     "nameAr": "باتوليس",
     "nameFr": "Batolis",
+    "editorialRank": 66,
     "taglineAr": "موقع باتوليس",
     "taglineFr": "Site de Batolis",
     "descriptionAr": "تصل إلى موقع باتوليس للاطلاع على محتواه التجاري. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3723,6 +3790,7 @@
     "id": "zawwali",
     "nameAr": "زوالي",
     "nameFr": "Zawwali",
+    "editorialRank": 67,
     "taglineAr": "موقع زوالي",
     "taglineFr": "Site de Zawwali",
     "descriptionAr": "تصل إلى موقع زوالي للاطلاع على محتواه التجاري. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3774,6 +3842,7 @@
     "id": "linstashop",
     "nameAr": "لينستاشوب",
     "nameFr": "Linstashop",
+    "editorialRank": 68,
     "taglineAr": "موقع لينستاشوب",
     "taglineFr": "Site de Linstashop",
     "descriptionAr": "تصل إلى موقع لينستاشوب للاطلاع على محتواه التجاري. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3825,6 +3894,7 @@
     "id": "yalidine",
     "nameAr": "ياليدين",
     "nameFr": "Yalidine",
+    "editorialRank": 69,
     "taglineAr": "معلومات ياليدين",
     "taglineFr": "Information de Yalidine",
     "descriptionAr": "تطالع معلومات ياليدين وروابط خدماتها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3876,6 +3946,7 @@
     "id": "arpce",
     "nameAr": "سلطة الضبط للبريد والاتصالات",
     "nameFr": "ARPCE",
+    "editorialRank": 70,
     "taglineAr": "معلومات سلطة الضبط",
     "taglineFr": "Information de l’autorité de régulation",
     "descriptionAr": "تطالع معلومات سلطة ضبط البريد والاتصالات الإلكترونية وروابطها. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",
@@ -3927,6 +3998,7 @@
     "id": "arkami",
     "nameAr": "أركاني — فحص الشرائح باسمك",
     "nameFr": "Arkami — verifier ses cartes SIM",
+    "editorialRank": 71,
     "taglineAr": "فحص شرائح الهاتف باسمك",
     "taglineFr": "Vérification des cartes SIM à votre nom",
     "descriptionAr": "تستخدم الرمز *254# لفحص شرائح الهاتف المسجلة باسمك. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.",

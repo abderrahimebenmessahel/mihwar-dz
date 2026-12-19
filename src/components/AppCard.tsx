@@ -6,6 +6,7 @@ import type { App, Lang } from '../types/mihwar';
 import { ArrowDirectionalIcon } from './Icons';
 import {ProductIcon} from './ProductIcon';
 import {ChannelGlyphs,ChannelButton} from './Channels';
+import {orderedChannels} from '../lib/product-order.mjs';
 
 export interface AppCardProps {
   app: App;
@@ -22,6 +23,7 @@ export function AppCard({
   index = 0,
 }: AppCardProps) {
   const {categories:CATEGORIES,formatCost,formatOwner,fixture}=useDesignContent();
+  const channels=fixture?app.channels:orderedChannels(app.channels);
   const productHref=fixture?`?app=${app.id}`:`${lang==='fr'?'/fr':''}/app/${app.id}/`;
   const name = lang === 'fr' ? app.nameFr : app.nameAr;
   const splitParts = app.nameAr.split('—');
@@ -105,7 +107,7 @@ export function AppCard({
 
         {/* Direct Action Row */}
         <div className="mt-3.5 pt-3 border-t border-[var(--border-hairline)] flex flex-wrap items-center gap-2">
-          {app.channels.filter(c=>c.primary).map(c=><ChannelButton key={c.kind} channel={c} lang={lang} compact/>)}
+          {channels.filter(c=>c.primary).map(c=><ChannelButton key={c.kind} channel={c} lang={lang} compact/>)}
           <a
             href={productHref} data-app={app.id}
             

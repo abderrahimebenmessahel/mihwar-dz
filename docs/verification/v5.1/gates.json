@@ -1,0 +1,94 @@
+{
+  "version": "5.1.0",
+  "fingerprint": "7443343e0e9c47a215bf7d8a9a60b5049b560b642888b56e10aa09afc20dac9d",
+  "results": [
+    {
+      "name": "build",
+      "command": "pnpm build",
+      "code": 0,
+      "startedAt": "2026-12-19T23:28:03.281Z",
+      "finishedAt": "2026-12-19T23:29:29.369Z",
+      "log": "artifacts/v51-build.log"
+    },
+    {
+      "name": "unit",
+      "command": "pnpm test",
+      "code": 0,
+      "startedAt": "2026-12-19T23:29:29.380Z",
+      "finishedAt": "2026-12-19T23:29:31.347Z",
+      "log": "artifacts/v51-unit.log"
+    },
+    {
+      "name": "pages-404",
+      "command": "node scripts/check-pages-404.mjs",
+      "code": 0,
+      "startedAt": "2026-12-19T23:29:29.388Z",
+      "finishedAt": "2026-12-19T23:29:32.187Z",
+      "log": "artifacts/v51-pages-404.log"
+    },
+    {
+      "name": "typecheck",
+      "command": "pnpm typecheck",
+      "code": 0,
+      "startedAt": "2026-12-19T23:29:29.371Z",
+      "finishedAt": "2026-12-19T23:29:37.515Z",
+      "log": "artifacts/v51-typecheck.log"
+    },
+    {
+      "name": "links",
+      "command": "pnpm check:links",
+      "code": 0,
+      "startedAt": "2026-12-19T23:29:29.397Z",
+      "finishedAt": "2026-12-19T23:29:57.527Z",
+      "log": "artifacts/v51-links.log"
+    },
+    {
+      "name": "e2e",
+      "command": "pnpm test:e2e",
+      "code": 0,
+      "startedAt": "2026-12-19T23:29:57.527Z",
+      "finishedAt": "2026-12-19T23:30:14.397Z",
+      "log": "artifacts/v51-e2e.log"
+    },
+    {
+      "name": "browser",
+      "command": "node scripts/measure-browser.mjs",
+      "code": 0,
+      "startedAt": "2026-12-19T23:30:14.398Z",
+      "finishedAt": "2026-12-19T23:30:24.767Z",
+      "log": "artifacts/v51-browser.log"
+    },
+    {
+      "name": "visual",
+      "command": "pnpm visual:diff --no-build",
+      "code": 0,
+      "startedAt": "2026-12-19T23:30:24.767Z",
+      "finishedAt": "2026-12-19T23:31:46.312Z",
+      "log": "artifacts/v51-visual.log"
+    },
+    {
+      "name": "contract",
+      "command": "pnpm visual:contract",
+      "code": 0,
+      "startedAt": "2026-12-19T23:31:46.313Z",
+      "finishedAt": "2026-12-19T23:32:46.746Z",
+      "log": "artifacts/v51-contract.log"
+    },
+    {
+      "name": "contract-production",
+      "command": "pnpm visual:contract --production",
+      "code": 0,
+      "startedAt": "2026-12-19T23:32:46.746Z",
+      "finishedAt": "2026-12-19T23:34:41.410Z",
+      "log": "artifacts/v51-contract-production.log"
+    },
+    {
+      "name": "lighthouse",
+      "command": "pnpm lighthouse --slug=baridimob",
+      "code": 0,
+      "startedAt": "2026-12-19T23:34:41.411Z",
+      "finishedAt": "2026-12-19T23:37:34.217Z",
+      "log": "artifacts/v51-lighthouse.log"
+    }
+  ]
+}

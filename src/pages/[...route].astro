@@ -13,6 +13,7 @@ import { STRINGS } from '../data/i18n';
 import { countAppsByWilaya,sortWilayaApps,isAppAvailableInWilaya } from '../utils/directory';
 import type { Lang } from '../types/mihwar';
 import {productPaths} from '../lib/routes';
+import {homeProducts} from '../lib/product-order.mjs';
 
 export function getStaticPaths() { return productPaths(); }
 
@@ -23,7 +24,7 @@ const pool=code?sortWilayaApps(APPS.filter(a=>isAppAvailableInWilaya(a,code)),co
 // Static routes cannot evaluate request queries. SearchIsland reads them in the browser;
 // the paginated catalogue and its explanatory notice remain available without JavaScript.
 const filteredPool=pool;
-const shown=view==='home'?APPS.slice(0,5):filteredPool.slice((page-1)*24,page*24);
+const shown=view==='home'?homeProducts(APPS):filteredPool.slice((page-1)*24,page*24);
 const sectionPath=code?'wilaya/'+String(code).padStart(2,'0'):'apps';
 const isCatalogueRoute=view==='search'&&Astro.url.pathname.replace(/^\/fr/,'').startsWith('/apps');
 const pageBase=isCatalogueRoute?`${prefix}/apps`:view==='wilaya'?`${prefix}/${sectionPath}`:undefined;

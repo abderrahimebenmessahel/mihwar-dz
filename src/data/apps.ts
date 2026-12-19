@@ -1,3 +1,4 @@
 import records from '../../content/apps.json';
 import type { App } from '../types/mihwar';
-export const APPS = records as App[];
+import {sortProducts} from '../lib/product-order.mjs';
+export const APPS: App[] = sortProducts(records as App[]);

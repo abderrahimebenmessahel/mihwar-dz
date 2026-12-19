@@ -1,0 +1,346 @@
+{
+  "attempted": 22,
+  "recovered": 0,
+  "rows": [
+    {
+      "id": "bawabatic",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://bawabatic.dz",
+          "finalUrl": "https://bawabatic.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:48.805Z",
+          "error": "ENOTFOUND"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "joradp",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.joradp.dz",
+          "finalUrl": "https://www.joradp.dz",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:48.847Z"
+        },
+        {
+          "url": "https://www.joradp.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "ons",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.ons.dz",
+          "finalUrl": "https://www.ons.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:48.848Z",
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "jibayatic",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://jibayatic.mf.gov.dz",
+          "finalUrl": "https://jibayatic.mf.gov.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:48.849Z",
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "nifenligne",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://nifenligne.mf.gov.dz",
+          "finalUrl": "https://nifenligne.mf.gov.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:49.156Z",
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "moussahamatic",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://moussahamatic.mfdgi.gov.dz",
+          "finalUrl": "https://moussahamatic.mfdgi.gov.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:49.721Z",
+          "error": "ECONNREFUSED"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "algerie-poste",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.poste.dz",
+          "finalUrl": "https://www.poste.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:49.758Z",
+          "error": "UND_ERR_RES_CONTENT_LENGTH_MISMATCH"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "cpa",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.cpa.dz",
+          "finalUrl": "https://www.cpa.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:49.793Z",
+          "error": "ENOTFOUND"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "anem",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.anem.dz",
+          "finalUrl": "https://www.anem.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:49.813Z",
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "mhuv",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://plateforme.mhuv.gov.dz",
+          "finalUrl": "https://plateforme.mhuv.gov.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:49.852Z",
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "fnpos",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.fnpos.dz",
+          "finalUrl": "https://fnpos.dz/",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:50.041Z"
+        },
+        {
+          "url": "https://www.fnpos.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "progres",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://progres.mesrs.dz",
+          "finalUrl": "https://progres.mesrs.dz",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:50.052Z"
+        },
+        {
+          "url": "https://progres.mesrs.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "circulaire",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://circulaire.mesrs.dz",
+          "finalUrl": "https://circulaire.mesrs.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:50.098Z",
+          "error": "ERR_HTTP2_STREAM_ERROR"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "onec",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.onec.dz",
+          "finalUrl": "https://www.onec.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:50.717Z",
+          "error": "The operation was aborted due to timeout"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "onefd",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.onefd.edu.dz",
+          "finalUrl": "https://www.onefd.edu.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:52.185Z",
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "onefd-inscription",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://inscriptic.onefd.edu.dz",
+          "finalUrl": "https://inscriptic.onefd.edu.dz",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:53.216Z",
+          "error": "ECONNREFUSED"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "sntf",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.sntf.dz",
+          "finalUrl": "https://www.sntf.dz",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:55.792Z"
+        },
+        {
+          "url": "https://www.sntf.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "at-paiement",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://paiement.algerietelecom.dz",
+          "finalUrl": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:56.008Z"
+        },
+        {
+          "url": "https://paiement.algerietelecom.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "elit",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://epayement.elit.dz",
+          "finalUrl": "https://epayement.elit.dz",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:57.490Z"
+        },
+        {
+          "url": "https://epayement.elit.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "ade",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.ade.dz",
+          "finalUrl": "https://www.ade.dz",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:57.634Z"
+        },
+        {
+          "url": "https://www.ade.dz",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "batolis",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.batolis.com",
+          "finalUrl": "https://www.batolis.com",
+          "status": 200,
+          "fetchedAt": "2026-12-19T23:01:58.636Z"
+        },
+        {
+          "url": "https://www.batolis.com",
+          "status": 200,
+          "error": "no-first-party-manifest-icons-or-og-image"
+        }
+      ],
+      "rejectedThirdParty": []
+    },
+    {
+      "id": "zawwali",
+      "recovered": false,
+      "attempts": [
+        {
+          "url": "https://www.zawwali.com",
+          "finalUrl": "https://link.me/ledak388daftar",
+          "status": null,
+          "fetchedAt": "2026-12-19T23:01:59.881Z",
+          "error": "redirect-outside-scope"
+        }
+      ],
+      "rejectedThirdParty": []
+    }
+  ]
+}

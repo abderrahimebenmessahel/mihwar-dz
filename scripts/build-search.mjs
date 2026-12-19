@@ -34,14 +34,14 @@ for(const app of apps){
   for(const [field,values] of Object.entries(fields))for(const token of new Set(values.flatMap(tokenizeSearch))){
     addPosting(token,docIndex,field);indexedTokens.add(token);
   }
-  metadata[app.id]={nameAr:app.nameAr,nameFr:app.nameFr,category:app.category,costFree:app.cost==='free'&&app.costVerified!==false,arabicFull:app.arabicSupport==='full'&&app.arabicSupportVerified!==false,coverage:app.coverage==='national'?'national':app.coverage,live:app.linkStatus==='live'};
+  metadata[app.id]={nameAr:app.nameAr,nameFr:app.nameFr,editorialRank:app.editorialRank,channels:app.channels.map(({kind})=>({kind})),category:app.category,costFree:app.cost==='free'&&app.costVerified!==false,arabicFull:app.arabicSupport==='full'&&app.arabicSupportVerified!==false,coverage:app.coverage==='national'?'national':app.coverage,live:app.linkStatus==='live'};
 }
 const vocabulary=[...indexedTokens];
 for(const [initial,shard] of shards){
   const tokens=Object.fromEntries([...shard.tokens].sort(([a],[b])=>a.localeCompare(b)).map(([token,entries])=>[token,[...entries.values()].flat()]));
   fs.writeFileSync(`${root}/${shardName(initial)}`,JSON.stringify({tokens}));
 }
-const manifest={version:4,documents,vocabulary,shards:Object.fromEntries([...shards.keys()].sort().map(initial=>[initial,shardName(initial)])),records:metadata};
+const manifest={version:5,documents,vocabulary,shards:Object.fromEntries([...shards.keys()].sort().map(initial=>[initial,shardName(initial)])),records:metadata};
 fs.writeFileSync(`${root}/manifest.json`,JSON.stringify(manifest));
 const total=fs.readdirSync(root).reduce((sum,file)=>sum+fs.statSync(`${root}/${file}`).size,0);
 console.log(`Search index: ${apps.length} records, ${shards.size} lazy token shards, ${total} bytes raw.`);

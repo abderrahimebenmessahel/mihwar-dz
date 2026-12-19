@@ -13,6 +13,7 @@ export const Product=z.object({
   category:z.enum(['documents','money','work','housing','health','education','transport','utilities','market','safety']),owner:z.enum(['gov','public','private']),scope:z.string().regex(/^(nat|[0-9]{1,2}(,[0-9]{1,2})*)$/),coverage:z.union([z.literal('national'),z.array(z.number().int().min(1).max(69)).min(1)]),platforms:z.array(z.enum(['web','android','ios','ussd'])).min(1),cost:z.enum(['free','freemium','paid']),arabicSupport:z.enum(['full','partial','none']),
   channels:z.array(channel).min(1),icon:z.object({src:z.string().regex(/^\/icons\/[a-z0-9-]+-64\.webp$/),credit:copy,sourceUrl:z.union([z.string().url(),z.null()])}).strict(),
   editorialStatus:z.literal('reviewed'),lastChecked:date,sources:z.array(z.union([z.string().url(),z.string().regex(/^seed:[a-z0-9-]+$/)])).min(1),linkStatus:z.enum(['live','unknown','broken']),costScope:z.literal('public-entry-page'),costVerified:z.boolean(),arabicSupportVerified:z.boolean(),coverageVerified:z.boolean(),ownerVerified:z.boolean(),seedUrl:z.string().min(2),entryUrl:z.string().url(),seedOwner:z.enum(['gov','public','private']),seedScope:z.string().min(1),editorialBasis:z.literal('seed-owner'),
+  editorialRank:z.number().int().min(0),
 }).strict();
 const tiers=readTiers();
 const records=JSON.parse(fs.readFileSync('content/apps.json','utf8'));

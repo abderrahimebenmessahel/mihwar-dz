@@ -1,5 +1,6 @@
 import type { App, FilterState, WilayaItem } from '../types/mihwar';
 import { CATEGORIES } from '../data/categories';
+import {compareWilayaProducts} from '../lib/product-order.mjs';
 
 export function normalizeSearch(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').trim().toLowerCase();
@@ -92,14 +93,7 @@ export function filterApps(
 }
 
 export function sortWilayaApps(apps: App[], wilayaCode: number | null): App[] {
-  if (wilayaCode === null) {
-    return apps;
-  }
-  return [...apps].sort((a, b) => {
-    const aLocal = a.coverage !== 'national' && a.coverage.includes(wilayaCode) ? 0 : 1;
-    const bLocal = b.coverage !== 'national' && b.coverage.includes(wilayaCode) ? 0 : 1;
-    return aLocal - bLocal;
-  });
+  return [...apps].sort((a, b) => compareWilayaProducts(a, b, wilayaCode));
 }
 
 export function filterWilayasList(wilayas: WilayaItem[], query: string): WilayaItem[] {

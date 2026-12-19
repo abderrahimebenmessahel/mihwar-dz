@@ -1,0 +1,2262 @@
+{
+  "listings": 564,
+  "rows": [
+    {
+      "route": "/apps/",
+      "products": 24
+    },
+    {
+      "route": "/apps/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/apps/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/apps/page/3/",
+      "products": 24
+    },
+    {
+      "route": "/fr/apps/",
+      "products": 24
+    },
+    {
+      "route": "/fr/apps/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/apps/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/apps/page/3/",
+      "products": 24
+    },
+    {
+      "route": "/fr/",
+      "products": 5
+    },
+    {
+      "route": "/fr/search/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/01/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/01/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/01/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/01/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/02/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/02/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/02/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/02/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/03/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/03/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/03/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/03/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/04/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/04/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/04/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/04/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/05/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/05/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/05/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/05/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/06/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/06/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/06/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/06/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/07/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/07/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/07/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/07/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/08/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/08/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/08/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/08/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/09/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/09/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/09/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/09/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/10/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/10/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/10/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/10/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/11/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/11/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/11/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/11/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/12/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/12/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/12/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/12/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/13/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/13/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/13/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/13/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/14/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/14/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/14/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/14/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/15/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/15/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/15/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/15/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/16/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/16/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/16/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/16/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/17/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/17/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/17/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/17/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/18/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/18/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/18/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/18/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/19/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/19/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/19/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/19/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/20/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/20/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/20/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/20/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/21/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/21/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/21/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/21/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/22/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/22/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/22/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/22/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/23/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/23/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/23/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/23/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/24/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/24/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/24/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/24/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/25/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/25/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/25/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/25/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/26/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/26/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/26/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/26/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/27/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/27/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/27/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/27/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/28/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/28/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/28/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/28/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/29/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/29/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/29/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/29/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/30/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/30/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/30/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/30/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/31/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/31/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/31/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/31/page/3/",
+      "products": 23
+    },
+    {
+      "route": "/fr/wilaya/32/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/32/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/32/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/32/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/33/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/33/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/33/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/33/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/34/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/34/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/34/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/34/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/35/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/35/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/35/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/35/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/36/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/36/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/36/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/36/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/37/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/37/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/37/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/37/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/38/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/38/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/38/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/38/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/39/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/39/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/39/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/39/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/40/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/40/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/40/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/40/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/41/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/41/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/41/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/41/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/42/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/42/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/42/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/42/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/fr/wilaya/43/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/43/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/43/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/43/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/44/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/44/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/44/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/44/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/45/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/45/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/45/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/45/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/46/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/46/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/46/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/46/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/47/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/47/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/47/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/47/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/48/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/48/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/48/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/48/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/fr/wilaya/49/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/49/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/49/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/49/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/50/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/50/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/50/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/50/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/51/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/51/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/51/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/51/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/52/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/52/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/52/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/52/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/53/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/53/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/53/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/53/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/54/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/54/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/54/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/54/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/55/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/55/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/55/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/55/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/56/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/56/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/56/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/56/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/57/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/57/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/57/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/57/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/58/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/58/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/58/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/58/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/59/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/59/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/59/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/59/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/60/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/60/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/60/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/60/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/61/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/61/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/61/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/61/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/62/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/62/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/62/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/62/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/63/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/63/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/63/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/63/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/64/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/64/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/64/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/64/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/65/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/65/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/65/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/65/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/66/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/66/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/66/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/66/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/67/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/67/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/67/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/67/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/68/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/68/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/68/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/68/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/fr/wilaya/69/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/69/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/69/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/fr/wilaya/69/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/",
+      "products": 5
+    },
+    {
+      "route": "/search/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/01/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/01/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/01/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/01/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/02/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/02/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/02/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/02/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/03/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/03/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/03/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/03/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/04/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/04/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/04/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/04/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/05/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/05/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/05/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/05/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/06/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/06/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/06/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/06/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/07/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/07/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/07/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/07/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/08/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/08/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/08/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/08/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/09/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/09/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/09/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/09/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/10/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/10/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/10/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/10/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/11/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/11/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/11/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/11/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/12/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/12/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/12/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/12/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/13/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/13/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/13/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/13/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/14/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/14/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/14/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/14/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/15/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/15/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/15/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/15/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/16/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/16/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/16/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/16/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/17/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/17/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/17/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/17/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/18/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/18/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/18/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/18/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/19/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/19/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/19/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/19/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/20/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/20/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/20/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/20/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/21/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/21/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/21/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/21/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/22/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/22/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/22/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/22/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/23/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/23/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/23/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/23/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/24/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/24/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/24/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/24/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/25/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/25/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/25/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/25/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/26/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/26/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/26/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/26/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/27/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/27/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/27/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/27/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/28/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/28/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/28/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/28/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/29/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/29/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/29/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/29/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/30/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/30/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/30/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/30/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/31/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/31/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/31/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/31/page/3/",
+      "products": 23
+    },
+    {
+      "route": "/wilaya/32/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/32/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/32/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/32/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/33/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/33/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/33/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/33/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/34/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/34/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/34/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/34/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/35/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/35/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/35/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/35/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/36/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/36/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/36/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/36/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/37/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/37/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/37/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/37/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/38/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/38/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/38/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/38/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/39/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/39/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/39/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/39/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/40/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/40/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/40/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/40/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/41/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/41/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/41/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/41/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/42/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/42/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/42/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/42/page/3/",
+      "products": 22
+    },
+    {
+      "route": "/wilaya/43/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/43/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/43/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/43/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/44/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/44/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/44/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/44/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/45/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/45/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/45/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/45/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/46/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/46/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/46/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/46/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/47/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/47/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/47/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/47/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/48/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/48/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/48/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/48/page/3/",
+      "products": 21
+    },
+    {
+      "route": "/wilaya/49/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/49/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/49/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/49/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/50/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/50/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/50/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/50/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/51/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/51/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/51/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/51/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/52/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/52/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/52/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/52/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/53/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/53/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/53/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/53/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/54/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/54/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/54/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/54/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/55/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/55/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/55/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/55/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/56/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/56/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/56/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/56/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/57/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/57/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/57/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/57/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/58/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/58/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/58/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/58/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/59/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/59/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/59/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/59/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/60/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/60/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/60/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/60/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/61/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/61/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/61/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/61/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/62/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/62/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/62/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/62/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/63/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/63/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/63/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/63/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/64/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/64/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/64/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/64/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/65/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/65/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/65/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/65/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/66/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/66/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/66/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/66/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/67/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/67/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/67/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/67/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/68/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/68/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/68/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/68/page/3/",
+      "products": 20
+    },
+    {
+      "route": "/wilaya/69/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/69/page/1/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/69/page/2/",
+      "products": 24
+    },
+    {
+      "route": "/wilaya/69/page/3/",
+      "products": 20
+    }
+  ],
+  "errors": []
+}

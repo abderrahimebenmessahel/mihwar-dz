@@ -26,6 +26,15 @@
               "url": "https://www.ade.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.ade.dz",
+              "status": 200
+            },
+            {
+              "url": "https://www.ade.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -53,6 +62,11 @@
               "url": "https://www.anem.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.anem.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -80,6 +94,15 @@
               "url": "https://www.batolis.com/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.batolis.com",
+              "status": 200
+            },
+            {
+              "url": "https://www.batolis.com",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -97,6 +120,11 @@
               "url": "https://bawabatic.dz",
               "status": null,
               "error": "entry-page:ENOTFOUND"
+            },
+            {
+              "url": "https://bawabatic.dz",
+              "status": null,
+              "error": "ENOTFOUND"
             }
           ]
         }
@@ -114,6 +142,11 @@
               "url": "https://circulaire.mesrs.dz",
               "status": null,
               "error": "entry-page:ERR_HTTP2_STREAM_ERROR"
+            },
+            {
+              "url": "https://circulaire.mesrs.dz",
+              "status": null,
+              "error": "ERR_HTTP2_STREAM_ERROR"
             }
           ]
         }
@@ -131,6 +164,11 @@
               "url": "https://www.cpa.dz",
               "status": null,
               "error": "entry-page:ENOTFOUND"
+            },
+            {
+              "url": "https://www.cpa.dz",
+              "status": null,
+              "error": "ENOTFOUND"
             }
           ]
         }
@@ -158,6 +196,15 @@
               "url": "https://epayement.elit.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://epayement.elit.dz",
+              "status": 200
+            },
+            {
+              "url": "https://epayement.elit.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -190,6 +237,15 @@
               "url": "https://fnpos.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.fnpos.dz",
+              "status": 200
+            },
+            {
+              "url": "https://www.fnpos.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -207,6 +263,11 @@
               "url": "https://inscriptic.onefd.edu.dz",
               "status": null,
               "error": "entry-page:ECONNREFUSED"
+            },
+            {
+              "url": "https://inscriptic.onefd.edu.dz",
+              "status": null,
+              "error": "ECONNREFUSED"
             }
           ]
         }
@@ -234,6 +295,11 @@
               "url": "https://jibayatic.mf.gov.dz/assets/favicon.ico",
               "status": 503,
               "error": "http-503"
+            },
+            {
+              "url": "https://jibayatic.mf.gov.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -263,6 +329,15 @@
               "url": "https://www.ade.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.ade.dz",
+              "status": 200
+            },
+            {
+              "url": "https://www.ade.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -290,6 +365,11 @@
               "url": "https://www.anem.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.anem.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -317,6 +397,15 @@
               "url": "https://www.batolis.com/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.batolis.com",
+              "status": 200
+            },
+            {
+              "url": "https://www.batolis.com",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -334,6 +423,11 @@
               "url": "https://bawabatic.dz",
               "status": null,
               "error": "entry-page:ENOTFOUND"
+            },
+            {
+              "url": "https://bawabatic.dz",
+              "status": null,
+              "error": "ENOTFOUND"
             }
           ]
         }
@@ -351,6 +445,11 @@
               "url": "https://circulaire.mesrs.dz",
               "status": null,
               "error": "entry-page:ERR_HTTP2_STREAM_ERROR"
+            },
+            {
+              "url": "https://circulaire.mesrs.dz",
+              "status": null,
+              "error": "ERR_HTTP2_STREAM_ERROR"
             }
           ]
         }
@@ -368,6 +467,11 @@
               "url": "https://www.cpa.dz",
               "status": null,
               "error": "entry-page:ENOTFOUND"
+            },
+            {
+              "url": "https://www.cpa.dz",
+              "status": null,
+              "error": "ENOTFOUND"
             }
           ]
         }
@@ -395,6 +499,15 @@
               "url": "https://epayement.elit.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://epayement.elit.dz",
+              "status": 200
+            },
+            {
+              "url": "https://epayement.elit.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -427,6 +540,15 @@
               "url": "https://fnpos.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.fnpos.dz",
+              "status": 200
+            },
+            {
+              "url": "https://www.fnpos.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -444,6 +566,11 @@
               "url": "https://inscriptic.onefd.edu.dz",
               "status": null,
               "error": "entry-page:ECONNREFUSED"
+            },
+            {
+              "url": "https://inscriptic.onefd.edu.dz",
+              "status": null,
+              "error": "ECONNREFUSED"
             }
           ]
         }
@@ -471,6 +598,11 @@
               "url": "https://jibayatic.mf.gov.dz/assets/favicon.ico",
               "status": 503,
               "error": "http-503"
+            },
+            {
+              "url": "https://jibayatic.mf.gov.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -503,6 +635,15 @@
               "url": "https://www.joradp.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.joradp.dz",
+              "status": 200
+            },
+            {
+              "url": "https://www.joradp.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -520,6 +661,11 @@
               "url": "https://moussahamatic.mfdgi.gov.dz",
               "status": null,
               "error": "entry-page:ECONNREFUSED"
+            },
+            {
+              "url": "https://moussahamatic.mfdgi.gov.dz",
+              "status": null,
+              "error": "ECONNREFUSED"
             }
           ]
         }
@@ -547,6 +693,11 @@
               "url": "https://nifenligne.mf.gov.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://nifenligne.mf.gov.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -564,6 +715,11 @@
               "url": "https://www.onec.dz",
               "status": null,
               "error": "entry-page:UND_ERR_CONNECT_TIMEOUT"
+            },
+            {
+              "url": "https://www.onec.dz",
+              "status": null,
+              "error": "The operation was aborted due to timeout"
             }
           ]
         }
@@ -596,6 +752,11 @@
               "url": "https://www.onefd.edu.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.onefd.edu.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -628,6 +789,11 @@
               "url": "https://www.ons.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.ons.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -655,6 +821,15 @@
               "url": "https://paiement.algerietelecom.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://paiement.algerietelecom.dz",
+              "status": 200
+            },
+            {
+              "url": "https://paiement.algerietelecom.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -682,6 +857,11 @@
               "url": "https://plateforme.mhuv.gov.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://plateforme.mhuv.gov.dz",
+              "status": null,
+              "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
             }
           ]
         }
@@ -699,6 +879,11 @@
               "url": "https://www.poste.dz",
               "status": null,
               "error": "entry-page:UND_ERR_RES_CONTENT_LENGTH_MISMATCH"
+            },
+            {
+              "url": "https://www.poste.dz",
+              "status": null,
+              "error": "UND_ERR_RES_CONTENT_LENGTH_MISMATCH"
             }
           ]
         }
@@ -726,6 +911,15 @@
               "url": "https://progres.mesrs.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://progres.mesrs.dz",
+              "status": 200
+            },
+            {
+              "url": "https://progres.mesrs.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -758,6 +952,15 @@
               "url": "https://www.sntf.dz/assets/favicon.ico",
               "status": 404,
               "error": "http-404"
+            },
+            {
+              "url": "https://www.sntf.dz",
+              "status": 200
+            },
+            {
+              "url": "https://www.sntf.dz",
+              "status": 200,
+              "error": "no-first-party-manifest-icons-or-og-image"
             }
           ]
         }
@@ -775,6 +978,11 @@
               "url": "https://www.zawwali.com",
               "status": null,
               "error": "entry-page:redirect-outside-scope"
+            },
+            {
+              "url": "https://www.zawwali.com",
+              "status": null,
+              "error": "redirect-outside-scope"
             }
           ]
         }
