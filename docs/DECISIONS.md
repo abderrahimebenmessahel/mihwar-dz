@@ -420,3 +420,32 @@ Yassir and temtem remain backlogged for missing qualifying referrals.
 These gates authorize the existing requested squash merge and `v4.0.0` tag. No threshold
 is waived. Cloudflare authentication is still unavailable: release of source does not
 claim deployment, domain allocation or physical-device performance.
+
+## 2026-12-19 — ADR 046: Amendment 8 is the publication authority
+
+The owner's 72-row seed replaces every crawler publication rule. The rejected records,
+candidates, receipts, scripts and tests are archived under `docs/history/archive-v4/`.
+Seed names, owners, scopes, categories, platforms and web URLs are immutable inputs.
+Known store identifiers bypass search; all other channels use the first exact title
+after case/diacritic normalization. Failed non-app-only channels do not omit a product.
+
+Idjraati declares Android but no exact title matched. To satisfy both keep-the-row and
+at-least-one-channel rules without inventing a URL, retain its exact ministry seed page
+as a web fallback. Preserve `platforms: [android]`; render actual resolved channel kinds
+and disclose the failure in its start instruction and BACKLOG. No other platform is added.
+
+Sources start with `seed:<id>` plus actual attempted official URLs; `lastChecked` is
+derived from receipt timestamps. Owner/scope flags mean seed authority, not independent
+operation checks. Prices and Arabic interface completeness remain unknown. Bilingual
+summaries are seed-based editorial, not machine-translated crawler paragraphs.
+
+The frozen visual routes retain their pre-Amendment-8 data and icon bytes under a
+separate fixture path. Live icons and owner enum changes cannot rewrite a baseline.
+Gate E now also tests exact names, scopes, channels and first-title resolutions.
+The icon pass found 50 real icons and 22 monograms (69.44%); the 85% expectation is
+unmet and recorded, not relabelled as a passing numerical gate. E4 still requires all
+local files and provenance. No A/B/C/E threshold is relaxed.
+
+The v5 verifier records fresh local gates tied to a source-input fingerprint. Hosted
+quality and visual CI must pass the same implementation before merge/tag; no older
+v4 receipt authorizes v5. No deployment is implied by a source release.

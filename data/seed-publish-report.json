@@ -1,0 +1,44 @@
+{
+  "seedRows": 72,
+  "published": 72,
+  "appOnlyFailures": [],
+  "nonAppFailures": [
+    {
+      "kind": "android",
+      "term": "Idjraati",
+      "expectedTitle": "Idjraati",
+      "queryUrl": "https://play.google.com/store/search?q=Idjraati&c=apps&hl=fr&gl=dz",
+      "reason": "exact-title-not-found",
+      "id": "idjraati",
+      "appOnly": false
+    },
+    {
+      "kind": "android",
+      "term": "Agence nationale de l'emploi",
+      "expectedTitle": "Agence nationale de l'emploi",
+      "queryUrl": "https://play.google.com/store/search?q=Agence%20nationale%20de%20l'emploi&c=apps&hl=fr&gl=dz",
+      "reason": "exact-title-not-found",
+      "id": "anem",
+      "appOnly": false
+    },
+    {
+      "kind": "ios",
+      "term": "El Hanaa",
+      "expectedTitle": "El Hanaa",
+      "queryUrl": "https://itunes.apple.com/search?term=El%20Hanaa&country=dz&entity=software&limit=5",
+      "reason": "exact-title-not-found",
+      "id": "elhanaa",
+      "appOnly": false
+    },
+    {
+      "kind": "ios",
+      "term": "CASNOS",
+      "expectedTitle": "CASNOS",
+      "queryUrl": "https://itunes.apple.com/search?term=CASNOS&country=dz&entity=software&limit=5",
+      "reason": "exact-title-not-found",
+      "id": "casnos",
+      "appOnly": false
+    }
+  ],
+  "failures": []
+}

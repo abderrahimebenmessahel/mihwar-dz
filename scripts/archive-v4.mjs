@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const root='docs/history/archive-v4';
+const move=(source,target=source)=>{if(!fs.existsSync(source))return;const destination=path.join(root,target);if(fs.existsSync(destination))throw Error(`Archive exists: ${destination}`);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.renameSync(source,destination);};
+move('content/apps.json');
+for(const file of ['candidates.json','curation-audit.json','curation-candidates.json','curation-decisions.json','curation-entry-receipts.json','discovery-browser.json','discovery.json','editorial.json','platform-splits.yaml','platforms.json','provenance.json','seed-editorial.json','verification.json','icons.json','icon-fetch-report.json','urls.allowlist.txt'])move(`data/${file}`);
+for(const file of ['discover.mjs','promote.mjs','candidates.mjs','curate-catalogue.mjs','fetch-seeds.mjs','generate-editorial.mjs','migrate-channels.mjs','open-curation-entries.mjs','repair-editorial.mjs','restore-seeds.mjs','review-sources.mjs','verify-seed-channels.mjs','qualify.mjs'])move(`scripts/${file}`);
+for(const file of ['discovery.test.ts','qualify.test.ts'])move(`tests/unit/${file}`);
+for(const file of ['CURATION.md','COVERAGE.md','VERIFICATION.md','ICONS.md'])move(`docs/${file}`,file);
+console.log('Archived rejected v4 crawler records, receipts, publication scripts and historical reports.');

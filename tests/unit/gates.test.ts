@@ -17,9 +17,9 @@ describe('publication boundaries',()=>{
     expect(violations('<a data-link-tier="evidence" href="https://aps.dz">Source</a>',tiers,origin)).toHaveLength(1);
     expect(violations('<footer data-link-context="attribution"><a data-link-tier="attribution" href="https://openstreetmap.org/copyright">OSM</a></footer>',tiers,origin)).toEqual([]);
   });
-  it('requires recorded discovery and successful GET evidence',()=>{
-    expect(APPS.length).toBeGreaterThan(0);
-    expect(APPS.every(app=>app.platformKey&&app.evidenceUrl&&app.evidenceSha256&&app.whoAr&&app.whoFr&&app.howToStartAr&&app.howToStartFr)).toBe(true);
+  it('requires seed identity, opened-page receipts and bilingual editorial',()=>{
+    expect(APPS.length).toBe(72);
+    expect(APPS.every(app=>app.editorialBasis==='seed-owner'&&app.whoAr&&app.whoFr&&app.howToStartAr&&app.howToStartFr)).toBe(true);
     expect(APPS.every(app=>app.channels.filter(channel=>channel.primary).length===1)).toBe(true);
     expect(()=>validate(APPS)).not.toThrow();expect(()=>validate([{...APPS[0],channels:[{kind:'web',primary:true,url:'https://cnas.dz/invented'}]}])).toThrow();
     expect(()=>validate([{...APPS[0],lastChecked:'2099-01-01'}])).toThrow();

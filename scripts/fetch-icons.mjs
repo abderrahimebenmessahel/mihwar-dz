@@ -6,8 +6,10 @@ import {parse} from 'parse5';
 import {request,hostOf} from './lib/discovery.mjs';
 import {platformRequest,tolerantFetch} from './lib/platform-fetch.mjs';
 import {prepareIcon} from './lib/icon-image.mjs';
+import {receiptKey} from './lib/seed-catalogue.mjs';
 
 const apps=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
+const receipts=JSON.parse(fs.readFileSync('data/seed-receipts.json','utf8'));
 const require=createRequire(import.meta.url),fontfile='artifacts/fonts/jakarta-icons.ttf';
 fs.mkdirSync('artifacts/fonts',{recursive:true});
 if(!fs.existsSync(fontfile))execFileSync('python',['-c','from fontTools.ttLib import TTFont; import sys; f=TTFont(sys.argv[1]); f.flavor=None; f.save(sys.argv[2])',require.resolve('@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2'),fontfile]);
@@ -36,7 +38,7 @@ function entryImages(html,baseUrl,isStore){
   const appleLinks=links.filter(item=>(item.rel??'').toLowerCase().split(/\s+/).includes('apple-touch-icon')).map(item=>resolve(item.href)).filter(Boolean);
   const ogImages=nodes.filter(node=>node.tagName==='meta').map(attrs).filter(item=>item.property?.toLowerCase()==='og:image').map(item=>resolve(item.content)).filter(Boolean);
   const base=new URL(baseUrl),fallback=['/favicon.ico','/favicon.png','/assets/favicon.ico'].map(path=>new URL(path,base.origin).href);
-  return [...new Set(isStore?[...ogImages,...iconLinks,...appleLinks,...fallback]:[...iconLinks,...appleLinks,...ogImages,...fallback])];
+  return [...new Set(isStore?ogImages:[...appleLinks,...iconLinks,...fallback])];
 }
 async function monogram(app){
   const hash=[...app.id].reduce((value,char)=>(value*31+char.charCodeAt(0))>>>0,0);
@@ -56,18 +58,24 @@ fs.mkdirSync('public/icons',{recursive:true});
 let cursor=0;
 await Promise.all(Array.from({length:5},async()=>{
   while(cursor<apps.length){
-    const app=apps[cursor++],channel=app.channels.find(item=>item.primary),entryUrl=channel.url,attempts=[];
+    const app=apps[cursor++],entryUrl=app.entryUrl,attempts=[];
     let sourcePage=entryUrl,iconImage=null,sourceUrl=null;
-    const store=['play.google.com','apps.apple.com'].includes(hostOf(entryUrl));
-    try{
-      const page=await platformRequest(entryUrl,{timeout:15000,limit:3*1024*1024});
-      if(page.status!==200||!page.bytes||!/^text\/html|application\/xhtml\+xml/i.test(page.contentType??''))throw Object.assign(new Error(page.error??`entry-http-${page.status}`),{status:page.status??null});
-      sourcePage=page.finalUrl??entryUrl;
-      for(const url of entryImages(page.bytes.toString('utf8'),sourcePage,store)){
-        try{const image=await fetchImage(url);iconImage=image.bytes;sourceUrl=image.url;break;}
-        catch(error){attempts.push({url,status:error.status??null,error:error.message});}
-      }
-    }catch(error){attempts.push({url:entryUrl,status:error.status??null,error:`entry-page:${error.message}`});}
+    const pages=[...new Set([...app.channels.filter(channel=>['android','ios'].includes(channel.kind)).map(channel=>channel.url),entryUrl])];
+    for(const pageUrl of pages){
+      if(iconImage)break;
+      try{
+        const saved=receipts[receiptKey(pageUrl)];
+        const page=saved?.status===200&&saved.bodyFile&&fs.existsSync(saved.bodyFile)?{...saved,bytes:fs.readFileSync(saved.bodyFile)}:await platformRequest(pageUrl,{timeout:15000,limit:6*1024*1024});
+        if(page.status!==200||!page.bytes||!/^text\/html|application\/xhtml\+xml/i.test(page.contentType??''))throw Object.assign(new Error(page.error??`entry-http-${page.status}`),{status:page.status??null});
+        const base=page.finalUrl??pageUrl,store=['play.google.com','apps.apple.com'].includes(hostOf(base));
+        const imageUrls=entryImages(page.bytes.toString('utf8'),base,store);
+        if(!imageUrls.length)attempts.push({url:pageUrl,status:page.status,error:'no-product-og-image'});
+        for(const url of imageUrls){
+          try{const image=await fetchImage(url);iconImage=image.bytes;sourceUrl=image.url;sourcePage=pageUrl;break;}
+          catch(error){attempts.push({url,sourcePage:pageUrl,status:error.status??null,error:error.message});}
+        }
+      }catch(error){attempts.push({url:pageUrl,status:error.status??null,error:`entry-page:${error.message}`});}
+    }
     if(!iconImage)iconImage=await monogram(app);
     for(const size of [64,128]){
       let processor=sharp(iconImage,{limitInputPixels:16_000_000});

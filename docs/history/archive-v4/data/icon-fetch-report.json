@@ -1,0 +1,693 @@
+{
+  "published": 43,
+  "fetched": 29,
+  "monogram": 14,
+  "percentage": 67.44,
+  "topFailedHosts": [
+    {
+      "host": "bib.univ-constantine3.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "bib-univ-constantine3-dz",
+          "entryUrl": "https://www.bib.univ-constantine3.dz/",
+          "attempts": [
+            {
+              "url": "https://www.bib.univ-constantine3.dz/opac-tmpl/bootstrap/images/favicon.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://www.bib.univ-constantine3.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bib.univ-constantine3.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bib.univ-constantine3.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "biblio.estin.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "biblio-estin-dz",
+          "entryUrl": "https://biblio.estin.dz/",
+          "attempts": [
+            {
+              "url": "https://biblio.estin.dz/styles/zen/images/favico.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://biblio.estin.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://biblio.estin.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://biblio.estin.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "bibliouniv.cerist.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "bibliouniv-cerist-dz",
+          "entryUrl": "https://www.bibliouniv.cerist.dz/",
+          "attempts": [
+            {
+              "url": "https://www.bibliouniv.cerist.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bibliouniv.cerist.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bibliouniv.cerist.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "documentation.univ-biskra.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "documentation-univ-biskra-dz",
+          "entryUrl": "https://documentation.univ-biskra.dz/",
+          "attempts": [
+            {
+              "url": "https://documentation.univ-biskra.dz/images/favicon.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://documentation.univ-biskra.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://documentation.univ-biskra.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://documentation.univ-biskra.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "droit.mjustice.gov.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "droit-mjustice-gov-dz",
+          "entryUrl": "https://droit.mjustice.gov.dz/",
+          "attempts": [
+            {
+              "url": "https://droit.mjustice.gov.dz/sites/default/files/logo_favicon.png",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://droit.mjustice.gov.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://droit.mjustice.gov.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://droit.mjustice.gov.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "dspace.univ-batna2.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "dspace-univ-batna2-dz",
+          "entryUrl": "https://dspace.univ-batna2.dz/",
+          "attempts": [
+            {
+              "url": "https://dspace.univ-batna2.dz/",
+              "status": null,
+              "error": "entry-page:The operation was aborted due to timeout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "dz.cnr.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "dz-cnr-dz",
+          "entryUrl": "https://dz.cnr.dz/",
+          "attempts": [
+            {
+              "url": "https://dz.cnr.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://dz.cnr.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://dz.cnr.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "e-learning.lagh-univ.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "e-learning-lagh-univ-dz",
+          "entryUrl": "https://e-learning.lagh-univ.dz/",
+          "attempts": [
+            {
+              "url": "https://e-learning.lagh-univ.dz/pluginfile.php/1/core_admin/favicon/64x64/1777065385/favicon.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://e-learning.lagh-univ.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.lagh-univ.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.lagh-univ.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "e-learning.univ-constantine2.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "e-learning-univ-constantine2-dz",
+          "entryUrl": "https://e-learning.univ-constantine2.dz/",
+          "attempts": [
+            {
+              "url": "https://e-learning.univ-constantine2.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.univ-constantine2.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.univ-constantine2.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "e-nyaba.mjustice.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "e-nyaba-mjustice-dz",
+          "entryUrl": "https://e-nyaba.mjustice.dz/choix.php",
+          "attempts": [
+            {
+              "url": "https://e-nyaba.mjustice.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-nyaba.mjustice.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-nyaba.mjustice.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failedHosts": [
+    {
+      "host": "bib.univ-constantine3.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "bib-univ-constantine3-dz",
+          "entryUrl": "https://www.bib.univ-constantine3.dz/",
+          "attempts": [
+            {
+              "url": "https://www.bib.univ-constantine3.dz/opac-tmpl/bootstrap/images/favicon.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://www.bib.univ-constantine3.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bib.univ-constantine3.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bib.univ-constantine3.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "biblio.estin.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "biblio-estin-dz",
+          "entryUrl": "https://biblio.estin.dz/",
+          "attempts": [
+            {
+              "url": "https://biblio.estin.dz/styles/zen/images/favico.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://biblio.estin.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://biblio.estin.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://biblio.estin.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "bibliouniv.cerist.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "bibliouniv-cerist-dz",
+          "entryUrl": "https://www.bibliouniv.cerist.dz/",
+          "attempts": [
+            {
+              "url": "https://www.bibliouniv.cerist.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bibliouniv.cerist.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.bibliouniv.cerist.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "documentation.univ-biskra.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "documentation-univ-biskra-dz",
+          "entryUrl": "https://documentation.univ-biskra.dz/",
+          "attempts": [
+            {
+              "url": "https://documentation.univ-biskra.dz/images/favicon.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://documentation.univ-biskra.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://documentation.univ-biskra.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://documentation.univ-biskra.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "droit.mjustice.gov.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "droit-mjustice-gov-dz",
+          "entryUrl": "https://droit.mjustice.gov.dz/",
+          "attempts": [
+            {
+              "url": "https://droit.mjustice.gov.dz/sites/default/files/logo_favicon.png",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://droit.mjustice.gov.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://droit.mjustice.gov.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://droit.mjustice.gov.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "dspace.univ-batna2.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "dspace-univ-batna2-dz",
+          "entryUrl": "https://dspace.univ-batna2.dz/",
+          "attempts": [
+            {
+              "url": "https://dspace.univ-batna2.dz/",
+              "status": null,
+              "error": "entry-page:The operation was aborted due to timeout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "dz.cnr.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "dz-cnr-dz",
+          "entryUrl": "https://dz.cnr.dz/",
+          "attempts": [
+            {
+              "url": "https://dz.cnr.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://dz.cnr.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://dz.cnr.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "e-learning.lagh-univ.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "e-learning-lagh-univ-dz",
+          "entryUrl": "https://e-learning.lagh-univ.dz/",
+          "attempts": [
+            {
+              "url": "https://e-learning.lagh-univ.dz/pluginfile.php/1/core_admin/favicon/64x64/1777065385/favicon.ico",
+              "status": 200,
+              "error": "under-32px"
+            },
+            {
+              "url": "https://e-learning.lagh-univ.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.lagh-univ.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.lagh-univ.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "e-learning.univ-constantine2.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "e-learning-univ-constantine2-dz",
+          "entryUrl": "https://e-learning.univ-constantine2.dz/",
+          "attempts": [
+            {
+              "url": "https://e-learning.univ-constantine2.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.univ-constantine2.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-learning.univ-constantine2.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "e-nyaba.mjustice.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "e-nyaba-mjustice-dz",
+          "entryUrl": "https://e-nyaba.mjustice.dz/choix.php",
+          "attempts": [
+            {
+              "url": "https://e-nyaba.mjustice.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-nyaba.mjustice.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://e-nyaba.mjustice.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "paiement.algerietelecom.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "at-payment",
+          "entryUrl": "https://paiement.algerietelecom.dz/",
+          "attempts": [
+            {
+              "url": "https://paiement.algerietelecom.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://paiement.algerietelecom.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://paiement.algerietelecom.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "safqatic.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "safqatic-dz",
+          "entryUrl": "https://www.safqatic.dz/",
+          "attempts": [
+            {
+              "url": "https://www.safqatic.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.safqatic.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.safqatic.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "solidarite-nazaha.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "solidarite-nazaha-dz",
+          "entryUrl": "https://www.solidarite-nazaha.dz/",
+          "attempts": [
+            {
+              "url": "https://www.solidarite-nazaha.dz/img/logo.png",
+              "status": 200,
+              "error": "Input image exceeds pixel limit"
+            },
+            {
+              "url": "https://www.solidarite-nazaha.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.solidarite-nazaha.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.solidarite-nazaha.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "host": "tawdif-solidarite.dz",
+      "products": 1,
+      "failures": [
+        {
+          "id": "tawdif-solidarite-dz",
+          "entryUrl": "https://www.tawdif-solidarite.dz/",
+          "attempts": [
+            {
+              "url": "https://www.tawdif-solidarite.dz/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.tawdif-solidarite.dz/favicon.png",
+              "status": 404,
+              "error": "http-404"
+            },
+            {
+              "url": "https://www.tawdif-solidarite.dz/assets/favicon.ico",
+              "status": 404,
+              "error": "http-404"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

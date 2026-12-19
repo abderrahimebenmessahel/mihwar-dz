@@ -1,52 +1,44 @@
 import fs from 'node:fs';
 import {z} from 'zod';
 import {allowed,readTiers} from '../src/lib/allowlist.mjs';
-import {normalise,rejection} from './lib/discovery.mjs';
-import {platformKey,readSplits,entryStatus} from './promote.mjs';
-import {isBoilerplate} from './lib/platform-editorial.mjs';
-const copy=z.string().trim().min(2),kinds=z.enum(['web','android','ios','ussd','office']);
+import {receiptKey,seedCoverage} from './lib/seed-catalogue.mjs';
+
+const copy=z.string().trim().min(2),date=z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+const channel=z.union([
+  z.object({kind:z.enum(['web','android','ios']),url:z.string().url(),primary:z.boolean()}).strict(),
+  z.object({kind:z.literal('ussd'),code:z.string().regex(/^\*\d+#$/),primary:z.boolean()}).strict(),
+]);
 export const Product=z.object({
- id:z.string().regex(/^[a-z0-9-]+$/),category:z.enum(['documents','social','work','money','housing','utilities','education','health','business','transport','uncategorised']),
- owner:z.enum(['government','public_enterprise','private','ngo','unknown']),coverage:z.union([z.literal('national'),z.array(z.number().int().min(1).max(69)).min(1)]),platforms:z.array(kinds).min(1),cost:z.enum(['free','freemium','paid']),arabicSupport:z.enum(['full','partial','none']),
-  nameAr:copy,nameFr:copy,taglineAr:copy,taglineFr:copy,descriptionAr:copy,descriptionFr:copy,whoAr:copy,whoFr:copy,howToStartAr:copy,howToStartFr:copy,
- channels:z.array(z.object({kind:kinds,url:z.string().url(),label:z.object({ar:copy,fr:copy}).optional(),primary:z.boolean(),tls:z.literal('invalid').optional(),insecure:z.boolean().optional()}).strict()).min(1),
- icon:z.object({src:z.string().regex(/^\/icons\/[a-z0-9-]+-64\.webp$/),credit:copy,sourceUrl:z.string().url().nullable()}).strict(),editorialStatus:z.enum(['auto','reviewed']),related:z.array(z.string()).optional(),
- lastChecked:z.string().regex(/^\d{4}-\d{2}-\d{2}$/),sources:z.array(z.string().url()).min(1),costScope:z.literal('public-entry-page'),coverageVerified:z.boolean(),linkStatus:z.enum(['live','unknown','broken']),costVerified:z.boolean(),arabicSupportVerified:z.boolean(),
- platformKey:z.string().min(3),evidenceUrl:z.string().url(),evidenceSha256:z.string().regex(/^[a-f0-9]{64}$/),discoveredUrl:z.string().url(),ownerVerified:z.boolean(),translation:z.object({status:z.enum(['auto','failed','none']),fields:z.array(z.string()),nameTranslated:z.literal(false)}).strict(),editorialBasis:z.enum(['source-paragraph','directory-declaration']),tls:z.literal('invalid').optional(),insecure:z.boolean().optional(),
+  id:z.string().regex(/^[a-z0-9-]+$/),nameAr:copy,nameFr:copy,taglineAr:copy,taglineFr:copy,descriptionAr:copy,descriptionFr:copy,whoAr:copy,whoFr:copy,howToStartAr:copy,howToStartFr:copy,
+  category:z.enum(['documents','money','work','housing','health','education','transport','utilities','market','safety']),owner:z.enum(['gov','public','private']),scope:z.string().regex(/^(nat|[0-9]{1,2}(,[0-9]{1,2})*)$/),coverage:z.union([z.literal('national'),z.array(z.number().int().min(1).max(69)).min(1)]),platforms:z.array(z.enum(['web','android','ios','ussd'])).min(1),cost:z.enum(['free','freemium','paid']),arabicSupport:z.enum(['full','partial','none']),
+  channels:z.array(channel).min(1),icon:z.object({src:z.string().regex(/^\/icons\/[a-z0-9-]+-64\.webp$/),credit:copy,sourceUrl:z.union([z.string().url(),z.null()])}).strict(),
+  editorialStatus:z.literal('reviewed'),lastChecked:date,sources:z.array(z.union([z.string().url(),z.string().regex(/^seed:[a-z0-9-]+$/)])).min(1),linkStatus:z.enum(['live','unknown','broken']),costScope:z.literal('public-entry-page'),costVerified:z.boolean(),arabicSupportVerified:z.boolean(),coverageVerified:z.boolean(),ownerVerified:z.boolean(),seedUrl:z.string().min(2),entryUrl:z.string().url(),seedOwner:z.enum(['gov','public','private']),seedScope:z.string().min(1),editorialBasis:z.literal('seed-owner'),
 }).strict();
-const tiers=readTiers(),splits=readSplits(),receipts=JSON.parse(fs.readFileSync('data/verification.json','utf8')),discovery=JSON.parse(fs.readFileSync('data/discovery.json','utf8'));
-const evidencePages=[...(discovery.legacy?.pages??[]),...discovery.pages],links=[...(discovery.legacy?.links??[]),...discovery.links];
-const evidenceLinks=new Set(links.map(link=>`${normalise(link.parent)}\n${link.parentSha256}\n${normalise(link.url)}`));
-const evidenceReceipts=new Map(evidencePages.filter(page=>page.status===200&&page.sha256).map(page=>[`${normalise(page.finalUrl??page.url??page.requested)}\n${page.sha256}`,page]));
-export function validate(records){
- const ids=new Set();
- for(const raw of records){const app=Product.parse(raw);if(ids.has(app.id))throw Error('Duplicate product '+app.id);ids.add(app.id);
-  if(app.channels.filter(c=>c.primary).length!==1)throw Error('Exactly one primary channel required');
-  if(new Set(app.channels.map(c=>c.kind+c.url)).size!==app.channels.length)throw Error('Duplicate channel');
-    if(!app.whoAr||!app.whoFr||!app.howToStartAr||!app.howToStartFr)throw Error('Required editorial must be bilingual');
-    if(!app.coverageVerified&&(!app.descriptionAr.includes('لم يُتحقق من التوفر الجغرافي')||!app.descriptionFr.includes('disponibilité géographique n’a pas été vérifiée')))throw Error('Unverified national coverage must be stated in both descriptions '+app.id);
-   const evidence=evidenceLinks.has(`${normalise(app.evidenceUrl)}\n${app.evidenceSha256}\n${normalise(app.discoveredUrl)}`);
-    if(!evidence)throw Error('No exact directory evidence '+app.id+' '+app.evidenceUrl);
-   if(!allowed(app.evidenceUrl,'evidence',tiers))throw Error('Unallowlisted evidence '+app.evidenceUrl);
-   const evidenceReceipt=evidenceReceipts.get(`${normalise(app.evidenceUrl)}\n${app.evidenceSha256}`);
-   if(!evidenceReceipt)throw Error('Invalid evidence receipt '+app.id);
-   const evidenceRedirects=[app.evidenceUrl,evidenceReceipt.finalUrl,...(evidenceReceipt.requested===app.evidenceUrl?[evidenceReceipt.requested,...(evidenceReceipt.redirects??[])]:[])].filter(Boolean);
-   if(!evidenceRedirects.every(url=>url.startsWith('https:')&&allowed(url,'evidence',tiers)))throw Error('Evidence redirect outside evidence tier '+app.id);
-  for(const channel of app.channels){
-   const r=receipts[normalise(channel.url)];
-   if(!allowed(channel.url,'service',tiers,channel.insecure))throw Error('Forbidden channel '+channel.url);
-   if(!r||r.redirects.length>3||(!r.error&&rejection(r.finalUrl))||r.error&&app.linkStatus!=='unknown')throw Error('Invalid channel receipt '+channel.url);
-   if(platformKey(channel.url,splits)!==app.platformKey&&!links.some(l=>normalise(l.url)===normalise(channel.url)))throw Error('Channel has no platform discovery '+channel.url);
-   if(![channel.url,r.finalUrl,...r.redirects].every(url=>(url.startsWith('https:')||channel.insecure&&url.startsWith('http:'))&&allowed(url,'service',tiers,channel.insecure)))throw Error('Redirect outside service tier');
-   const insecure=Boolean(channel.url.startsWith('http:')||r.insecure||r.finalUrl.startsWith('http:')||r.redirects.some(url=>url.startsWith('http:')));
-   if(!!channel.insecure!==insecure||channel.tls!==r.tls)throw Error('Transport status mismatch '+channel.url);
+const tiers=readTiers();
+const records=JSON.parse(fs.readFileSync('content/apps.json','utf8'));
+const seedReceipts=fs.existsSync('data/seed-receipts.json')?JSON.parse(fs.readFileSync('data/seed-receipts.json','utf8')):{};
+const seedRows=JSON.parse(fs.readFileSync('data/seed-catalogue.json','utf8'));
+const seedById=new Map(seedRows.map(row=>[row.id,row]));
+const observed=url=>url.startsWith('seed:')?null:seedReceipts[receiptKey(url)];
+export function validate(input=records){
+  const ids=new Set(),publishedRows=new Set(input.map(row=>row.id));
+  for(const raw of input){
+    const app=Product.parse(raw),seed=seedById.get(app.id);if(!seed)throw Error(`Published record is not in seed: ${app.id}`);if(ids.has(app.id))throw Error(`Duplicate product ${app.id}`);ids.add(app.id);
+    if(app.nameAr!==seed.nameAr||app.nameFr!==seed.nameFr||JSON.stringify(app.coverage)!==JSON.stringify(seedCoverage(seed.scope)))throw Error(`Seed names or coverage changed: ${app.id}`);
+    if(app.seedUrl!==seed.url||app.seedOwner!==seed.owner||app.seedScope!==seed.scope||app.owner!==seed.owner||app.scope!==seed.scope||app.category!==seed.category||JSON.stringify(app.platforms)!==JSON.stringify(seed.platforms))throw Error(`Seed fields changed: ${app.id}`);
+    if(app.channels.filter(item=>item.primary).length!==1)throw Error(`Exactly one primary channel required: ${app.id}`);
+    if(new Set(app.channels.map(item=>item.kind)).size!==app.channels.length)throw Error(`Duplicate channel kind: ${app.id}`);
+    if(!app.channels.every(item=>item.kind==='ussd'||allowed(item.url,'service',tiers)&&new URL(item.url).hostname!=='itunes.apple.com'))throw Error(`Channel outside allowlist: ${app.id}`);
+    if(!allowed(app.entryUrl,'service',tiers))throw Error(`Entry outside allowlist: ${app.id}`);
+    if(!app.icon.credit||(!('sourceUrl' in app.icon)))throw Error(`Icon provenance missing: ${app.id}`);
+    if(app.sources[0]!==`seed:${app.id}`||!app.sources.every(url=>url===`seed:${app.id}`||allowed(url,'service',tiers)&&observed(url)))throw Error(`Unopened or unallowlisted source: ${app.id}`);
+    if(!observed(app.entryUrl))throw Error(`Missing entry receipt: ${app.id}`);
+    for(const item of app.channels)if(item.kind!=='ussd'&&!observed(item.url))throw Error(`Missing channel receipt: ${app.id} ${item.url}`);
+    if(app.lastChecked>new Date().toISOString().slice(0,10))throw Error(`Future observation date: ${app.id}`);
+    const dates=app.sources.map(url=>observed(url)?.fetchedAt).filter(Boolean).sort();if(!dates.length||app.lastChecked!==dates.at(-1).slice(0,10))throw Error(`Invalid observation date: ${app.id}`);
   }
-   if(!app.sources.every(url=>app.channels.some(c=>c.url===url)||url===app.evidenceUrl))throw Error('Unverified source');
-   const primary=app.channels.find(c=>c.primary),primaryReceipt=receipts[normalise(primary.url)],expectedStatus=entryStatus(primaryReceipt,app.platformKey,splits);
-    if(app.linkStatus!==expectedStatus)throw Error('Inaccurate platform status '+app.id);
-    if(isBoilerplate(primaryReceipt.document)&&app.editorialBasis!=='directory-declaration')throw Error('Server boilerplate used as product editorial '+app.id);
-  if(app.lastChecked!==app.channels.map(c=>receipts[normalise(c.url)].fetchedAt.slice(0,10)).sort().at(-1)||app.lastChecked>new Date().toISOString().slice(0,10))throw Error('Invalid observation date');
-  if(app.related?.some(id=>id===app.id||!records.some(a=>a.id===id)))throw Error('Invalid related product');
- }return records;
+  const failedAppOnly=new Set((JSON.parse(fs.readFileSync('data/seed-channel-resolution.json','utf8')).appOnlyFailures??[]).map(row=>row.id));
+  for(const seed of seedRows)if(!publishedRows.has(seed.id)&&!failedAppOnly.has(seed.id))throw Error(`Non failed seed row missing: ${seed.id}`);
+  return input;
 }
-if(process.argv[1]?.endsWith('validate-content.mjs'))console.log(`Validated ${validate(JSON.parse(fs.readFileSync('content/apps.json','utf8'))).length} bilingual platform records with directory evidence and recorded link status.`);
+if(process.argv[1]?.endsWith('validate-content.mjs'))console.log(`Validated ${validate().length} seed catalogue records.`);

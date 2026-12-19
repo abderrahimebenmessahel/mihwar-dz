@@ -1,22 +1,9 @@
-# Public-entry review
+# Seed editorial review — Amendment 8
 
-Observed on 2026-12-17. Recorded response timestamps, URLs and available response hashes are in SOURCE-CHECKS.json. Failed or unverifiable seeds are in BACKLOG.md. Local raw responses remain in ignored artifacts/sources/. A successful response alone was not treated as proof of authenticated features.
+The owner supplies identity, names, category, owner and geographic scope in `data/seed-catalogue.json`. All 72 rows have a dated official-page attempt in `data/seed-receipts.json`; 47 entry observations were 2xx and 25 remain unknown. An attempted URL or a 2xx response does not establish authenticated functions.
 
-| Record | Observed public content supporting the editorial summary |
-|---|---|
-| dzds-portal | Arabic sector and audience navigation, search and links to public platforms |
-| cnas | Arabic CNAS information, digital-platform links and several sections marked French-only |
-| cnas-elhanaa | El Hanaa entry, reimbursement-history and insured-person information descriptions; FR/AR controls |
-| cnas-teletransmission | CNAS employer entry with declaration and employee information description |
-| mtess | Ministry sector navigation and links to employment/social-security bodies |
-| aadl | Bilingual AADL3 entry and connection link; no account accessed |
-| sakani | OPGI–AADL login with Arabic/French language choices; no account accessed |
-| ade | Public water-provider information, agency lookup and customer-space links |
-| algerie-telecom | Public offer information, payment/customer links and Arabic language control |
-| at-payment | Public bill-payment and internet-recharge choices with Arabic language control |
-| bac-onec | Arabic baccalaureate-results entry, candidate fields and session information |
-| progres | Ministry page linking PROGRES platforms; only the ministry entry is linked by Mihwar |
+`data/seed-editorial.tsv` holds concise Arabic/French topics, actions and audiences. The generator adds a second sentence directing readers to the publisher, and one start instruction for the actual primary channel. Arkami uses the exact *254# code. Idjraati discloses the unresolved store listing and links to the exact ministry seed page. No fees, delays, legal effects or local operating-area claim is added to the descriptions.
 
-All records describe free access to the public entry page, not the cost of the underlying product or transaction. Arabic support is limited to the inspected public entry; partial means Arabic controls/content were observed but full interface coverage was not established. National classification is a default, not verified geographic availability. No account, payment or private information was used.
+Official names and scopes remain byte-for-byte seed values even when the supplied wording may need later owner review. The source marker `seed:<id>` makes this editorial basis explicit. The geographic badges express seed scope, not independent verification of current operations. Cost and Arabic-interface completeness remain unknown and are excluded from the corresponding filters.
 
-Exact Google Play entries for Yassir and temtem were fetched and their displayed publishers observed. They remain backlogged because application language coverage was not established. No unverified store link is rendered.
+No account was opened, transaction executed or personal data submitted. Store searches compare only case/diacritic-normalized exact titles and retain result order. The known identifiers in Amendment 8 bypass search. No crawler referral is required or used for publication.

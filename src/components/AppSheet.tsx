@@ -2,7 +2,6 @@ import { useEffect, useRef } from 'react';
 import { useDesignContent } from './DesignContent';
 import {
   formatArabicSupport,
-  formatOwner,
   formatPlatform,
 } from '../data/i18n';
 import type { App, Lang } from '../types/mihwar';
@@ -19,7 +18,7 @@ export interface AppSheetProps {
 }
 
 export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }: AppSheetProps) {
-  const {strings:STRINGS,categories:CATEGORIES,formatCost,fixture}=useDesignContent();
+  const {strings:STRINGS,categories:CATEGORIES,formatCost,formatOwner,fixture}=useDesignContent();
   const t = STRINGS[lang];
   const panel = useRef<HTMLDivElement>(null);
 
@@ -75,7 +74,7 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
   const costLabel = app.costVerified===false?(lang==='fr'?'Coût non vérifié':'التكلفة غير متحققة'):formatCost(app.cost, lang);
   const arabicLabel = app.arabicSupportVerified===false?(lang==='fr'?'Arabe non vérifié':'دعم العربية غير متحقق'):formatArabicSupport(app.arabicSupport, lang);
   const ownerLabel = formatOwner(app.owner, lang);
-  const platformsLabel = app.platforms.map((p) => formatPlatform(p, lang)).join(' · ');
+   const platformsLabel = [...new Set(app.channels.map(channel=>channel.kind))].map((p) => formatPlatform(p, lang)).join(' · ');
   const coverageLabel =
     app.coverage === 'national'
       ? t.sheetCoverageNational
@@ -124,7 +123,6 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
               <p className="mt-0.5 text-[length:var(--text-xs)] text-[var(--text-secondary)]">
                 {tagline}
               </p>
-              {!!app.translation?.fields.length&&<p className="mt-0.5 text-[10px] text-[var(--text-muted)]">{lang==='fr'?'Texte traduit automatiquement ; nom officiel conservé':'نص مترجم آلياً؛ الاسم الرسمي محفوظ'}</p>}
             </div>
           </div>
 
@@ -190,14 +188,12 @@ export function AppSheet({ app, open, onClose, lang = 'ar', standalone = false }
             {!fixture&&<p className="text-[11px] text-[var(--text-muted)] tabular-nums pt-0.5">
               {lang==='fr'?'Dernier contrôle du lien : ':'آخر فحص للرابط: '}{new Intl.DateTimeFormat(lang==='fr'?'fr-DZ':'ar-DZ-u-nu-latn',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(app.lastChecked+'T00:00:00Z'))}
             </p>}
-            {app.evidenceUrl&&<p data-link-context="evidence" className="text-[11px] text-[var(--text-muted)] pt-0.5">{lang==='fr'?'Répertoire source : ':'الدليل المصدر: '}<a href={app.evidenceUrl} data-link-tier="evidence" rel="nofollow noopener noreferrer" className="underline">{lang==='fr'?'consulter la page':'عرض الصفحة'}</a></p>}
           </section>
-          {!!app.related?.length&&<section><SectionHeading>{lang==='fr'?'Services associés':'خدمات ذات صلة'}</SectionHeading><div className="flex flex-wrap gap-2 mt-2">{app.related.map(id=><a key={id} data-app={id} href={`${lang==='fr'?'/fr':''}/app/${id}/`} className="min-h-[32px] px-2.5 py-1 rounded-[var(--radius-pill)] border border-[var(--border-hairline)] text-[var(--text-secondary)]">{id}</a>)}</div></section>}
         </div>
 
         {/* Stacked Full-Width Action Buttons */}
         <div className="px-5 sm:px-6 py-4 border-t border-[var(--border-hairline)] bg-white/[0.02] flex flex-col gap-2.5">
-          {app.channels.map(c=><ChannelButton key={c.kind+c.url} channel={c} lang={lang}/>)}
+          {app.channels.map(c=><ChannelButton key={c.kind+(c.kind==='ussd'?c.code:c.url)} channel={c} lang={lang}/>)}
           <p className="text-[11px] text-[var(--text-muted)]">{lang==='fr'?"Les icônes appartiennent à leurs titulaires, usage d'identification":"الأيقونات ملك لأصحابها وتُستعمل للتعريف فقط"} <a data-link-tier="feedback" href="https://github.com/abderrahimebenmessahel/mihwar-dz/issues/new?title=Icon%20removal" className="underline">{lang==='fr'?'Demander un retrait':'طلب إزالة'}</a></p>
         </div>
       </div>

@@ -142,11 +142,9 @@ export const STRINGS = {
 
 export function formatOwner(owner: AppOwner, lang: Lang): string {
   const map: Record<AppOwner, { ar: string; fr: string }> = {
-    government: { ar: 'مؤسسة عمومية / إدارة', fr: 'Administration publique' },
-    public_enterprise: { ar: 'مؤسسة وطنية', fr: 'Entreprise publique' },
-    private: { ar: 'مبادرة خاصة', fr: 'Secteur privé' },
-    ngo: { ar: 'جمعية / مجتمع مدني', fr: 'Association' },
-    unknown: { ar: 'الجهة المالكة غير مؤكدة', fr: 'Propriétaire non confirmé' },
+    gov: { ar: 'حكومي', fr: 'Gouvernement' },
+    public: { ar: 'مؤسسة عمومية', fr: 'Entreprise publique' },
+    private: { ar: 'خاص', fr: 'Privé' },
   };
   return map[owner][lang];
 }
@@ -175,7 +173,6 @@ export function formatPlatform(platform: AppPlatform, lang: Lang): string {
     android: { ar: 'أندرويد', fr: 'Android' },
     ios: { ar: 'آيفون', fr: 'iOS' },
     ussd: { ar: 'USSD', fr: 'USSD' },
-    office: { ar: 'شباك محلي', fr: 'Guichet' },
   };
   return map[platform][lang];
 }

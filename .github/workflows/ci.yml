@@ -59,9 +59,10 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm check
+      - run: pnpm check:curation
       - run: node scripts/check-pages-404.mjs
       - run: node scripts/measure-browser.mjs
-      - run: pnpm lighthouse --default-only
+      - run: pnpm lighthouse --default-only --slug=baridimob
       - uses: actions/upload-artifact@v4
         if: always()
         with:

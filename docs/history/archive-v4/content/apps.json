@@ -1,0 +1,2473 @@
+[
+  {
+    "id": "alumni-univ-setif-dz",
+    "nameAr": "ج ف ع س 1",
+    "nameFr": "ج ف ع س 1",
+    "taglineAr": "خريجو جامعة سطيف 1 – فرحات عباس",
+    "taglineFr": "Alumni de l'Université de Sétif 1 – Ferhat Abbas",
+    "descriptionAr": "يذكر الدليل «ج ف ع س 1» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « ج ف ع س 1 » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «ج ف ع س 1».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « ج ف ع س 1 ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "alumni.univ-setif.dz",
+    "evidenceUrl": "https://www.univ-setif.dz/",
+    "evidenceSha256": "12e99007c823499910902ccb03570a47da5152ab168c969e9c15b1de731fc8e6",
+    "discoveredUrl": "https://alumni.univ-setif.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://alumni.univ-setif.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/alumni-univ-setif-dz-64.webp",
+      "credit": "ج ف ع س 1 — titulaire de la marque",
+      "sourceUrl": "https://alumni.univ-setif.dz/img/base/logo.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.univ-setif.dz/",
+      "https://alumni.univ-setif.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "angem-dz",
+    "nameAr": "الرئيسية | ANGEM",
+    "nameFr": "الرئيسية | ANGEM",
+    "taglineAr": "تسديد القروض عبر الإنترنت",
+    "taglineFr": "Payer des prêts en ligne",
+    "descriptionAr": "استعد لتبسيط عمليات تسديد القروض عبر تطبيقنا . قريبًا، ستتمكن من إجراء عمليات التسديد بسرعة وسهولة، مباشرة من هاتفك الذكي؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Préparez-vous à simplifier les processus de remboursement de prêt grâce à notre application. Bientôt, vous pourrez effectuer des paiements rapidement et facilement, directement depuis votre smartphone ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «الرئيسية | ANGEM».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « الرئيسية | ANGEM ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "angem.dz",
+    "evidenceUrl": "https://cde.dz/ar/",
+    "evidenceSha256": "5b03f03a4170ec6ab51d416825b1b7c5325bc88fc01f39f70e55bb8ea4d58036",
+    "discoveredUrl": "https://www.angem.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.angem.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/angem-dz-64.webp",
+      "credit": "الرئيسية | ANGEM — titulaire de la marque",
+      "sourceUrl": "https://www.angem.dz/wp-content/uploads/2025/01/favicon-150x150.webp"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://cde.dz/ar/",
+      "https://www.angem.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "my-idoom",
+    "nameAr": "‎MY IDOOM App - App Store",
+    "nameFr": "‎MY IDOOM App - App Store",
+    "taglineAr": "قم بتنزيل MY IDOOM من Algérie Télécom على متجر التطبيقات. اطلع على لقطات الشاشة والتقييمات والمراجعات ونصائح المستخدم والمزيد من الألعاب مثل",
+    "taglineFr": "Téléchargez MY IDOOM par Algérie Télécom sur l'App Store. Consultez des captures d'écran, des notes et des avis, des conseils d'utilisation ",
+    "descriptionAr": "يذكر الدليل «‎MY IDOOM App - App Store» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « ‎MY IDOOM App - App Store » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «‎MY IDOOM App - App Store».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « ‎MY IDOOM App - App Store ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "apps.apple.com/dz/app/myidoom/id1660522792",
+    "evidenceUrl": "https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188",
+    "evidenceSha256": "b0f22e1929a598d0a1e02a106bd39e20015cb12298b210e7c4597bf3c7c25690",
+    "discoveredUrl": "https://apps.apple.com/dz/app/myidoom/id1660522792",
+    "category": "utilities",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "ios",
+        "url": "https://apps.apple.com/dz/app/myidoom/id1660522792",
+        "primary": true
+      },
+      {
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=com.at.dz",
+        "primary": false
+      }
+    ],
+    "icon": {
+      "src": "/icons/my-idoom-64.webp",
+      "credit": "‎MY IDOOM App - App Store — titulaire de la marque",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/28/b3/b828b39d-86fb-b978-3e2c-5aa296354088/Placeholder.mill/1200x630wa.jpg"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.algerietelecom.dz/fr/particuliers/my-idoom-prod188",
+      "https://apps.apple.com/dz/app/myidoom/id1660522792",
+      "https://play.google.com/store/apps/details?id=com.at.dz"
+    ],
+    "linkStatus": "unknown"
+  },
+  {
+    "id": "bib-univ-constantine3-dz",
+    "nameAr": "Koha online catalog",
+    "nameFr": "Koha online catalog",
+    "taglineAr": "قم بتسجيل الدخول إلى حسابك",
+    "taglineFr": "Connectez-vous à votre compte",
+    "descriptionAr": "يذكر الدليل «Koha online catalog» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Koha online catalog » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Koha online catalog».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Koha online catalog ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "bib.univ-constantine3.dz",
+    "evidenceUrl": "https://fartcul.univ-constantine3.dz/",
+    "evidenceSha256": "4fe6a1c55d92863768f7f3e083516e5840a7b8b52ed69362d1cb59ff46aae1e9",
+    "discoveredUrl": "http://www.bib.univ-constantine3.dz/cgi-bin/koha/opac-library.pl",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.bib.univ-constantine3.dz/",
+        "primary": true,
+        "tls": "invalid"
+      }
+    ],
+    "icon": {
+      "src": "/icons/bib-univ-constantine3-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://fartcul.univ-constantine3.dz/",
+      "https://www.bib.univ-constantine3.dz/"
+    ],
+    "linkStatus": "unknown",
+    "tls": "invalid"
+  },
+  {
+    "id": "biblio-ensbiotech-edu-dz",
+    "nameAr": "PMB",
+    "nameFr": "PMB",
+    "taglineAr": "منصة مذكورة في الدليل",
+    "taglineFr": "Plateforme citée dans le répertoire",
+    "descriptionAr": "يذكر الدليل «PMB» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « PMB » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "failed",
+      "fields": [],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «PMB».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « PMB ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "biblio.ensbiotech.edu.dz",
+    "evidenceUrl": "https://wp.ensbiotech.edu.dz/fr/",
+    "evidenceSha256": "cdf028516add88517a7d5ed78734d6d7186c6776709c2d178c3c3bb62dcbd090",
+    "discoveredUrl": "https://biblio.ensbiotech.edu.dz/opac_css/index.php",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://biblio.ensbiotech.edu.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/biblio-ensbiotech-edu-dz-64.webp",
+      "credit": "PMB — titulaire de la marque",
+      "sourceUrl": "https://biblio.ensbiotech.edu.dz/images/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://wp.ensbiotech.edu.dz/fr/",
+      "https://biblio.ensbiotech.edu.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "biblio-estin-dz",
+    "nameAr": "Catalogue en ligne Bibliothèque centrale",
+    "nameFr": "Catalogue en ligne Bibliothèque centrale",
+    "taglineAr": "الفهرس الإلكتروني للمكتبة المركزية.",
+    "taglineFr": "Catalogue en ligne Bibliothèque centrale.",
+    "descriptionAr": "يذكر الدليل «Catalogue en ligne Bibliothèque centrale» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Catalogue en ligne Bibliothèque centrale » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Catalogue en ligne Bibliothèque centrale».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Catalogue en ligne Bibliothèque centrale ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "biblio.estin.dz",
+    "evidenceUrl": "https://estin.dz/",
+    "evidenceSha256": "fecf96b19488ddd5df1de09b5e729eca4c6b8c5e6896161a2238ce65e5b4a52e",
+    "discoveredUrl": "https://biblio.estin.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://biblio.estin.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/biblio-estin-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://estin.dz/",
+      "https://biblio.estin.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "bibliouniv-cerist-dz",
+    "nameAr": "BiblioUniv Algérie - Le Portail des Bibliothèques Universitaires Algeriènnes",
+    "nameFr": "BiblioUniv Algérie - Le Portail des Bibliothèques Universitaires Algeriènnes",
+    "taglineAr": "المكتبات والمعلومات: بين الدراسة وتحديات التوظيف",
+    "taglineFr": "Bibliothèques et information : entre enjeux d’études et d’emploi",
+    "descriptionAr": "يذكر الدليل «BiblioUniv Algérie - Le Portail des Bibliothèques Universitaires Algeriènnes» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « BiblioUniv Algérie - Le Portail des Bibliothèques Universitaires Algeriènnes » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «BiblioUniv Algérie - Le Portail des Bibliothèques Universitaires Algeriènnes».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « BiblioUniv Algérie - Le Portail des Bibliothèques Universitaires Algeriènnes ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "bibliouniv.cerist.dz",
+    "evidenceUrl": "https://bibliotheque.univ-batna.dz/",
+    "evidenceSha256": "16cbc05c5fecc50f788871e9b3b2d801df5b0b90eb9855a7fa7710f26afecba8",
+    "discoveredUrl": "https://www.bibliouniv.cerist.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.bibliouniv.cerist.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/bibliouniv-cerist-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://bibliotheque.univ-batna.dz/",
+      "https://www.bibliouniv.cerist.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "cbc-univ-setif2-dz",
+    "nameAr": "PMB",
+    "nameFr": "PMB",
+    "taglineAr": "منصة مذكورة في الدليل",
+    "taglineFr": "Plateforme citée dans le répertoire",
+    "descriptionAr": "يذكر الدليل «PMB» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « PMB » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "failed",
+      "fields": [],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «PMB».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « PMB ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "cbc.univ-setif2.dz",
+    "evidenceUrl": "https://www.univ-setif2.dz/",
+    "evidenceSha256": "c0a5a9482ca4dcc7dcbddb627d630f179cf7db714c37cacce5c036cc1e139759",
+    "discoveredUrl": "https://cbc.univ-setif2.dz/opac_css/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://cbc.univ-setif2.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/cbc-univ-setif2-dz-64.webp",
+      "credit": "PMB — titulaire de la marque",
+      "sourceUrl": "https://cbc.univ-setif2.dz/images/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.univ-setif2.dz/",
+      "https://cbc.univ-setif2.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "depot-enssp-dz",
+    "nameAr": "Se connecter · Dépôt des mémoires · ENSSP",
+    "nameFr": "Se connecter · Dépôt des mémoires · ENSSP",
+    "taglineAr": "تسجيل الدخول",
+    "taglineFr": "Se connecter",
+    "descriptionAr": "فقدت كلمة المرور. استخدم الرابط الموجود أسفل النموذج؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Mot de passe perdu . Utilisez le lien sous le formulaire ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Se connecter · Dépôt des mémoires · ENSSP».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Se connecter · Dépôt des mémoires · ENSSP ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "depot.enssp.dz",
+    "evidenceUrl": "https://enssp.dz/ar",
+    "evidenceSha256": "078fa744f9b6d8b9fbe368f33cd22632a87fd58ca4a2c8c602cfdf27feecf605",
+    "discoveredUrl": "https://depot.enssp.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://depot.enssp.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/depot-enssp-dz-64.webp",
+      "credit": "Se connecter · Dépôt des mémoires · ENSSP — titulaire de la marque",
+      "sourceUrl": "https://depot.enssp.dz/brand/logos/favicon-48.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://enssp.dz/ar",
+      "https://depot.enssp.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "documentation-univ-biskra-dz",
+    "nameAr": "PMB",
+    "nameFr": "PMB",
+    "taglineAr": "منصة مذكورة في الدليل",
+    "taglineFr": "Plateforme citée dans le répertoire",
+    "descriptionAr": "يذكر الدليل «PMB» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « PMB » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "failed",
+      "fields": [],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «PMB».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « PMB ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "documentation.univ-biskra.dz",
+    "evidenceUrl": "https://www.univ-biskra.dz/index.php/ar",
+    "evidenceSha256": "deb2228ab216eb6f05cdfb96c512ffbae5b674070cb7b28573101313ede98656",
+    "discoveredUrl": "https://documentation.univ-biskra.dz/opac_css/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://documentation.univ-biskra.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/documentation-univ-biskra-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.univ-biskra.dz/index.php/ar",
+      "https://documentation.univ-biskra.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "droit-mjustice-gov-dz",
+    "nameAr": "بوابة القانون الجزائري",
+    "nameFr": "بوابة القانون الجزائري",
+    "taglineAr": "استمارة البحث",
+    "taglineFr": "Formulaire de recherche",
+    "descriptionAr": "يذكر الدليل «بوابة القانون الجزائري» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « بوابة القانون الجزائري » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «بوابة القانون الجزائري».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « بوابة القانون الجزائري ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "droit.mjustice.gov.dz",
+    "evidenceUrl": "https://www.mjustice.gov.dz/en/",
+    "evidenceSha256": "c13523f93ed1fb42616b6321a5ce9d583423681f42adb46d9b2991edfa6c518b",
+    "discoveredUrl": "https://droit.mjustice.gov.dz/fr",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://droit.mjustice.gov.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/droit-mjustice-gov-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.mjustice.gov.dz/en/",
+      "https://droit.mjustice.gov.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "dspace-ensa-dz",
+    "nameAr": "DSpace Repository",
+    "nameFr": "DSpace Repository",
+    "taglineAr": "دي سبيس إنسا",
+    "taglineFr": "ENSA",
+    "descriptionAr": "يذكر الدليل «DSpace Repository» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « DSpace Repository » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «DSpace Repository».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « DSpace Repository ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "dspace.ensa.dz",
+    "evidenceUrl": "https://www.ensa.dz/",
+    "evidenceSha256": "aaf4e405b66430f4e444eb92100f3aada866b8610e59428a248119d1e8f88ec1",
+    "discoveredUrl": "http://dspace.ensa.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "http://dspace.ensa.dz/",
+        "primary": true,
+        "insecure": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/dspace-ensa-dz-64.webp",
+      "credit": "DSpace Repository — titulaire de la marque",
+      "sourceUrl": "http://dspace.ensa.dz/assets/dspace/images/favicons/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.ensa.dz/",
+      "http://dspace.ensa.dz/"
+    ],
+    "linkStatus": "live",
+    "insecure": true
+  },
+  {
+    "id": "dspace-essb-oran-edu-dz",
+    "nameAr": "DSpace ESSBO",
+    "nameFr": "DSpace ESSBO",
+    "taglineAr": "منصة مذكورة في الدليل",
+    "taglineFr": "Plateforme citée dans le répertoire",
+    "descriptionAr": "يذكر الدليل «DSpace ESSBO» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « DSpace ESSBO » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "failed",
+      "fields": [],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «DSpace ESSBO».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « DSpace ESSBO ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "dspace.essb-oran.edu.dz",
+    "evidenceUrl": "https://essb-oran.edu.dz/index.php/fr/",
+    "evidenceSha256": "243ad49bdc3043b4e1db8463e71217b9d319e71eb972defbfba9a2d46adcb3f5",
+    "discoveredUrl": "http://dspace.essb-oran.edu.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://dspace.essb-oran.edu.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/dspace-essb-oran-edu-dz-64.webp",
+      "credit": "DSpace ESSBO — titulaire de la marque",
+      "sourceUrl": "https://dspace.essb-oran.edu.dz/assets/dspace/images/favicons/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://essb-oran.edu.dz/index.php/fr/",
+      "https://dspace.essb-oran.edu.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "dspace-lagh-univ-dz",
+    "nameAr": "Amar Telidji University of Laghouat",
+    "nameFr": "Amar Telidji University of Laghouat",
+    "taglineAr": "جامعة عمّار ثليجي – الأغواط",
+    "taglineFr": "Université Ammar Theliji - Laghouat",
+    "descriptionAr": "يذكر الدليل «Amar Telidji University of Laghouat» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Amar Telidji University of Laghouat » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Amar Telidji University of Laghouat».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Amar Telidji University of Laghouat ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "dspace.lagh-univ.dz",
+    "evidenceUrl": "https://lagh-univ.dz/",
+    "evidenceSha256": "99747f1a01bd380a71053784142080f162711ddd4ca4657fa8f92ede2fb26286",
+    "discoveredUrl": "https://dspace.lagh-univ.dz/home",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://dspace.lagh-univ.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/dspace-lagh-univ-dz-64.webp",
+      "credit": "Amar Telidji University of Laghouat — titulaire de la marque",
+      "sourceUrl": "https://dspace.lagh-univ.dz/assets/images/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://lagh-univ.dz/",
+      "https://dspace.lagh-univ.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "dspace-univ-batna2-dz",
+    "nameAr": "DSpace Repository",
+    "nameFr": "DSpace Repository",
+    "taglineAr": "مرحبا بكم في المستودع الرقمي بجامعة باتنة 2",
+    "taglineFr": "Bienvenue dans le référentiel numérique de l'Université de Batna 2",
+    "descriptionAr": "يذكر الدليل «DSpace Repository» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « DSpace Repository » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «DSpace Repository».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « DSpace Repository ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "dspace.univ-batna2.dz",
+    "evidenceUrl": "https://univ-batna2.dz/",
+    "evidenceSha256": "337c062022f0c2ab42b4aa92aa3cabbb79127d2468b0f6e4d8d155b5be8c5310",
+    "discoveredUrl": "http://dspace.univ-batna2.dz/home",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://dspace.univ-batna2.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/dspace-univ-batna2-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://univ-batna2.dz/",
+      "https://dspace.univ-batna2.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "dspace-univ-usto-dz",
+    "nameAr": "DSpace Repository",
+    "nameFr": "DSpace Repository",
+    "taglineAr": "المجتمعات في الدي سبيس",
+    "taglineFr": "Communautés dans DSpace",
+    "descriptionAr": "يذكر الدليل «DSpace Repository» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « DSpace Repository » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «DSpace Repository».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « DSpace Repository ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "dspace.univ-usto.dz",
+    "evidenceUrl": "https://www.univ-usto.dz/",
+    "evidenceSha256": "0630973ccb08d80a475a6ec7a1340a10e2420c88f5a434bf16fecf5f77031bd4",
+    "discoveredUrl": "http://dspace.univ-usto.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://dspace.univ-usto.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/dspace-univ-usto-dz-64.webp",
+      "credit": "DSpace Repository — titulaire de la marque",
+      "sourceUrl": "https://dspace.univ-usto.dz/assets/dspace/images/favicons/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.univ-usto.dz/",
+      "https://dspace.univ-usto.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "dz-cnr-dz",
+    "nameAr": "Caisse National des Retraites",
+    "nameFr": "Caisse National des Retraites",
+    "taglineAr": "جديد",
+    "taglineFr": "nouveau",
+    "descriptionAr": "يذكر الدليل «Caisse National des Retraites» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Caisse National des Retraites » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Caisse National des Retraites».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Caisse National des Retraites ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "dz.cnr.dz",
+    "evidenceUrl": "https://www.cacobatph.dz/",
+    "evidenceSha256": "a260c6e2d0a01fc768e80e447753cfa5918c4cd231d7f4a2a1021450e52e8a52",
+    "discoveredUrl": "http://dz.cnr.dz/",
+    "category": "social",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://dz.cnr.dz/",
+        "primary": true,
+        "tls": "invalid"
+      }
+    ],
+    "icon": {
+      "src": "/icons/dz-cnr-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.cacobatph.dz/",
+      "https://dz.cnr.dz/"
+    ],
+    "linkStatus": "unknown",
+    "tls": "invalid"
+  },
+  {
+    "id": "e-learning-lagh-univ-dz",
+    "nameAr": "Elearning Platform of University of Amar Telidji - Laghouat",
+    "nameFr": "Elearning Platform of University of Amar Telidji - Laghouat",
+    "taglineAr": "منصة التعليم الإلكتروني لجامعة عمار تيليجي - الأغواط",
+    "taglineFr": "Plateforme Elearning de l'Université Amar Telidji - Laghouat",
+    "descriptionAr": "يذكر الدليل «Elearning Platform of University of Amar Telidji - Laghouat» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Elearning Platform of University of Amar Telidji - Laghouat » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Elearning Platform of University of Amar Telidji - Laghouat».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Elearning Platform of University of Amar Telidji - Laghouat ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "e-learning.lagh-univ.dz",
+    "evidenceUrl": "https://lagh-univ.dz/",
+    "evidenceSha256": "99747f1a01bd380a71053784142080f162711ddd4ca4657fa8f92ede2fb26286",
+    "discoveredUrl": "https://e-learning.lagh-univ.dz/?lang=ar",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://e-learning.lagh-univ.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/e-learning-lagh-univ-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://lagh-univ.dz/",
+      "https://e-learning.lagh-univ.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "e-learning-univ-constantine2-dz",
+    "nameAr": "Maintenance en cours",
+    "nameFr": "Maintenance en cours",
+    "taglineAr": "منصتنا تحت الصيانة",
+    "taglineFr": "Notre plateforme est en maintenance",
+    "descriptionAr": "نعمل على تحسين النظام الأساسي لنمنحك تجربة تعليمية أفضل. يتم الحفاظ على الدورات التدريبية الخاصة بك والتقدم الذي أحرزته؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Nous améliorons la plateforme pour vous offrir une meilleure expérience d'apprentissage. Vos cours et votre progression sont conservés ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Maintenance en cours».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Maintenance en cours ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "e-learning.univ-constantine2.dz",
+    "evidenceUrl": "https://univ-constantine2.dz/",
+    "evidenceSha256": "4b5ce6964b8d2707d2d418fa5a9e3ab1c00a6149ecdf9a157dcd8b994a15b2b2",
+    "discoveredUrl": "https://e-learning.univ-constantine2.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://e-learning.univ-constantine2.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/e-learning-univ-constantine2-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://univ-constantine2.dz/",
+      "https://e-learning.univ-constantine2.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "e-nyaba-mjustice-dz",
+    "nameAr": "النيابة الإلكترونية",
+    "nameFr": "النيابة الإلكترونية",
+    "taglineAr": "الجمهورية الجزائرية الديمقراطية الشعبية",
+    "taglineFr": "République algérienne démocratique et populaire",
+    "descriptionAr": "يذكر الدليل «النيابة الإلكترونية» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « النيابة الإلكترونية » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «النيابة الإلكترونية».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « النيابة الإلكترونية ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "e-nyaba.mjustice.dz",
+    "evidenceUrl": "https://www.mjustice.gov.dz/ar/",
+    "evidenceSha256": "d21aa77699b7428478ede001e473f2c0fbb43e9056f7cb64ff0343f60fa3a19b",
+    "discoveredUrl": "https://e-nyaba.mjustice.dz/choix.php",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://e-nyaba.mjustice.dz/choix.php",
+        "primary": true,
+        "tls": "invalid"
+      }
+    ],
+    "icon": {
+      "src": "/icons/e-nyaba-mjustice-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.mjustice.gov.dz/ar/",
+      "https://e-nyaba.mjustice.dz/choix.php"
+    ],
+    "linkStatus": "unknown",
+    "tls": "invalid"
+  },
+  {
+    "id": "e-student-umc-edu-dz",
+    "nameAr": "eStudent | جامعة قسنطينة 1 الإخوة منتوري",
+    "nameFr": "eStudent | جامعة قسنطينة 1 الإخوة منتوري",
+    "taglineAr": "يُستخدم e-Student لتفعيل حساب الطالب من أجل الولوج إلى مختلف خدمات جامعة قسنطينة 1 الإخوة منتوري",
+    "taglineFr": "e-Student permet d'activer le compte étudiant afin d'accéder aux différents services de l'Université Constantine 1, Frères Mentouri.",
+    "descriptionAr": "يذكر الدليل «eStudent | جامعة قسنطينة 1 الإخوة منتوري» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « eStudent | جامعة قسنطينة 1 الإخوة منتوري » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «eStudent | جامعة قسنطينة 1 الإخوة منتوري».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « eStudent | جامعة قسنطينة 1 الإخوة منتوري ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "e-student.umc.edu.dz",
+    "evidenceUrl": "https://www.umc.edu.dz/index.php/ar/",
+    "evidenceSha256": "31e623f62d7fcf58aa49ee4027debb8b18cc195aab209d00338dddbb2b26149f",
+    "discoveredUrl": "https://e-student.umc.edu.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://e-student.umc.edu.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/e-student-umc-edu-dz-64.webp",
+      "credit": "eStudent | جامعة قسنطينة 1 الإخوة منتوري — titulaire de la marque",
+      "sourceUrl": "https://e-student.umc.edu.dz/assets/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.umc.edu.dz/index.php/ar/",
+      "https://e-student.umc.edu.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "e-university-lagh-univ-dz",
+    "nameAr": "EDX - University of Laghouat",
+    "nameFr": "EDX - University of Laghouat",
+    "taglineAr": "EDX - جامعة الأغواط",
+    "taglineFr": "EDX - Université de Laghouat",
+    "descriptionAr": "يذكر الدليل «EDX - University of Laghouat» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « EDX - University of Laghouat » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «EDX - University of Laghouat».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « EDX - University of Laghouat ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "e-university.lagh-univ.dz",
+    "evidenceUrl": "https://lagh-univ.dz/",
+    "evidenceSha256": "99747f1a01bd380a71053784142080f162711ddd4ca4657fa8f92ede2fb26286",
+    "discoveredUrl": "https://e-university.lagh-univ.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://e-university.lagh-univ.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/e-university-lagh-univ-dz-64.webp",
+      "credit": "EDX - University of Laghouat — titulaire de la marque",
+      "sourceUrl": "https://e-university.lagh-univ.dz/static/indigo/images/favicon.a30c5b7f3b1c.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://lagh-univ.dz/",
+      "https://e-university.lagh-univ.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "ead-dsp-univ-batna-dz",
+    "nameAr": "الدخول إلى الموقع | Moodle DSP",
+    "nameFr": "الدخول إلى الموقع | Moodle DSP",
+    "taglineAr": "الدخول باستخدام حسابك في :",
+    "taglineFr": "Connectez-vous en utilisant votre compte sur :",
+    "descriptionAr": "يذكر الدليل «الدخول إلى الموقع | Moodle DSP» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « الدخول إلى الموقع | Moodle DSP » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «الدخول إلى الموقع | Moodle DSP».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « الدخول إلى الموقع | Moodle DSP ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "ead-dsp.univ-batna.dz",
+    "evidenceUrl": "https://ead.univ-batna.dz/",
+    "evidenceSha256": "27107b2da9fcc177e125e1cb8621314c219449267715706863b04d4ebe386f62",
+    "discoveredUrl": "https://ead-dsp.univ-batna.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://ead-dsp.univ-batna.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/ead-dsp-univ-batna-dz-64.webp",
+      "credit": "الدخول إلى الموقع | Moodle DSP — titulaire de la marque",
+      "sourceUrl": "https://ead-dsp.univ-batna.dz/pluginfile.php/1/core_admin/favicon/64x64/1797238826/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://ead.univ-batna.dz/",
+      "https://ead-dsp.univ-batna.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "elearning-ensti-annaba-dz",
+    "nameAr": "Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie",
+    "nameFr": "Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie",
+    "taglineAr": "التعلم ENSTI",
+    "taglineFr": "ENTI Apprentissage",
+    "descriptionAr": "يذكر الدليل «Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "elearning.ensti-annaba.dz",
+    "evidenceUrl": "https://ensti-annaba.dz/",
+    "evidenceSha256": "490c98e776d39613a00bafee2fa128d9f1c1a8f985f7e025f8d09da23fd36c96",
+    "discoveredUrl": "https://elearning.ensti-annaba.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://elearning.ensti-annaba.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/elearning-ensti-annaba-dz-64.webp",
+      "credit": "Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie — titulaire de la marque",
+      "sourceUrl": "https://elearning.ensti-annaba.dz/pluginfile.php/1/theme_moove/favicon/1696152940/Logo-ENSTI-final1-768x768.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://ensti-annaba.dz/",
+      "https://elearning.ensti-annaba.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "elearning-univ-bejaia-dz",
+    "nameAr": "E-LEARNING",
+    "nameFr": "E-LEARNING",
+    "taglineAr": "كتل",
+    "taglineFr": "Blocs",
+    "descriptionAr": "يذكر الدليل «E-LEARNING» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « E-LEARNING » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «E-LEARNING».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « E-LEARNING ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "elearning.univ-bejaia.dz",
+    "evidenceUrl": "https://www.univ-bejaia.dz/",
+    "evidenceSha256": "014c1bd7186e8ce06751e04e5d122959231e287ade4a416af4c726592d30c5ba",
+    "discoveredUrl": "http://elearning.univ-bejaia.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://elearning.univ-bejaia.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/elearning-univ-bejaia-dz-64.webp",
+      "credit": "E-LEARNING — titulaire de la marque",
+      "sourceUrl": "https://elearning.univ-bejaia.dz/theme/image.php/adaptable/theme/1788443986/favicon"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.univ-bejaia.dz/",
+      "https://elearning.univ-bejaia.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "esvc-arpce-dz",
+    "nameAr": "تسجيل الدخول - esvc.arpce.dz",
+    "nameFr": "تسجيل الدخول - esvc.arpce.dz",
+    "taglineAr": "تسجيل الدخول",
+    "taglineFr": "Se connecter",
+    "descriptionAr": "يذكر الدليل «تسجيل الدخول - esvc.arpce.dz» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « تسجيل الدخول - esvc.arpce.dz » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «تسجيل الدخول - esvc.arpce.dz».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « تسجيل الدخول - esvc.arpce.dz ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "esvc.arpce.dz",
+    "evidenceUrl": "https://www.arpce.dz/ar",
+    "evidenceSha256": "8a8b5456de58681964141dcfdc61253808b23264b08983202f4254f5e7961183",
+    "discoveredUrl": "https://esvc.arpce.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://esvc.arpce.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/esvc-arpce-dz-64.webp",
+      "credit": "تسجيل الدخول - esvc.arpce.dz — titulaire de la marque",
+      "sourceUrl": "https://esvc.arpce.dz/img/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.arpce.dz/ar",
+      "https://esvc.arpce.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "moodle-ensh-dz",
+    "nameAr": "E-learning ENSH",
+    "nameFr": "E-learning ENSH",
+    "taglineAr": "المدرسة الوطنية العليا للهيدروليكا",
+    "taglineFr": "Ecole Nationale Supérieure d'Hydraulique",
+    "descriptionAr": "العنوان: ENSH. ص.ب 61 الصومعة (09022)، البليدة، الجزائر؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Adresse: ENSH. BP 61 Soumaa (09022), Blida, Algérie ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «E-learning ENSH».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « E-learning ENSH ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "moodle.ensh.dz",
+    "evidenceUrl": "https://www.ensh.dz/",
+    "evidenceSha256": "7cadec936a39f3d005fef40a7bd63e22088b6c19b6858e26f7b7a476783bb590",
+    "discoveredUrl": "https://moodle.ensh.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://moodle.ensh.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/moodle-ensh-dz-64.webp",
+      "credit": "E-learning ENSH — titulaire de la marque",
+      "sourceUrl": "https://moodle.ensh.dz/pluginfile.php/1/core_admin/favicon/64x64/1738052181/logo%20ensh%2080x80.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.ensh.dz/",
+      "https://moodle.ensh.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "padoc-univ-ouargla-dz",
+    "nameAr": "Plateforme d'accompagnement des doctorants",
+    "nameFr": "Plateforme d'accompagnement des doctorants",
+    "taglineAr": "فئات الدورة",
+    "taglineFr": "Catégories de cours",
+    "descriptionAr": "يذكر الدليل «Plateforme d'accompagnement des doctorants» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Plateforme d'accompagnement des doctorants » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Plateforme d'accompagnement des doctorants».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Plateforme d'accompagnement des doctorants ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "padoc.univ-ouargla.dz",
+    "evidenceUrl": "https://foad.umc.edu.dz/",
+    "evidenceSha256": "c41b5410581098a93bae0bcd5971becac0af2e9984898cee0ad352fd70f3c3f8",
+    "discoveredUrl": "https://padoc.univ-ouargla.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://padoc.univ-ouargla.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/padoc-univ-ouargla-dz-64.webp",
+      "credit": "Plateforme d'accompagnement des doctorants — titulaire de la marque",
+      "sourceUrl": "https://padoc.univ-ouargla.dz/theme/image.php/adaptable/theme/1683559873/favicon"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://foad.umc.edu.dz/",
+      "https://padoc.univ-ouargla.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "at-payment",
+    "nameAr": "Algérie Télécom - Paiement et Rechargement",
+    "nameFr": "Algérie Télécom - Paiement et Rechargement",
+    "taglineAr": "الدفع عبر الإنترنت",
+    "taglineFr": "Paiement en ligne",
+    "descriptionAr": "يذكر الدليل «Algérie Télécom - Paiement et Rechargement» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Algérie Télécom - Paiement et Rechargement » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Algérie Télécom - Paiement et Rechargement».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Algérie Télécom - Paiement et Rechargement ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "paiement.algerietelecom.dz",
+    "evidenceUrl": "https://www.algerietelecom.dz/fr/",
+    "evidenceSha256": "e165b2ad0f5853d4eb4d96c0186cc651963c9b3d26917b32c0268c03c9ea201a",
+    "discoveredUrl": "https://paiement.algerietelecom.dz/index.php?p=voucher_internet&produit=in",
+    "category": "utilities",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://paiement.algerietelecom.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/at-payment-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.algerietelecom.dz/fr/",
+      "https://paiement.algerietelecom.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "pedagogie-univ-blida-dz",
+    "nameAr": "Pédagogie | Blida 1",
+    "nameFr": "Pédagogie | Blida 1",
+    "taglineAr": "بوابة البيداغوجيا- جامعة البليدة1",
+    "taglineFr": "Portail Pédagogique - Université de Blida1",
+    "descriptionAr": "يذكر الدليل «Pédagogie | Blida 1» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Pédagogie | Blida 1 » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Pédagogie | Blida 1».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Pédagogie | Blida 1 ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "pedagogie.univ-blida.dz",
+    "evidenceUrl": "https://www.univ-blida.dz/",
+    "evidenceSha256": "7898704fcd2c1c5c78863117a9a50e5745a89e37b252daf5bac5657e025716cc",
+    "discoveredUrl": "https://pedagogie.univ-blida.dz/",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://pedagogie.univ-blida.dz/",
+        "primary": true,
+        "tls": "invalid"
+      }
+    ],
+    "icon": {
+      "src": "/icons/pedagogie-univ-blida-dz-64.webp",
+      "credit": "Pédagogie | Blida 1 — titulaire de la marque",
+      "sourceUrl": "https://pedagogie.univ-blida.dz/wp-content/uploads/2026/06/cropped-logo512-2-32x32.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.univ-blida.dz/",
+      "https://pedagogie.univ-blida.dz/"
+    ],
+    "linkStatus": "unknown",
+    "tls": "invalid"
+  },
+  {
+    "id": "play-google-com-store-apps-details-hl-fr-id-dz-cnr-mobi-cis",
+    "nameAr": "CIS – Applications sur Google Play",
+    "nameFr": "CIS – Applications sur Google Play",
+    "taglineAr": "حساب الموظف الفردي",
+    "taglineFr": "Compte Individuel du Salarié",
+    "descriptionAr": "يذكر الدليل «CIS – Applications sur Google Play» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « CIS – Applications sur Google Play » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «CIS – Applications sur Google Play».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « CIS – Applications sur Google Play ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "play.google.com/store/apps/details?hl=fr&id=dz.cnr.mobi_cis",
+    "evidenceUrl": "https://dz.cnr.dz/",
+    "evidenceSha256": "7cd13594882fdd53a392fcfce068dd33c167bee96c3a81227f13e7d0736c7480",
+    "discoveredUrl": "https://play.google.com/store/apps/details?id=dz.cnr.mobi_cis&hl=fr",
+    "category": "social",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "android"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=dz.cnr.mobi_cis&hl=fr",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/play-google-com-store-apps-details-hl-fr-id-dz-cnr-mobi-cis-64.webp",
+      "credit": "CIS – Applications sur Google Play — titulaire de la marque",
+      "sourceUrl": "https://play-lh.googleusercontent.com/7wtk-js7IeNYzIx2n_zQBUxHqiNz-DUE452xM-oQO7KXogGdWUxtgJgtSNDND47MWUDbT5l84EqveTXKM7A3MEk=s0-br30"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://dz.cnr.dz/",
+      "https://play.google.com/store/apps/details?id=dz.cnr.mobi_cis&hl=fr"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "jawdati",
+    "nameAr": "Jawdati - Apps on Google Play",
+    "nameFr": "Jawdati - Apps on Google Play",
+    "taglineAr": "جودتي يقيس جودة خدمة الإنترنت لـ ARPCE الجزائر.",
+    "taglineFr": "Jawdati mesure la qualité de service de l'Internet pour l'ARPCE Algérie.",
+    "descriptionAr": "يذكر الدليل «Jawdati - Apps on Google Play» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Jawdati - Apps on Google Play » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Jawdati - Apps on Google Play».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Jawdati - Apps on Google Play ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "play.google.com/store/apps/details?id=dz.arpce.jawdati",
+    "evidenceUrl": "https://www.arpce.dz/ar",
+    "evidenceSha256": "8a8b5456de58681964141dcfdc61253808b23264b08983202f4254f5e7961183",
+    "discoveredUrl": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "android"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/jawdati-64.webp",
+      "credit": "Jawdati - Apps on Google Play — titulaire de la marque",
+      "sourceUrl": "https://play-lh.googleusercontent.com/oa2A7a74Zl3IerQGYOjpooe4ZSlrHIr_P8hrvvnTm3yueIiyqZEdrH1k2IXC_YkG0k_qnVihenkgm_ol0lle=s0-br30"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.arpce.dz/ar",
+      "https://play.google.com/store/apps/details?id=dz.arpce.jawdati"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "play-google-com-store-apps-details-id-dz-cnr-cnr",
+    "nameAr": "RetraiteDZ - Apps on Google Play",
+    "nameFr": "RetraiteDZ - Apps on Google Play",
+    "taglineAr": "تطبيقات الهاتف المتحرك الرسمي للمجلس الوطني للتقاعد في خدمة المتقاعدين الجزائريين.",
+    "taglineFr": "Application mobile officielle du CNR au service des retraités algériens.",
+    "descriptionAr": "يذكر الدليل «RetraiteDZ - Apps on Google Play» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « RetraiteDZ - Apps on Google Play » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «RetraiteDZ - Apps on Google Play».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « RetraiteDZ - Apps on Google Play ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "play.google.com/store/apps/details?id=dz.cnr.cnr",
+    "evidenceUrl": "https://dz.cnr.dz/",
+    "evidenceSha256": "7cd13594882fdd53a392fcfce068dd33c167bee96c3a81227f13e7d0736c7480",
+    "discoveredUrl": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+    "category": "social",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "android"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "android",
+        "url": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/play-google-com-store-apps-details-id-dz-cnr-cnr-64.webp",
+      "credit": "RetraiteDZ - Apps on Google Play — titulaire de la marque",
+      "sourceUrl": "https://play-lh.googleusercontent.com/ZD-DsFEBIqnAi8a7-0xEZjTmG8eS8LR5iUw_SeJ7XYqCBHQ7O1vdIhjMah7HlrxvD3RtQtpb00I_6qoFRCSGBA=s0-br30"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://dz.cnr.dz/",
+      "https://play.google.com/store/apps/details?id=dz.cnr.cnr"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "cnas-conventionnement",
+    "nameAr": "CNAS - Portail National de Conventionnement",
+    "nameFr": "CNAS - Portail National de Conventionnement",
+    "taglineAr": "بوابة المؤتمر الوطني CNAS",
+    "taglineFr": "Portail National de Conventionnement de la CNAS",
+    "descriptionAr": "مساحة رقمية رسمية للإشراف. متابعة وتبسيط الاتفاقيات بين CNAS والمهنيين الصحيين؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Un espace numérique officiel pour encadrer. suivre et simplifier les conventions entre la CNAS et les professionnels de santé ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «CNAS - Portail National de Conventionnement».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « CNAS - Portail National de Conventionnement ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "pnc.cnas.dz",
+    "evidenceUrl": "https://www.mtess.gov.dz/fr/",
+    "evidenceSha256": "8db4577768bbbe58235c20f2dac37f24afa82b346afb33384cc37634a4ee9a10",
+    "discoveredUrl": "https://pnc.cnas.dz/",
+    "category": "social",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://pnc.cnas.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/cnas-conventionnement-64.webp",
+      "credit": "CNAS - Portail National de Conventionnement — titulaire de la marque",
+      "sourceUrl": "https://pnc.cnas.dz/static/assets/img/favicon.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.mtess.gov.dz/fr/",
+      "https://pnc.cnas.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "prfu",
+    "nameAr": "Plateforme de Gestion des Projets de Recherche Formation-Universitaire",
+    "nameFr": "Plateforme de Gestion des Projets de Recherche Formation-Universitaire",
+    "taglineAr": "التدريب-منصة إدارة المشاريع البحثية الجامعية",
+    "taglineFr": "Plateforme de Gestion des Projets de Recherche Formation-Universitaire",
+    "descriptionAr": "استخدم هذا النموذج لتلقي في صندوق البريد المسجل الخاص بك. رابط إعادة تعيين كلمة المرور؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Utilisez ce formulaire pour recevoir sur votre boite mail enregistrée. un lien de réinitialisation du mot de passe ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Plateforme de Gestion des Projets de Recherche Formation-Universitaire».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Plateforme de Gestion des Projets de Recherche Formation-Universitaire ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "prfu-mesrs.dz",
+    "evidenceUrl": "https://www.mesrs.dz/plateformes-mesrs-ar/",
+    "evidenceSha256": "4939461f0b464e179c5253a79638088e8d97937587b945343f7c0e93ab867135",
+    "discoveredUrl": "https://www.prfu-mesrs.dz/index.php?lng=fr",
+    "category": "education",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.prfu-mesrs.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/prfu-64.webp",
+      "credit": "Plateforme de Gestion des Projets de Recherche Formation-Universitaire — titulaire de la marque",
+      "sourceUrl": "https://www.prfu-mesrs.dz/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.mesrs.dz/plateformes-mesrs-ar/",
+      "https://www.prfu-mesrs.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "safqatic-dz",
+    "nameAr": "Portail des appels d’offres du secteur de la poste et des télécommunications",
+    "nameFr": "Portail des appels d’offres du secteur de la poste et des télécommunications",
+    "taglineAr": "المصادقة",
+    "taglineFr": "Authentification",
+    "descriptionAr": "يذكر الدليل «Portail des appels d’offres du secteur de la poste et des télécommunications» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Portail des appels d’offres du secteur de la poste et des télécommunications » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Portail des appels d’offres du secteur de la poste et des télécommunications».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Portail des appels d’offres du secteur de la poste et des télécommunications ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "safqatic.dz",
+    "evidenceUrl": "https://www.algerietelecom.dz/fr/",
+    "evidenceSha256": "e165b2ad0f5853d4eb4d96c0186cc651963c9b3d26917b32c0268c03c9ea201a",
+    "discoveredUrl": "http://www.safqatic.dz/",
+    "category": "utilities",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.safqatic.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/safqatic-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.algerietelecom.dz/fr/",
+      "https://www.safqatic.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "sanedcom-dz",
+    "nameAr": "منصة سندكم",
+    "nameFr": "منصة سندكم",
+    "taglineAr": "الجمهورية الجزائرية الديمقراطية الشعبية",
+    "taglineFr": "République algérienne démocratique et populaire",
+    "descriptionAr": "في إطار تجسيد استراتيجية وزارة التضامن الوطني و الأسرة و قضايا المرأة. لتجويد الخدمات المقدمة لفائدة المواطن؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Dans le cadre de l'incarnation de la stratégie du Ministère de la Solidarité Nationale, de la Famille et de la Condition Féminine. Améliorer les services fournis au bénéfice des citoyens ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «منصة سندكم».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « منصة سندكم ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "sanedcom.dz",
+    "evidenceUrl": "https://www.msnfcf.gov.dz/",
+    "evidenceSha256": "4efc93aafad439621e6cd54bace81d5f9ee89e68655fbea5b630456ca3d6630d",
+    "discoveredUrl": "https://www.sanedcom.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.sanedcom.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/sanedcom-dz-64.webp",
+      "credit": "منصة سندكم — titulaire de la marque",
+      "sourceUrl": "https://www.sanedcom.dz/assets/img/logo_sol.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.msnfcf.gov.dz/",
+      "https://www.sanedcom.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "service-solidarite-gov-dz",
+    "nameAr": "منصة التضامن الوطني يصغي",
+    "nameFr": "منصة التضامن الوطني يصغي",
+    "taglineAr": "الجمهورية الجزائرية الديمقراطية الشعبية",
+    "taglineFr": "République algérienne démocratique et populaire",
+    "descriptionAr": "يذكر الدليل «منصة التضامن الوطني يصغي» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « منصة التضامن الوطني يصغي » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "failed",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «منصة التضامن الوطني يصغي».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « منصة التضامن الوطني يصغي ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "service-solidarite.gov.dz",
+    "evidenceUrl": "https://www.msnfcf.gov.dz/",
+    "evidenceSha256": "4efc93aafad439621e6cd54bace81d5f9ee89e68655fbea5b630456ca3d6630d",
+    "discoveredUrl": "https://service-solidarite.gov.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://service-solidarite.gov.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/service-solidarite-gov-dz-64.webp",
+      "credit": "منصة التضامن الوطني يصغي — titulaire de la marque",
+      "sourceUrl": "https://service-solidarite.gov.dz/tadamoun/assets/img/logo_sol.png"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.msnfcf.gov.dz/",
+      "https://service-solidarite.gov.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "solidarite-nazaha-dz",
+    "nameAr": "منصة التبليغ عن الفساد",
+    "nameFr": "منصة التبليغ عن الفساد",
+    "taglineAr": "بلغ بثقة... لنحمي الوطن",
+    "taglineFr": "Signalez en toute confiance... Protégeons le pays",
+    "descriptionAr": "يذكر الدليل «منصة التبليغ عن الفساد» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « منصة التبليغ عن الفساد » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «منصة التبليغ عن الفساد».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « منصة التبليغ عن الفساد ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "solidarite-nazaha.dz",
+    "evidenceUrl": "https://www.msnfcf.gov.dz/",
+    "evidenceSha256": "4efc93aafad439621e6cd54bace81d5f9ee89e68655fbea5b630456ca3d6630d",
+    "discoveredUrl": "https://www.solidarite-nazaha.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.solidarite-nazaha.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/solidarite-nazaha-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.msnfcf.gov.dz/",
+      "https://www.solidarite-nazaha.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "tasrihatcom",
+    "nameAr": "Portail Web CACOBATPH,Tasrihatcom",
+    "nameFr": "Portail Web CACOBATPH,Tasrihatcom",
+    "taglineAr": "بوابة الويب cacobatph, tasrihatcom, إعلان cacobatph dac, إعلان cacobatph das, البوابة, إعلان عبر الإنترنت, cacobatph",
+    "taglineFr": "portail web de la cacobatph,tasrihatcom,délaration cacobatph dac,déclaration cacobatph das ,portail,télédéclaration,cacobatph",
+    "descriptionAr": "يمكنك الآن تحميل الإصدار الجديد من صاحب العمل DAS مباشرة. من بوابة TASIHATCOM الخاصة بك؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "vous pouvez télécharger maintenant la nouvelle version de la DAS employeur directement. à partir de votre portail TASRIHATCOM ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Portail Web CACOBATPH,Tasrihatcom».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Portail Web CACOBATPH,Tasrihatcom ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "tasrihatcom.dz",
+    "evidenceUrl": "https://www.mtess.gov.dz/ar/",
+    "evidenceSha256": "3584741060e4eb6c670e15060b265c7fda3a972dec42b50eaa505a0760925203",
+    "discoveredUrl": "https://www.tasrihatcom.dz/",
+    "category": "work",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.tasrihatcom.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/tasrihatcom-64.webp",
+      "credit": "Portail Web CACOBATPH,Tasrihatcom — titulaire de la marque",
+      "sourceUrl": "https://www.tasrihatcom.dz/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.mtess.gov.dz/ar/",
+      "https://www.tasrihatcom.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "tawdif-solidarite-dz",
+    "nameAr": "بوابة التضامن للتوظيف",
+    "nameFr": "بوابة التضامن للتوظيف",
+    "taglineAr": "الجمهورية الجزائرية الديمقراطية الشعبية",
+    "taglineFr": "République algérienne démocratique et populaire",
+    "descriptionAr": "يذكر الدليل «بوابة التضامن للتوظيف» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « بوابة التضامن للتوظيف » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «بوابة التضامن للتوظيف».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « بوابة التضامن للتوظيف ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "tawdif-solidarite.dz",
+    "evidenceUrl": "https://www.msnfcf.gov.dz/",
+    "evidenceSha256": "4efc93aafad439621e6cd54bace81d5f9ee89e68655fbea5b630456ca3d6630d",
+    "discoveredUrl": "https://www.tawdif-solidarite.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://www.tawdif-solidarite.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/tawdif-solidarite-dz-64.webp",
+      "credit": "Mihwar DZ — monogram",
+      "sourceUrl": null
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.msnfcf.gov.dz/",
+      "https://www.tawdif-solidarite.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "tawdif-esas-eloued-dz",
+    "nameAr": "HSSAE ERP",
+    "nameFr": "HSSAE ERP",
+    "taglineAr": "المدرسة العليا للفلاحة الصحراوية – الوادي ERP",
+    "taglineFr": "Ecole Supérieure d’Agriculture Saharienne – ERP El oued",
+    "descriptionAr": "لا توجد عملية توظيف عمومية مفتوحة أو مبرمجة للنشر في الوقت الحالي. يرجى متابعة الإعلانات الرسمية الصادرة عن إدارة المدرسة العليا؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Il n’y a pas de processus de recrutement public ouvert ou dont la publication est prévue pour le moment. Veuillez suivre les annonces officielles émises par la direction de l'Ecole Supérieure ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "source-paragraph",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "description",
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «HSSAE ERP».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « HSSAE ERP ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "tawdif.esas-eloued.dz",
+    "evidenceUrl": "https://esas-eloued.dz/",
+    "evidenceSha256": "d5a8ee6570dc9c0f9171a58f08fae9776b0756552818d54696f9e95f8852bbcd",
+    "discoveredUrl": "https://tawdif.esas-eloued.dz/",
+    "category": "uncategorised",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://tawdif.esas-eloued.dz/",
+        "primary": true
+      }
+    ],
+    "icon": {
+      "src": "/icons/tawdif-esas-eloued-dz-64.webp",
+      "credit": "HSSAE ERP — titulaire de la marque",
+      "sourceUrl": "https://tawdif.esas-eloued.dz/favicon.ico?favicon.2mp5-6v-zk5b2.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://esas-eloued.dz/",
+      "https://tawdif.esas-eloued.dz/"
+    ],
+    "linkStatus": "live"
+  },
+  {
+    "id": "wassitonline-anem-dz",
+    "nameAr": "Wassit Online | ANEM",
+    "nameFr": "Wassit Online | ANEM",
+    "taglineAr": "ابحث عن محطة العمل الخاصة بك بين",
+    "taglineFr": "Trouvez votre poste de travail parmi",
+    "descriptionAr": "يذكر الدليل «Wassit Online | ANEM» ويربط بهذه المنصة. يمكنك فتح الرابط للاطلاع على محتواها؛ لم تُتحقق وظائفها التي تتطلب تسجيل الدخول؛ لم يُتحقق من التوفر الجغرافي، والتصنيف الوطني مخصص للفهرسة فقط.",
+    "descriptionFr": "Le répertoire cite « Wassit Online | ANEM » et renvoie vers cette plateforme. Vous pouvez ouvrir ce lien pour consulter son contenu ; les fonctions après connexion ne sont pas vérifiées ; la disponibilité géographique n’a pas été vérifiée et la mention nationale sert uniquement au classement.",
+    "editorialStatus": "reviewed",
+    "editorialBasis": "directory-declaration",
+    "translation": {
+      "status": "auto",
+      "fields": [
+        "tagline"
+      ],
+      "nameTranslated": false
+    },
+    "whoAr": "تخاطب هذه الصفحة من يبحث عن معلومات حول «Wassit Online | ANEM».",
+    "whoFr": "Cette page s’adresse aux personnes qui recherchent des informations sur « Wassit Online | ANEM ».",
+    "howToStartAr": "افتح الرابط الأساسي للاطلاع على الصفحة العامة؛ لم تُتحقق الوظائف التي تتطلب تسجيل الدخول.",
+    "howToStartFr": "Ouvrez le lien principal pour consulter la page publique ; les fonctions après connexion ne sont pas vérifiées.",
+    "platformKey": "wassitonline.anem.dz",
+    "evidenceUrl": "https://www.mtess.gov.dz/ar/",
+    "evidenceSha256": "3584741060e4eb6c670e15060b265c7fda3a972dec42b50eaa505a0760925203",
+    "discoveredUrl": "http://wassitonline.anem.dz/Account/LoginApplicant",
+    "category": "work",
+    "owner": "unknown",
+    "ownerVerified": false,
+    "coverage": "national",
+    "coverageVerified": false,
+    "platforms": [
+      "web"
+    ],
+    "cost": "free",
+    "costScope": "public-entry-page",
+    "costVerified": false,
+    "arabicSupport": "partial",
+    "arabicSupportVerified": false,
+    "channels": [
+      {
+        "kind": "web",
+        "url": "https://wassitonline.anem.dz/",
+        "primary": true,
+        "tls": "invalid"
+      }
+    ],
+    "icon": {
+      "src": "/icons/wassitonline-anem-dz-64.webp",
+      "credit": "Wassit Online | ANEM — titulaire de la marque",
+      "sourceUrl": "https://wassitonline.anem.dz/favicon.ico"
+    },
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.mtess.gov.dz/ar/",
+      "https://wassitonline.anem.dz/"
+    ],
+    "linkStatus": "unknown",
+    "tls": "invalid"
+  }
+]

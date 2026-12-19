@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-19 — v5.0.0 (Amendment 8; release gated)
+
+- Replace the rejected crawler catalogue with the 72 owner-supplied seed products; archive the former records, candidates and publication scripts.
+- Preserve exact seed names, URLs, owners, scopes, platforms and ten categories; resolve store channels deterministically with opened-page receipts.
+- Publish 26 Android, 17 iOS, 65 web and one USSD channel; keep four unresolved non-app-only channels in the report without omitting their products.
+- Add seed-based Arabic/French editorial, 50 fetched icons and 22 monograms, and keep frozen fixture icon bytes separate from live data.
+- Rewrite Gate E and add published-catalogue search regressions in both languages. Keep 24-card numbered pagination, local-first wilaya ordering, visual contracts, JS budgets and offline behavior.
+- Merge/tag remains conditional on fresh local gates and hosted quality/visual CI. Cloudflare remains unauthenticated; no deployment is claimed.
+
 ## 2026-12-19 — v4.1.0 (Amendment 7)
 
 - Re-audit all 780 candidate entry URLs and publish 43 reviewed products; demote 737 with explicit rules and receipts.

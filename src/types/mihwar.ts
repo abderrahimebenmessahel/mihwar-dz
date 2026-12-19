@@ -1,10 +1,12 @@
 export type Lang = 'ar' | 'fr';
 
-export type AppOwner = 'government' | 'public_enterprise' | 'private' | 'ngo' | 'unknown';
-export type AppPlatform = 'web' | 'android' | 'ios' | 'ussd' | 'office';
+export type AppOwner = 'gov' | 'public' | 'private';
+export type AppPlatform = 'web' | 'android' | 'ios' | 'ussd';
 export type AppCost = 'free' | 'freemium' | 'paid';
 export type ArabicSupport = 'full' | 'partial' | 'none';
-export interface Channel { kind: AppPlatform; url: string; label?: {ar: string; fr: string}; primary: boolean; tls?: 'invalid'; insecure?: boolean; }
+export type Channel =
+  | { kind: 'web' | 'android' | 'ios'; url: string; label?: {ar: string; fr: string}; primary: boolean; tls?: 'invalid'; insecure?: boolean; }
+  | { kind: 'ussd'; code: string; label?: {ar: string; fr: string}; primary: boolean; };
 export interface ProductIcon { src: string; credit: string; sourceUrl: string | null; }
 
 export interface App {
@@ -19,6 +21,7 @@ export interface App {
   whoFr?: string;
   category: string;
   owner: AppOwner;
+  scope: string;
   coverage: 'national' | number[];
   platforms: AppPlatform[];
   cost: AppCost;
@@ -35,16 +38,10 @@ export interface App {
   channels: Channel[];
   icon: ProductIcon;
   editorialStatus: 'auto' | 'reviewed';
-  platformKey?: string;
-  evidenceUrl?: string;
-  evidenceSha256?: string;
-  discoveredUrl?: string;
   ownerVerified?: boolean;
-  translation?: {status:'auto'|'failed'|'none';fields:string[];nameTranslated:false};
-  editorialBasis?: 'source-paragraph'|'directory-declaration';
+  editorialBasis?: 'seed-owner';
   tls?: 'invalid';
   insecure?: boolean;
-  related?: string[];
 }
 
 export interface WilayaItem {

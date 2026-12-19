@@ -44,6 +44,14 @@ export function tokenMatchMethod(query,candidate){
 
 export const SEARCH_FIELD_WEIGHT={name:5,tagline:4,category:3,wilaya:2,description:1};
 
+// Shared by the production index builder and catalogue regression tests.
+export function productSearchFields(app,category={ar:app.category,fr:app.category}){
+  const fields={name:[app.id,app.nameAr,app.nameFr],tagline:[app.taglineAr,app.taglineFr],category:[app.category,category.ar,category.fr],description:[app.descriptionAr,app.descriptionFr]};
+  if(/baridi/i.test(`${app.id} ${app.nameFr}`))fields.name.push('بريد','بريدي','barid');
+  if(/\bcnas\b/i.test(`${app.id} ${app.nameFr}`))fields.name.push('سيانس');
+  return fields;
+}
+
 export function rankSearchDocuments(query,documents,{lang='ar'}={}){
   const terms=tokenizeSearch(query);
   if(!terms.length)return [];

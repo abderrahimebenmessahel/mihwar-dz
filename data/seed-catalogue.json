@@ -1,0 +1,906 @@
+[
+  {
+    "id": "dzds",
+    "nameAr": "بوابة الجزائر للخدمات الرقمية",
+    "nameFr": "Dzair Digital Services",
+    "url": "https://dzds.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "bawabatic",
+    "nameAr": "بوابتك — دليل الخدمات العمومية",
+    "nameFr": "Bawabeti — portail des services publics",
+    "url": "https://bawabatic.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "interieur-services",
+    "nameAr": "خدمات وزارة الداخلية",
+    "nameFr": "Services du ministère de l'Intérieur",
+    "url": "https://services.interieur.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "idjraati",
+    "nameAr": "إجراءاتي",
+    "nameFr": "Idjraati",
+    "url": "https://www.interieur.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "android"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "joradp",
+    "nameAr": "الجريدة الرسمية",
+    "nameFr": "Journal officiel",
+    "url": "https://www.joradp.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "ons",
+    "nameAr": "الديوان الوطني للإحصائيات",
+    "nameFr": "Office national des statistiques",
+    "url": "https://www.ons.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "cerist",
+    "nameAr": "مركز البحث العلمي والتقني",
+    "nameFr": "CERIST",
+    "url": "https://www.cerist.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "nicdz",
+    "nameAr": "تسجيل نطاقات .dz",
+    "nameFr": "NIC.DZ",
+    "url": "https://www.nic.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "sba-services",
+    "nameAr": "بوابة الخدمات الإلكترونية — سيدي بلعباس",
+    "nameFr": "Services électroniques — Sidi Bel Abbès",
+    "url": "https://services.wilaya-sidibelabbes.dz",
+    "owner": "gov",
+    "scope": "22",
+    "platforms": [
+      "web"
+    ],
+    "category": "documents"
+  },
+  {
+    "id": "jibayatic",
+    "nameAr": "جبايتيك — التصريح والدفع الضريبي",
+    "nameFr": "Jibaya'tic — déclaration et paiement en ligne",
+    "url": "https://jibayatic.mf.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "nifenligne",
+    "nameAr": "التعريف الجبائي الإلكتروني",
+    "nameFr": "NIF en ligne",
+    "url": "https://nifenligne.mf.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "moussahamatic",
+    "nameAr": "مساهمتيك",
+    "nameFr": "Moussahama'tic",
+    "url": "https://moussahamatic.mfdgi.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "dgi",
+    "nameAr": "المديرية العامة للضرائب",
+    "nameFr": "Direction générale des impôts",
+    "url": "https://mfdgi.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "baridimob",
+    "nameAr": "بريدي موب / بريدي ويب",
+    "nameFr": "BaridiMob / BaridiWeb",
+    "url": "https://www.poste.dz/services/professional/baridimobweb",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "edahabia",
+    "nameAr": "بطاقة الذهبية",
+    "nameFr": "Carte Edahabia",
+    "url": "https://edcarte.poste.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "algerie-poste",
+    "nameAr": "بريد الجزائر",
+    "nameFr": "Algérie Poste",
+    "url": "https://www.poste.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "bna",
+    "nameAr": "البنك الوطني الجزائري",
+    "nameFr": "Banque Nationale d'Algérie",
+    "url": "https://www.bna.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "wimpay",
+    "nameAr": "وين باي",
+    "nameFr": "WIMPAY BNA",
+    "url": "https://www.bna.dz/fr/particulier-wimpay-bna/",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "bdl",
+    "nameAr": "بنك التنمية المحلية",
+    "nameFr": "Banque de Développement Local",
+    "url": "https://www.bdl.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "bea",
+    "nameAr": "البنك الخارجي الجزائري",
+    "nameFr": "Banque Extérieure d'Algérie",
+    "url": "https://www.bea.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "badr",
+    "nameAr": "بنك الفلاحة والتنمية الريفية",
+    "nameFr": "BADR Banque",
+    "url": "https://www.badr.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "cpa",
+    "nameAr": "القرض الشعبي الجزائري",
+    "nameFr": "Crédit Populaire d'Algérie",
+    "url": "https://www.cpa.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "money"
+  },
+  {
+    "id": "sidjilcom",
+    "nameAr": "السجل التجاري الإلكتروني",
+    "nameFr": "Sidjilcom — CNRC",
+    "url": "https://sidjilcom.cnrc.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "work"
+  },
+  {
+    "id": "anem",
+    "nameAr": "الوكالة الوطنية للتشغيل",
+    "nameFr": "Agence nationale de l'emploi",
+    "url": "https://www.anem.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "category": "work"
+  },
+  {
+    "id": "wassitonline",
+    "nameAr": "وسيط أونلاين",
+    "nameFr": "Wassit Online",
+    "url": "https://wassitonline.anem.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "work"
+  },
+  {
+    "id": "cnac",
+    "nameAr": "الصندوق الوطني للتأمين على البطالة",
+    "nameFr": "CNAC",
+    "url": "https://www.cnac.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "work"
+  },
+  {
+    "id": "emploitic",
+    "nameAr": "إمبلويتيك",
+    "nameFr": "Emploitic",
+    "url": "https://www.emploitic.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "work"
+  },
+  {
+    "id": "aadl",
+    "nameAr": "عدل — السكن الترقوي المدعم",
+    "nameFr": "AADL",
+    "url": "https://www.aadl.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "housing"
+  },
+  {
+    "id": "sakani",
+    "nameAr": "سكني",
+    "nameFr": "Sakani",
+    "url": "https://sakani.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "category": "housing"
+  },
+  {
+    "id": "mhuv",
+    "nameAr": "بوابة وزارة السكن",
+    "nameFr": "Portail du ministère de l'Habitat",
+    "url": "https://plateforme.mhuv.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "housing"
+  },
+  {
+    "id": "fnpos",
+    "nameAr": "الصندوق الوطني للدعم الاجتماعي",
+    "nameFr": "FNPOS",
+    "url": "https://www.fnpos.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "housing"
+  },
+  {
+    "id": "cnas",
+    "nameAr": "الصندوق الوطني للتأمينات الاجتماعية",
+    "nameFr": "CNAS",
+    "url": "https://www.cnas.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "elhanaa",
+    "nameAr": "فضاء الهناء",
+    "nameFr": "El Hanaa",
+    "url": "https://elhanaa.cnas.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "cnas-teledeclaration",
+    "nameAr": "التصريح عن بعد — CNAS",
+    "nameFr": "Télédéclaration CNAS",
+    "url": "https://teledeclaration.cnas.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "casnos",
+    "nameAr": "الصندوق الوطني للتأمينات الاجتماعية لغير الأجراء",
+    "nameFr": "CASNOS",
+    "url": "https://eservices.casnos.com.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "cnr",
+    "nameAr": "الصندوق الوطني للتقاعد",
+    "nameFr": "Caisse nationale des retraites",
+    "url": "https://www.cnr.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "mtess",
+    "nameAr": "وزارة العمل والتشغيل والضمان الاجتماعي",
+    "nameFr": "Ministère du Travail, de l'Emploi et de la Sécurité sociale",
+    "url": "https://www.mtess.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "sante",
+    "nameAr": "وزارة الصحة",
+    "nameFr": "Ministère de la Santé",
+    "url": "https://www.sante.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "health"
+  },
+  {
+    "id": "mesrs",
+    "nameAr": "وزارة التعليم العالي والبحث العلمي",
+    "nameFr": "Ministère de l'Enseignement supérieur",
+    "url": "https://www.mesrs.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "progres",
+    "nameAr": "بروغرس — التوجيه والتسجيل",
+    "nameFr": "Progres — orientation et inscription",
+    "url": "https://progres.mesrs.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "circulaire",
+    "nameAr": "المنشور الرقمي للتوجيه",
+    "nameFr": "Circulaire numérique d'orientation",
+    "url": "https://circulaire.mesrs.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "awlyaa",
+    "nameAr": "فضاء الأولياء",
+    "nameFr": "Espace parents — Awlyaa",
+    "url": "https://awlyaa.education.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "bac-onec",
+    "nameAr": "البكالوريا — النتائج والتسجيل",
+    "nameFr": "Baccalauréat — ONEC",
+    "url": "https://bac.onec.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "onec",
+    "nameAr": "الديوان الوطني للامتحانات والمسابقات",
+    "nameFr": "Office national des examens et concours",
+    "url": "https://www.onec.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "onefd",
+    "nameAr": "الديوان الوطني للتعليم والتكوين عن بعد",
+    "nameFr": "ONEFD",
+    "url": "https://www.onefd.edu.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "onefd-inscription",
+    "nameAr": "تسجيلات التعليم عن بعد",
+    "nameFr": "Inscription ONEFD en ligne",
+    "url": "https://inscriptic.onefd.edu.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "education",
+    "nameAr": "وزارة التربية الوطنية",
+    "nameFr": "Ministère de l'Éducation nationale",
+    "url": "https://www.education.gov.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "faria",
+    "nameAr": "فضاء الأساتذة والأولياء",
+    "nameFr": "Faria — espace enseignants et parents",
+    "url": "play:فضاء الاساتذة و الاولياء",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "android"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "moyenne",
+    "nameAr": "حاسب المعدل (الثانوي والمتوسط)",
+    "nameFr": "Calculateur de moyenne (lycée et CEM)",
+    "url": "play:حاسب المعدل Lycée",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "android"
+    ],
+    "category": "education"
+  },
+  {
+    "id": "sntf",
+    "nameAr": "الشركة الوطنية للنقل بالسكك الحديدية",
+    "nameFr": "SNTF",
+    "url": "https://www.sntf.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "transport"
+  },
+  {
+    "id": "airalgerie",
+    "nameAr": "الخطوط الجوية الجزائرية",
+    "nameFr": "Air Algérie",
+    "url": "https://www.airalgerie.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "transport"
+  },
+  {
+    "id": "yassir",
+    "nameAr": "يسير",
+    "nameFr": "Yassir",
+    "url": "https://yassir.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "transport"
+  },
+  {
+    "id": "heetch",
+    "nameAr": "هيتش",
+    "nameFr": "Heetch",
+    "url": "https://www.heetch.com",
+    "owner": "private",
+    "scope": "16,09,42,35,31,23,25,19,34,13,21,18,02,17,05,22,46,27,48,29,15,06,26",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "category": "transport"
+  },
+  {
+    "id": "indrive",
+    "nameAr": "إن درايف",
+    "nameFr": "inDrive",
+    "url": "https://indrive.com",
+    "owner": "private",
+    "scope": "16,09,31,25,23,35,42,15,27",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "category": "transport"
+  },
+  {
+    "id": "algerietelecom",
+    "nameAr": "اتصالات الجزائر",
+    "nameFr": "Algérie Télécom",
+    "url": "https://www.algerietelecom.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "at-paiement",
+    "nameAr": "دفع فواتير اتصالات الجزائر",
+    "nameFr": "Paiement en ligne Algérie Télécom",
+    "url": "https://paiement.algerietelecom.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "sonelgaz",
+    "nameAr": "سونلغاز",
+    "nameFr": "Sonelgaz",
+    "url": "https://www.sonelgaz.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "elit",
+    "nameAr": "دفع فواتير الكهرباء والغاز",
+    "nameFr": "e-Paiement ELIT",
+    "url": "https://epayement.elit.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "ade",
+    "nameAr": "الجزائرية للمياه",
+    "nameFr": "Algérienne des Eaux",
+    "url": "https://www.ade.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "mobilis",
+    "nameAr": "موبيليس",
+    "nameFr": "Mobilis",
+    "url": "https://mobilis.dz",
+    "owner": "public",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "djezzy",
+    "nameAr": "جازي",
+    "nameFr": "Djezzy",
+    "url": "https://www.djezzy.dz",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "ooredoo",
+    "nameAr": "أوريدو",
+    "nameFr": "Ooredoo Algérie",
+    "url": "https://www.ooredoo.dz",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "seormob",
+    "nameAr": "ماء وهران — SeorMob",
+    "nameFr": "SeorMob — eau d'Oran",
+    "url": "https://play.google.com/store/apps/details?id=com.djm.seor",
+    "owner": "public",
+    "scope": "31",
+    "platforms": [
+      "android"
+    ],
+    "category": "utilities"
+  },
+  {
+    "id": "ouedkniss",
+    "nameAr": "وضكنيس",
+    "nameFr": "Ouedkniss",
+    "url": "https://www.ouedkniss.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "temtem",
+    "nameAr": "تم تم",
+    "nameFr": "temtem",
+    "url": "https://www.temtem.dz",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "guiddini",
+    "nameAr": "غيديني",
+    "nameFr": "Guiddini",
+    "url": "https://www.guiddini.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "batolis",
+    "nameAr": "باتوليس",
+    "nameFr": "Batolis",
+    "url": "https://www.batolis.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "zawwali",
+    "nameAr": "زوالي",
+    "nameFr": "Zawwali",
+    "url": "https://www.zawwali.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "linstashop",
+    "nameAr": "لينستاشوب",
+    "nameFr": "Linstashop",
+    "url": "https://www.linstashop.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "yalidine",
+    "nameAr": "ياليدين",
+    "nameFr": "Yalidine",
+    "url": "https://www.yalidine.com",
+    "owner": "private",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "market"
+  },
+  {
+    "id": "arpce",
+    "nameAr": "سلطة الضبط للبريد والاتصالات",
+    "nameFr": "ARPCE",
+    "url": "https://www.arpce.dz",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "web"
+    ],
+    "category": "safety"
+  },
+  {
+    "id": "arkami",
+    "nameAr": "أركاني — فحص الشرائح باسمك",
+    "nameFr": "Arkami — verifier ses cartes SIM",
+    "url": "https://www.arpce.dz/fr/pub/p8y4i2",
+    "owner": "gov",
+    "scope": "nat",
+    "platforms": [
+      "ussd"
+    ],
+    "category": "safety"
+  }
+]

@@ -1,633 +1,1015 @@
 {
-  "at-payment": {
-    "src": "/icons/at-payment-64.webp",
+  "bawabatic": {
+    "src": "/icons/bawabatic-64.webp",
     "credit": "Mihwar DZ — monogram",
     "sourceUrl": null,
-    "sourcePage": "https://paiement.algerietelecom.dz/index.php?p=internet_recharge&pr=in",
+    "sourcePage": "https://bawabatic.dz",
     "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:33.211Z",
+    "fetchedAt": "2026-12-19T19:58:48.023Z",
+    "attempts": [
+      {
+        "url": "https://bawabatic.dz",
+        "status": null,
+        "error": "entry-page:ENOTFOUND"
+      }
+    ]
+  },
+  "joradp": {
+    "src": "/icons/joradp-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.joradp.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:51.846Z",
+    "attempts": [
+      {
+        "url": "https://www.joradp.dz/IMG/sgg.ico",
+        "sourcePage": "https://www.joradp.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.joradp.dz/favicon.ico",
+        "sourcePage": "https://www.joradp.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.joradp.dz/favicon.png",
+        "sourcePage": "https://www.joradp.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.joradp.dz/assets/favicon.ico",
+        "sourcePage": "https://www.joradp.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "dzds": {
+    "src": "/icons/dzds-64.webp",
+    "credit": "Dzair Digital Services — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/VZIeQu22R530cwCwkTm-X4NsbjrFC3TTVJws4ePZraJoKfo_46EJOOMtMmrOSqBclU1ZroTua5CAwYYUsmJu=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.linewell.citizen.aljly",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:50.540Z",
+    "attempts": []
+  },
+  "cerist": {
+    "src": "/icons/cerist-64.webp",
+    "credit": "CERIST — titulaire de la marque",
+    "sourceUrl": "https://www.cerist.dz/static/img/Logo_CERIST.png",
+    "sourcePage": "https://www.cerist.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:51.842Z",
+    "attempts": []
+  },
+  "sba-services": {
+    "src": "/icons/sba-services-64.webp",
+    "credit": "Services électroniques — Sidi Bel Abbès — titulaire de la marque",
+    "sourceUrl": "https://services.wilaya-sidibelabbes.dz/images/logo.jpg",
+    "sourcePage": "https://services.wilaya-sidibelabbes.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:54.814Z",
+    "attempts": []
+  },
+  "ons": {
+    "src": "/icons/ons-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.ons.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:57.066Z",
+    "attempts": [
+      {
+        "url": "https://www.ons.dz/new-template/favicon.ico",
+        "sourcePage": "https://www.ons.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.ons.dz/favicon.ico",
+        "sourcePage": "https://www.ons.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.ons.dz/favicon.png",
+        "sourcePage": "https://www.ons.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.ons.dz/assets/favicon.ico",
+        "sourcePage": "https://www.ons.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "nicdz": {
+    "src": "/icons/nicdz-64.webp",
+    "credit": "NIC.DZ — titulaire de la marque",
+    "sourceUrl": "https://www.nic.dz/logo192.png",
+    "sourcePage": "https://www.nic.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:57.353Z",
+    "attempts": []
+  },
+  "idjraati": {
+    "src": "/icons/idjraati-64.webp",
+    "credit": "Idjraati — titulaire de la marque",
+    "sourceUrl": "https://interieur.gov.dz/wp-content/uploads/2023/09/cropped-logo.png",
+    "sourcePage": "https://www.interieur.gov.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:56.311Z",
+    "attempts": []
+  },
+  "nifenligne": {
+    "src": "/icons/nifenligne-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://nifenligne.mf.gov.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:57.808Z",
+    "attempts": [
+      {
+        "url": "https://nifenligne.mf.gov.dz/favicon.ico",
+        "sourcePage": "https://nifenligne.mf.gov.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://nifenligne.mf.gov.dz/favicon.png",
+        "sourcePage": "https://nifenligne.mf.gov.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://nifenligne.mf.gov.dz/assets/favicon.ico",
+        "sourcePage": "https://nifenligne.mf.gov.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "interieur-services": {
+    "src": "/icons/interieur-services-64.webp",
+    "credit": "Services du ministère de l'Intérieur — titulaire de la marque",
+    "sourceUrl": "https://services.interieur.gov.dz/wp-content/uploads/2026/12/cropped-logo-180x180.png",
+    "sourcePage": "https://services.interieur.gov.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:57.247Z",
+    "attempts": []
+  },
+  "baridimob": {
+    "src": "/icons/baridimob-64.webp",
+    "credit": "BaridiMob / BaridiWeb — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/9hxHLjS9v301vyDOOOs0TMlSXA-38pzBn_Yd8IeUXfVVolSXwcfEPLEY5UwTwzdSRr4GEBXJ1470PLatTBqJ=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=ru.bpc.mobilebank.bpc",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:57.963Z",
+    "attempts": []
+  },
+  "dgi": {
+    "src": "/icons/dgi-64.webp",
+    "credit": "Direction générale des impôts — titulaire de la marque",
+    "sourceUrl": "https://mfdgi.gov.dz/images/logo/logodgi2.png",
+    "sourcePage": "https://mfdgi.gov.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:58.186Z",
+    "attempts": []
+  },
+  "algerie-poste": {
+    "src": "/icons/algerie-poste-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.poste.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:58.493Z",
+    "attempts": [
+      {
+        "url": "https://www.poste.dz",
+        "status": null,
+        "error": "entry-page:UND_ERR_RES_CONTENT_LENGTH_MISMATCH"
+      }
+    ]
+  },
+  "edahabia": {
+    "src": "/icons/edahabia-64.webp",
+    "credit": "Carte Edahabia — titulaire de la marque",
+    "sourceUrl": "https://eccp.poste.dz/img/logo.png",
+    "sourcePage": "https://edcarte.poste.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:59.969Z",
+    "attempts": []
+  },
+  "moussahamatic": {
+    "src": "/icons/moussahamatic-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://moussahamatic.mfdgi.gov.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:02.117Z",
+    "attempts": [
+      {
+        "url": "https://moussahamatic.mfdgi.gov.dz",
+        "status": null,
+        "error": "entry-page:ECONNREFUSED"
+      }
+    ]
+  },
+  "jibayatic": {
+    "src": "/icons/jibayatic-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://jibayatic.mf.gov.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:57.773Z",
+    "attempts": [
+      {
+        "url": "https://jibayatic.mf.gov.dz/favicon.ico",
+        "sourcePage": "https://jibayatic.mf.gov.dz",
+        "status": 503,
+        "error": "http-503"
+      },
+      {
+        "url": "https://jibayatic.mf.gov.dz/favicon.png",
+        "sourcePage": "https://jibayatic.mf.gov.dz",
+        "status": 503,
+        "error": "http-503"
+      },
+      {
+        "url": "https://jibayatic.mf.gov.dz/assets/favicon.ico",
+        "sourcePage": "https://jibayatic.mf.gov.dz",
+        "status": 503,
+        "error": "http-503"
+      }
+    ]
+  },
+  "badr": {
+    "src": "/icons/badr-64.webp",
+    "credit": "BADR Banque — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/pjEXD7lqY5_T7eERnbyNUMyzvigSCTrJ7Yj2OHCT4RbrLoeiT2MeWj2bTF1Z0knJRltnLwoYEGOxgaGe1dDbHg=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.ofss.mybadr",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:58.997Z",
+    "attempts": []
+  },
+  "cpa": {
+    "src": "/icons/cpa-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.cpa.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:58.814Z",
+    "attempts": [
+      {
+        "url": "https://www.cpa.dz",
+        "status": null,
+        "error": "entry-page:ENOTFOUND"
+      }
+    ]
+  },
+  "bea": {
+    "src": "/icons/bea-64.webp",
+    "credit": "Banque Extérieure d'Algérie — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/X2zf02FYF-Z9XNjvY5P6hC0JVrHTtlpvNWVM1AqVKOcIgM1W7DBfwj-93o2jA8ovhWOeuc_xaUBUWe9l_3aod64=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.aebs.p2bbea",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:58.860Z",
+    "attempts": []
+  },
+  "wimpay": {
+    "src": "/icons/wimpay-64.webp",
+    "credit": "WIMPAY BNA — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/FzieZ0zFDzkK3Gx87TdrKJl4n4IlrPg2NCEb-4dzGsd3mG4Ix2F-G0h5xKlT0FsTbxaz-DgnAJWTZOdgaZqb-w=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.beyn.bna.wimpay.customer",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:58.584Z",
+    "attempts": []
+  },
+  "anem": {
+    "src": "/icons/anem-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.anem.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:58:59.864Z",
+    "attempts": [
+      {
+        "url": "https://www.anem.dz/favicon.ico",
+        "sourcePage": "https://www.anem.dz",
+        "status": 200,
+        "error": "under-32px"
+      },
+      {
+        "url": "https://www.anem.dz/favicon.png",
+        "sourcePage": "https://www.anem.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.anem.dz/assets/favicon.ico",
+        "sourcePage": "https://www.anem.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "bna": {
+    "src": "/icons/bna-64.webp",
+    "credit": "Banque Nationale d'Algérie — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/jb4ltM6TFX6Xb6ZVwbR91gIg5WLHeBELpQAvtfV599C9JjVZtrW0gGcg5LEH3VXyeQpIbP2jz36VtS_okX4-=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.aebs.p2b_bna",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:58.341Z",
+    "attempts": []
+  },
+  "emploitic": {
+    "src": "/icons/emploitic-64.webp",
+    "credit": "Emploitic — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/vlg6IsxEE1WthOaUOnlVcfgQLDU9LGBJywsrcWkB8ZcSCeA57YdiyT3sJoeHCw258YxnzdNHSHM9ei77kS_Asw=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.emploitic.jobs",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:59.934Z",
+    "attempts": []
+  },
+  "wassitonline": {
+    "src": "/icons/wassitonline-64.webp",
+    "credit": "Wassit Online — titulaire de la marque",
+    "sourceUrl": "https://wassitonline.anem.dz/favicon.ico",
+    "sourcePage": "https://wassitonline.anem.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:59.715Z",
+    "attempts": []
+  },
+  "aadl": {
+    "src": "/icons/aadl-64.webp",
+    "credit": "AADL — titulaire de la marque",
+    "sourceUrl": "https://www.aadl.dz/images/favicon.ico",
+    "sourcePage": "https://www.aadl.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:00.703Z",
+    "attempts": []
+  },
+  "sidjilcom": {
+    "src": "/icons/sidjilcom-64.webp",
+    "credit": "Sidjilcom — CNRC — titulaire de la marque",
+    "sourceUrl": "https://sidjilcom.cnrc.dz/o/cnrc-public-theme/images/favicon.ico",
+    "sourcePage": "https://sidjilcom.cnrc.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:59.235Z",
+    "attempts": []
+  },
+  "sakani": {
+    "src": "/icons/sakani-64.webp",
+    "credit": "Sakani — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/ZKU9XwlJNXlX390klifPB2TgE4a36b8r5Dc0TA0ECSGA7YS-p3rvEGr-EkmXra9bNULbzHC4c54OFFY16ydTzw=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.opgi.sakani",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:00.364Z",
+    "attempts": []
+  },
+  "cnac": {
+    "src": "/icons/cnac-64.webp",
+    "credit": "CNAC — titulaire de la marque",
+    "sourceUrl": "https://www.cnac.dz/assets/templates/landing/images/logo-cnac.png",
+    "sourcePage": "https://www.cnac.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:00.882Z",
+    "attempts": []
+  },
+  "elhanaa": {
+    "src": "/icons/elhanaa-64.webp",
+    "credit": "El Hanaa — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/VwdJeJcy-1LU0DLaU1W-PjgagRedRyZ82JcAGuSFaa89uh2MxMiIVjEld-X0M1U4BMLczUXUDoVNzNJpd8-vxQ=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=dz.cnas.mobile_elhanaa",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:01.164Z",
+    "attempts": []
+  },
+  "mhuv": {
+    "src": "/icons/mhuv-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://plateforme.mhuv.gov.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:01.872Z",
+    "attempts": [
+      {
+        "url": "https://plateforme.mhuv.gov.dz/favicon.ico",
+        "sourcePage": "https://plateforme.mhuv.gov.dz",
+        "status": 200,
+        "error": "Invalid DataView length 4"
+      },
+      {
+        "url": "https://plateforme.mhuv.gov.dz/favicon.png",
+        "sourcePage": "https://plateforme.mhuv.gov.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://plateforme.mhuv.gov.dz/assets/favicon.ico",
+        "sourcePage": "https://plateforme.mhuv.gov.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "cnas": {
+    "src": "/icons/cnas-64.webp",
+    "credit": "CNAS — titulaire de la marque",
+    "sourceUrl": "https://cnas.dz/wp-content/uploads/2024/10/CLEAN-LOGO.ico",
+    "sourcePage": "https://www.cnas.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:01.004Z",
+    "attempts": []
+  },
+  "cnas-teledeclaration": {
+    "src": "/icons/cnas-teledeclaration-64.webp",
+    "credit": "Télédéclaration CNAS — titulaire de la marque",
+    "sourceUrl": "https://teledeclaration.cnas.dz/resources/gsamfaces/assets/images/cnas/logo.ico",
+    "sourcePage": "https://teledeclaration.cnas.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:01.238Z",
+    "attempts": []
+  },
+  "casnos": {
+    "src": "/icons/casnos-64.webp",
+    "credit": "CASNOS — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/OCD6CicPyz67U4I1szpvWIlzewZoT_7fGjld57wQ_SB1i6uFpSiyjz5aaLKY-qiWjhiKXUsXacexBq2VgKi6Sw=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=dz.casnos.himayatimobile",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:01.517Z",
+    "attempts": []
+  },
+  "bdl": {
+    "src": "/icons/bdl-64.webp",
+    "credit": "Banque de Développement Local — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/0DiqJD1rdrW_cyvf4vdbAdQ76dn5UNPFhXj7dd42WSX8ENoCMl6bMBjdISLhGFlfUelwwdaDTnDhS4K7A48z=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.aebs.p2bbdl",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:58:58.754Z",
+    "attempts": []
+  },
+  "mtess": {
+    "src": "/icons/mtess-64.webp",
+    "credit": "Ministère du Travail, de l'Emploi et de la Sécurité sociale — titulaire de la marque",
+    "sourceUrl": "https://www.mtess.gov.dz/favicon.ico",
+    "sourcePage": "https://www.mtess.gov.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:02.645Z",
+    "attempts": [
+      {
+        "url": "https://www.mtess.gov.dz/ar/favicon.ico?",
+        "sourcePage": "https://www.mtess.gov.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "progres": {
+    "src": "/icons/progres-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://progres.mesrs.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:02.499Z",
+    "attempts": [
+      {
+        "url": "https://progres.mesrs.dz/favicon.ico",
+        "sourcePage": "https://progres.mesrs.dz",
+        "status": 200,
+        "error": "under-32px"
+      },
+      {
+        "url": "https://progres.mesrs.dz/favicon.png",
+        "sourcePage": "https://progres.mesrs.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://progres.mesrs.dz/assets/favicon.ico",
+        "sourcePage": "https://progres.mesrs.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "sante": {
+    "src": "/icons/sante-64.webp",
+    "credit": "Ministère de la Santé — titulaire de la marque",
+    "sourceUrl": "https://sante.gov.dz/wp-includes/images/w-logo-blue-white-bg.png",
+    "sourcePage": "https://www.sante.gov.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:02.878Z",
+    "attempts": [
+      {
+        "url": "https://sante.gov.dz/wp-content/themes/ministere-de-la-sante-algerie/assets/images/logo-ministere-de-la-sante-algerie.ico",
+        "sourcePage": "https://www.sante.gov.dz",
+        "status": 200,
+        "error": "not-an-image:no-content-type"
+      }
+    ]
+  },
+  "awlyaa": {
+    "src": "/icons/awlyaa-64.webp",
+    "credit": "Espace parents — Awlyaa — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/Xxfq9M75UcO26orlbGFd2OjfsUUhj_KkW0UYWb5a5N_XYrgvjwojeEFM284dtj0UKXv6EVl-SBhaHFEdK5Oj=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.men.awlyaa",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:02.909Z",
+    "attempts": []
+  },
+  "bac-onec": {
+    "src": "/icons/bac-onec-64.webp",
+    "credit": "Baccalauréat — ONEC — titulaire de la marque",
+    "sourceUrl": "https://bac.onec.dz/logo.ico",
+    "sourcePage": "https://bac.onec.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:03.325Z",
+    "attempts": []
+  },
+  "mesrs": {
+    "src": "/icons/mesrs-64.webp",
+    "credit": "Ministère de l'Enseignement supérieur — titulaire de la marque",
+    "sourceUrl": "https://www.mesrs.dz/wp-content/uploads/2022/07/Embleme-minister.png",
+    "sourcePage": "https://www.mesrs.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:02.577Z",
+    "attempts": []
+  },
+  "fnpos": {
+    "src": "/icons/fnpos-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.fnpos.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:05.830Z",
+    "attempts": [
+      {
+        "url": "https://fnpos.dz/wp-content/uploads/2023/07/favicon.png",
+        "sourcePage": "https://www.fnpos.dz",
+        "status": 200,
+        "error": "under-32px"
+      },
+      {
+        "url": "https://fnpos.dz/favicon.ico",
+        "sourcePage": "https://www.fnpos.dz",
+        "status": 200,
+        "error": "under-32px"
+      },
+      {
+        "url": "https://fnpos.dz/favicon.png",
+        "sourcePage": "https://www.fnpos.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://fnpos.dz/assets/favicon.ico",
+        "sourcePage": "https://www.fnpos.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "onefd": {
+    "src": "/icons/onefd-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.onefd.edu.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:03.901Z",
+    "attempts": [
+      {
+        "url": "https://www.onefd.edu.dz/images/logo.png",
+        "sourcePage": "https://www.onefd.edu.dz",
+        "status": 200,
+        "error": "under-32px"
+      },
+      {
+        "url": "https://www.onefd.edu.dz/favicon.ico",
+        "sourcePage": "https://www.onefd.edu.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.onefd.edu.dz/favicon.png",
+        "sourcePage": "https://www.onefd.edu.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.onefd.edu.dz/assets/favicon.ico",
+        "sourcePage": "https://www.onefd.edu.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "education": {
+    "src": "/icons/education-64.webp",
+    "credit": "Ministère de l'Éducation nationale — titulaire de la marque",
+    "sourceUrl": "https://www.education.gov.dz/wp-content/uploads/2023/07/favicon-1.png",
+    "sourcePage": "https://www.education.gov.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:04.641Z",
+    "attempts": []
+  },
+  "onefd-inscription": {
+    "src": "/icons/onefd-inscription-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://inscriptic.onefd.edu.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:07.893Z",
+    "attempts": [
+      {
+        "url": "https://inscriptic.onefd.edu.dz",
+        "status": null,
+        "error": "entry-page:ECONNREFUSED"
+      }
+    ]
+  },
+  "faria": {
+    "src": "/icons/faria-64.webp",
+    "credit": "Faria — espace enseignants et parents — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/M5dABuUgWhQVm5igDTMZC0Hm1Avv3iErDvsPwp5jYab8ultcAs9yAmZc21CGqoyX4y_UL33_Jv8T7C6np7K_hA=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=blg.ougmus.elokaz.com.elokaz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:05.142Z",
+    "attempts": []
+  },
+  "sntf": {
+    "src": "/icons/sntf-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://www.sntf.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:06.081Z",
+    "attempts": [
+      {
+        "url": "https://www.sntf.dz/images/fav.png",
+        "sourcePage": "https://www.sntf.dz",
+        "status": 200,
+        "error": "under-32px"
+      },
+      {
+        "url": "https://www.sntf.dz/favicon.ico",
+        "sourcePage": "https://www.sntf.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.sntf.dz/favicon.png",
+        "sourcePage": "https://www.sntf.dz",
+        "status": 404,
+        "error": "http-404"
+      },
+      {
+        "url": "https://www.sntf.dz/assets/favicon.ico",
+        "sourcePage": "https://www.sntf.dz",
+        "status": 404,
+        "error": "http-404"
+      }
+    ]
+  },
+  "moyenne": {
+    "src": "/icons/moyenne-64.webp",
+    "credit": "Calculateur de moyenne (lycée et CEM) — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/awIebeAiekkkuVfWXvUeobLQmaz0-ku_s5lSLcVXgCyYHsDWhdoCNETbK6lavayMZy5LC1GhCLL7cGVfUZo1hg=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=wassimtech.hassibelmou3adallycee",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:05.736Z",
+    "attempts": []
+  },
+  "yassir": {
+    "src": "/icons/yassir-64.webp",
+    "credit": "Yassir — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/UWItOHgrsONCssd30Sk2Gc0Jz8ZcXTz3hT6zoud3EI9RQfT2tscUEluLWGVIuDz5aCwHbRBezYOJBbRqG-ogJA=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:06.266Z",
+    "attempts": []
+  },
+  "heetch": {
+    "src": "/icons/heetch-64.webp",
+    "credit": "Heetch — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/zz9Ysj_5uNVeW6lWvcEylt8PQyNnQMsc5_0AP9nqGHkcuikNYoQcXFtZ7FD3ePTRNXyFW4M5wN5jHjHiJaC7wbU=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.heetch",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:06.605Z",
+    "attempts": []
+  },
+  "indrive": {
+    "src": "/icons/indrive-64.webp",
+    "credit": "inDrive — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/3jQ0FcHlGVSTTjy3oEmSenrtSN_XRs4JZxzLZtbJWni-NLWA24N9N_HFmTrlkDpAedfZXEeTUNtW0qdkklzGEdM=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:06.547Z",
+    "attempts": []
+  },
+  "circulaire": {
+    "src": "/icons/circulaire-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://circulaire.mesrs.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:14.904Z",
+    "attempts": [
+      {
+        "url": "https://circulaire.mesrs.dz",
+        "status": null,
+        "error": "entry-page:ERR_HTTP2_STREAM_ERROR"
+      }
+    ]
+  },
+  "airalgerie": {
+    "src": "/icons/airalgerie-64.webp",
+    "credit": "Air Algérie — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/PmaIqvVsYsbv1yjYnVvENq-Gs-47mpMsB_DvAtm0wugpIgYOKB1zqNJYNURtp9tDhFxqu2SmsNcG4fjg4IZbmA=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.amadeus.merci.ah",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:06.340Z",
+    "attempts": []
+  },
+  "algerietelecom": {
+    "src": "/icons/algerietelecom-64.webp",
+    "credit": "Algérie Télécom — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/F6Ym9zgwg-gLsz6lkNenrkyt2e0aHAp65QAvuAIv7IdS4MJ5CSYsz7vJAeprdAD5DbvHdEv4JYwNG3zmk2Pyag=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.at.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:06.866Z",
+    "attempts": []
+  },
+  "at-paiement": {
+    "src": "/icons/at-paiement-64.webp",
+    "credit": "Mihwar DZ — monogram",
+    "sourceUrl": null,
+    "sourcePage": "https://paiement.algerietelecom.dz",
+    "kind": "monogram",
+    "fetchedAt": "2026-12-19T19:59:07.417Z",
     "attempts": [
       {
         "url": "https://paiement.algerietelecom.dz/favicon.ico",
+        "sourcePage": "https://paiement.algerietelecom.dz",
         "status": 404,
         "error": "http-404"
       },
       {
         "url": "https://paiement.algerietelecom.dz/favicon.png",
+        "sourcePage": "https://paiement.algerietelecom.dz",
         "status": 404,
         "error": "http-404"
       },
       {
         "url": "https://paiement.algerietelecom.dz/assets/favicon.ico",
+        "sourcePage": "https://paiement.algerietelecom.dz",
         "status": 404,
         "error": "http-404"
       }
     ]
   },
-  "my-idoom": {
-    "src": "/icons/my-idoom-64.webp",
-    "credit": "‎MY IDOOM App - App Store — titulaire de la marque",
-    "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/28/b3/b828b39d-86fb-b978-3e2c-5aa296354088/Placeholder.mill/1200x630wa.jpg",
-    "sourcePage": "https://apps.apple.com/dz/app/my-idoom/id1660522792",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:26.439Z",
-    "attempts": []
-  },
-  "tasrihatcom": {
-    "src": "/icons/tasrihatcom-64.webp",
-    "credit": "Portail Web CACOBATPH,Tasrihatcom — titulaire de la marque",
-    "sourceUrl": "https://www.tasrihatcom.dz/favicon.ico",
-    "sourcePage": "https://www.tasrihatcom.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:39.381Z",
-    "attempts": []
-  },
-  "jawdati": {
-    "src": "/icons/jawdati-64.webp",
-    "credit": "Jawdati - Apps on Google Play — titulaire de la marque",
-    "sourceUrl": "https://play-lh.googleusercontent.com/oa2A7a74Zl3IerQGYOjpooe4ZSlrHIr_P8hrvvnTm3yueIiyqZEdrH1k2IXC_YkG0k_qnVihenkgm_ol0lle=s0-br30",
-    "sourcePage": "https://play.google.com/store/apps/details?id=dz.arpce.jawdati",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:35.930Z",
-    "attempts": []
-  },
-  "prfu": {
-    "src": "/icons/prfu-64.webp",
-    "credit": "Plateforme de Gestion des Projets de Recherche Formation-Universitaire — titulaire de la marque",
-    "sourceUrl": "https://www.prfu-mesrs.dz/favicon.ico",
-    "sourcePage": "https://www.prfu-mesrs.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:37.572Z",
-    "attempts": []
-  },
-  "cnas-conventionnement": {
-    "src": "/icons/cnas-conventionnement-64.webp",
-    "credit": "CNAS - Portail National de Conventionnement — titulaire de la marque",
-    "sourceUrl": "https://pnc.cnas.dz/static/assets/img/favicon.png",
-    "sourcePage": "https://pnc.cnas.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:37.402Z",
-    "attempts": []
-  },
-  "alumni-univ-setif-dz": {
-    "src": "/icons/alumni-univ-setif-dz-64.webp",
-    "credit": "ج ف ع س 1 — titulaire de la marque",
-    "sourceUrl": "https://alumni.univ-setif.dz/img/base/logo.png",
-    "sourcePage": "https://alumni.univ-setif.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:23.534Z",
-    "attempts": []
-  },
-  "angem-dz": {
-    "src": "/icons/angem-dz-64.webp",
-    "credit": "الرئيسية | ANGEM — titulaire de la marque",
-    "sourceUrl": "https://www.angem.dz/wp-content/uploads/2025/01/favicon-150x150.webp",
-    "sourcePage": "https://www.angem.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:25.535Z",
-    "attempts": []
-  },
-  "bib-univ-constantine3-dz": {
-    "src": "/icons/bib-univ-constantine3-dz-64.webp",
+  "elit": {
+    "src": "/icons/elit-64.webp",
     "credit": "Mihwar DZ — monogram",
     "sourceUrl": null,
-    "sourcePage": "https://www.bib.univ-constantine3.dz/",
+    "sourcePage": "https://epayement.elit.dz",
     "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:27.360Z",
+    "fetchedAt": "2026-12-19T19:59:07.672Z",
     "attempts": [
       {
-        "url": "https://www.bib.univ-constantine3.dz/opac-tmpl/bootstrap/images/favicon.ico",
-        "status": 200,
-        "error": "under-32px"
-      },
-      {
-        "url": "https://www.bib.univ-constantine3.dz/favicon.ico",
+        "url": "https://epayement.elit.dz/favicon.ico",
+        "sourcePage": "https://epayement.elit.dz",
         "status": 404,
         "error": "http-404"
       },
       {
-        "url": "https://www.bib.univ-constantine3.dz/favicon.png",
+        "url": "https://epayement.elit.dz/favicon.png",
+        "sourcePage": "https://epayement.elit.dz",
         "status": 404,
         "error": "http-404"
       },
       {
-        "url": "https://www.bib.univ-constantine3.dz/assets/favicon.ico",
+        "url": "https://epayement.elit.dz/assets/favicon.ico",
+        "sourcePage": "https://epayement.elit.dz",
         "status": 404,
         "error": "http-404"
       }
     ]
   },
-  "biblio-ensbiotech-edu-dz": {
-    "src": "/icons/biblio-ensbiotech-edu-dz-64.webp",
-    "credit": "PMB — titulaire de la marque",
-    "sourceUrl": "https://biblio.ensbiotech.edu.dz/images/favicon.ico",
-    "sourcePage": "https://biblio.ensbiotech.edu.dz/",
+  "sonelgaz": {
+    "src": "/icons/sonelgaz-64.webp",
+    "credit": "Sonelgaz — titulaire de la marque",
+    "sourceUrl": "https://www.sonelgaz.dz/template/assets/img/favicon.png",
+    "sourcePage": "https://www.sonelgaz.dz",
     "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:24.858Z",
+    "fetchedAt": "2026-12-19T19:59:07.206Z",
     "attempts": []
   },
-  "biblio-estin-dz": {
-    "src": "/icons/biblio-estin-dz-64.webp",
+  "ade": {
+    "src": "/icons/ade-64.webp",
     "credit": "Mihwar DZ — monogram",
     "sourceUrl": null,
-    "sourcePage": "https://biblio.estin.dz/",
+    "sourcePage": "https://www.ade.dz",
     "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:26.008Z",
+    "fetchedAt": "2026-12-19T19:59:08.802Z",
     "attempts": [
       {
-        "url": "https://biblio.estin.dz/styles/zen/images/favico.ico",
-        "status": 200,
-        "error": "under-32px"
-      },
-      {
-        "url": "https://biblio.estin.dz/favicon.ico",
+        "url": "https://www.ade.dz/favicon.ico",
+        "sourcePage": "https://www.ade.dz",
         "status": 404,
         "error": "http-404"
       },
       {
-        "url": "https://biblio.estin.dz/favicon.png",
+        "url": "https://www.ade.dz/favicon.png",
+        "sourcePage": "https://www.ade.dz",
         "status": 404,
         "error": "http-404"
       },
       {
-        "url": "https://biblio.estin.dz/assets/favicon.ico",
+        "url": "https://www.ade.dz/assets/favicon.ico",
+        "sourcePage": "https://www.ade.dz",
         "status": 404,
         "error": "http-404"
       }
     ]
   },
-  "bibliouniv-cerist-dz": {
-    "src": "/icons/bibliouniv-cerist-dz-64.webp",
+  "djezzy": {
+    "src": "/icons/djezzy-64.webp",
+    "credit": "Djezzy — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/E5L-3pZAW2KSavQKZpM_U3LwS-ZzyJ21Okj_QdK01oJ--U5Fvb4XFeAp-HsM3juNu3ZecV1dcqPY58BqA9HG=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.djezzy.internet",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:08.130Z",
+    "attempts": []
+  },
+  "ooredoo": {
+    "src": "/icons/ooredoo-64.webp",
+    "credit": "Ooredoo Algérie — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/o3JXnuzcPxsSK2P2tkS8JvedsHsNopTdJpdS9IxZghs-EiVi59Dq1gTcD4iUe6GtvmQRuWki-rNt_MK27o3hcA=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.algeria.selfcare.app.android",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:08.099Z",
+    "attempts": []
+  },
+  "ouedkniss": {
+    "src": "/icons/ouedkniss-64.webp",
+    "credit": "Ouedkniss — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/Zp4R5TKs7ByMoqeaK6jUuPNw-a7DzeRh5JJs2hInh5W60PX3vKgbd0nOdr5KgX9moOGGArnzGQGbe29-BgXajA=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.ouedkniss.ouedkniss",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:08.485Z",
+    "attempts": []
+  },
+  "seormob": {
+    "src": "/icons/seormob-64.webp",
+    "credit": "SeorMob — eau d'Oran — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/ZWcNsv8Do9QS3LVv8nBv7D9yGlFX1ROtHNqwqUYLL2jhSTz99rPh8V3pVP6AUECyZMkgh6UIFNJTsdhbhQSIb98=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.djm.seor",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:08.321Z",
+    "attempts": []
+  },
+  "guiddini": {
+    "src": "/icons/guiddini-64.webp",
+    "credit": "Guiddini — titulaire de la marque",
+    "sourceUrl": "https://guiddini.com/apple-icon.png?46541e0c4b19ec97",
+    "sourcePage": "https://www.guiddini.com",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:08.957Z",
+    "attempts": []
+  },
+  "batolis": {
+    "src": "/icons/batolis-64.webp",
     "credit": "Mihwar DZ — monogram",
     "sourceUrl": null,
-    "sourcePage": "https://www.bibliouniv.cerist.dz/",
+    "sourcePage": "https://www.batolis.com",
     "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:25.775Z",
+    "fetchedAt": "2026-12-19T19:59:10.350Z",
     "attempts": [
       {
-        "url": "https://www.bibliouniv.cerist.dz/favicon.ico",
+        "url": "https://www.batolis.com/favicon.ico",
+        "sourcePage": "https://www.batolis.com",
         "status": 404,
         "error": "http-404"
       },
       {
-        "url": "https://www.bibliouniv.cerist.dz/favicon.png",
+        "url": "https://www.batolis.com/favicon.png",
+        "sourcePage": "https://www.batolis.com",
         "status": 404,
         "error": "http-404"
       },
       {
-        "url": "https://www.bibliouniv.cerist.dz/assets/favicon.ico",
+        "url": "https://www.batolis.com/assets/favicon.ico",
+        "sourcePage": "https://www.batolis.com",
         "status": 404,
         "error": "http-404"
       }
     ]
   },
-  "cbc-univ-setif2-dz": {
-    "src": "/icons/cbc-univ-setif2-dz-64.webp",
-    "credit": "PMB — titulaire de la marque",
-    "sourceUrl": "https://cbc.univ-setif2.dz/images/favicon.ico",
-    "sourcePage": "https://cbc.univ-setif2.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:26.050Z",
-    "attempts": []
-  },
-  "depot-enssp-dz": {
-    "src": "/icons/depot-enssp-dz-64.webp",
-    "credit": "Se connecter · Dépôt des mémoires · ENSSP — titulaire de la marque",
-    "sourceUrl": "https://depot.enssp.dz/brand/logos/favicon-48.png",
-    "sourcePage": "https://depot.enssp.dz/login",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:26.152Z",
-    "attempts": []
-  },
-  "documentation-univ-biskra-dz": {
-    "src": "/icons/documentation-univ-biskra-dz-64.webp",
+  "zawwali": {
+    "src": "/icons/zawwali-64.webp",
     "credit": "Mihwar DZ — monogram",
     "sourceUrl": null,
-    "sourcePage": "https://documentation.univ-biskra.dz/",
+    "sourcePage": "https://www.zawwali.com",
     "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:26.512Z",
+    "fetchedAt": "2026-12-19T19:59:08.829Z",
     "attempts": [
       {
-        "url": "https://documentation.univ-biskra.dz/images/favicon.ico",
-        "status": 200,
-        "error": "under-32px"
-      },
-      {
-        "url": "https://documentation.univ-biskra.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://documentation.univ-biskra.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://documentation.univ-biskra.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "droit-mjustice-gov-dz": {
-    "src": "/icons/droit-mjustice-gov-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://droit.mjustice.gov.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:26.929Z",
-    "attempts": [
-      {
-        "url": "https://droit.mjustice.gov.dz/sites/default/files/logo_favicon.png",
-        "status": 200,
-        "error": "under-32px"
-      },
-      {
-        "url": "https://droit.mjustice.gov.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://droit.mjustice.gov.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://droit.mjustice.gov.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "dspace-ensa-dz": {
-    "src": "/icons/dspace-ensa-dz-64.webp",
-    "credit": "DSpace Repository — titulaire de la marque",
-    "sourceUrl": "http://dspace.ensa.dz/assets/dspace/images/favicons/favicon.ico",
-    "sourcePage": "http://dspace.ensa.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:50.136Z",
-    "attempts": []
-  },
-  "dspace-essb-oran-edu-dz": {
-    "src": "/icons/dspace-essb-oran-edu-dz-64.webp",
-    "credit": "DSpace ESSBO — titulaire de la marque",
-    "sourceUrl": "https://dspace.essb-oran.edu.dz/assets/dspace/images/favicons/favicon.ico",
-    "sourcePage": "https://dspace.essb-oran.edu.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:28.107Z",
-    "attempts": []
-  },
-  "dspace-lagh-univ-dz": {
-    "src": "/icons/dspace-lagh-univ-dz-64.webp",
-    "credit": "Amar Telidji University of Laghouat — titulaire de la marque",
-    "sourceUrl": "https://dspace.lagh-univ.dz/assets/images/favicon.ico",
-    "sourcePage": "https://dspace.lagh-univ.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:28.686Z",
-    "attempts": []
-  },
-  "dspace-univ-batna2-dz": {
-    "src": "/icons/dspace-univ-batna2-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://dspace.univ-batna2.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:56.967Z",
-    "attempts": [
-      {
-        "url": "https://dspace.univ-batna2.dz/",
+        "url": "https://www.zawwali.com",
         "status": null,
-        "error": "entry-page:The operation was aborted due to timeout"
+        "error": "entry-page:redirect-outside-scope"
       }
     ]
   },
-  "dspace-univ-usto-dz": {
-    "src": "/icons/dspace-univ-usto-dz-64.webp",
-    "credit": "DSpace Repository — titulaire de la marque",
-    "sourceUrl": "https://dspace.univ-usto.dz/assets/dspace/images/favicons/favicon.ico",
-    "sourcePage": "https://dspace.univ-usto.dz/",
+  "linstashop": {
+    "src": "/icons/linstashop-64.webp",
+    "credit": "Linstashop — titulaire de la marque",
+    "sourceUrl": "https://www.linstashop.com/image/apple-touch-icon/3-t-1750933120.jpg",
+    "sourcePage": "https://www.linstashop.com",
     "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:29.238Z",
+    "fetchedAt": "2026-12-19T19:59:09.538Z",
     "attempts": []
   },
-  "dz-cnr-dz": {
-    "src": "/icons/dz-cnr-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://dz.cnr.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:30.875Z",
+  "yalidine": {
+    "src": "/icons/yalidine-64.webp",
+    "credit": "Yalidine — titulaire de la marque",
+    "sourceUrl": "https://www.yalidine.com/assets/img/favicon.png",
+    "sourcePage": "https://www.yalidine.com",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:09.975Z",
     "attempts": [
       {
-        "url": "https://dz.cnr.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://dz.cnr.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://dz.cnr.dz/assets/favicon.ico",
+        "url": "https://www.yalidine.com/assets/img/apple-touch-icon.png",
+        "sourcePage": "https://www.yalidine.com",
         "status": 404,
         "error": "http-404"
       }
     ]
   },
-  "e-learning-lagh-univ-dz": {
-    "src": "/icons/e-learning-lagh-univ-dz-64.webp",
+  "arpce": {
+    "src": "/icons/arpce-64.webp",
+    "credit": "ARPCE — titulaire de la marque",
+    "sourceUrl": "https://www.arpce.dz/img/favicon.ico",
+    "sourcePage": "https://www.arpce.dz",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:09.969Z",
+    "attempts": []
+  },
+  "arkami": {
+    "src": "/icons/arkami-64.webp",
+    "credit": "Arkami — verifier ses cartes SIM — titulaire de la marque",
+    "sourceUrl": "https://www.arpce.dz/favicon.ico",
+    "sourcePage": "https://www.arpce.dz/fr/pub/p8y4i2",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:10.062Z",
+    "attempts": []
+  },
+  "mobilis": {
+    "src": "/icons/mobilis-64.webp",
+    "credit": "Mobilis — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/2bAqiQI2xBS5o4FNsDOQ69wdaSslpcvWOrirNpAYeNTjtI0FZJncZ06f7dMEtfh87oQeBIKKyheHiMOlKJd7TfE=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare",
+    "kind": "fetched",
+    "fetchedAt": "2026-12-19T19:59:07.827Z",
+    "attempts": []
+  },
+  "onec": {
+    "src": "/icons/onec-64.webp",
     "credit": "Mihwar DZ — monogram",
     "sourceUrl": null,
-    "sourcePage": "https://e-learning.lagh-univ.dz/",
+    "sourcePage": "https://www.onec.dz",
     "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:29.735Z",
+    "fetchedAt": "2026-12-19T19:59:23.922Z",
     "attempts": [
       {
-        "url": "https://e-learning.lagh-univ.dz/pluginfile.php/1/core_admin/favicon/64x64/1777065385/favicon.ico",
-        "status": 200,
-        "error": "under-32px"
-      },
-      {
-        "url": "https://e-learning.lagh-univ.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://e-learning.lagh-univ.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://e-learning.lagh-univ.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
+        "url": "https://www.onec.dz",
+        "status": null,
+        "error": "entry-page:UND_ERR_CONNECT_TIMEOUT"
       }
     ]
   },
-  "e-learning-univ-constantine2-dz": {
-    "src": "/icons/e-learning-univ-constantine2-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://e-learning.univ-constantine2.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:30.022Z",
-    "attempts": [
-      {
-        "url": "https://e-learning.univ-constantine2.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://e-learning.univ-constantine2.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://e-learning.univ-constantine2.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "e-nyaba-mjustice-dz": {
-    "src": "/icons/e-nyaba-mjustice-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://e-nyaba.mjustice.dz/choix.php",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:30.666Z",
-    "attempts": [
-      {
-        "url": "https://e-nyaba.mjustice.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://e-nyaba.mjustice.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://e-nyaba.mjustice.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "e-student-umc-edu-dz": {
-    "src": "/icons/e-student-umc-edu-dz-64.webp",
-    "credit": "eStudent | جامعة قسنطينة 1 الإخوة منتوري — titulaire de la marque",
-    "sourceUrl": "https://e-student.umc.edu.dz/assets/favicon.ico",
-    "sourcePage": "https://e-student.umc.edu.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:32.128Z",
-    "attempts": []
-  },
-  "e-university-lagh-univ-dz": {
-    "src": "/icons/e-university-lagh-univ-dz-64.webp",
-    "credit": "EDX - University of Laghouat — titulaire de la marque",
-    "sourceUrl": "https://e-university.lagh-univ.dz/static/indigo/images/favicon.a30c5b7f3b1c.ico",
-    "sourcePage": "https://e-university.lagh-univ.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:31.227Z",
-    "attempts": []
-  },
-  "ead-dsp-univ-batna-dz": {
-    "src": "/icons/ead-dsp-univ-batna-dz-64.webp",
-    "credit": "الدخول إلى الموقع | Moodle DSP — titulaire de la marque",
-    "sourceUrl": "https://ead-dsp.univ-batna.dz/pluginfile.php/1/core_admin/favicon/64x64/1797238826/favicon.ico",
-    "sourcePage": "https://ead-dsp.univ-batna.dz/login/index.php",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:31.395Z",
-    "attempts": []
-  },
-  "elearning-ensti-annaba-dz": {
-    "src": "/icons/elearning-ensti-annaba-dz-64.webp",
-    "credit": "Plateforme d’enseignement à distance de l'Ecole Nationale Supérieure de Technologie et d'Ingénierie — titulaire de la marque",
-    "sourceUrl": "https://elearning.ensti-annaba.dz/pluginfile.php/1/theme_moove/favicon/1696152940/Logo-ENSTI-final1-768x768.ico",
-    "sourcePage": "https://elearning.ensti-annaba.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:32.607Z",
-    "attempts": []
-  },
-  "elearning-univ-bejaia-dz": {
-    "src": "/icons/elearning-univ-bejaia-dz-64.webp",
-    "credit": "E-LEARNING — titulaire de la marque",
-    "sourceUrl": "https://elearning.univ-bejaia.dz/theme/image.php/adaptable/theme/1788443986/favicon",
-    "sourcePage": "https://elearning.univ-bejaia.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:32.360Z",
-    "attempts": []
-  },
-  "esvc-arpce-dz": {
-    "src": "/icons/esvc-arpce-dz-64.webp",
-    "credit": "تسجيل الدخول - esvc.arpce.dz — titulaire de la marque",
-    "sourceUrl": "https://esvc.arpce.dz/img/favicon.ico",
-    "sourcePage": "https://esvc.arpce.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:32.542Z",
-    "attempts": []
-  },
-  "moodle-ensh-dz": {
-    "src": "/icons/moodle-ensh-dz-64.webp",
-    "credit": "E-learning ENSH — titulaire de la marque",
-    "sourceUrl": "https://moodle.ensh.dz/pluginfile.php/1/core_admin/favicon/64x64/1738052181/logo%20ensh%2080x80.png",
-    "sourcePage": "https://moodle.ensh.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:33.118Z",
-    "attempts": []
-  },
-  "padoc-univ-ouargla-dz": {
-    "src": "/icons/padoc-univ-ouargla-dz-64.webp",
-    "credit": "Plateforme d'accompagnement des doctorants — titulaire de la marque",
-    "sourceUrl": "https://padoc.univ-ouargla.dz/theme/image.php/adaptable/theme/1683559873/favicon",
-    "sourcePage": "https://padoc.univ-ouargla.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:33.019Z",
-    "attempts": []
-  },
-  "pedagogie-univ-blida-dz": {
-    "src": "/icons/pedagogie-univ-blida-dz-64.webp",
-    "credit": "Pédagogie | Blida 1 — titulaire de la marque",
-    "sourceUrl": "https://pedagogie.univ-blida.dz/wp-content/uploads/2026/06/cropped-logo512-2-32x32.png",
-    "sourcePage": "https://pedagogie.univ-blida.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:38.861Z",
-    "attempts": []
-  },
-  "play-google-com-store-apps-details-hl-fr-id-dz-cnr-mobi-cis": {
-    "src": "/icons/play-google-com-store-apps-details-hl-fr-id-dz-cnr-mobi-cis-64.webp",
-    "credit": "CIS – Applications sur Google Play — titulaire de la marque",
-    "sourceUrl": "https://play-lh.googleusercontent.com/7wtk-js7IeNYzIx2n_zQBUxHqiNz-DUE452xM-oQO7KXogGdWUxtgJgtSNDND47MWUDbT5l84EqveTXKM7A3MEk=s0-br30",
-    "sourcePage": "https://play.google.com/store/apps/details?id=dz.cnr.mobi_cis&hl=fr",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:35.566Z",
-    "attempts": []
-  },
-  "play-google-com-store-apps-details-id-dz-cnr-cnr": {
-    "src": "/icons/play-google-com-store-apps-details-id-dz-cnr-cnr-64.webp",
-    "credit": "RetraiteDZ - Apps on Google Play — titulaire de la marque",
+  "cnr": {
+    "src": "/icons/cnr-64.webp",
+    "credit": "Caisse nationale des retraites — titulaire de la marque",
     "sourceUrl": "https://play-lh.googleusercontent.com/ZD-DsFEBIqnAi8a7-0xEZjTmG8eS8LR5iUw_SeJ7XYqCBHQ7O1vdIhjMah7HlrxvD3RtQtpb00I_6qoFRCSGBA=s0-br30",
     "sourcePage": "https://play.google.com/store/apps/details?id=dz.cnr.cnr",
     "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:36.842Z",
+    "fetchedAt": "2026-12-19T19:59:01.393Z",
     "attempts": []
   },
-  "safqatic-dz": {
-    "src": "/icons/safqatic-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://www.safqatic.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:38.514Z",
-    "attempts": [
-      {
-        "url": "https://www.safqatic.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://www.safqatic.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://www.safqatic.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "sanedcom-dz": {
-    "src": "/icons/sanedcom-dz-64.webp",
-    "credit": "منصة سندكم — titulaire de la marque",
-    "sourceUrl": "https://www.sanedcom.dz/assets/img/logo_sol.png",
-    "sourcePage": "https://www.sanedcom.dz/",
+  "temtem": {
+    "src": "/icons/temtem-64.webp",
+    "credit": "temtem — titulaire de la marque",
+    "sourceUrl": "https://play-lh.googleusercontent.com/zKBOSEz47Bfcw4UEBGfBA0bLNdRAHhmI0gMufQbQDavzOL-jaAQ3nhTQU7SO5QnXttviHs2HTxq6NaDQYUptmZs=s0-br30",
+    "sourcePage": "https://play.google.com/store/apps/details?id=com.temtemone",
     "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:38.466Z",
-    "attempts": []
-  },
-  "service-solidarite-gov-dz": {
-    "src": "/icons/service-solidarite-gov-dz-64.webp",
-    "credit": "منصة التضامن الوطني يصغي — titulaire de la marque",
-    "sourceUrl": "https://service-solidarite.gov.dz/tadamoun/assets/img/logo_sol.png",
-    "sourcePage": "https://service-solidarite.gov.dz/tadamoun/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:39.696Z",
-    "attempts": []
-  },
-  "solidarite-nazaha-dz": {
-    "src": "/icons/solidarite-nazaha-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://www.solidarite-nazaha.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:40.079Z",
-    "attempts": [
-      {
-        "url": "https://www.solidarite-nazaha.dz/img/logo.png",
-        "status": 200,
-        "error": "Input image exceeds pixel limit"
-      },
-      {
-        "url": "https://www.solidarite-nazaha.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://www.solidarite-nazaha.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://www.solidarite-nazaha.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "tawdif-solidarite-dz": {
-    "src": "/icons/tawdif-solidarite-dz-64.webp",
-    "credit": "Mihwar DZ — monogram",
-    "sourceUrl": null,
-    "sourcePage": "https://www.tawdif-solidarite.dz/",
-    "kind": "monogram",
-    "fetchedAt": "2026-12-19T02:42:40.479Z",
-    "attempts": [
-      {
-        "url": "https://www.tawdif-solidarite.dz/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://www.tawdif-solidarite.dz/favicon.png",
-        "status": 404,
-        "error": "http-404"
-      },
-      {
-        "url": "https://www.tawdif-solidarite.dz/assets/favicon.ico",
-        "status": 404,
-        "error": "http-404"
-      }
-    ]
-  },
-  "tawdif-esas-eloued-dz": {
-    "src": "/icons/tawdif-esas-eloued-dz-64.webp",
-    "credit": "HSSAE ERP — titulaire de la marque",
-    "sourceUrl": "https://tawdif.esas-eloued.dz/favicon.ico?favicon.2mp5-6v-zk5b2.ico",
-    "sourcePage": "https://tawdif.esas-eloued.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:40.314Z",
-    "attempts": []
-  },
-  "wassitonline-anem-dz": {
-    "src": "/icons/wassitonline-anem-dz-64.webp",
-    "credit": "Wassit Online | ANEM — titulaire de la marque",
-    "sourceUrl": "https://wassitonline.anem.dz/favicon.ico",
-    "sourcePage": "https://wassitonline.anem.dz/",
-    "kind": "fetched",
-    "fetchedAt": "2026-12-19T02:42:40.752Z",
+    "fetchedAt": "2026-12-19T19:59:08.750Z",
     "attempts": []
   }
 }

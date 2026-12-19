@@ -21,7 +21,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const stateFile='artifacts/link-history.json';const history=fs.existsSync(stateFile)?JSON.parse(fs.readFileSync(stateFile,'utf8')):{};
   const tasks=new Map();const add=(url,tier,allowHttp=false)=>tasks.set(`${tier}:${url}`,{url,tier,allowHttp});
   for(const [tier,hosts] of Object.entries(tiers))if(tier!=='feedback')for(const host of hosts)add(`https://${host}`,tier);
-  for(const app of apps)for(const channel of app.channels){const key=`service:${channel.url}`;tasks.set(key,{url:channel.url,tier:'service',allowHttp:!!channel.insecure});}
+  for(const app of apps)for(const channel of app.channels){if(channel.kind==='ussd')continue;const key=`service:${channel.url}`;tasks.set(key,{url:channel.url,tier:'service',allowHttp:!!channel.insecure});}
   const queue=[...tasks.entries()];const results=[];const checkedAt=new Date().toISOString();
   await Promise.all(Array.from({length:8},async()=>{while(queue.length){const [key,task]=queue.shift();const result=await checkUrl(task.url,task.tier,tiers,fetch,{allowHttp:task.allowHttp});results.push({...task,...result,status:classifyCheck(result.http,result.hops.length>1,weekly?(history[key]?.observations?.at(-1)??history[key]):null,checkedAt)});if(weekly){const prior=history[key]?.observations??(history[key]?[history[key]]:[]);history[key]={observations:[...prior,{http:result.http,checkedAt}].slice(-2)};}}}));
   fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/link-check.json',JSON.stringify({checkedAt,weekly,results},null,2));
