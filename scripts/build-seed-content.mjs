@@ -31,7 +31,7 @@ for(const seed of rows){
     taglineAr:copy.topicAr,taglineFr:copy.topicFr,
     descriptionAr:`${copy.actionAr}. راجع القناة الرسمية للاطلاع على التفاصيل التي يعرضها الناشر.`,
     descriptionFr:`${copy.actionFr}. Consultez le canal officiel pour les détails présentés par l’éditeur.`,
-    whoAr:`تخاطب هذه الصفحة ${copy.audienceAr}.`,whoFr:`Cette page s’adresse ${copy.audienceFr.replace(/^les /,'aux ')}.`,
+    whoAr:`تخاطب هذه الصفحة ${copy.audienceAr}.`,whoFr:`Cette page s’adresse ${copy.audienceFr.replace(/^les /,'aux ').replace(/ et les /g,' et aux ')}.`,
     howToStartAr:seed.id==='arkami'?'أدخل الرمز *254# في لوحة الاتصال بهاتفك واتبع التعليمات المعروضة.':seed.id==='idjraati'?'افتح موقع الوزارة المدرج للاطلاع على معلومات التطبيق؛ لم يُحسم رابط متجر مطابق.':`افتح ${first.kind==='web'?'الموقع الرسمي':'صفحة التطبيق في المتجر'} من الرابط المدرج واتبع التعليمات التي يعرضها الناشر.`,
     howToStartFr:seed.id==='arkami'?'Saisissez le code *254# sur le clavier d’appel de votre téléphone et suivez les indications affichées.':seed.id==='idjraati'?'Ouvrez le site du ministère indiqué pour rechercher les informations sur l’application ; aucune fiche exacte en boutique n’a été résolue.':`Ouvrez ${first.kind==='web'?'le site officiel':'la fiche de l’application en boutique'} par le lien indiqué et suivez les indications de l’éditeur.`,
     category:seed.category,owner:seed.owner,scope:seed.scope,coverage:seedCoverage(seed.scope),platforms:seed.platforms,cost:'free',costScope:'public-entry-page',costVerified:false,arabicSupport:'partial',arabicSupportVerified:false,
