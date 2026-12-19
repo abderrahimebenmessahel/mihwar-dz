@@ -16,23 +16,32 @@ try{for(const lang of ['ar','fr'])for(const [width,height] of viewports){const p
     if(freeze)await originalScreen(page,process.env.MIHWAR_ORIGINAL_URL||'http://127.0.0.1:3000',lang,screen);
     else{const route={home:'',wilaya:'wilaya/31/','all-apps':'apps/','app-sheet':`?app=${productionSheet.id}`,'empty-state':'apps/?q=mihwar-empty-state-no-match-9841','404':'404/'}[screen];await page.goto(production?`${server.origin}/${lang==='fr'?'fr/':''}${route}`:`${server.origin}/__fixture/${lang}/${screen}/${screen==='app-sheet'?'?app=baridimob':''}`,{waitUntil:'networkidle'});if(screen==='empty-state'||screen==='404'){const input=page.locator('#mihwar-global-search');if(await input.count())await input.fill('mihwar-empty-state-no-match-9841');}await settle(page);}
     const actual=await measure(page);if(freeze){expected[key]=actual;continue;}
+    const expectedStyles={...expected[key].styles};
      if(production&&screen==='app-sheet'){
-       // The discovered catalogue represents each store listing as its own
-       // platform, so a product sheet has one primary CTA. Compare every
-       // available channel kind with the export's primary CTA styling.
+       // A merged product can have a primary iOS CTA and secondary Android CTA.
+       // Compare roles against the frozen primary and secondary styles.
        const primaryStyle=expected[key].styles.channelAndroid;
        for(const [component,kind] of [['channelWeb','web'],['channelAndroid','android'],['channelIos','ios']]){
-         const sample=apps.find(app=>app.channels.some(channel=>channel.kind===kind));
+         const sample=apps.find(app=>app.channels.some(channel=>channel.kind===kind&&channel.primary));
          if(!sample)continue;
          const channelPage=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
          await channelPage.goto(`${server.origin}/${lang==='fr'?'fr/':''}?app=${sample.id}`,{waitUntil:'networkidle'});
          await channelPage.getByRole('dialog').waitFor();await settle(channelPage);
          actual.styles[component]=await channelPage.locator(`.sheet-panel-enter [data-channel="${kind}"]`).evaluate((el,keys)=>{const c=getComputedStyle(el);return Object.fromEntries(keys.map(p=>[p,c[p]]));},Object.keys(primaryStyle));
+         expectedStyles[component]=primaryStyle;
          await channelPage.close();
+         const secondary=apps.find(app=>app.channels.some(channel=>channel.kind===kind&&!channel.primary));
+         if(secondary){
+           const secondaryPage=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
+           await secondaryPage.goto(`${server.origin}/${lang==='fr'?'fr/':''}?app=${secondary.id}`,{waitUntil:'networkidle'});
+           await secondaryPage.getByRole('dialog').waitFor();await settle(secondaryPage);
+           const reference=expected[key].styles.channelWeb,secondaryComponent=`${component}Secondary`;
+           actual.styles[secondaryComponent]=await secondaryPage.locator(`.sheet-panel-enter [data-channel="${kind}"]`).evaluate((el,keys)=>{const c=getComputedStyle(el);return Object.fromEntries(keys.map(p=>[p,c[p]]));},Object.keys(reference));
+           expectedStyles[secondaryComponent]=reference;
+           await secondaryPage.close();
+         }
        }
      }
-     const expectedStyles={...expected[key].styles};
-     if(production&&screen==='app-sheet')for(const component of ['channelWeb','channelAndroid','channelIos'])if(expectedStyles[component]&&expectedStyles.channelAndroid)expectedStyles[component]=expectedStyles.channelAndroid;
     for(const [component,styles] of Object.entries(expectedStyles))for(const [property,value] of Object.entries(styles))if(actual.styles[component]?.[property]!==value)mismatches.push({gate:'B',key,component,property,expected:value,actual:actual.styles[component]?.[property]});
     const a=actual.geometry,e=expected[key].geometry;if(!production){for(const part of ['hero','card','columns'])if(e[part]!==null&&(a[part]===null||Math.abs(a[part]-e[part])>(part==='columns'?0:2)))mismatches.push({gate:'C',key,part,expected:e[part],actual:a[part]});
     if(e.map)for(const part of ['x','y','width','height'])if(!a.map||Math.abs(a.map[part]-e.map[part])>2)mismatches.push({gate:'C',key,part:`map.${part}`,expected:e.map[part],actual:a.map?.[part]});}

@@ -2,6 +2,11 @@
 
 ## 2026-12-19 — ADR 044: Amendment 7 relevance gate
 
+The production style contract now selects a primary channel of each available kind
+and also checks the merged MY IDOOM secondary channel against the frozen secondary
+button style. The former first-match selection compared its secondary Android button
+with a primary button. Baseline values and gate thresholds remain unchanged.
+
 Amendment 7 replaces v4.0.0's 780-record catalogue with the 43 candidates that passed
 entry-page qualification and manual review. The other 737 stay demoted with their opened
 page title, receipt, and rule in `docs/CURATION.md`. Relevance takes priority over count.

@@ -22,6 +22,13 @@ let baselineClean=false,hostedSourceClean=false;
 try{unchanged('v4.0.0',['design/baseline','design/baseline-v2']);baselineClean=true;}catch{}
 if(hosted.headSha)try{unchanged(hosted.headSha,['.',':(exclude)docs/**',':(exclude)scripts/write-v41-verification.mjs']);hostedSourceClean=true;}catch{}
 const primary=lighthouse.filter(row=>row.profile==='default');
+const frozenGeometry=read('design/baseline-v2/style-contract.json',{}),geometryDeltas=[];
+for(const row of fixture.rows??[]){
+  const expected=frozenGeometry[row.key]?.geometry,actual=row.geometry;if(!expected||!actual)continue;
+  for(const key of ['hero','card'])if(expected[key]!==null&&actual[key]!==null)geometryDeltas.push(Math.abs(actual[key]-expected[key]));
+  if(expected.map&&actual.map)for(const key of ['x','y','width','height'])geometryDeltas.push(Math.abs(actual.map[key]-expected.map[key]));
+}
+const geometryMaxDeltaPx=geometryDeltas.length?Math.max(...geometryDeltas):null;
 Object.assign(checks,{
   'gate-a':visual.length===36&&visual.every(row=>row.diffPercent<=row.limit),
   'gate-b-c':fixture.rows?.length===36&&production.rows?.length===36&&fixture.mismatches?.length===0&&production.mismatches?.length===0,
@@ -46,19 +53,21 @@ for(const [source,name] of [['artifacts/v41-gates.json','gates.json'],['design/d
   if(isCurrent(source)||source==='artifacts/v41-hosted-ci.json'&&fs.existsSync(source))fs.copyFileSync(source,`${target}/${name}`);
   else fs.rmSync(`${target}/${name}`,{force:true});
 }
-const summary={date,version,releaseEligible:passed,checks,products:apps.length,demoted:curation.summary.demoted,routeCounts,index,icons:{fetched:iconReport.fetched,monogram:iconReport.monogram,percentage:iconReport.percentage},perScreen,hostedCI:hosted.url??null};
+const tests=Object.fromEntries(['unit','e2e'].map(name=>{const gate=gates.findLast(row=>row.name===name);const log=gate&&fs.existsSync(gate.log)?fs.readFileSync(gate.log,'utf8'):'';return [name,Number(log.match(name==='unit'?/Tests\s+(\d+) passed/:/(\d+) passed/)?.[1]??0)];}));
+const summary={date,version,releaseEligible:passed,checks,tests,geometryMaxDeltaPx,products:apps.length,demoted:curation.summary.demoted,routeCounts,index,icons:{fetched:iconReport.fetched,monogram:iconReport.monogram,percentage:iconReport.percentage},perScreen,hostedCI:hosted.url??null};
 fs.writeFileSync(`${target}/summary.json`,JSON.stringify(summary,null,2)+'\n');
 fs.mkdirSync('docs/history/v4.0.0',{recursive:true});
 if(!fs.existsSync('docs/history/v4.0.0/VERIFICATION.md'))fs.writeFileSync('docs/history/v4.0.0/VERIFICATION.md',execFileSync('git',['show','v4.0.0:docs/VERIFICATION.md']));
 const lines=[`# Verification — ${date} (Amendment 7, v${version})`,'',`Release status: **${passed?'PASS':'HOLD'}**. This report contains current branch measurements. Earlier release results remain in docs/history and docs/verification/v4.`,
   '','| Check | Result |','|---|---|',...Object.entries(checks).map(([name,ok])=>`| ${name} | ${ok?'PASS':'FAIL or missing'} |`),
+  '',`Test results: ${tests.unit} unit tests; ${tests.e2e} browser tests. The four audit regressions cover university activities, a legislation subpage, the Client AT home section and the Cour des comptes news heading. Production browser tests cover lazy shards, Arabic queries in French, one-edit matching, AND terms, query clearing, keyboard focus and no-JavaScript pagination.`,
   '',`Catalogue: ${apps.length} kept; ${curation.summary.demoted} demoted from ${curation.records.length} candidates. Every decision and rule is in [CURATION.md](CURATION.md). Gate E reclassifies published entries from opened-page receipts, checks directory evidence and requires the written review. Review of identity does not verify authenticated features, owner, cost, Arabic support or local coverage.`,
   '',`Routes: ${routeCounts.wilaya} base wilaya pages, ${routeCounts.product} product pages, ${routeCounts.pagination} numbered pages; both languages. Catalogue and wilaya pages contain at most 24 cards; each numbered page is self-canonical. Pagination works without JavaScript. Static GET queries require JavaScript for filtering.`,
   '',`Icons: ${iconReport.fetched} fetched, ${iconReport.monogram} monograms (${iconReport.percentage}%). The 70% target is missed; [ICONS.md](ICONS.md) records every remaining host and attempt status. ICO decoding is tested; 16px defaults stay rejected. Frozen visual-fixture icon metadata and assets are preserved separately from production data.`,
   '',`Search: ${indexFiles.length-1} lazy posting shards plus a shared vocabulary/manifest; ${index.rawBytes} bytes raw and ${index.gzipBytes} bytes gzip across all files. No posting shard is precached. Exact, prefix, one-edit fuzzy and substring discovery use the same normalization as the tests. Multi-token queries intersect results. BaridiMob and Poste are absent from the candidate snapshot; their specified examples are isolated unit fixtures, not published products.`,
   '','## Visual gates','',
   '| Screen | Desktop % | Tablet % | Mobile % |','|---|---:|---:|---:|',...perScreen.map(row=>`| ${row.screen} | ${percent(row.desktop)} | ${percent(row.tablet)} | ${percent(row.mobile)} |`),
-  '',`Gate B/C mismatches: ${fixture.mismatches?.length??'unmeasured'} fixture; ${production.mismatches?.length??'unmeasured'} production. The 36 frozen fixture screenshots measure shared components against unchanged baseline-v2, with limits 1% desktop, 1.75% tablet, 2.5% mobile. Gate C allows 2px; the production contract compares styles while fixture geometry is checked against the freeze. Changing catalogue content is not a comparison to the former seed records.`,
+  '',`Gate B/C mismatches: ${fixture.mismatches?.length??'unmeasured'} fixture; ${production.mismatches?.length??'unmeasured'} production. Maximum fixture geometry deviation: ${geometryMaxDeltaPx??'unmeasured'}px. The 36 frozen fixture screenshots measure shared components against unchanged baseline-v2, with limits 1% desktop, 1.75% tablet, 2.5% mobile. Gate C allows 2px; the production contract compares styles while fixture geometry is checked against the freeze. Changing catalogue content is not a comparison to the former seed records.`,
   '','## Lighthouse mobile','',
   '| Route | Performance | Accessibility | Best practices | SEO | LCP ms |','|---|---:|---:|---:|---:|---:|',...primary.map(row=>`| ${row.route} | ${row.performance} | ${row.accessibility} | ${row['best-practices']} | ${row.seo} | ${Math.round(row.lcpMs)} |`),
   '','Primary thresholds: 90/100/95/95. Local and hosted runs use Chromium with --disable-gpu, as in ADR 043; these measurements do not establish physical mobile GPU behavior. Configurations and resource lists are retained in verification/v4.1/lighthouse.json.',

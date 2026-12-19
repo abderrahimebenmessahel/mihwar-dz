@@ -7,6 +7,7 @@ const prefix=version==='4.1.0'?'v41':'v4';
 const resume=process.argv.includes('--resume');
 const results=resume&&fs.existsSync(`artifacts/${prefix}-gates.json`)?JSON.parse(fs.readFileSync(`artifacts/${prefix}-gates.json`,'utf8')):[];
 async function run(name,command){
+  if(resume&&results.findLast(row=>row.name===name)?.code===0){console.log(`${name}: PASS (retained)`);return true;}
   const log=`artifacts/${prefix}-${name}.log`,out=fs.openSync(log,'w'),startedAt=new Date().toISOString();
   const code=await new Promise((resolve,reject)=>{
     const child=spawn(command,{shell:true,stdio:['ignore',out,out]});
