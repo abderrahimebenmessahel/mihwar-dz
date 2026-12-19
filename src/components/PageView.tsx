@@ -348,7 +348,7 @@ export function PageView({lang,route,selectedWilaya=null,apps:APPS,total=APPS.le
 function Pagination({lang,base,page,pages,previous,next}:{lang:Lang;base:string;page:number;pages:number;previous?:string;next?:string}){
   const start=Math.max(1,Math.min(page-2,pages-4)),end=Math.min(pages,start+4);
   const href=(number:number)=>`${base}/page/${number}/`;
-  const linkClass='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.04] text-[length:var(--text-xs)] text-[var(--text-secondary)] hover:text-white hover:bg-white/[0.10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent-bright)]';
+  const linkClass='min-w-12 min-h-12 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.04] text-[length:var(--text-xs)] text-[var(--text-secondary)] hover:text-white hover:bg-white/[0.10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent-bright)]';
   const currentClass='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-transparent bg-[image:var(--gradient-cta)] text-[length:var(--text-xs)] font-semibold text-white shadow-[var(--glow-button)]';
   return <nav aria-label={lang==='fr'?'Pagination':'ترقيم الصفحات'} className="mt-12 mb-6 flex flex-wrap items-center justify-center gap-2" data-pagination>
     <a className={linkClass} href={href(1)} aria-label={lang==='fr'?'Première page':'الصفحة الأولى'}>{lang==='fr'?'Première':'الأولى'}</a>

@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process';
 import {gzipSync} from 'node:zlib';
 import {files} from './check-allowlist.mjs';
 
-const read=(file,fallback=null)=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):fallback;
+const read=(file,fallback=null)=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,'')):fallback;
 const version=read('package.json').version;
 if(version!=='4.1.0')throw Error('This report requires v4.1.0');
 const gates=read('artifacts/v41-gates.json',[]),apps=read('content/apps.json');
@@ -36,7 +36,7 @@ Object.assign(checks,{
   'lighthouse-scores':primary.length===8&&primary.every(row=>row.performance>=90&&row.accessibility===100&&row['best-practices']>=95&&row.seo>=95)&&primary.every(row=>!row.route.includes('/apps/')||row.route.includes('/apps/page/2/')),
   'browser-budgets':browser.length===2&&browser.every(row=>row.js.gzipBytes<=150*1024&&row.js.criticalGzipBytes<=60*1024&&!row.home.length&&!row.catalogue.length&&!row.externalRequests.length),
   'site-audit':audit.errors?.length===0&&audit.products===apps.length,
-  'hosted-ci':hostedSourceClean&&hosted.conclusion==='success'&&['quality','visual'].every(name=>hosted.jobs?.some(job=>job.name===name&&job.conclusion==='success')),
+  'hosted-ci':hostedSourceClean&&hosted.conclusion==='success'&&['quality','visual'].every(name=>hosted.jobs?.some(job=>job.name===name&&job.conclusion==='success'&&job.steps.every(step=>['success','skipped'].includes(step.conclusion)))),
 });
 try{execFileSync(process.execPath,['scripts/check-curation.mjs'],{stdio:'pipe'});checks['gate-e']=true;}catch{checks['gate-e']=false;}
 const routes=files('dist').filter(file=>file.endsWith('index.html')).map(file=>path.relative('dist',file).replaceAll(path.sep,'/'));
@@ -49,6 +49,7 @@ const perScreen=['home','wilaya','all-apps','app-sheet','empty-state','404'].map
 const percent=value=>value===null?'unmeasured':value.toFixed(4);
 const passed=Object.values(checks).every(Boolean),date=new Date().toISOString().slice(0,10);
 const target='docs/verification/v4.1';fs.mkdirSync(target,{recursive:true});
+for(const [source,name] of [['artifacts/ci-v41-quality/browser-verification.json','hosted-browser.json'],['artifacts/ci-v41-quality/perf/final/report.json','hosted-lighthouse.json'],['artifacts/ci-v41-visual/report.json','hosted-visual.json']])if(fs.existsSync(source))fs.copyFileSync(source,`${target}/${name}`);
 for(const [source,name] of [['artifacts/v41-gates.json','gates.json'],['design/diff/report.json','visual.json'],['design/diff/contracts.json','contracts.json'],['design/diff/contracts-production.json','contracts-production.json'],['artifacts/perf/final/report.json','lighthouse.json'],['artifacts/browser-verification.json','browser.json'],['artifacts/audit-site.json','audit-site.json'],['artifacts/pwa.json','pwa.json'],['artifacts/pages-404.json','pages-404.json'],['artifacts/redirects.json','redirects.json'],['artifacts/link-check.json','links.json'],['artifacts/v41-hosted-ci.json','hosted-ci.json']]){
   if(isCurrent(source)||source==='artifacts/v41-hosted-ci.json'&&fs.existsSync(source))fs.copyFileSync(source,`${target}/${name}`);
   else fs.rmSync(`${target}/${name}`,{force:true});

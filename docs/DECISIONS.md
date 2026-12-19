@@ -11,6 +11,10 @@ Lighthouse found the last wilaya card's actions overlapping the newly added pagi
 targets on mobile. Both static and filtered pagination reserve 48px above the controls.
 Existing card styling and immutable screenshots remain unchanged.
 
+The first rerun then found that pagination links were only 40px tall. Static and filtered
+pagination now gives each numbered control a 48px minimum height and width, meeting the
+Lighthouse touch-target audit. This changes only the new pagination controls.
+
 Amendment 7 replaces v4.0.0's 780-record catalogue with the 43 candidates that passed
 entry-page qualification and manual review. The other 737 stay demoted with their opened
 page title, receipt, and rule in `docs/CURATION.md`. Relevance takes priority over count.

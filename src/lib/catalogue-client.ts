@@ -81,8 +81,8 @@ function renderPagination(total:number,page:number,query:URLSearchParams,lang:La
     return `${path}?${params.toString()}`;
   };
   const labels=lang==='fr'?{first:'Première',previous:'Précédente',next:'Suivante',last:'Dernière',aria:'Pagination'}:{first:'الأولى',previous:'السابقة',next:'التالية',last:'الأخيرة',aria:'ترقيم الصفحات'};
-  const cls='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.04] text-[length:var(--text-xs)] text-[var(--text-secondary)] hover:text-white hover:bg-white/[0.10]';
-  const current='min-w-10 min-h-10 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-transparent bg-[image:var(--gradient-cta)] text-[length:var(--text-xs)] font-semibold text-white shadow-[var(--glow-button)]';
+  const cls='min-w-12 min-h-12 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-white/[0.04] text-[length:var(--text-xs)] text-[var(--text-secondary)] hover:text-white hover:bg-white/[0.10]';
+  const current='min-w-12 min-h-12 px-3 inline-flex items-center justify-center rounded-[var(--radius-sm)] border border-transparent bg-[image:var(--gradient-cta)] text-[length:var(--text-xs)] font-semibold text-white shadow-[var(--glow-button)]';
   const items:string[]=[];
   const link=(number:number,label=String(number),aria?:string)=>`<a class="${cls}" href="${href(number)}"${aria?` aria-label="${aria}"`:''}>${label}</a>`;
   items.push(link(1,labels.first,labels.first));if(page>1)items.push(link(page-1,labels.previous,labels.previous));
