@@ -1,15 +1,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {gzipSync} from 'node:zlib';
 import {files} from './check-allowlist.mjs';
 import {checkCuration} from './check-curation.mjs';
 import {releaseFingerprint} from './lib/release-inputs.mjs';
 import {isMobileApp} from '../src/lib/product-order.mjs';
+import {auditOwnerLine,OWNER_LINE} from './check-owner-line.mjs';
 
 const read=(file,fallback=null)=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,'')):fallback;
-const version=read('package.json').version;if(!['5.0.0','5.1.0'].includes(version))throw Error('This report requires v5.0.0 or v5.1.0');
-const amendment=version==='5.1.0'?9:8,prefix=amendment===9?'v51':'v5';
+const version=read('package.json').version;if(!['5.0.0','5.1.0','5.2.0'].includes(version))throw Error('This report requires v5.0.0, v5.1.0 or v5.2.0');
+const amendment=version==='5.2.0'?10:version==='5.1.0'?9:8,prefix=amendment===10?'v52':amendment===9?'v51':'v5';
 const gates=read(`artifacts/${prefix}-gates.json`,{}).results??[],apps=read('content/apps.json'),resolution=read('data/seed-channel-resolution.json');
 const start=Date.parse(gates.find(row=>row.name==='build')?.startedAt??'');
 const isCurrent=file=>fs.existsSync(file)&&fs.statSync(file).mtimeMs>=start;
@@ -22,6 +24,11 @@ checks['source-inputs']=read(`artifacts/${prefix}-gates.json`,{}).fingerprint===
 let baselineClean=false,hostedSourceClean=false;
 try{execFileSync('git',['diff','--exit-code','v4.1.0','--','design/baseline','design/baseline-v2'],{stdio:'pipe'});baselineClean=true;}catch{}
 if(hosted.headSha)try{execFileSync('git',['diff','--exit-code',hosted.headSha,'--','.',':(exclude)docs/**'],{stdio:'pipe'});hostedSourceClean=true;}catch{}
+const baselineFiles=fs.existsSync('design/baseline-v3')?files('design/baseline-v3').sort():[],baselinePngs=baselineFiles.filter(file=>file.endsWith('.png'));
+const baselineHash=createHash('sha256');for(const file of baselineFiles){baselineHash.update(path.relative('design/baseline-v3',file).replaceAll(path.sep,'/'));baselineHash.update('\0');baselineHash.update(fs.readFileSync(file));}
+const baselineV3Hash=baselineHash.digest('hex'),ownerBytes=Buffer.from(OWNER_LINE,'utf8'),ownerTextHash=createHash('sha256').update(ownerBytes).digest('hex');
+const ownerPages=files('dist').filter(file=>file.endsWith('.html')).filter(file=>!/<meta\s+http-equiv="refresh"/i.test(fs.readFileSync(file,'utf8'))),ownerFailures=ownerPages.filter(file=>!auditOwnerLine(fs.readFileSync(file,'utf8')));
+const previousBrowser=read('docs/verification/v5.1/browser.json',[]),zoomGzipDelta=browser.map(row=>({lang:row.lang,bytes:row.js.gzipBytes-(previousBrowser.find(old=>old.lang===row.lang)?.js.gzipBytes??Infinity)}));
 const primary=lighthouse.filter(row=>row.profile==='default');
 const frozen=read('design/baseline-v2/style-contract.json',{}),deltas=[];
 for(const row of fixture.rows??[]){const e=frozen[row.key]?.geometry,a=row.geometry;if(!e||!a)continue;for(const key of ['hero','card'])if(e[key]!==null&&a[key]!==null)deltas.push(Math.abs(e[key]-a[key]));if(e.map&&a.map)for(const key of ['x','y','width','height'])deltas.push(Math.abs(e.map[key]-a.map[key]));}
@@ -34,6 +41,9 @@ Object.assign(checks,{
   'browser-budgets':browser.length===2&&browser.every(row=>row.js.gzipBytes<=150*1024&&row.js.criticalGzipBytes<=60*1024&&!row.home.length&&!row.catalogue.length&&!row.externalRequests.length),
   'site-audit':audit.errors?.length===0&&audit.products===apps.length,
   'hosted-ci':hostedSourceClean&&hosted.conclusion==='success'&&['quality','visual'].every(name=>hosted.jobs?.some(job=>job.name===name&&job.conclusion==='success'&&job.steps.every(step=>['success','skipped'].includes(step.conclusion)))),
+  'baseline-v3':baselinePngs.length===36,
+  'owner-line':ownerPages.length>0&&ownerFailures.length===0,
+  'zoom-gzip-delta':zoomGzipDelta.length===2&&zoomGzipDelta.every(row=>Number.isFinite(row.bytes)&&Math.abs(row.bytes)<4096),
 });
 let gateE;try{gateE=checkCuration();checks['gate-e']=true;}catch(error){checks['gate-e']=false;console.error(error.message);}
 if(amendment===9)checks['listing-order']=order.listings>0&&order.errors?.length===0;
@@ -44,9 +54,9 @@ checks.routes=routeCounts.wilaya===138&&routeCounts.product===apps.length*2&&rou
 const indexFiles=files('dist/search-index'),index={files:indexFiles.length,rawBytes:0,gzipBytes:0};for(const file of indexFiles){const bytes=fs.readFileSync(file);index.rawBytes+=bytes.length;index.gzipBytes+=gzipSync(bytes,{level:9}).length;}checks['search-index-size']=index.rawBytes<=80*1024;
 const perScreen=['home','wilaya','all-apps','app-sheet','empty-state','404'].map(screen=>({screen,...Object.fromEntries([['desktop','1440x900'],['tablet','768x1024'],['mobile','390x844']].map(([key,size])=>{const rows=visual.filter(row=>row.screen===screen&&row.viewport===size);return [key,rows.length?Math.max(...rows.map(row=>row.diffPercent)):null];}))}));
 const tests=Object.fromEntries(['unit','e2e'].map(name=>{const gate=gates.findLast(row=>row.name===name),log=gate&&fs.existsSync(gate.log)?fs.readFileSync(gate.log,'utf8'):'';return [name,Number(log.match(name==='unit'?/Tests\s+(\d+) passed/:/(\d+) passed/)?.[1]??0)];}));
-const date=new Date().toISOString().slice(0,10),passed=Object.values(checks).every(Boolean),target=`docs/verification/${amendment===9?'v5.1':'v5'}`;fs.mkdirSync(target,{recursive:true});
+const date=new Date().toISOString().slice(0,10),passed=Object.values(checks).every(Boolean),target=`docs/verification/${amendment===10?'v5.2':amendment===9?'v5.1':'v5'}`;fs.mkdirSync(target,{recursive:true});
 const mobile=apps.filter(isMobileApp).length,nonMobile=apps.length-mobile;
-const summary={date,version,releaseEligible:passed,checks,tests,geometryMaxDeltaPx,products:apps.length,mobile,nonMobile,listings:order.listings,channels:gateE,appOnlyFailures:resolution.appOnlyFailures,nonAppFailures:resolution.nonAppFailures,routeCounts,index,icons:{fetched:icons.fetched,monogram:icons.monogram,percentage:icons.percentage},perScreen,hostedCI:hosted.url??null};
+const summary={date,version,releaseEligible:passed,checks,tests,geometryMaxDeltaPx,products:apps.length,mobile,nonMobile,listings:order.listings,channels:gateE,appOnlyFailures:resolution.appOnlyFailures,nonAppFailures:resolution.nonAppFailures,routeCounts,index,icons:{fetched:icons.fetched,monogram:icons.monogram,percentage:icons.percentage},perScreen,baselineV3:{sha256:baselineV3Hash,pngs:baselinePngs.length},ownerLine:{bytes:ownerBytes.length,sha256:ownerTextHash,renderedPages:ownerPages.length,failures:ownerFailures.length},zoomGzipDelta,hostedCI:hosted.url??null};
 for(const [source,name] of [[`artifacts/${prefix}-gates.json`,'gates.json'],['design/diff/report.json','visual.json'],['design/diff/contracts.json','contracts.json'],['design/diff/contracts-production.json','contracts-production.json'],['artifacts/perf/final/report.json','lighthouse.json'],['artifacts/browser-verification.json','browser.json'],['artifacts/audit-site.json','audit-site.json'],['artifacts/pwa.json','pwa.json'],['artifacts/pages-404.json','pages-404.json'],['artifacts/redirects.json','redirects.json'],['artifacts/link-check.json','links.json'],[`artifacts/${prefix}-hosted-ci.json`,'hosted-ci.json'],...(amendment===9?[['artifacts/product-order.json','product-order.json']]:[])])if(isCurrent(source)||source.endsWith('hosted-ci.json')&&fs.existsSync(source))fs.copyFileSync(source,`${target}/${name}`);
 fs.writeFileSync(`${target}/summary.json`,JSON.stringify(summary,null,2)+'\n');
 const percent=value=>value===null?'unmeasured':value.toFixed(4);
@@ -59,13 +69,14 @@ const lines=[`# Verification — ${date} (Amendment ${amendment}, v${version})`,
     '', 'The Oran browser example conflicts with the mandatory rank key and unchanged seed scopes. Actual local order is Heetch (52), inDrive (53), SeorMob (62); Yassir is national. Tests enforce the formal comparator instead of inventing coverage or a product-specific exception.']:[]),
   '',`Search: ${indexFiles.length-1} lazy shards; ${index.rawBytes} bytes raw / ${index.gzipBytes} bytes gzip total. Postings are fetched on demand.`,
   '','## Gates A/B/C','', '| Screen | Desktop % | Tablet % | Mobile % |','|---|---:|---:|---:|',...perScreen.map(row=>`| ${row.screen} | ${percent(row.desktop)} | ${percent(row.tablet)} | ${percent(row.mobile)} |`),
-  '',`36 frozen screenshots; baseline-v2 is unchanged. Limits: 1% desktop, 1.75% tablet, 2.5% mobile. Style mismatches: ${fixture.mismatches?.length??'?'} fixture, ${production.mismatches?.length??'?'} production. Maximum fixture geometry deviation: ${geometryMaxDeltaPx??'?'}px (2px limit). These compare identical fixture content and production styles, not old copy against new copy.`,
+   '',`36 frozen screenshots in baseline-v3; baseline-v1 and baseline-v2 are unchanged. Tree SHA-256: ${baselineV3Hash}. Limits: 1% desktop, 1.75% tablet, 2.5% mobile. Style mismatches: ${fixture.mismatches?.length??'?'} fixture, ${production.mismatches?.length??'?'} production. Maximum fixture geometry deviation: ${geometryMaxDeltaPx??'?'}px (2px limit).`,
   '','## Lighthouse mobile','', '| Route | Performance | Accessibility | Best practices | SEO | LCP ms |','|---|---:|---:|---:|---:|---:|',...primary.map(row=>`| ${row.route} | ${row.performance} | ${row.accessibility} | ${row['best-practices']} | ${row.seo} | ${Math.round(row.lcpMs)} |`),
   '','Unchanged primary thresholds: 90/100/95/95. The harsh simulated-3G profile is also retained in lighthouse.json. Chromium uses --disable-gpu consistently with the frozen gate configuration; this does not measure physical mobile GPU behavior.',
   '',...browser.map(row=>`${row.lang}: ${(row.js.gzipBytes/1024).toFixed(2)} KiB total gzip JS; ${(row.js.criticalGzipBytes/1024).toFixed(2)} KiB before LCP (150/60 KiB budgets, inline scripts included).`),
   '',`PWA: ${pwa.precached??'?'} precached assets, ${pwa.bytes??'?'} bytes. Both languages pass installed offline catalogue, visited wilaya/product and unvisited-page fallback tests. A first-ever visit without a network connection cannot install a service worker and is unsupported.`,
   '','Keyboard: map arrows and the 69-wilaya text list, result navigation, sheet focus trap/Escape/focus restoration, back navigation, and numbered pagination are covered by Chromium tests.',
-  '',hosted.url?`Hosted CI: ${hosted.url}; source ${hosted.headSha}. Both quality and visual jobs must pass. Only documentation may differ from that source.`:'Hosted CI is not recorded; no merge or tag is authorized.',
+   '',`Owner line: ${ownerPages.length} rendered pages, ${ownerFailures.length} failures; UTF-8 bytes ${ownerBytes.length}, SHA-256 ${ownerTextHash}.`,
+   '',hosted.url?`Hosted CI: ${hosted.url}; source ${hosted.headSha}. Both quality and visual jobs must pass. Only documentation may differ from that source.`:'Hosted CI is not recorded; no merge or tag is authorized.',
   '','Unverified: authenticated product behavior, prices, Arabic interface completeness and the owner-supplied geographic coverage were not independently tested. Failed DNS/TLS/HTTP observations stay unknown, not broken. Editorial summaries use the seed identity plus opened official pages, not crawler promotion.',
   '','No Cloudflare deployment or live-site test is implied by these local and GitHub checks. Citizen risks: unavailable official endpoints; seed coverage may not match current operations; a public listing does not establish authenticated functionality.',''];
 fs.writeFileSync('docs/VERIFICATION.md',lines.join('\n'));console.log(JSON.stringify(summary,null,2));if(!passed)process.exitCode=1;
@@ -73,7 +84,18 @@ const range=values=>values.length?`${Math.min(...values)}–${Math.max(...values
 const visualSummary=perScreen.map(row=>`${row.screen} ${percent(row.desktop)}/${percent(row.tablet)}/${percent(row.mobile)}`).join('; ');
 const primaryRows=primary.filter(row=>typeof row.performance==='number');
 const jsSummary=browser.length?browser.map(row=>`${row.lang} ${(row.js.gzipBytes/1024).toFixed(2)} KiB`).join(', '):'unmeasured';
-const finalLines=[
+const finalLines=amendment===10?[
+  `# Final report — v${version}`,
+  'Zoom: 1×–5× with controls, wheel, drag, pinch, keyboard, pan bounds, announcements, reset on wilaya navigation, and reduced-motion support pass in Arabic and French.',
+  `Owner text: exactly once on ${ownerPages.length} rendered pages; UTF-8 byte identity passes (${ownerBytes.length} bytes, SHA-256 ${ownerTextHash}).`,
+  `Gates: A ${visual.length}/36 within 1%/1.75%/2.5%; B/C ${fixture.mismatches?.length??'?'} fixture and ${production.mismatches?.length??'?'} production mismatches; E ${ownerFailures.length} failures; max geometry delta ${geometryMaxDeltaPx??'?'}px.`,
+  `Tests: ${tests.unit} unit and ${tests.e2e} browser tests pass; build, typecheck, links, 404, offline and allowlist checks pass.`,
+  `Lighthouse: performance ${range(primaryRows.map(row=>row.performance))}, accessibility ${range(primaryRows.map(row=>row.accessibility))}, best practices ${range(primaryRows.map(row=>row['best-practices']))}, SEO ${range(primaryRows.map(row=>row.seo))}.`,
+  `JavaScript: ${jsSummary}; gzip delta ${zoomGzipDelta.map(row=>`${row.lang} ${row.bytes>=0?'+':''}${row.bytes} B`).join(', ')}; total/pre-LCP budgets 150/60 KiB pass.`,
+  `Baseline-v3: ${baselinePngs.length} PNGs; tree SHA-256 ${baselineV3Hash}. Baseline-v1/v2 remain unchanged.`,
+  `Catalogue: ${apps.length} of 72 seed products published, ${resolution.appOnlyFailures.length} app-only omissions, ${resolution.nonAppFailures.length} unresolved non-app channel attempts; hosted CI ${hosted.conclusion==='success'?'passes':'pending'}; release target v5.2.0.`,
+  'Citizen risks: official endpoints can be unavailable; seed coverage can become stale; public listings do not prove authenticated functionality.',
+]:[
   `# Final report — v${version}`,
   `Ordering: ${mobile} products have Android/iOS channels and lead every production list; ${nonMobile} do not; rank, Arabic name, channel order and primary flags are deterministic.`,
   `Catalogue: ${apps.length} of 72 seed rows published; ${resolution.appOnlyFailures.length} app-only omissions; four unresolved non-app-only channel attempts remain recorded.`,

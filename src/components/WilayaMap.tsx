@@ -1,10 +1,12 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
 import { useDesignContent } from './DesignContent';
 import { ALGERIA_OUTLINE_PATH, WILAYA_BY_CODE, WILAYA_CENTERS } from '../data/wilayas';
 import type { Lang, WilayaItem } from '../types/mihwar';
 import { filterWilayasList } from '../utils/directory';
 import { ChevronDownIcon, CloseIcon, MapPinIcon, SearchIcon } from './Icons';
+import { clampTranslation, mapZoomReducer, MIN_MAP_SCALE, MAX_MAP_SCALE } from '../lib/map-zoom.mjs';
+import type { MapZoomState } from '../lib/map-zoom.mjs';
 
 export interface WilayaMapProps {
   wilayas: WilayaItem[];
@@ -33,6 +35,167 @@ export function WilayaMap({
   const t = STRINGS[lang];
   const [hoveredCode, setHoveredCode] = useState<number | null>(null);
   const [listFilter, setListFilter] = useState('');
+  const [scale, setScale] = useState(MIN_MAP_SCALE);
+  const [transformVersion, setTransformVersion] = useState(0);
+  const viewportRef = useRef<HTMLDivElement>(null);
+  const contentRef = useRef<HTMLDivElement>(null);
+  const liveRef = useRef<HTMLSpanElement>(null);
+  const scaleRef = useRef(MIN_MAP_SCALE);
+  const selectedRef = useRef(selected);
+  const positionRef = useRef({ x: 0, y: 0 });
+  const frameRef = useRef<number | null>(null);
+  const pendingTransformRef = useRef<MapZoomState>({ scale: MIN_MAP_SCALE, x: 0, y: 0 });
+  const pointersRef = useRef(new Map<number, { x: number; y: number }>());
+  const gestureRef = useRef<
+    | { type: 'pan'; pointerId: number; startX: number; startY: number; x: number; y: number; moved: boolean }
+    | { type: 'pinch'; startDistance: number; startScale: number; mapX: number; mapY: number }
+    | null
+  >(null);
+
+  const viewportSize = useCallback(() => ({
+    width: viewportRef.current?.clientWidth ?? 0,
+    height: viewportRef.current?.clientHeight ?? 0,
+  }), []);
+
+  const applyTransform = useCallback((next: MapZoomState, options: { updateUi?: boolean; animate?: boolean } = {}) => {
+    scaleRef.current = next.scale;
+    positionRef.current = { x: next.x, y: next.y };
+    pendingTransformRef.current = next;
+    const content = contentRef.current;
+    if (content) content.style.transitionDuration = options.animate === false || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? '0ms' : '180ms';
+    if (frameRef.current === null) {
+      frameRef.current = requestAnimationFrame(() => {
+        frameRef.current = null;
+        const value = pendingTransformRef.current;
+        if (contentRef.current) {
+          contentRef.current.style.transform = `translate3d(${value.x}px, ${value.y}px, 0) scale(${value.scale})`;
+          contentRef.current.style.setProperty('--map-zoom-scale', String(value.scale));
+        }
+        if (viewportRef.current) {
+          viewportRef.current.dataset.scale = String(value.scale);
+          viewportRef.current.dataset.translateX = String(value.x);
+          viewportRef.current.dataset.translateY = String(value.y);
+        }
+        if (liveRef.current) liveRef.current.textContent = lang === 'fr' ? `Zoom ${Math.round(value.scale * 100)}%` : `التكبير ${Math.round(value.scale * 100)}%`;
+      });
+    }
+    if (options.updateUi !== false) setScale(next.scale);
+  }, [lang]);
+
+  const performAction = useCallback((type: 'in' | 'out' | 'reset') => {
+    const next = mapZoomReducer({ scale: scaleRef.current, ...positionRef.current }, { type }, viewportSize());
+    applyTransform(next);
+  }, [applyTransform, viewportSize]);
+
+  const resetMap = useCallback(() => {
+    applyTransform(mapZoomReducer({ scale: scaleRef.current, ...positionRef.current }, { type: 'reset' }, viewportSize()));
+  }, [applyTransform, viewportSize]);
+
+  useEffect(() => () => { if (frameRef.current !== null) cancelAnimationFrame(frameRef.current); }, []);
+
+  useEffect(() => {
+    if (selectedRef.current !== selected) {
+      selectedRef.current = selected;
+      resetMap();
+    }
+  }, [resetMap, selected]);
+
+  useLayoutEffect(() => {
+    const cluster = viewportRef.current?.parentElement?.querySelector<HTMLElement>('[data-map-zoom-controls]');
+    const viewport = viewportRef.current;
+    if (!cluster || !viewport) return;
+    const clusterRect = cluster.getBoundingClientRect();
+    for (const label of viewport.querySelectorAll<HTMLElement>('[data-map-callout]')) {
+      const labelRect = label.getBoundingClientRect();
+      const overlaps = labelRect.left < clusterRect.right && labelRect.right > clusterRect.left && labelRect.top < clusterRect.bottom && labelRect.bottom > clusterRect.top;
+      const baseTop = label.dataset.baseTop;
+      if (baseTop !== undefined) label.style.top = overlaps ? `calc(${baseTop}% + ${Math.ceil((clusterRect.bottom - labelRect.top + 8) / Math.max(1, scale))}px)` : `${baseTop}%`;
+    }
+  }, [scale, hoveredCode, selected, transformVersion]);
+
+  const onMapKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
+    if (event.key === '+' || event.key === '=') { event.preventDefault(); performAction('in'); }
+    else if (event.key === '-' || event.key === '_') { event.preventDefault(); performAction('out'); }
+    else if (event.key === '0') { event.preventDefault(); resetMap(); }
+  };
+
+  const onMapWheel = (event: React.WheelEvent<HTMLDivElement>) => {
+    event.preventDefault();
+    const rect = event.currentTarget.getBoundingClientRect();
+    const next = mapZoomReducer({ scale: scaleRef.current, ...positionRef.current }, {
+      type: 'wheel', deltaY: event.deltaY, focal: { x: event.clientX - rect.left, y: event.clientY - rect.top },
+    }, viewportSize());
+    applyTransform(next);
+  };
+
+  const onMapPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    pointersRef.current.set(event.pointerId, { x: event.clientX - rect.left, y: event.clientY - rect.top });
+    const pointers = [...pointersRef.current.values()];
+    if (pointers.length >= 2) {
+      event.preventDefault();
+      for (const id of pointersRef.current.keys()) {
+        try { event.currentTarget.setPointerCapture(id); } catch { /* Pointer may already have ended. */ }
+      }
+      const [first, second] = pointers;
+      const midpoint = { x: (first.x + second.x) / 2, y: (first.y + second.y) / 2 };
+      const distance = Math.max(1, Math.hypot(first.x - second.x, first.y - second.y));
+      gestureRef.current = { type: 'pinch', startDistance: distance, startScale: scaleRef.current,
+        mapX: (midpoint.x - positionRef.current.x) / scaleRef.current, mapY: (midpoint.y - positionRef.current.y) / scaleRef.current };
+      if (contentRef.current) contentRef.current.style.transitionDuration = '0ms';
+    } else if (scaleRef.current > MIN_MAP_SCALE) {
+      gestureRef.current = { type: 'pan', pointerId: event.pointerId, startX: event.clientX, startY: event.clientY,
+        x: positionRef.current.x, y: positionRef.current.y, moved: false };
+      if (contentRef.current) contentRef.current.style.transitionDuration = '0ms';
+    }
+  };
+
+  const onMapPointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (!pointersRef.current.has(event.pointerId)) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    pointersRef.current.set(event.pointerId, { x: event.clientX - rect.left, y: event.clientY - rect.top });
+    const pointers = [...pointersRef.current.values()];
+    const size = viewportSize();
+    if (pointers.length >= 2) {
+      event.preventDefault();
+      const gesture = gestureRef.current;
+      if (!gesture || gesture.type !== 'pinch') return;
+      const [first, second] = pointers;
+      const midpoint = { x: (first.x + second.x) / 2, y: (first.y + second.y) / 2 };
+      const distance = Math.hypot(first.x - second.x, first.y - second.y);
+      const nextScale = Math.min(MAX_MAP_SCALE, Math.max(MIN_MAP_SCALE, gesture.startScale * distance / gesture.startDistance));
+      applyTransform(clampTranslation({ scale: nextScale, x: midpoint.x - gesture.mapX * nextScale, y: midpoint.y - gesture.mapY * nextScale }, size), { updateUi: false, animate: false });
+      return;
+    }
+    const gesture = gestureRef.current;
+    if (!gesture || gesture.type !== 'pan' || gesture.pointerId !== event.pointerId || scaleRef.current <= MIN_MAP_SCALE) return;
+    const dx = event.clientX - gesture.startX;
+    const dy = event.clientY - gesture.startY;
+    if (!gesture.moved && Math.hypot(dx, dy) < 4) return;
+    if (!gesture.moved) {
+      gesture.moved = true;
+      event.currentTarget.setPointerCapture(event.pointerId);
+    }
+    event.preventDefault();
+    applyTransform(clampTranslation({scale:scaleRef.current,x:gesture.x+dx,y:gesture.y+dy},size), { updateUi: false, animate: false });
+  };
+
+  const onMapPointerEnd = (event: React.PointerEvent<HTMLDivElement>) => {
+    pointersRef.current.delete(event.pointerId);
+    const remaining = [...pointersRef.current.entries()];
+    if (remaining.length === 1 && scaleRef.current > MIN_MAP_SCALE) {
+      const [pointerId, point] = remaining[0];
+      const rect = event.currentTarget.getBoundingClientRect();
+      gestureRef.current = { type: 'pan', pointerId, startX: rect.left + point.x, startY: rect.top + point.y, x: positionRef.current.x, y: positionRef.current.y, moved: false };
+      if (contentRef.current) contentRef.current.style.transitionDuration = '0ms';
+      return;
+    }
+    gestureRef.current = null;
+    setScale(scaleRef.current);
+    setTransformVersion(version=>version+1);
+    if (contentRef.current) contentRef.current.style.transitionDuration = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? '0ms' : '180ms';
+  };
 
   const computedCounts = useMemo(
     () => appCounts ?? {},
@@ -231,7 +394,11 @@ export function WilayaMap({
           }}
         />
 
-        <div className="relative">
+          <div ref={viewportRef} className="relative overflow-hidden rounded-[var(--radius-md)]" data-map-zoom-viewport data-scale="1"
+            role="region" aria-label={t.mapTitle} tabIndex={0} onKeyDown={onMapKeyDown} onWheel={onMapWheel}
+            onPointerDown={onMapPointerDown} onPointerMove={onMapPointerMove} onPointerUp={onMapPointerEnd} onPointerCancel={onMapPointerEnd}
+            style={{touchAction:'none'}}>
+          <div ref={contentRef} className="relative map-zoom-content" style={{transformOrigin:'0 0',willChange:'transform',transitionProperty:'transform'}}>
           <div className="relative atlas-plate-3d">
             {!interactive?<img src={`/maps/${fixture?'fixture-':''}wilayas-69${selected===null?'':`-${selected}`}.svg`} width="600" height="540" alt={t.mapTitle} fetchPriority="high" decoding="async" className="w-full h-auto block select-none overflow-visible"/>:<svg
               viewBox="0 0 600 540"
@@ -441,6 +608,7 @@ export function WilayaMap({
               return (
                 <div
                   key={`${c.code}-${c.label}`}
+                  data-map-callout data-base-top={Math.max(foreshortenedTopPct - 1, 2)}
                   style={{
                     left: `${Math.min(Math.max(leftPct, 14), 86)}%`,
                     top: `${Math.max(foreshortenedTopPct - 1, 2)}%`,
@@ -460,6 +628,16 @@ export function WilayaMap({
             })}
           </div>
         </div>
+        </div>
+        <div data-map-zoom-controls className="absolute z-20 top-2 end-2 inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[#140A32]/90 p-1 backdrop-blur-md shadow-[var(--shadow-sheet)]" aria-label={lang==='fr'?'Commandes de zoom':'أدوات تكبير الخريطة'}>
+          <button type="button" data-map-zoom-out aria-label={lang==='fr'?'Réduire la carte':'تصغير الخريطة'} disabled={scale<=MIN_MAP_SCALE} onClick={()=>performAction('out')}
+            className="min-h-[38px] min-w-[38px] rounded-[var(--radius-xs)] border border-[var(--border-hairline)] bg-white/[0.06] text-[var(--text-primary)] text-lg font-semibold hover:bg-white/[0.14] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent-bright)] disabled:opacity-40 disabled:cursor-not-allowed">−</button>
+          <output data-map-zoom-value aria-live="off" className="min-w-[3.25rem] text-center font-mono text-[length:var(--text-xs)] tabular-nums text-[var(--text-primary)]">{Math.round(scale*100)}%</output>
+          <button type="button" data-map-zoom-in aria-label={lang==='fr'?'Agrandir la carte':'تكبير الخريطة'} disabled={scale>=MAX_MAP_SCALE} onClick={()=>performAction('in')}
+            className="min-h-[38px] min-w-[38px] rounded-[var(--radius-xs)] border border-[var(--border-hairline)] bg-white/[0.06] text-[var(--text-primary)] text-lg font-semibold hover:bg-white/[0.14] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent-bright)] disabled:opacity-40 disabled:cursor-not-allowed">+</button>
+        </div>
+        <span ref={liveRef} data-map-zoom-announcement className="sr-only" aria-live="polite" aria-atomic="true">{lang==='fr'?'Zoom 100%':'التكبير 100%'}</span>
+        <span className="sr-only">{lang==='fr'?'Utilisez les touches + et − pour zoomer, 0 pour réinitialiser, ou faites glisser la carte.':'استخدم مفتاحي + و− للتكبير، و0 لإعادة الضبط، أو اسحب الخريطة.'}</span>
       </div>
     </section>
   );

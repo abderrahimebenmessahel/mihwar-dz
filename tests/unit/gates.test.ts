@@ -6,6 +6,7 @@ import {validate} from '../../scripts/validate-content.mjs';
 import {APPS} from '../../src/data/apps';
 import {channelSamples} from '../../scripts/visual-contract.mjs';
 import type {Channel} from '../../src/types/mihwar';
+import {auditOwnerLine,OWNER_LINE} from '../../scripts/check-owner-line.mjs';
 describe('publication boundaries',()=>{
   it('keeps secondary-only iOS channels in the production style contract',()=>{
     const sample=channelSamples(APPS,'ios');
@@ -36,6 +37,13 @@ describe('publication boundaries',()=>{
     expect(APPS.some(a=>a.id==='baridiweb')).toBe(false);
     expect(()=>validate([{...APPS[0],channels:APPS[0].channels.map(c=>({...c,primary:false}))}])).toThrow();
     expect(()=>validate([{...APPS[0],sources:['https://cnas.dz/unopened']}])).toThrow();
+  });
+  it('keeps the owner line unique, Arabic-marked and byte-identical',()=>{
+    const valid=`<footer><p data-owner-line lang="ar" dir="rtl">${OWNER_LINE}</p></footer>`;
+    expect(auditOwnerLine(valid)).toBe(true);
+    expect(auditOwnerLine(valid.replace('lang="ar"','lang="fr"'))).toBe(false);
+    expect(auditOwnerLine(valid.replace(OWNER_LINE,`${OWNER_LINE} `))).toBe(false);
+    expect(auditOwnerLine(`${valid}${valid}`)).toBe(false);
   });
 });
 describe('link observations',()=>{

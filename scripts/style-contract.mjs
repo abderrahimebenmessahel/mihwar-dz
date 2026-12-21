@@ -7,9 +7,10 @@ const freeze=process.argv.includes('--freeze-original');
 const production=process.argv.includes('--production');
 const apps=JSON.parse(fsSync.readFileSync('content/apps.json','utf8'));
 const productionSheet=apps.find(app=>app.channels.some(channel=>channel.kind==='web'))??apps[0];
-const target=process.argv.includes('--preflight')?'artifacts/baseline-v2-preflight/style-contract.json':'design/baseline-v2/style-contract.json';
+const target=process.argv.includes('--preflight')?'artifacts/baseline-v3-preflight/style-contract.json':'design/baseline-v3/style-contract.json';
 if(freeze){try{await fs.access(target);throw Error('Contract already frozen; refusing overwrite');}catch(e){if(e.code!=='ENOENT')throw e;}}
 const expected=freeze?{}:JSON.parse(await fs.readFile(target,'utf8'));
+const previous=freeze?{}:JSON.parse(await fs.readFile('design/baseline-v2/style-contract.json','utf8'));
 const server=freeze?null:await preview(production?4333:4323);const browser=await chromium.launch();const rows=[];const mismatches=[];
 try{for(const lang of ['ar','fr'])for(const [width,height] of viewports){const page=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
   for(const screen of screens){const key=`${lang}/${screen}/${width}x${height}`;
@@ -41,9 +42,13 @@ try{for(const lang of ['ar','fr'])for(const [width,height] of viewports){const p
          }
        }
      }
-    for(const [component,styles] of Object.entries(expectedStyles))for(const [property,value] of Object.entries(styles))if(actual.styles[component]?.[property]!==value)mismatches.push({gate:'B',key,component,property,expected:value,actual:actual.styles[component]?.[property]});
-    const a=actual.geometry,e=expected[key].geometry;if(!production){for(const part of ['hero','card','columns'])if(e[part]!==null&&(a[part]===null||Math.abs(a[part]-e[part])>(part==='columns'?0:2)))mismatches.push({gate:'C',key,part,expected:e[part],actual:a[part]});
-    if(e.map)for(const part of ['x','y','width','height'])if(!a.map||Math.abs(a.map[part]-e.map[part])>2)mismatches.push({gate:'C',key,part:`map.${part}`,expected:e.map[part],actual:a.map?.[part]});}
+     for(const [component,styles] of Object.entries(expectedStyles))for(const [property,value] of Object.entries(styles))if(actual.styles[component]?.[property]!==value)mismatches.push({gate:'B',key,component,property,expected:value,actual:actual.styles[component]?.[property]});
+     if(!actual.styles.ownerLine)mismatches.push({gate:'B',key,component:'ownerLine',property:'presence',expected:'one styled owner line',actual:'missing'});
+     if(expectedStyles.zoomControls&&(!actual.styles.zoomControls||!actual.styles.zoomControl))mismatches.push({gate:'B',key,component:'zoomControls',property:'presence',expected:'controls and zoom button',actual:'missing'});
+     const a=actual.geometry,e=expected[key].geometry;if(!production){for(const part of ['hero','card','columns'])if(e[part]!==null&&(a[part]===null||Math.abs(a[part]-e[part])>(part==='columns'?0:2)))mismatches.push({gate:'C',key,part,expected:e[part],actual:a[part]});
+     if(e.map)for(const part of ['x','y','width','height'])if(!a.map||Math.abs(a.map[part]-e.map[part])>2)mismatches.push({gate:'C',key,part:`map.${part}`,expected:e.map[part],actual:a.map?.[part]});
+     if(e.zoomContainer){for(const part of ['x','y','width','height'])if(!a.zoomContainer||Math.abs(a.zoomContainer[part]-e.zoomContainer[part])>2)mismatches.push({gate:'C',key,part:`zoomContainer.${part}`,expected:e.zoomContainer[part],actual:a.zoomContainer?.[part]});if(a.zoomControlsInside!==true)mismatches.push({gate:'C',key,part:'zoomControlsInside',expected:true,actual:a.zoomControlsInside});}
+     const prior=previous[key]?.geometry?.map;if(prior&&a.map)for(const part of ['x','y','width','height'])if(Math.abs(a.map[part]-prior[part])>2)mismatches.push({gate:'C',key,part:`mapSizeFromV2.${part}`,expected:prior[part],actual:a.map[part]});}
     rows.push({key,...actual});
   }await page.close();}
 }finally{await browser.close();server?.close();}

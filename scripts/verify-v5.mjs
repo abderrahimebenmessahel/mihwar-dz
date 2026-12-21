@@ -3,9 +3,9 @@ import {spawn} from 'node:child_process';
 import {releaseFingerprint} from './lib/release-inputs.mjs';
 
 const version=JSON.parse(fs.readFileSync('package.json','utf8')).version;
-if(!['5.0.0','5.1.0'].includes(version))throw Error('This verifier requires v5.0.0 or v5.1.0');
+if(!['5.0.0','5.1.0','5.2.0'].includes(version))throw Error('This verifier requires v5.0.0, v5.1.0 or v5.2.0');
 fs.mkdirSync('artifacts',{recursive:true});
-const prefix=version==='5.1.0'?'v51':'v5',fingerprint=releaseFingerprint(),target=`artifacts/${prefix}-gates.json`,resume=process.argv.includes('--resume');
+const prefix=version==='5.2.0'?'v52':version==='5.1.0'?'v51':'v5',fingerprint=releaseFingerprint(),target=`artifacts/${prefix}-gates.json`,resume=process.argv.includes('--resume');
 const previous=resume&&fs.existsSync(target)?JSON.parse(fs.readFileSync(target,'utf8')):null;
 if(previous&&previous.fingerprint!==fingerprint)throw Error('Release inputs changed. Run verify:release without --resume for fresh gates.');
 const report=previous??{version,fingerprint,results:[]};
