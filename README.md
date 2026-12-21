@@ -7,7 +7,7 @@
 
 Mihwar DZ is an independent, bilingual directory of digital products used in Algeria: choose one of 69 wilayas or search the curated catalogue, read what a product does, who it is for and how to start, then continue to its official site or app listing. It is a static, open-source project with no accounts, ads, cookies or visitor tracking.
 
-**Live site:** <https://mihwar-dz.pages.dev>
+**Deployment status:** Cloudflare Pages is configured for `mihwar-dz.pages.dev`, but the first deployment has not completed. See [deployment status](docs/DEPLOY.md).
 
 ## Features
 
@@ -61,7 +61,7 @@ Open an issue for a bug, product addition or translation correction, then send a
 3. Set build command to `pnpm build` and output directory to `dist`.
 4. Set `SITE_URL` to your Pages origin, such as `https://your-project.pages.dev`, then deploy. No bindings, Workers, Functions, D1 or R2 are needed.
 
-You can also deploy manually with `pnpm build` followed by `pnpm exec wrangler pages deploy dist --project-name your-project --branch main`. Cloudflare Pages offers a free static plan; see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for the current project details and limits.
+You can also deploy manually with `pnpm build` followed by `pnpm exec wrangler pages deploy dist --project-name your-project --branch main`. Cloudflare Pages offers a free static plan; see [docs/DEPLOY.md](docs/DEPLOY.md) for setup details, limits and the current deployment status.
 
 ## Licences
 
@@ -77,4 +77,4 @@ You can also deploy manually with `pnpm build` followed by `pnpm exec wrangler p
 
 - Map data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 - Font files are self-hosted from Fontsource packages and retain their upstream SIL Open Font License notices.
-- [Live site](https://mihwar-dz.pages.dev) · [GitHub repository](https://github.com/abderrahimebenmessahel/mihwar-dz) · [Verification](docs/VERIFICATION.md) · [Deployment](docs/DEPLOYMENT.md) · [Open-source audit](docs/OPEN-SOURCE-AUDIT.md) · [Backlog](docs/BACKLOG.md)
+- [GitHub repository](https://github.com/abderrahimebenmessahel/mihwar-dz) · [Verification](docs/VERIFICATION.md) · [Deployment](docs/DEPLOY.md) · [Open-source audit](docs/OPEN-SOURCE-AUDIT.md) · [Backlog](docs/BACKLOG.md)
