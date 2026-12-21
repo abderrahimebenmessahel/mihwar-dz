@@ -32,7 +32,7 @@ try {
       const actualPath=path.join(output,'actual',relative);
       await fs.mkdir(path.dirname(actualPath),{recursive:true});
       const actual=PNG.sync.read(await page.screenshot({path:actualPath,fullPage:true,animations:'disabled'}));
-      const expected=PNG.sync.read(await fs.readFile(path.join('design/baseline-v2',relative)));
+       const expected=PNG.sync.read(await fs.readFile(path.join('design/baseline-v3',relative)));
       const h=Math.max(expected.height,actual.height),w=Math.max(expected.width,actual.width);
       const pad=image=>{const canvas=new PNG({width:w,height:h});PNG.bitblt(image,canvas,0,0,image.width,image.height,0,0);return canvas;};
       const diff=new PNG({width:w,height:h});

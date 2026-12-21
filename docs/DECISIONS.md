@@ -477,3 +477,21 @@ The 22 original monogram products were retried through same-host web manifests a
 same-host `og:image` values. No accepted image was recovered, so the 50 fetched and 22
 monogram counts remain unchanged. Retry attempts and rejected sources are recorded in
 `data/icon-amendment9-report.json`; remote assets remain excluded from production.
+
+## 2026-12-21 — ADR-018: map zoom and owner line
+
+Amendment 10's owner-requested change is recorded in [ADR-018](ADR-018.md). Keep the map
+at its existing 100% geometry, add bounded 1×–5× zoom with center-focal buttons and keys,
+pointer-focal wheel zoom, drag pan and pinch zoom, and reset zoom when the selected wilaya
+changes. Reuse existing design tokens and controls. Keep the exact owner line once in the
+shared footer on every route, with Arabic language and RTL direction in both locales.
+
+Capture baseline-v3 once after both changes, preserving baseline-v1 and baseline-v2.
+Gate A compares against v3 with the established desktop/tablet/mobile limits; Gate B
+freezes map-control and owner-line computed styles; Gate C asserts controls remain within
+the map container and the map geometry stays within 2px of baseline-v2; Gate E verifies
+exactly one UTF-8-identical owner line per generated HTML page.
+
+Poster generation now bundles the existing map component once with Vite's SSR build API,
+then renders all production and fixture poster states from that bundle. This avoids the
+intermittent module-runner transport timeout without duplicating or changing map geometry.
