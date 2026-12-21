@@ -1,9 +1,15 @@
 {
   "name": "mihwar-dz",
+  "description": "Bilingual open-source directory of Algerian digital products across 69 wilayas.",
   "version": "5.2.0",
   "private": false,
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abderrahimebenmessahel/mihwar-dz.git"
+  },
+  "homepage": "https://mihwar-dz.pages.dev",
   "packageManager": "pnpm@12.18.0",
   "engines": {
     "node": ">=22.12.0"

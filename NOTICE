@@ -1,13 +1,22 @@
 Mihwar DZ — product identification
 
+Map attribution: © OpenStreetMap contributors. Map data is available under the
+Open Database License (ODbL) 1.0:
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
 Product names, logos and icons belong to their respective holders. They identify
-linked products; their inclusion does not imply endorsement or affiliation.
-The MIT code licence and CC-BY-4.0 editorial licence do not cover third-party marks.
+linked products; their inclusion does not imply endorsement or affiliation. The
+MIT code licence and CC-BY-4.0 editorial licence do not cover third-party marks.
 Per-file credits, source URLs and observation dates are recorded in data/icons.json.
 Generated monograms are original Mihwar DZ artwork (MIT).
 
-Les icônes appartiennent à leurs titulaires, usage d'identification.
-الأيقونات ملك لأصحابها وتُستعمل للتعريف فقط
+Bundled fonts (IBM Plex Sans Arabic, Plus Jakarta Sans and JetBrains Mono) are
+distributed under the SIL Open Font License 1.1. Their upstream licence texts
+remain with the Fontsource packages in node_modules.
+
+Les icônes appartiennent à leurs titulaires et sont utilisées pour identification.
+الأيقونات ملك لأصحابها وتُستعمل للتعريف فقط.
 
 Takedown / retrait / طلب إزالة:
 https://github.com/abderrahimebenmessahel/mihwar-dz/issues/new

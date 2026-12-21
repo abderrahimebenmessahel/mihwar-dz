@@ -1,24 +1,80 @@
-# مِحور DZ
+# Mihwar DZ (مِحور)
 
-دليل مستقل للمنتجات الرقمية الجزائرية. اختر ولاية أو ابحث عن تطبيق، تعرّف على وظيفته ولمن يناسب وكيف تبدأ، ثم انتقل إلى موقعه أو متجر التطبيقات. لا ينفذ الموقع معاملات ولا يجمع بيانات شخصية.
+[![MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![CC BY 4.0](https://img.shields.io/badge/editorial-CC--BY--4.0-green.svg)](CONTENT-LICENSE)
+[![PWA](https://img.shields.io/badge/PWA-installable-purple.svg)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)
+[![Astro](https://img.shields.io/badge/Astro-5-orange.svg)](https://astro.build/)
 
-## العربية
+Mihwar DZ is an independent, bilingual directory of digital products used in Algeria: choose one of 69 wilayas or search the curated catalogue, read what a product does, who it is for and how to start, then continue to its official site or app listing. It is a static, open-source project with no accounts, ads, cookies or visitor tracking.
 
-يعرض الدليل المنتجات الرقمية الحكومية والعمومية والخاصة الواردة في مصادر موثقة. لا يعني إدراج المنتج ضمان توفره في كل ولاية أو استمرار عمله؛ افتح المصدر قبل الاعتماد على المعلومات.
+**Live site:** <https://mihwar-dz.pages.dev>
 
-## Français
+## Features
 
-Mihwar DZ est un répertoire indépendant de produits numériques algériens. Choisissez une wilaya ou recherchez une application, consultez son rôle, son public et son mode de démarrage, puis ouvrez son site ou sa fiche en boutique. Le site ne réalise aucune transaction et ne recueille aucune donnée personnelle.
+- 72 curated products across 10 sectors, in Arabic and French.
+- Search by product, category and wilaya; browse a keyboard-accessible 69-wilaya map and text list.
+- Installable PWA with offline access after a page has been visited.
+- Static pages built with Astro 5, TypeScript, Tailwind CSS v4 and React islands.
+- Source and link checks keep product records tied to the committed seed catalogue and URL allowlist.
 
-## English (development)
+## Quickstart
 
-Static Astro 5, TypeScript, Tailwind CSS v4 and React islands. Amendment 8 publishes the 72 owner-supplied seed products from `data/seed-catalogue.json`; the rejected crawler catalogue is archived in `docs/history/archive-v4/` and cannot publish. Store resolutions and opened-page receipts are committed separately. The bilingual search index loads shards on demand. Numbered catalogue and wilaya pages contain at most 24 products and remain navigable without JavaScript. Icon results are in `docs/ICONS.md`. Hosting target: Cloudflare Pages free tier. Current gates and measurements are in `docs/VERIFICATION.md`.
+Requirements: Node.js 22.12 or later and pnpm 12.
 
 ```sh
 pnpm install --frozen-lockfile
 pnpm dev
 pnpm build
-pnpm typecheck
-pnpm test
-pnpm test:e2e
 ```
+
+The development server prints its local address. `pnpm build` writes the static site to `dist/`.
+
+## How to add a product
+
+Add a candidate row to [`data/seed-catalogue.json`](data/seed-catalogue.json), the authoritative catalogue. Add bilingual editorial copy to [`data/seed-editorial.tsv`](data/seed-editorial.tsv), and provide opened-source receipts and channel resolutions required by the content checks. Use an **official URL only**. The build rejects rows that do not match the seed and allowlist rules; do not edit generated `content/apps.json` as the source of a new product.
+
+Example of an existing seed row (use it as a shape example, not as a second product):
+
+```json
+{
+  "id": "dzds",
+  "nameAr": "بوابة الجزائر للخدمات الرقمية",
+  "nameFr": "Dzair Digital Services",
+  "url": "https://dzds.dz",
+  "owner": "gov",
+  "scope": "nat",
+  "platforms": ["web", "android"],
+  "category": "documents"
+}
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for field values, source rules and checks.
+
+## How to contribute
+
+Open an issue for a bug, product addition or translation correction, then send a pull request with the change and its supporting official sources. Do not submit personal information. Read the [contribution guide](CONTRIBUTING.md), [Code of Conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md) first.
+
+## Fork and deploy your own
+
+1. Fork this repository and connect the fork in Cloudflare Workers & Pages.
+2. Select **Pages**, the **Astro** preset, Node.js 24 and pnpm from `package.json`.
+3. Set build command to `pnpm build` and output directory to `dist`.
+4. Set `SITE_URL` to your Pages origin, such as `https://your-project.pages.dev`, then deploy. No bindings, Workers, Functions, D1 or R2 are needed.
+
+You can also deploy manually with `pnpm build` followed by `pnpm exec wrangler pages deploy dist --project-name your-project --branch main`. Cloudflare Pages offers a free static plan; see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for the current project details and limits.
+
+## Licences
+
+| Material | Licence | Details |
+|---|---|---|
+| Source code | MIT | [LICENSE](LICENSE) |
+| Original editorial text | CC-BY-4.0 | [CONTENT-LICENSE](CONTENT-LICENSE) |
+| OSM-derived map data | ODbL 1.0 | Attribution and source links in [NOTICE](NOTICE) and the site footer |
+| Bundled fonts | SIL OFL 1.1 | IBM Plex Sans Arabic, Plus Jakarta Sans and JetBrains Mono; see package licences |
+| Third-party product names, marks and icons | Their respective owners | Used for product identification; see [icon sources](data/icons.json) |
+
+## Credits and links
+
+- Map data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
+- Font files are self-hosted from Fontsource packages and retain their upstream SIL Open Font License notices.
+- [Live site](https://mihwar-dz.pages.dev) · [GitHub repository](https://github.com/abderrahimebenmessahel/mihwar-dz) · [Verification](docs/VERIFICATION.md) · [Deployment](docs/DEPLOYMENT.md) · [Open-source audit](docs/OPEN-SOURCE-AUDIT.md) · [Backlog](docs/BACKLOG.md)

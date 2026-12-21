@@ -1,0 +1,74 @@
+name: Suggest a product
+description: Propose a product for review with its official URL
+title: "[Product]: "
+labels: [product]
+body:
+  - type: markdown
+    attributes:
+      value: "Suggestions are reviewed against the project seed and source rules. Official product URL only; store search pages and directories are not official product URLs. Do not include personal information."
+  - type: input
+    id: id
+    attributes:
+      label: Stable ASCII id
+      placeholder: product-name
+    validations:
+      required: true
+  - type: input
+    id: name_ar
+    attributes:
+      label: Arabic product name
+    validations:
+      required: true
+  - type: input
+    id: name_fr
+    attributes:
+      label: French product name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      description: Use the product's own official website or official organization page.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Owner
+      options:
+        - gov
+        - public
+        - private
+    validations:
+      required: true
+  - type: input
+    id: scope
+    attributes:
+      label: Scope
+      description: nat or verified two-digit wilaya codes, comma-separated
+      placeholder: nat
+    validations:
+      required: true
+  - type: input
+    id: platforms
+    attributes:
+      label: Observed platforms
+      description: web, android, ios and/or ussd
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Existing category
+      description: Choose one from src/data/categories.ts
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources opened
+      description: Paste the URLs you opened and note what each one confirms.
+    validations:
+      required: true

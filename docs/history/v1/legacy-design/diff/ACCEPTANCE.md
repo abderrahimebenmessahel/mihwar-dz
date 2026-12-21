@@ -1,6 +1,6 @@
 # Amendment 3 — failed after 12 iterations
 
-Canvas: 1586×992. The contract and five ordered crops were committed before component edits. Reconstructing the five crops produces the original RGBA pixels exactly. The harness uniformly resizes that source to each viewport width, top-aligns it and pads with the sampled background. It uses pixelmatch threshold 0.1, excludes antialias differences and applies no masks.
+Canvas: 1586×992. The contract and five ordered crops were committed before component edits. At the time, reconstructing the crops produced the original RGBA pixels exactly. The harness uniformly resized that source to each viewport width, top-aligned it and padded with the sampled background. It used pixelmatch threshold 0.1, excluded antialias differences and applied no masks. The reference canvases and exact-source crops were removed from the current tree during the 2026-12-21 public-source audit; earlier Git commits still contain them.
 
 | Viewport | Final mismatch | Required maximum | Result | Diff |
 | --- | ---: | ---: | --- | --- |
@@ -8,7 +8,7 @@ Canvas: 1586×992. The contract and five ordered crops were committed before com
 | 768×1024 | 52.818% | 3% | Fail | [Tablet](tablet.png) |
 | 390×844 | 43.586% | 3% | Fail | [Mobile](mobile.png) |
 
-The visual loop stopped at iteration 12. No threshold was relaxed and no v0.2.0 tag was created. All 12 JSON reports are in `iterations/`; final screenshots, full-page captures, reference canvases and diffs are adjacent. CI produces its own capture on each run; the committed iteration reports preserve the local development measurements.
+The visual loop stopped at iteration 12. No threshold was relaxed and no v0.2.0 tag was created. All 12 JSON reports are in `iterations/`; final screenshots, full-page captures and diffs were adjacent to the removed references. CI produces its own capture on each run; the committed iteration reports preserve the local development measurements.
 
 The five largest remaining desktop regions by absolute pixel error are:
 

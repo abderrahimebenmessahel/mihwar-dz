@@ -1,6 +1,11 @@
-name: Traduction / ترجمة
-description: Corriger un texte arabe ou français / تصحيح نص عربي أو فرنسي
+name: Translation correction
+description: Propose a source-backed Arabic or French text correction
+title: "[Translation]: "
+labels: [translation]
 body:
+  - type: markdown
+    attributes:
+      value: Do not machine-translate official product names or include personal information.
   - type: input
     id: path
     attributes:
@@ -13,3 +18,10 @@ body:
       label: Correction proposée sans données personnelles / تصحيح دون معلومات شخصية
     validations:
       required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source for the correction
+      description: Include an official source URL when the correction changes a product fact or official name.
+    validations:
+      required: false

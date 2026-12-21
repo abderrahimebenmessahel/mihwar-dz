@@ -1,7 +1,42 @@
 # Contributing
 
-Add one bilingual record to `content/apps.json`. Use a stable ASCII ID and provide the Arabic and French name, tagline, description, intended audience, and start instructions. Include category, owner, coverage, platforms, cost and Arabic support only when supported by the sources.
+Issues and pull requests are welcome. Open an issue for a bug, product candidate or translation correction. For a change, fork the repository, create a focused branch, make the change, and open a pull request against `main`. Link the issue and explain the user-visible effect. Do not include personal information in issues or commits.
 
-Open and record the official sources supporting factual claims. Use a real ISO `lastChecked` date for the day you checked them. A link responding successfully does not verify product availability or a feature. Unconfirmed products and store listings go in `docs/BACKLOG.md`; they must not appear in generated pages.
+## Add a product
 
-Every CTA host must be in the `service` tier of `data/urls.allowlist.txt`; citations must use the `evidence` tier. Run `pnpm validate:content`, `pnpm check:allowlist` and `pnpm build` before submitting. Do not add user accounts, forms, analytics that track visitors, remote assets, unlisted hosts or paid dependencies.
+The authoritative source is `data/seed-catalogue.json`; `content/apps.json` is generated and must not be edited as the seed. Product additions need an owner-approved seed row and supporting opened sources. **Official URL only:** the product URL must be the official product or organization page, and every CTA host must be in the `service` tier of `data/urls.allowlist.txt`. Do not infer features from a title or from an app-store search result.
+
+Required seed fields:
+
+- `id`: stable, unique ASCII slug.
+- `nameAr`: Arabic product name.
+- `nameFr`: French product name.
+- `url`: official HTTPS URL.
+- `owner`: `gov`, `public` or `private`.
+- `scope`: `nat` or a comma-separated list of two-digit wilaya codes.
+- `platforms`: observed channel types such as `web`, `android`, `ios` or `ussd`.
+- `category`: one of the existing ten categories in `src/data/categories.ts`.
+
+Record a real ISO `lastChecked` date and the URLs actually opened in the source/receipt data. Add the bilingual editorial row to `data/seed-editorial.tsv`. Use `data/seed-channel-resolution.json` and the committed resolution receipts for store and platform channels. Keep unknown claims out of the text and put unresolved candidates in `docs/BACKLOG.md`.
+
+## Translations
+
+Keep Arabic and French as peers. Preserve official product names and URLs, and link the source used for a proposed translation. Do not machine-translate official names or add unverified claims.
+
+## Before opening a pull request
+
+Run the checks that apply to your change:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm validate:content
+pnpm check:allowlist
+pnpm build
+pnpm typecheck
+pnpm test
+pnpm test:e2e
+```
+
+CI also checks seed curation, generated routes, link/allowlist rules, client licence scope, browser budgets and visual/style contracts. A failed required check must be addressed before merge. Do not add user accounts, forms, tracking analytics, remote production assets, unlisted hosts, paid services or secrets.
+
+See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md).
