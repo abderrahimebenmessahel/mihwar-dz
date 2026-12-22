@@ -1,5 +1,15 @@
 # Verification — 2026-12-21 (Amendment 10, v5.2.0)
 
+## Amendment 12 follow-up — 2026-12-22 (local, not live)
+
+- Safe payload reduction: production search islands no longer serialize unused full-catalogue props; a browser regression assertion checks both islands. `dist/` fell from 241,740,522 to 162,525,197 bytes (−32.77%), with 1,350 files and 738 HTML files. See [DIST-SIZE-AUDIT.md](DIST-SIZE-AUDIT.md).
+- `pnpm check`: PASS — build, Astro check (0 errors/warnings/hints), 60 unit tests, 32 Playwright tests, allowlist, content and licence checks.
+- Gate A: 36 Arabic/French baseline comparisons, **0.00%** diff. Gates B/C: 0 fixture and production style/geometry mismatches. Gate E and owner-line audit: PASS; 726 rendered pages, 0 failures.
+- `measure-browser`: Arabic/French **104.81 KiB gzip JS total**, **39.29 KiB before LCP**, 0 remote asset requests, 0 axe violations. Default mobile Lighthouse on `/`: 99/100/100/100; `/fr/`: 100/100/100/100; `/wilaya/31/`: 97/100/96/100; `/app/baridimob/`: 99/100/100/100. Local only.
+- Pages 404/redirect emulation and offline PWA tests pass. Chromium build tooling is installed explicitly in the deploy workflow.
+- Deployment remains **not live**: no Pages deployment and no GitHub Actions Cloudflare secrets were configured at this check. The workflow and setup are in [DEPLOY-ACTIONS.md](DEPLOY-ACTIONS.md); the live-site checks above this note are still pending.
+- [HISTORY-CLEANUP.md](HISTORY-CLEANUP.md) inventories 52 reachable commits and proposes, but does not execute, a history rewrite. Verify owner revocation first if the historical key-shaped value is real; explicit owner approval is required before any rewrite.
+
 Release status: **PASS**. Current measurements only; earlier releases are archived.
 
 | Check | Result |

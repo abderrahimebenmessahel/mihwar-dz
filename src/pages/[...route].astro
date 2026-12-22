@@ -43,8 +43,8 @@ const noop=()=>{};
     <Header slot="header" lang={lang} route={view as any} alternate={alternate} onToggleLang={noop} onNavigate={noop} onSearchChange={noop} />
     <Footer slot="footer" lang={lang} onNavigateNotFound={noop}/>
     {(view==='home'||view==='wilaya') && <MapIsland slot="map" lang={lang} selected={code} appCounts={countAppsByWilaya(APPS,WILAYAS)} compact={view==='wilaya'} client:idle/>}
-    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="search" lang={lang} apps={shown} counts={counts} home={view==='home'} selectedWilaya={code} useIndexedSearch={view!=='home'} client:idle/>}
-    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="filtersUI" lang={lang} apps={shown} counts={counts} home={view==='home'} selectedWilaya={code} controlsOnly useIndexedSearch={view!=='home'} client:idle/>}
+    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="search" lang={lang} counts={counts} home={view==='home'} selectedWilaya={code} useIndexedSearch={view!=='home'} client:idle/>}
+    {(view==='home'||view==='search'||view==='wilaya') && <SearchIsland slot="filtersUI" lang={lang} counts={counts} home={view==='home'} selectedWilaya={code} controlsOnly useIndexedSearch={view!=='home'} client:idle/>}
     {app && <section>
       <AppSheet app={app} lang={lang} open standalone onClose={noop}/>
     </section>}

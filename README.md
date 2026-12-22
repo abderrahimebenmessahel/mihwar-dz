@@ -23,11 +23,14 @@ Requirements: Node.js 22.12 or later and pnpm 12.
 
 ```sh
 pnpm install --frozen-lockfile
+pnpm exec playwright install --with-deps chromium
 pnpm dev
 pnpm build
 ```
 
 The development server prints its local address. `pnpm build` writes the static site to `dist/`.
+
+`SITE_URL` is the public build-time origin (default `https://mihwar-dz.pages.dev`), not a secret. Set it in the environment of the **entire** `pnpm build` command so Astro `site`, canonical/hreflang links, sitemap, robots and OpenGraph absolute URLs use the same origin. [.env.example](.env.example) documents the value; export it in your shell or configure it in Actions/Pages rather than relying on a local `.env` file for the Node post-build scripts.
 
 ## How to add a product
 
@@ -58,10 +61,10 @@ Open an issue for a bug, product addition or translation correction, then send a
 
 1. Fork this repository and connect the fork in Cloudflare Workers & Pages.
 2. Select **Pages**, the **Astro** preset, Node.js 24 and pnpm from `package.json`.
-3. Set build command to `pnpm build` and output directory to `dist`.
+3. Set build command to `pnpm exec playwright install --with-deps chromium && pnpm build` and output directory to `dist`. Chromium is build-time audit tooling, not shipped code. If the builder cannot install it, use the Actions workflow below.
 4. Set `SITE_URL` to your Pages origin, such as `https://your-project.pages.dev`, then deploy. No bindings, Workers, Functions, D1 or R2 are needed.
 
-You can also deploy manually with `pnpm build` followed by `pnpm exec wrangler pages deploy dist --project-name your-project --branch main`. Cloudflare Pages offers a free static plan; see [docs/DEPLOY.md](docs/DEPLOY.md) for setup details, limits and the current deployment status.
+For the existing Direct Upload project, use [GitHub Actions deployment](docs/DEPLOY-ACTIONS.md): set the two repository secrets once, then run **Actions → deploy-pages → Run workflow**. GitHub builds and uploads the site. Cloudflare Pages offers a free static plan; see [docs/DEPLOY.md](docs/DEPLOY.md) for setup details, limits and the current deployment status.
 
 ## Licences
 

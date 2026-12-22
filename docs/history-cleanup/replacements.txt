@@ -1,0 +1,2 @@
+regex:(?i)(?<=[?&]key=)(?!=)[^&"'\s<>]+==>REDACTED
+regex:(?i)(?<=[?&]signature=)(?!=)[^&"'\s<>]+==>REDACTED

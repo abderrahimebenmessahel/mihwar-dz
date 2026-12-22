@@ -21,3 +21,5 @@ Three reference canvases and five exact-source crops under `docs/history/v1/lega
 The source scan found no GitHub, AWS, Slack, Google API-key-shaped, private-key or Stripe credential in current tracked files after the redactions. Automated credential scanning with Gitleaks was unavailable in the environment; these results come from targeted pattern scans and manual review of the matches.
 
 The local ignored `artifacts/` directory contains captured third-party pages with additional Google Maps key-shaped query values. `artifacts/` is ignored and none of those captures are tracked or included in this update. Keep these captures out of commits; their values were not independently checked for ownership or revocation.
+
+Follow-up, 2026-12-22: [HISTORY-CLEANUP.md](HISTORY-CLEANUP.md) inventories all 52 reachable commits, including pre-archive paths, and proposes a coordinated cleanup. No rewrite is authorized or executed; credential revocation/rotation comes first if the value is real.

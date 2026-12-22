@@ -39,6 +39,9 @@ test('production search uses lazy shards, Arabic in French, fuzzy deletions and 
   const shards:string[]=[];
   page.on('request',request=>{if(/\/search-index\/(?!manifest)/.test(request.url()))shards.push(request.url());});
   await page.goto('/fr/apps/page/2/');await hydrate(page);
+  const searchProps=await page.locator('astro-island[component-url*="SearchIsland"]').evaluateAll(elements=>elements.map(element=>JSON.parse(element.getAttribute('props')??'{}')));
+  expect(searchProps).toHaveLength(2);
+  for(const props of searchProps)expect(props).not.toHaveProperty('apps');
   expect(shards).toHaveLength(0);
   const input=page.locator('#mihwar-global-search'),cards=page.locator('[data-results] article');
    for(const query of ['cnas','سيانس','cnaxs','cnas sociale']){
